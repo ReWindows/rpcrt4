@@ -6,13 +6,13 @@
 {"/rva":1044336,"/size":0,"/vaddr":6443495280,"@id":"?BTFNOverrideState@@3W4_BindTimeFeatureNegotiationOverride@@A"}
 {"/rva":341208,"/size":0,"/vaddr":6442792152,"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/rva":1044856,"/size":0,"/vaddr":6443495800,"@id":"?NMPCallsMade@@3KA"}
-{"/rva":843204,"/size":52,"/vaddr":6443294148,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
+{"/rva":843220,"/size":52,"/vaddr":6443294164,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
 {"/rva":1044908,"/size":0,"/vaddr":6443495852,"@id":"?RawRpcCallsReceived@@3KA"}
 {"/rva":338752,"/size":0,"/vaddr":6442789696,"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"}
 {"/procedure_size":79,"/rva":340136,"/size":79,"/vaddr":6442791080,"@id":"FixWireRepForDComVerGTE54"}
 {"/procedure_size":41,"/rva":139448,"/size":41,"/vaddr":6442590392,"@id":"LRPC_CLIENT_IO::ReinitCommon"}
-{"/rva":441400,"/size":98,"/vaddr":6442892344,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
-{"/procedure_size":34,"/rva":425514,"/size":34,"/vaddr":6442876458,"@id":"NdrStubCall2$filt$0"}
+{"/rva":441416,"/size":98,"/vaddr":6442892360,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
+{"/procedure_size":34,"/rva":425530,"/size":34,"/vaddr":6442876474,"@id":"NdrStubCall2$filt$0"}
 {"/rva":956648,"/size":0,"/vaddr":6443407592,"@id":"RPCLogEvent"}
 {"/rva":937400,"/size":0,"/vaddr":6443388344,"@id":"RpcEEInfoEvent"}
 {"/procedure_size":350,"/rva":370040,"/size":350,"/vaddr":6442820984,"@id":"SWMRLock::Wake"}

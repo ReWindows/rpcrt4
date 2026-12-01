@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":586624,"/size":80,"@id":"??1LRPC_SASSOCIATION_AVRF@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586640,"/size":80,"@id":"??1LRPC_SASSOCIATION_AVRF@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16052,"/size":108,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131696,"/size":60,"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":612260,"/size":76,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731536,"/size":64,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612276,"/size":76,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731552,"/size":64,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332640,"/size":108,"@id":"NdrNonEncapsulatedUnionMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43960,"/size":260,"@id":"RegisterRpcEndpointsA"}

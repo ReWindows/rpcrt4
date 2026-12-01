@@ -1,4 +1,4 @@
-{"/rva":706756,"/size":160,"/vaddr":6443157700,"@id":"??0LRPC_CALLBACK@@QEAA@PEAVLRPC_ADDRESS@@PEAJ@Z"}
+{"/rva":706772,"/size":160,"/vaddr":6443157716,"@id":"??0LRPC_CALLBACK@@QEAA@PEAVLRPC_ADDRESS@@PEAJ@Z"}
 {"/rva":881976,"/size":0,"/vaddr":6443332920,"@id":"??_7REFERENCED_CLIENT_IO@@6B@"}
 {"/rva":936608,"/size":0,"/vaddr":6443387552,"@id":"??_C@_0BO@BDEICIML@QueryCredentialsAttributesExW@"}
 {"/rva":341376,"/size":0,"/vaddr":6442792320,"@id":"??_ELRPC_FAST_CAUSAL_FLOW@@UEAAPEAXI@Z"}
@@ -6,15 +6,15 @@
 {"/rva":322112,"/size":352,"/vaddr":6442773056,"@id":"?Dispatch@NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":360096,"/size":20,"/vaddr":6442811040,"@id":"?FreeEndpoint@LRPC_BINDING_HANDLE@@UEAAXXZ"}
 {"/rva":124228,"/size":52,"/vaddr":6442575172,"@id":"?LookupBinding@OSF_SCONNECTION@@QEAAPEAVOSF_SBINDING@@G@Z"}
-{"/rva":748240,"/size":176,"/vaddr":6443199184,"@id":"?LrpcpMachineAccountProviderInit@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/rva":838896,"/size":80,"/vaddr":6443289840,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":748256,"/size":176,"/vaddr":6443199200,"@id":"?LrpcpMachineAccountProviderInit@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":838912,"/size":80,"/vaddr":6443289856,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":272112,"/size":0,"/vaddr":6442723056,"@id":"?NdrpRecordCustomUnmarshal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEBEE@Z"}
 {"/rva":66288,"/size":0,"/vaddr":6442517232,"@id":"?PrepareBindingHandle@LRPC_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/procedure_size":150,"/rva":71680,"/size":150,"/vaddr":6442522624,"@id":"NMP_ConnectNamedPipe"}
 {"/rva":357664,"/size":96,"/vaddr":6442808608,"@id":"NdrByteCountPointerMarshall"}
 {"/rva":292544,"/size":824,"/vaddr":6442743488,"@id":"NdrComplexArrayFree"}
 {"/procedure_size":145,"/rva":341456,"/size":145,"/vaddr":6442792400,"@id":"OSF_BINDING_HANDLE::BindingFree"}
-{"/rva":616112,"/size":84,"/vaddr":6443067056,"@id":"RpcNsBindingInqEntryNameW"}
+{"/rva":616128,"/size":84,"/vaddr":6443067072,"@id":"RpcNsBindingInqEntryNameW"}
 {"/procedure_size":156,"/rva":363320,"/size":156,"/vaddr":6442814264,"@id":"RpcpDuplicateTokenEx"}
 {"/procedure_size":64,"/rva":391728,"/size":64,"/vaddr":6442842672,"@id":"TransportProtocol::CancelAddressChangeRequestIfNecessary"}
 {"/rva":1029152,"/size":0,"/vaddr":6443480096,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}

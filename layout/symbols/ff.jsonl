@@ -1,9 +1,9 @@
 {"/rva":877416,"/size":0,"/vaddr":6443328360,"@id":"??_7OSF_CASSOCIATION@@6B@"}
-{"/rva":701656,"/size":540,"/vaddr":6443152600,"@id":"?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z"}
+{"/rva":701672,"/size":540,"/vaddr":6443152616,"@id":"?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z"}
 {"/rva":79944,"/size":0,"/vaddr":6442530888,"@id":"?AddReference@OSF_BINDING@@QEAAXXZ"}
 {"/rva":76668,"/size":0,"/vaddr":6442527612,"@id":"?AllocateCCall@OSF_BINDING_HANDLE@@QEAAJPEAPEAVOSF_CCALL@@PEAU_RPC_MESSAGE@@PEAH@Z"}
-{"/rva":840576,"/size":32,"/vaddr":6443291520,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":624820,"/size":620,"/vaddr":6443075764,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
+{"/rva":840592,"/size":32,"/vaddr":6443291536,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":624836,"/size":620,"/vaddr":6443075780,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
 {"/rva":31304,"/size":108,"/vaddr":6442482248,"@id":"?GetRpcIdleTimerWindow@@YAKXZ"}
 {"/rva":279248,"/size":16,"/vaddr":6442730192,"@id":"?Ndr64TopLevelUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":359964,"/size":0,"/vaddr":6442810908,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
@@ -12,5 +12,5 @@
 {"/rva":381392,"/size":16,"/vaddr":6442832336,"@id":"QueryCredentialsAttributesW"}
 {"/procedure_size":138,"/rva":384576,"/size":138,"/vaddr":6442835520,"@id":"RpcpCopyUuidVector"}
 {"/rva":1097904,"/size":0,"/vaddr":6443548848,"@id":"__imp_WSARecv"}
-{"/procedure_size":52,"/rva":673665,"/size":52,"/vaddr":6443124609,"@id":"`TrimEEInfoToLengthByRemovingRecords'::`1'::filt$0"}
-{"/rva":685072,"/size":80,"/vaddr":6443136016,"@id":"rpc_mgmt_stop_server_listening"}
+{"/procedure_size":52,"/rva":673681,"/size":52,"/vaddr":6443124625,"@id":"`TrimEEInfoToLengthByRemovingRecords'::`1'::filt$0"}
+{"/rva":685088,"/size":80,"/vaddr":6443136032,"@id":"rpc_mgmt_stop_server_listening"}
