@@ -17,4 +17,4 @@
 {"/rva":817488,"/size":128,"/vaddr":6443268432,"@id":"NdrProxyInitialize"}
 {"/procedure_size":129,"/rva":448768,"/size":129,"/vaddr":6442899712,"@id":"OSF_SCALL::CleanupCallAndSendFault"}
 {"/procedure_size":454,"/rva":340312,"/size":454,"/vaddr":6442791256,"@id":"RPC_SERVER::RegisterAuthInfoHelper"}
-{"/rva":971128,"/size":0,"/vaddr":6443422072,"@id":"__imp_NtPrivilegeCheck"}
+{"/rva":971144,"/size":0,"/vaddr":6443422088,"@id":"__imp_NtPrivilegeCheck"}

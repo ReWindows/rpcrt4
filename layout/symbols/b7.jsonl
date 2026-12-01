@@ -13,8 +13,8 @@
 {"/rva":844896,"/size":96,"/vaddr":6443295840,"@id":"RpcSsGetThreadHandle"}
 {"/rva":845312,"/size":128,"/vaddr":6443296256,"@id":"RpcSsSwapClientAllocFree"}
 {"/procedure_size":47,"/rva":372288,"/size":47,"/vaddr":6442823232,"@id":"RpcpStrictAlpcToRpcStatus"}
-{"/rva":970800,"/size":0,"/vaddr":6443421744,"@id":"__imp_AllocateAndInitializeSid"}
-{"/rva":971176,"/size":0,"/vaddr":6443422120,"@id":"__imp_NtAlpcCreateResourceReserve"}
-{"/rva":969576,"/size":0,"/vaddr":6443420520,"@id":"__imp_RaiseException"}
-{"/rva":970928,"/size":0,"/vaddr":6443421872,"@id":"__imp__vsnwprintf"}
+{"/rva":970816,"/size":0,"/vaddr":6443421760,"@id":"__imp_AllocateAndInitializeSid"}
+{"/rva":971192,"/size":0,"/vaddr":6443422136,"@id":"__imp_NtAlpcCreateResourceReserve"}
+{"/rva":969592,"/size":0,"/vaddr":6443420536,"@id":"__imp_RaiseException"}
+{"/rva":970944,"/size":0,"/vaddr":6443421888,"@id":"__imp__vsnwprintf"}
 {"/rva":488840,"/size":144,"/vaddr":6442939784,"@id":"wil_StagingConfig_RecordFeatureUsage"}

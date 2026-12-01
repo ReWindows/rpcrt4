@@ -14,5 +14,5 @@
 {"/procedure_size":67,"/rva":406528,"/size":67,"/vaddr":6442857472,"@id":"Ndr64VaryingArrayFree"}
 {"/rva":386592,"/size":80,"/vaddr":6442837536,"@id":"NdrCStdStubBuffer2_Release"}
 {"/procedure_size":172,"/rva":459516,"/size":172,"/vaddr":6442910460,"@id":"TransportProtocol::SubmitAddressChangeQuery"}
-{"/rva":971496,"/size":0,"/vaddr":6443422440,"@id":"__imp_NtDelayExecution"}
+{"/rva":971512,"/size":0,"/vaddr":6443422456,"@id":"__imp_NtDelayExecution"}
 {"/procedure_size":28,"/rva":505262,"/size":28,"/vaddr":6442956206,"@id":"`Ndr64MesTypeDecode'::`1'::fin$1"}

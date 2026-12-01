@@ -1,5 +1,5 @@
 {"/rva":743108,"/size":64,"/vaddr":6443194052,"@id":"??0RPC_HTTP_RDR_DATA@@QEAA@PEBV0@PEAJ@Z"}
-{"/rva":1000684,"/size":0,"/vaddr":6443451628,"@id":"??_C@_13EBCNDICG@?$AA?3@"}
+{"/rva":1000700,"/size":0,"/vaddr":6443451644,"@id":"??_C@_13EBCNDICG@?$AA?3@"}
 {"/rva":437088,"/size":0,"/vaddr":6442888032,"@id":"?Allocate@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
 {"/rva":437072,"/size":0,"/vaddr":6442888016,"@id":"?CleanupIdleSContexts@RPC_ADDRESS@@UEAAXXZ"}
 {"/rva":194940,"/size":0,"/vaddr":6442645884,"@id":"?FreeAllBindings@OSF_CASSOCIATION@@QEAAXXZ"}
@@ -23,10 +23,10 @@
 {"/procedure_size":29,"/rva":12154,"/size":29,"/vaddr":6442463098,"@id":"RpcAsyncAbortCall$filt$0"}
 {"/rva":738864,"/size":368,"/vaddr":6443189808,"@id":"RpcNetworkIsProtseqValidA"}
 {"/rva":1159560,"/size":0,"/vaddr":6443610504,"@id":"__imp_LookupAccountNameLocalW"}
-{"/rva":971112,"/size":0,"/vaddr":6443422056,"@id":"__imp_NtAdjustPrivilegesToken"}
-{"/rva":971632,"/size":0,"/vaddr":6443422576,"@id":"__imp_NtAlpcCreatePort"}
-{"/rva":971432,"/size":0,"/vaddr":6443422376,"@id":"__imp_RtlDeleteSecurityObject"}
-{"/rva":970040,"/size":0,"/vaddr":6443420984,"@id":"__imp_SetThreadToken"}
-{"/rva":972016,"/size":0,"/vaddr":6443422960,"@id":"__imp_TpAlpcUnregisterCompletionList"}
+{"/rva":971128,"/size":0,"/vaddr":6443422072,"@id":"__imp_NtAdjustPrivilegesToken"}
+{"/rva":971648,"/size":0,"/vaddr":6443422592,"@id":"__imp_NtAlpcCreatePort"}
+{"/rva":971448,"/size":0,"/vaddr":6443422392,"@id":"__imp_RtlDeleteSecurityObject"}
+{"/rva":970056,"/size":0,"/vaddr":6443421000,"@id":"__imp_SetThreadToken"}
+{"/rva":972032,"/size":0,"/vaddr":6443422976,"@id":"__imp_TpAlpcUnregisterCompletionList"}
 {"/rva":1159720,"/size":0,"/vaddr":6443610664,"@id":"__imp_ValidateRemoteVmNamedPipeEndpoint"}
 {"/rva":1159600,"/size":0,"/vaddr":6443610544,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLA"}

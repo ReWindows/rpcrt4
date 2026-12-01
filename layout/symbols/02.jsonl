@@ -7,7 +7,7 @@
 {"/rva":845440,"/size":204,"/vaddr":6443296384,"@id":"?NdrpArrayElements@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":857892,"/size":48,"/vaddr":6443308836,"@id":"?NdrpEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":437072,"/size":0,"/vaddr":6442888016,"@id":"?NdrpNoopFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":1102184,"/size":0,"/vaddr":6443553128,"@id":"?PrivatePool@RPC_THREAD_POOL@@0HA"}
+{"/rva":1102188,"/size":0,"/vaddr":6443553132,"@id":"?PrivatePool@RPC_THREAD_POOL@@0HA"}
 {"/rva":665920,"/size":0,"/vaddr":6443116864,"@id":"?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":1103880,"/size":0,"/vaddr":6443554824,"@id":"?RpcEvents@@3PEAURPC_EVENT@@EA"}
 {"/rva":1104144,"/size":0,"/vaddr":6443555088,"@id":"?RpcSsDefaults@@3U_MALLOC_FREE_STRUCT@@A"}
@@ -21,7 +21,7 @@
 {"/procedure_size":3433,"/rva":252624,"/size":3433,"/vaddr":6442703568,"@id":"LRPC_BINDING_HANDLE::NegotiateTransferSyntax"}
 {"/rva":360832,"/size":48,"/vaddr":6442811776,"@id":"NdrTypeSize"}
 {"/procedure_size":290,"/rva":312896,"/size":290,"/vaddr":6442763840,"@id":"OSF_CCONNECTION::TransOpen"}
-{"/rva":998888,"/size":0,"/vaddr":6443449832,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
+{"/rva":998904,"/size":0,"/vaddr":6443449848,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
 {"/rva":325680,"/size":96,"/vaddr":6442776624,"@id":"RpcServerUseProtseqEpW"}
 {"/rva":501604,"/size":139,"/vaddr":6442952548,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":467968,"/size":12,"/vaddr":6442918912,"@id":"_guard_check_icall_nop"}

@@ -1,9 +1,9 @@
 {"/rva":800392,"/size":232,"/vaddr":6443251336,"@id":"??0?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":772804,"/size":124,"/vaddr":6443223748,"@id":"??0LRPC_C_IN_OUT_PIPE@@QEAA@PEAJ@Z"}
-{"/rva":995736,"/size":0,"/vaddr":6443446680,"@id":"??_C@_1DE@KGNNCOEJ@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
+{"/rva":995752,"/size":0,"/vaddr":6443446696,"@id":"??_C@_1DE@KGNNCOEJ@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
 {"/rva":678656,"/size":0,"/vaddr":6443129600,"@id":"??_EOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":389524,"/size":0,"/vaddr":6442840468,"@id":"?AddSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXEKPEAK@Z"}
-{"/rva":497396,"/size":348,"/vaddr":6442948340,"@id":"?EquivalentDynamicEndpoint@RPC_ADDRESS@@QEAAJPEAG0PEAU_SECURITY_DESCRIPTOR@@KPEAVRPCP_INTERFACE_GROUP@@IPEAH@Z"}
+{"/rva":497400,"/size":348,"/vaddr":6442948344,"@id":"?EquivalentDynamicEndpoint@RPC_ADDRESS@@QEAAJPEAG0PEAU_SECURITY_DESCRIPTOR@@KPEAVRPCP_INTERFACE_GROUP@@IPEAH@Z"}
 {"/rva":339412,"/size":0,"/vaddr":6442790356,"@id":"?Insert@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAXPEAVHashedSecurityCacheEntry@@@Z"}
 {"/rva":388000,"/size":0,"/vaddr":6442838944,"@id":"?NMP_SyncSendRecv@@YAJPEAXIPEAEPEAIPEAPEAE@Z"}
 {"/rva":881568,"/size":16,"/vaddr":6443332512,"@id":"?Ndr64TopLevelXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
@@ -18,7 +18,7 @@
 {"/rva":500528,"/size":128,"/vaddr":6442951472,"@id":"NdrSendReceive"}
 {"/procedure_size":383,"/rva":502664,"/size":383,"/vaddr":6442953608,"@id":"NdrStubCall2$fin$4"}
 {"/rva":818272,"/size":84,"/vaddr":6443269216,"@id":"NdrpReleaseTypeFormatString"}
-{"/rva":970896,"/size":0,"/vaddr":6443421840,"@id":"__imp_FreeSid"}
-{"/rva":970456,"/size":0,"/vaddr":6443421400,"@id":"__imp_WakeByAddressAll"}
+{"/rva":970912,"/size":0,"/vaddr":6443421856,"@id":"__imp_FreeSid"}
+{"/rva":970472,"/size":0,"/vaddr":6443421416,"@id":"__imp_WakeByAddressAll"}
 {"/rva":466772,"/size":18,"/vaddr":6442917716,"@id":"__imp_load_WSAProviderConfigChange"}
 {"/rva":1103792,"/size":0,"/vaddr":6443554736,"@id":"g_pfnThrowPlatformException"}

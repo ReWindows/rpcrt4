@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":501396,"/size":72,"@id":"?Ndr64pAreFullPointerFormatsEquivalent@@YAEPEBX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164672,"/size":262,"@id":"?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":853008,"/size":768,"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498132,"/size":660,"@id":"?RpcpGenerateInboundRpcCallAudit_new@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXG11H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":498136,"/size":660,"@id":"?RpcpGenerateInboundRpcCallAudit_new@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXG11H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322624,"/size":96,"@id":"I_RpcBindingInqDynamicEndpointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391584,"/size":400,"@id":"NdrMesTypeDecode3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":740080,"/size":240,"@id":"RpcEpRegisterNoReplaceA"}

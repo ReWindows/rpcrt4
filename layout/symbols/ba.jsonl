@@ -9,7 +9,7 @@
 {"/rva":437072,"/size":0,"/vaddr":6442888016,"@id":"?Ndr64pRangeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":164672,"/size":0,"/vaddr":6442615616,"@id":"?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z"}
 {"/rva":853008,"/size":768,"/vaddr":6443303952,"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"}
-{"/rva":498132,"/size":660,"/vaddr":6442949076,"@id":"?RpcpGenerateInboundRpcCallAudit_new@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXG11H@Z"}
+{"/rva":498136,"/size":660,"/vaddr":6442949080,"@id":"?RpcpGenerateInboundRpcCallAudit_new@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXG11H@Z"}
 {"/rva":862080,"/size":16,"/vaddr":6443313024,"@id":"?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/procedure_size":240,"/rva":399920,"/size":240,"/vaddr":6442850864,"@id":"BCache2::Alloc"}
 {"/procedure_size":162,"/rva":455572,"/size":162,"/vaddr":6442906516,"@id":"IP_ADDRESS_RESOLVER::NextAddress"}

@@ -18,7 +18,7 @@
 {"/procedure_size":53,"/rva":419444,"/size":53,"/vaddr":6442870388,"@id":"RPC_INTERFACE::EndCall"}
 {"/procedure_size":145,"/rva":393852,"/size":145,"/vaddr":6442844796,"@id":"UTIL_ReadFile"}
 {"/rva":1159176,"/size":0,"/vaddr":6443610120,"@id":"__imp_GetUnicastIpAddressTable"}
-{"/rva":969720,"/size":0,"/vaddr":6443420664,"@id":"__imp_InterlockedPushEntrySList"}
+{"/rva":969736,"/size":0,"/vaddr":6443420680,"@id":"__imp_InterlockedPushEntrySList"}
 {"/rva":1101768,"/size":0,"/vaddr":6443552712,"@id":"g_wil_details_pfnRtlUnregisterFeatureConfigurationChangeNotification"}
 {"/rva":501755,"/size":12,"/vaddr":6442952699,"@id":"memcpy"}
 {"/rva":495276,"/size":236,"/vaddr":6442946220,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

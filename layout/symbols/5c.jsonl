@@ -1,4 +1,4 @@
-{"/rva":996968,"/size":0,"/vaddr":6443447912,"@id":"??_C@_1BK@FAFHKOIC@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAa?$AAt?$AA_?$AAd?$AAs?$AAp@"}
+{"/rva":996984,"/size":0,"/vaddr":6443447928,"@id":"??_C@_1BK@FAFHKOIC@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAa?$AAt?$AA_?$AAd?$AAs?$AAp@"}
 {"/rva":752220,"/size":52,"/vaddr":6443203164,"@id":"??_GLRPC_BROKEN_PIPE_DATA@@QEAAPEAXI@Z"}
 {"/rva":397296,"/size":152,"/vaddr":6442848240,"@id":"?A2WAttachHelper@@YAJPEADPEAPEAG@Z"}
 {"/rva":682528,"/size":268,"/vaddr":6443133472,"@id":"?BindingReset@OSF_BINDING_HANDLE@@UEAAJXZ"}
@@ -21,5 +21,5 @@
 {"/rva":841152,"/size":32,"/vaddr":6443292096,"@id":"NdrGetSimpleTypeBufferAlignment"}
 {"/procedure_size":152,"/rva":167808,"/size":152,"/vaddr":6442618752,"@id":"NdrpAddCorrelationData"}
 {"/procedure_size":760,"/rva":455804,"/size":760,"/vaddr":6442906748,"@id":"WS_ServerListenCommon"}
-{"/rva":971512,"/size":0,"/vaddr":6443422456,"@id":"__imp_NtFsControlFile"}
-{"/rva":971816,"/size":0,"/vaddr":6443422760,"@id":"__imp_RtlDeleteCriticalSection"}
+{"/rva":971528,"/size":0,"/vaddr":6443422472,"@id":"__imp_NtFsControlFile"}
+{"/rva":971832,"/size":0,"/vaddr":6443422776,"@id":"__imp_RtlDeleteCriticalSection"}

@@ -24,6 +24,6 @@
 {"/procedure_size":202,"/rva":297460,"/size":202,"/vaddr":6442748404,"@id":"Ndr64GenericHandleMgr"}
 {"/rva":802384,"/size":160,"/vaddr":6443253328,"@id":"NdrConformantVaryingStructFree"}
 {"/procedure_size":37,"/rva":435764,"/size":37,"/vaddr":6442886708,"@id":"NdrpWritePicklingBuffer"}
-{"/rva":972168,"/size":0,"/vaddr":6443423112,"@id":"__imp_RtlDeleteResource"}
-{"/rva":971152,"/size":0,"/vaddr":6443422096,"@id":"__imp___C_specific_handler"}
-{"/rva":970520,"/size":0,"/vaddr":6443421464,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":972184,"/size":0,"/vaddr":6443423128,"@id":"__imp_RtlDeleteResource"}
+{"/rva":971168,"/size":0,"/vaddr":6443422112,"@id":"__imp___C_specific_handler"}
+{"/rva":970536,"/size":0,"/vaddr":6443421480,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

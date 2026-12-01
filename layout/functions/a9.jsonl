@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":830765,"/size":45,"@id":"NdrXmitOrRepAsMemorySize$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297760,"/size":288,"@id":"RpcBindingInqAuthInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669280,"/size":80,"@id":"RpcpReportFatalErrorExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495868,"/size":124,"@id":"wil_details_FeatureReporting_ReportUsageToService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495872,"/size":124,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

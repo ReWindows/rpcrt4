@@ -9,4 +9,4 @@
 {"/rva":669168,"/size":84,"/vaddr":6443120112,"@id":"RpcpReportFatalError"}
 {"/procedure_size":275,"/rva":187152,"/size":275,"/vaddr":6442638096,"@id":"SCALL::IssueCallStatusChangeNotification"}
 {"/procedure_size":121,"/rva":388856,"/size":121,"/vaddr":6442839800,"@id":"UTIL_GetOverlappedResultEx"}
-{"/rva":971728,"/size":0,"/vaddr":6443422672,"@id":"__imp_NtClose"}
+{"/rva":971744,"/size":0,"/vaddr":6443422688,"@id":"__imp_NtClose"}

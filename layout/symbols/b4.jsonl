@@ -8,7 +8,7 @@
 {"/rva":882560,"/size":48,"/vaddr":6443333504,"@id":"?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/rva":256096,"/size":2800,"/vaddr":6442707040,"@id":"?ProcessIO@LRPC_ADDRESS@@QEAAXPEAX@Z"}
 {"/rva":279388,"/size":0,"/vaddr":6442730332,"@id":"?ReplyWithLargeData@LRPC_SCALL@@QEAAJXZ"}
-{"/rva":498792,"/size":584,"/vaddr":6442949736,"@id":"?RpcpGenerateInboundRpcCallAudit_old@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXH@Z"}
+{"/rva":498796,"/size":580,"/vaddr":6442949740,"@id":"?RpcpGenerateInboundRpcCallAudit_old@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXH@Z"}
 {"/rva":797776,"/size":96,"/vaddr":6443248720,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
 {"/rva":437120,"/size":0,"/vaddr":6442888064,"@id":"?TestCancel@CALL@@UEAAIXZ"}
 {"/rva":869976,"/size":2116,"/vaddr":6443320920,"@id":"?WS_OpenEx@@YAJPEAVWS_CLIENT_CONNECTION@@PEATWS_SOCKADDR@@IIIKHK@Z"}
@@ -17,5 +17,5 @@
 {"/procedure_size":452,"/rva":318372,"/size":452,"/vaddr":6442769316,"@id":"NotificationSubscriptionInformation::TestAndAddNotification"}
 {"/rva":394160,"/size":88,"/vaddr":6442845104,"@id":"RpcErrorStartEnumeration"}
 {"/rva":416448,"/size":80,"/vaddr":6442867392,"@id":"RpcMgmtSetCancelTimeout"}
-{"/rva":1085348,"/size":0,"/vaddr":6443536292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
+{"/rva":1085364,"/size":0,"/vaddr":6443536308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
 {"/rva":1159304,"/size":0,"/vaddr":6443610248,"@id":"__imp_SspiGetComputerNameForSPN"}
