@@ -1,6 +1,6 @@
 {"/rva":919632,"/size":0,"/vaddr":6443370576,"@id":"??_7LRPC_SCALL@@6B@"}
 {"/rva":937296,"/size":0,"/vaddr":6443388240,"@id":"??_7LRPC_S_IN_PIPE@@6B@"}
-{"/rva":969312,"/size":0,"/vaddr":6443420256,"@id":"??_C@_17KDPFNGJO@?$AA?2?$AA?2?$AA?4@"}
+{"/rva":969344,"/size":0,"/vaddr":6443420288,"@id":"??_C@_17KDPFNGJO@?$AA?2?$AA?2?$AA?4@"}
 {"/rva":713392,"/size":0,"/vaddr":6443164336,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
 {"/rva":323232,"/size":2304,"/vaddr":6442774176,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
 {"/rva":865180,"/size":160,"/vaddr":6443316124,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
@@ -14,5 +14,5 @@
 {"/rva":724864,"/size":96,"/vaddr":6443175808,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
 {"/procedure_size":55,"/rva":14208,"/size":55,"/vaddr":6442465152,"@id":"NdrAsyncServerCall$filt$1"}
 {"/rva":605968,"/size":36,"/vaddr":6443056912,"@id":"NdrpProxySendReceive"}
-{"/rva":954416,"/size":0,"/vaddr":6443405360,"@id":"__imp_CloseThreadpoolWork"}
-{"/rva":972640,"/size":0,"/vaddr":6443423584,"@id":"__sz_bcryptPrimitives_dll"}
+{"/rva":954448,"/size":0,"/vaddr":6443405392,"@id":"__imp_CloseThreadpoolWork"}
+{"/rva":972672,"/size":0,"/vaddr":6443423616,"@id":"__sz_bcryptPrimitives_dll"}

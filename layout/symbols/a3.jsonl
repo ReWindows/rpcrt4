@@ -13,12 +13,12 @@
 {"/rva":426192,"/size":1040,"/vaddr":6442877136,"@id":"?WS_ServerListenCommon@@YAJPEAUWS_ADDRESS@@H@Z"}
 {"/rva":450704,"/size":96,"/vaddr":6442901648,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/rva":1060872,"/size":0,"/vaddr":6443511816,"@id":"DispatchToStubInC"}
-{"/rva":1065296,"/size":0,"/vaddr":6443516240,"@id":"Feature_Standalone_25_04_NonSec__private_reporting"}
-{"/rva":971712,"/size":0,"/vaddr":6443422656,"@id":"HV_GUID_CHILDREN"}
+{"/rva":1065312,"/size":0,"/vaddr":6443516256,"@id":"Feature_Standalone_25_04_NonSec__private_reporting"}
+{"/rva":971744,"/size":0,"/vaddr":6443422688,"@id":"HV_GUID_CHILDREN"}
 {"/procedure_size":445,"/rva":24968,"/size":445,"/vaddr":6442475912,"@id":"Ndr64pPointerLayoutFreeCallback"}
 {"/procedure_size":225,"/rva":866832,"/size":225,"/vaddr":6443317776,"@id":"NdrComplexStructMarshall$fin$0"}
-{"/rva":1048908,"/size":0,"/vaddr":6443499852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":1049148,"/size":0,"/vaddr":6443500092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":1062944,"/size":0,"/vaddr":6443513888,"@id":"__hmod__api_ms_win_security_lsalookup_l1_1_0_dll"}
 {"/rva":1110656,"/size":0,"/vaddr":6443561600,"@id":"__imp_GeneratePrincipalName"}
-{"/rva":956216,"/size":0,"/vaddr":6443407160,"@id":"__imp_RtlSetThreadSubProcessTag"}
-{"/rva":954200,"/size":0,"/vaddr":6443405144,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":956248,"/size":0,"/vaddr":6443407192,"@id":"__imp_RtlSetThreadSubProcessTag"}
+{"/rva":954232,"/size":0,"/vaddr":6443405176,"@id":"api-ms-win-core-string-l1-1-0_NULL_THUNK_DATA"}

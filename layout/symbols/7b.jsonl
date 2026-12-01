@@ -1,4 +1,4 @@
-{"/rva":970840,"/size":0,"/vaddr":6443421784,"@id":"??_C@_1CM@ODHHLGLA@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAC@"}
+{"/rva":970872,"/size":0,"/vaddr":6443421816,"@id":"??_C@_1CM@ODHHLGLA@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAC@"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?CheckCompletionListUsage@RPC_ADDRESS@@UEAAXXZ"}
 {"/rva":752800,"/size":36,"/vaddr":6443203744,"@id":"?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
 {"/rva":472784,"/size":184,"/vaddr":6442923728,"@id":"?InsertView@LRPC_VIEW_CACHE_BASE@@IEAAXPEAVLRPC_CACHED_VIEW_BASE@@K@Z"}
@@ -13,5 +13,5 @@
 {"/rva":248512,"/size":172,"/vaddr":6442699456,"@id":"?RemoveFromAddressDictionary@LRPC_SASSOCIATION@@QEAAXXZ"}
 {"/rva":800772,"/size":92,"/vaddr":6443251716,"@id":"?RpcpGetSidAndLogonIdFromCurrentThread@@YAHPEAPEAXPEA_J@Z"}
 {"/rva":1065560,"/size":0,"/vaddr":6443516504,"@id":"?hRpcHeap@@3PEAXEA"}
-{"/rva":955984,"/size":0,"/vaddr":6443406928,"@id":"__imp_AlpcUnregisterCompletionListWorkerThread"}
+{"/rva":956016,"/size":0,"/vaddr":6443406960,"@id":"__imp_AlpcUnregisterCompletionListWorkerThread"}
 {"/procedure_size":84,"/rva":13985,"/size":84,"/vaddr":6442464929,"@id":"`NdrpCompleteAsyncClientCall'::`1'::filt$0"}

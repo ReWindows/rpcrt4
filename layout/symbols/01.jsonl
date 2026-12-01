@@ -12,5 +12,5 @@
 {"/rva":176440,"/size":1404,"/vaddr":6442627384,"@id":"?SendFragment@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@PEAVOSF_CCALL@@IIIIIPEAEHPEAXKPEAPEAXPEAI@Z"}
 {"/rva":449856,"/size":112,"/vaddr":6442900800,"@id":"CStdStubBuffer_QueryInterface"}
 {"/rva":546608,"/size":56,"/vaddr":6442997552,"@id":"NdrSimpleTypeMarshall"}
-{"/rva":1048628,"/size":0,"/vaddr":6443499572,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-misc-l1-1-0"}
+{"/rva":1048868,"/size":0,"/vaddr":6443499812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-misc-l1-1-0"}
 {"/procedure_size":85,"/rva":869658,"/size":85,"/vaddr":6443320602,"@id":"`Ndr64pEnquePointerUnmarshall'::`1'::fin$0"}

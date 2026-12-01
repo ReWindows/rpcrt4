@@ -14,6 +14,6 @@
 {"/rva":819312,"/size":224,"/vaddr":6443270256,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":74928,"/size":384,"/vaddr":6442525872,"@id":"NdrMesTypeAlignSize"}
 {"/rva":1110024,"/size":0,"/vaddr":6443560968,"@id":"__imp_GetUnicastIpAddressTable"}
-{"/rva":953672,"/size":0,"/vaddr":6443404616,"@id":"__imp_InterlockedPushEntrySList"}
+{"/rva":953704,"/size":0,"/vaddr":6443404648,"@id":"__imp_InterlockedPushEntrySList"}
 {"/rva":865671,"/size":12,"/vaddr":6443316615,"@id":"memcpy"}
 {"/rva":709368,"/size":240,"/vaddr":6443160312,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

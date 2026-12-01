@@ -1,5 +1,5 @@
 {"/rva":642544,"/size":0,"/vaddr":6443093488,"@id":"#ordinal1000"}
-{"/rva":974512,"/size":0,"/vaddr":6443425456,"@id":"??_C@_1EM@MJLECMIF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAl?$AAa@"}
+{"/rva":974544,"/size":0,"/vaddr":6443425488,"@id":"??_C@_1EM@MJLECMIF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAl?$AAa@"}
 {"/rva":740880,"/size":352,"/vaddr":6443191824,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":533152,"/size":368,"/vaddr":6442984096,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/rva":717668,"/size":48,"/vaddr":6443168612,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
@@ -15,4 +15,4 @@
 {"/rva":564832,"/size":80,"/vaddr":6443015776,"@id":"NdrTypeFree"}
 {"/rva":774144,"/size":144,"/vaddr":6443225088,"@id":"RpcEpRegisterNoReplaceW"}
 {"/rva":769952,"/size":16,"/vaddr":6443220896,"@id":"RpcErrorClearInformation"}
-{"/rva":954440,"/size":0,"/vaddr":6443405384,"@id":"__imp_CloseThreadpoolTimer"}
+{"/rva":954472,"/size":0,"/vaddr":6443405416,"@id":"__imp_CloseThreadpoolTimer"}

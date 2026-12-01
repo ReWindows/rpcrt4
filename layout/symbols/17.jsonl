@@ -11,7 +11,7 @@
 {"/rva":1065344,"/size":0,"/vaddr":6443516288,"@id":"Microsoft_Windows_RPCEnableBits"}
 {"/rva":586608,"/size":272,"/vaddr":6443037552,"@id":"NdrNonEncapsulatedUnionFree"}
 {"/rva":250992,"/size":32,"/vaddr":6442701936,"@id":"RpcExceptionFilter"}
-{"/rva":955608,"/size":0,"/vaddr":6443406552,"@id":"__imp_NtWaitForAlertByThreadId"}
-{"/rva":953816,"/size":0,"/vaddr":6443404760,"@id":"__imp_VirtualProtect"}
+{"/rva":955640,"/size":0,"/vaddr":6443406584,"@id":"__imp_NtWaitForAlertByThreadId"}
+{"/rva":953848,"/size":0,"/vaddr":6443404792,"@id":"__imp_VirtualProtect"}
 {"/procedure_size":34,"/rva":897638,"/size":34,"/vaddr":6443348582,"@id":"`Ndr64StubWorker'::`1'::filt$1"}
 {"/procedure_size":39,"/rva":866203,"/size":39,"/vaddr":6443317147,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}

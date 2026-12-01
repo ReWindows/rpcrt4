@@ -1,6 +1,6 @@
 {"/rva":700620,"/size":44,"/vaddr":6443151564,"@id":"??1LRPC_PIPE_ERROR_INFO@@QEAA@XZ"}
-{"/rva":972072,"/size":0,"/vaddr":6443423016,"@id":"??_C@_0CO@FFNGBNK@System?2CurrentControlSet?2Servic@"}
-{"/rva":975728,"/size":0,"/vaddr":6443426672,"@id":"??_C@_0GE@LEHDHBFA@Possible?5security?5threat?3?5Clien@"}
+{"/rva":972104,"/size":0,"/vaddr":6443423048,"@id":"??_C@_0CO@FFNGBNK@System?2CurrentControlSet?2Servic@"}
+{"/rva":975760,"/size":0,"/vaddr":6443426704,"@id":"??_C@_0GE@LEHDHBFA@Possible?5security?5threat?3?5Clien@"}
 {"/rva":689584,"/size":44,"/vaddr":6443140528,"@id":"?COMMON_ResubmitListenCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/rva":853708,"/size":84,"/vaddr":6443304652,"@id":"?MirrorProtocolState@TransportProtocol@@AEAAXH@Z"}
 {"/rva":142828,"/size":156,"/vaddr":6442593772,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
@@ -10,5 +10,5 @@
 {"/rva":1065576,"/size":0,"/vaddr":6443516520,"@id":"?g_SqmEnabled@@3HA"}
 {"/rva":39680,"/size":464,"/vaddr":6442490624,"@id":"NdrComplexArrayBufferSize"}
 {"/rva":80432,"/size":352,"/vaddr":6442531376,"@id":"NdrConformantArrayUnmarshall"}
-{"/rva":956240,"/size":0,"/vaddr":6443407184,"@id":"__imp_EtwEventRegister"}
+{"/rva":956272,"/size":0,"/vaddr":6443407216,"@id":"__imp_EtwEventRegister"}
 {"/rva":704310,"/size":18,"/vaddr":6443155254,"@id":"__imp_load_listen"}

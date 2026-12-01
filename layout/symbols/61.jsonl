@@ -2,8 +2,8 @@
 {"/rva":610296,"/size":96,"/vaddr":6443061240,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
 {"/rva":135664,"/size":88,"/vaddr":6442586608,"@id":"??0SCALL@@QEAA@XZ"}
 {"/rva":633656,"/size":92,"/vaddr":6443084600,"@id":"??1RPCP_INTERFACE_GROUP@@UEAA@XZ"}
-{"/rva":965608,"/size":0,"/vaddr":6443416552,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
-{"/rva":970664,"/size":0,"/vaddr":6443421608,"@id":"??_C@_1CC@MCJKMDDF@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt?$AAi?$AAo@"}
+{"/rva":965640,"/size":0,"/vaddr":6443416584,"@id":"??_C@_13JOFGPIOO@?$AA?4@"}
+{"/rva":970696,"/size":0,"/vaddr":6443421640,"@id":"??_C@_1CC@MCJKMDDF@?$AAS?$AAt?$AAa?$AAt?$AAe?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa?$AAt?$AAi?$AAo@"}
 {"/rva":634288,"/size":0,"/vaddr":6443085232,"@id":"?GetNetworkAddress@SVR_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/rva":204088,"/size":108,"/vaddr":6442655032,"@id":"?HVSOCKET_SetSocketOptions@@YAJ_KK@Z"}
 {"/rva":796332,"/size":52,"/vaddr":6443247276,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
@@ -14,4 +14,4 @@
 {"/rva":924272,"/size":0,"/vaddr":6443375216,"@id":"?SyncDceClient@@3U_SYNTAX_DISPATCH_TABLE@@B"}
 {"/rva":390848,"/size":160,"/vaddr":6442841792,"@id":"I_RpcBindingInqTransportType"}
 {"/rva":632816,"/size":20,"/vaddr":6443083760,"@id":"I_RpcClearMutex"}
-{"/rva":955888,"/size":0,"/vaddr":6443406832,"@id":"__imp_RtlVirtualUnwind"}
+{"/rva":955920,"/size":0,"/vaddr":6443406864,"@id":"__imp_RtlVirtualUnwind"}

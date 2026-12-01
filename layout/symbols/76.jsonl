@@ -16,5 +16,5 @@
 {"/rva":698800,"/size":80,"/vaddr":6443149744,"@id":"?SendFault@OSF_SCALL@@QEAAXJH@Z"}
 {"/rva":671024,"/size":124,"/vaddr":6443121968,"@id":"?WS_Close@@YAJPEAXH@Z"}
 {"/rva":692464,"/size":620,"/vaddr":6443143408,"@id":"I_RpcBindingCreateNP"}
-{"/rva":954472,"/size":0,"/vaddr":6443405416,"@id":"__imp_CloseThreadpoolIo"}
-{"/rva":945104,"/size":0,"/vaddr":6443396048,"@id":"pfnSizeRoutines"}
+{"/rva":954504,"/size":0,"/vaddr":6443405448,"@id":"__imp_CloseThreadpoolIo"}
+{"/rva":945128,"/size":0,"/vaddr":6443396072,"@id":"pfnSizeRoutines"}

@@ -1,4 +1,4 @@
-{"/rva":977488,"/size":0,"/vaddr":6443428432,"@id":"??_C@_0HP@ENAEMIDC@RPC?3?5To?5determine?5the?5symbolic?5@"}
+{"/rva":977520,"/size":0,"/vaddr":6443428464,"@id":"??_C@_0HP@ENAEMIDC@RPC?3?5To?5determine?5the?5symbolic?5@"}
 {"/rva":152540,"/size":52,"/vaddr":6442603484,"@id":"??_GSecurityCacheEntry@@QEAAPEAXI@Z"}
 {"/rva":471248,"/size":576,"/vaddr":6442922192,"@id":"?FreeObject@LRPC_CCALL@@UEAAXXZ"}
 {"/rva":835200,"/size":32,"/vaddr":6443286144,"@id":"?GetParamArgument@NDR_PIPE_HELPER32@@UEAAPEADXZ"}
@@ -14,7 +14,7 @@
 {"/rva":806096,"/size":32,"/vaddr":6443257040,"@id":"NdrSimpleStructFree"}
 {"/rva":807792,"/size":384,"/vaddr":6443258736,"@id":"NdrXmitOrRepAsBufferSize"}
 {"/rva":1062304,"/size":0,"/vaddr":6443513248,"@id":"RpcAuditEtwGuid_Context"}
-{"/rva":976376,"/size":0,"/vaddr":6443427320,"@id":"RpcRemoteCallAuditBlocked"}
+{"/rva":976408,"/size":0,"/vaddr":6443427352,"@id":"RpcRemoteCallAuditBlocked"}
 {"/rva":1066132,"/size":0,"/vaddr":6443517076,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUxszixlmeUwzbglmzUlyquivUznwGEUxszikixkOlyq@CharConv"}
-{"/rva":953720,"/size":0,"/vaddr":6443404664,"@id":"__imp_FreeLibrary"}
+{"/rva":953752,"/size":0,"/vaddr":6443404696,"@id":"__imp_FreeLibrary"}
 {"/rva":1110096,"/size":0,"/vaddr":6443561040,"@id":"__imp_SspiFreeAuthIdentity"}

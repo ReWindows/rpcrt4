@@ -12,6 +12,7 @@
 {"/rva":701632,"/size":56,"/vaddr":6443152576,"@id":"?PrepareMachineAccountSid@@YAJXZ"}
 {"/rva":737404,"/size":40,"/vaddr":6443188348,"@id":"?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z"}
 {"/rva":813536,"/size":96,"/vaddr":6443264480,"@id":"CStdStubBuffer_IsIIDSupported"}
+{"/rva":1065304,"/size":0,"/vaddr":6443516248,"@id":"Feature_Standalone_25_03_NonSec__private_reporting"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"I_RpcTransVerifyServerRuntimeCallFromContext"}
 {"/rva":565360,"/size":216,"/vaddr":6443016304,"@id":"NdrClientInitialize"}
 {"/rva":401040,"/size":192,"/vaddr":6442851984,"@id":"RpcBindingInqAuthClientW"}
@@ -19,6 +20,6 @@
 {"/rva":758672,"/size":16,"/vaddr":6443209616,"@id":"RpcTestCancel"}
 {"/rva":192040,"/size":44,"/vaddr":6442642984,"@id":"VerifyStackAvailable"}
 {"/rva":1110400,"/size":0,"/vaddr":6443561344,"@id":"__imp_LookupAccountSidLocalW"}
-{"/rva":954048,"/size":0,"/vaddr":6443404992,"@id":"__imp_TlsAlloc"}
+{"/rva":954080,"/size":0,"/vaddr":6443405024,"@id":"__imp_TlsAlloc"}
 {"/procedure_size":39,"/rva":868330,"/size":39,"/vaddr":6443319274,"@id":"`NdrpFreeOlePointer'::`1'::fin$0"}
 {"/rva":1065248,"/size":0,"/vaddr":6443516192,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}

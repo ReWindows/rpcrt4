@@ -12,8 +12,8 @@
 {"/rva":451376,"/size":108,"/vaddr":6442902320,"@id":"NdrDllRegisterProxy"}
 {"/rva":558688,"/size":112,"/vaddr":6443009632,"@id":"RpcMgmtEpEltInqNextW"}
 {"/rva":401808,"/size":120,"/vaddr":6442852752,"@id":"RpcSsContextLockExclusive"}
-{"/rva":971784,"/size":0,"/vaddr":6443422728,"@id":"RpcUnregisterEvent"}
+{"/rva":971816,"/size":0,"/vaddr":6443422760,"@id":"RpcUnregisterEvent"}
 {"/procedure_size":22,"/rva":868521,"/size":22,"/vaddr":6443319465,"@id":"RpcpReportFatalError$filt$0"}
-{"/rva":954864,"/size":0,"/vaddr":6443405808,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
-{"/rva":969168,"/size":0,"/vaddr":6443420112,"@id":"__real@3fe0000000000000"}
+{"/rva":954896,"/size":0,"/vaddr":6443405840,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
+{"/rva":969200,"/size":0,"/vaddr":6443420144,"@id":"__real@3fe0000000000000"}
 {"/rva":777920,"/size":16,"/vaddr":6443228864,"@id":"_tlgDefineProvider_annotation__Tlgg_hAstRpcProviderProv"}

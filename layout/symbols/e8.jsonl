@@ -12,4 +12,4 @@
 {"/procedure_size":70,"/rva":870167,"/size":70,"/vaddr":6443321111,"@id":"RpcMgmtEpEltInqNextA$filt$0"}
 {"/rva":668528,"/size":160,"/vaddr":6443119472,"@id":"RpcMgmtStopServerListening"}
 {"/rva":198000,"/size":1260,"/vaddr":6442648944,"@id":"RpcStringBindingComposeA"}
-{"/rva":955224,"/size":0,"/vaddr":6443406168,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
+{"/rva":955256,"/size":0,"/vaddr":6443406200,"@id":"__imp_RtlDeleteElementGenericTableAvl"}

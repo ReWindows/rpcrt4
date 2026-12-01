@@ -13,11 +13,11 @@
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?TransportProtocol__AssertProtocolListIntegrity@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":599392,"/size":80,"/vaddr":6443050336,"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"}
 {"/rva":1064716,"/size":0,"/vaddr":6443515660,"@id":"?gHttpExtensionState@@3W4HttpExtensionState@@A"}
-{"/rva":971768,"/size":0,"/vaddr":6443422712,"@id":"HV_GUID_PARENT"}
+{"/rva":971800,"/size":0,"/vaddr":6443422744,"@id":"HV_GUID_PARENT"}
 {"/rva":644480,"/size":32,"/vaddr":6443095424,"@id":"I_RpcTransGetThreadEvent"}
 {"/rva":629552,"/size":256,"/vaddr":6443080496,"@id":"McGenControlCallbackV2"}
 {"/rva":758496,"/size":96,"/vaddr":6443209440,"@id":"RpcCancelThreadEx"}
-{"/rva":954840,"/size":0,"/vaddr":6443405784,"@id":"__imp_WinSqmIsOptedIn"}
+{"/rva":954872,"/size":0,"/vaddr":6443405816,"@id":"__imp_WinSqmIsOptedIn"}
 {"/rva":704256,"/size":18,"/vaddr":6443155200,"@id":"__imp_load_WSAGetLastError"}
 {"/rva":1110312,"/size":0,"/vaddr":6443561256,"@id":"__imp_setsockopt"}
-{"/rva":972592,"/size":0,"/vaddr":6443423536,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":972624,"/size":0,"/vaddr":6443423568,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}

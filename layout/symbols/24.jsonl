@@ -11,9 +11,9 @@
 {"/rva":1065640,"/size":0,"/vaddr":6443516584,"@id":"?SyncCallsMade@@3KA"}
 {"/rva":701760,"/size":56,"/vaddr":6443152704,"@id":"?ThreadHandle@THREAD@@QEAAPEAXXZ"}
 {"/rva":1065784,"/size":0,"/vaddr":6443516728,"@id":"?fEnableBCache2Cleanup@@3IA"}
-{"/rva":968248,"/size":0,"/vaddr":6443419192,"@id":"NDR_TRANSFER_SYNTAX"}
+{"/rva":968280,"/size":0,"/vaddr":6443419224,"@id":"NDR_TRANSFER_SYNTAX"}
 {"/rva":51504,"/size":1504,"/vaddr":6442502448,"@id":"NdrpMemoryIncrement"}
 {"/rva":417184,"/size":52,"/vaddr":6442868128,"@id":"RpcServerInterfaceGroupClose"}
 {"/rva":1066112,"/size":0,"/vaddr":6443517056,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUgizmhUxlnnlmUwzbglmzUlyquivUznwGEUkivxlnkOlyq@rpctrans"}
 {"/procedure_size":68,"/rva":867172,"/size":68,"/vaddr":6443318116,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
-{"/rva":945096,"/size":0,"/vaddr":6443396040,"@id":"pfnMarshallRoutines"}
+{"/rva":945120,"/size":0,"/vaddr":6443396064,"@id":"pfnMarshallRoutines"}

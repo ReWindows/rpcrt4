@@ -1,5 +1,5 @@
-{"/rva":979792,"/size":0,"/vaddr":6443430736,"@id":"??_C@_0CF@KMBBCDMB@DA32E281?9383E?949A1?9900A?9AF3B74B@"}
-{"/rva":977328,"/size":0,"/vaddr":6443428272,"@id":"??_C@_1O@NKNFADHA@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_@"}
+{"/rva":979824,"/size":0,"/vaddr":6443430768,"@id":"??_C@_0CF@KMBBCDMB@DA32E281?9383E?949A1?9900A?9AF3B74B@"}
+{"/rva":977360,"/size":0,"/vaddr":6443428304,"@id":"??_C@_1O@NKNFADHA@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_@"}
 {"/rva":214072,"/size":48,"/vaddr":6442665016,"@id":"??_GRPC_THREAD_POOL_IO@@QEAAPEAXI@Z"}
 {"/rva":263616,"/size":432,"/vaddr":6442714560,"@id":"?AlpcSendWaitReceivePort@LRPC_CASSOCIATION@@QEAAJKPEAU_PORT_MESSAGE@@PEAU_ALPC_MESSAGE_ATTRIBUTES@@0PEA_K1PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":114112,"/size":268,"/vaddr":6442565056,"@id":"?Init@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAJXZ"}
@@ -11,6 +11,6 @@
 {"/rva":737516,"/size":72,"/vaddr":6443188460,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
 {"/rva":1065780,"/size":0,"/vaddr":6443516724,"@id":"?fEnableLrpcSecurityCacheCleanup@@3KA"}
 {"/rva":507280,"/size":184,"/vaddr":6442958224,"@id":"RpcServerInqDefaultPrincNameW"}
-{"/rva":955112,"/size":0,"/vaddr":6443406056,"@id":"__imp_RtlGetAppContainerNamedObjectPath"}
+{"/rva":955144,"/size":0,"/vaddr":6443406088,"@id":"__imp_RtlGetAppContainerNamedObjectPath"}
 {"/rva":704027,"/size":18,"/vaddr":6443154971,"@id":"__imp_load_SspiEncodeAuthIdentityAsStrings"}
 {"/rva":1066320,"/size":0,"/vaddr":6443517264,"@id":"g_pfnAllocate"}

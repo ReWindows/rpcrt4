@@ -13,5 +13,5 @@
 {"/rva":877216,"/size":992,"/vaddr":6443328160,"@id":"Ndr64pServerMarshal"}
 {"/rva":676608,"/size":32,"/vaddr":6443127552,"@id":"RpcEpUnregister"}
 {"/rva":405392,"/size":80,"/vaddr":6442856336,"@id":"RpcIfInqId"}
-{"/rva":954120,"/size":0,"/vaddr":6443405064,"@id":"__imp_RegQueryValueExW"}
-{"/rva":1028744,"/size":0,"/vaddr":6443479688,"@id":"WS2_32_NULL_THUNK_DATA_DLB"}
+{"/rva":954152,"/size":0,"/vaddr":6443405096,"@id":"__imp_RegQueryValueExW"}
+{"/rva":1028984,"/size":0,"/vaddr":6443479928,"@id":"WS2_32_NULL_THUNK_DATA_DLB"}
