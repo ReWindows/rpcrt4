@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":330376,"/size":56,"@id":"?AsyncSendFailureAndAbort@LRPC_SCALL@@QEAAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342432,"/size":272,"@id":"?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284332,"/size":104,"@id":"?CheckForSpaceInCache@LRPC_VIEW_CACHE_BASE@@IEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741852,"/size":424,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741836,"/size":424,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178388,"/size":454,"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66776,"/size":328,"@id":"?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123088,"/size":415,"@id":"?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}

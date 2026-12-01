@@ -3,7 +3,7 @@
 {"/rva":460372,"/size":36,"/vaddr":6442911316,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
 {"/rva":171276,"/size":0,"/vaddr":6442622220,"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"}
 {"/rva":276736,"/size":0,"/vaddr":6442727680,"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"}
-{"/rva":772688,"/size":96,"/vaddr":6443223632,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":772672,"/size":96,"/vaddr":6443223616,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":851992,"/size":156,"/vaddr":6443302936,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
 {"/rva":675856,"/size":16,"/vaddr":6443126800,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/rva":8704,"/size":0,"/vaddr":6442459648,"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
@@ -11,10 +11,10 @@
 {"/rva":441584,"/size":44,"/vaddr":6442892528,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":395260,"/size":0,"/vaddr":6442846204,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
 {"/rva":1068736,"/size":0,"/vaddr":6443519680,"@id":"?gPartialReceiveQuotaDenyThreshold@@3_KA"}
-{"/rva":710288,"/size":128,"/vaddr":6443161232,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/rva":710192,"/size":128,"/vaddr":6443161136,"@id":"I_RpcBindingToStaticStringBindingW"}
 {"/procedure_size":233,"/rva":292676,"/size":233,"/vaddr":6442743620,"@id":"LRPC_CASSOCIATION::EnableAsync"}
 {"/procedure_size":362,"/rva":43360,"/size":362,"/vaddr":6442494304,"@id":"NDR_POINTER_QUEUE::Dispatch"}
-{"/rva":796720,"/size":96,"/vaddr":6443247664,"@id":"NdrStubGetBuffer"}
+{"/rva":796784,"/size":96,"/vaddr":6443247728,"@id":"NdrStubGetBuffer"}
 {"/procedure_size":370,"/rva":379144,"/size":370,"/vaddr":6442830088,"@id":"SID_CACHE::Add"}
 {"/rva":1126600,"/size":0,"/vaddr":6443577544,"@id":"__imp_WSAEnumProtocolsW"}
 {"/rva":1126936,"/size":0,"/vaddr":6443577880,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLA"}
