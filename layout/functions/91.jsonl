@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68240,"/size":560,"@id":"?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":782944,"/size":240,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499660,"/size":79,"@id":"?SetStackSize@RPC_THREAD_POOL@@SAJ_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728096,"/size":128,"@id":"I_RpcBindingInqMarshalledTargetInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728128,"/size":128,"@id":"I_RpcBindingInqMarshalledTargetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696480,"/size":48,"@id":"I_RpcMgmtEnableDedicatedThreadPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497760,"/size":80,"@id":"NdrVaryingArrayFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":814208,"/size":144,"@id":"NdrpCreateProxy"}

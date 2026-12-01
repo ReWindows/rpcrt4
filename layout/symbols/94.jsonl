@@ -1,10 +1,10 @@
 {"/rva":921336,"/size":0,"/vaddr":6443372280,"@id":"??_7NMP_ADDRESS@@6B@"}
 {"/rva":919800,"/size":0,"/vaddr":6443370744,"@id":"??_C@_1O@FPLAMNKF@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AA?$AA@"}
 {"/rva":760000,"/size":48,"/vaddr":6443210944,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
-{"/rva":731184,"/size":112,"/vaddr":6443182128,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":731216,"/size":112,"/vaddr":6443182160,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1082080,"/size":0,"/vaddr":6443533024,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/procedure_size":191,"/rva":105692,"/size":191,"/vaddr":6442556636,"@id":"CaptureModifiedIdEx"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"EnumerateSecurityPackagesW"}
+{"/rva":519648,"/size":0,"/vaddr":6442970592,"@id":"EnumerateSecurityPackagesW"}
 {"/procedure_size":64,"/rva":505488,"/size":64,"/vaddr":6442956432,"@id":"NMP_ServerAbortListen"}
 {"/procedure_size":110,"/rva":297968,"/size":110,"/vaddr":6442748912,"@id":"OSF_SCALL::AsyncSend"}
 {"/procedure_size":934,"/rva":419680,"/size":934,"/vaddr":6442870624,"@id":"WS_Open"}

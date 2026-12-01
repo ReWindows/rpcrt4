@@ -3,7 +3,7 @@
 {"/rva":695984,"/size":112,"/vaddr":6443146928,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
 {"/rva":400936,"/size":0,"/vaddr":6442851880,"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/rva":158368,"/size":0,"/vaddr":6442609312,"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":840560,"/size":208,"/vaddr":6443291504,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":840528,"/size":208,"/vaddr":6443291472,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":304352,"/size":0,"/vaddr":6442755296,"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/rva":700788,"/size":60,"/vaddr":6443151732,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
 {"/rva":1081008,"/size":0,"/vaddr":6443531952,"@id":"?ObjectTable@@3PEAV?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@EA"}

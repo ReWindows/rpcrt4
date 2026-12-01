@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":165048,"/size":73,"@id":"?AddReferenceIfNotZero@REFERENCED_OBJECT@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484512,"/size":48,"@id":"?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305984,"/size":95,"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855372,"/size":132,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855340,"/size":132,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505568,"/size":176,"@id":"I_RpcGetPortAllocationData"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745696,"/size":72,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486336,"/size":112,"@id":"RpcEpResolveBinding"}

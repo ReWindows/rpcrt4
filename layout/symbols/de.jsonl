@@ -5,7 +5,7 @@
 {"/rva":337992,"/size":0,"/vaddr":6442788936,"@id":"?BaseBind@LRPC_BIND_CCALL@@QEAAJHKH_KHPEAVLRPC_BINDING@@@Z"}
 {"/rva":294736,"/size":0,"/vaddr":6442745680,"@id":"?CO_Recv@@YAJPEAX@Z"}
 {"/rva":23692,"/size":0,"/vaddr":6442474636,"@id":"?GetSelectiveBindingSettings@@YAKPEAW4SB_VER@@PEAKPEAPEAX@Z"}
-{"/rva":853024,"/size":32,"/vaddr":6443303968,"@id":"?InitRpcTLS@@YAHXZ"}
+{"/rva":852992,"/size":32,"/vaddr":6443303936,"@id":"?InitRpcTLS@@YAHXZ"}
 {"/rva":744416,"/size":128,"/vaddr":6443195360,"@id":"?InquireManagerEpv@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@PEAPEAX@Z"}
 {"/rva":393628,"/size":68,"/vaddr":6442844572,"@id":"?NDRSRundownContextHandle@@YAXPEAVServerContextHandle@@@Z"}
 {"/rva":70816,"/size":16,"/vaddr":6442521760,"@id":"?Ndr64pRangeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
@@ -21,5 +21,5 @@
 {"/procedure_size":208,"/rva":363356,"/size":208,"/vaddr":6442814300,"@id":"OSF_CASSOCIATION::FindOrCreateToken"}
 {"/procedure_size":875,"/rva":405372,"/size":875,"/vaddr":6442856316,"@id":"PerformRpcInitialization"}
 {"/rva":512784,"/size":32,"/vaddr":6442963728,"@id":"__imp_load_SspiGetComputerNameForSPN"}
-{"/procedure_size":57,"/rva":845511,"/size":57,"/vaddr":6443296455,"@id":"`NdrReadPipeElements'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":845479,"/size":57,"/vaddr":6443296423,"@id":"`NdrReadPipeElements'::`1'::filt$0"}
 {"/rva":906504,"/size":0,"/vaddr":6443357448,"@id":"api-ms-win-security-base-l1-2-0_NULL_THUNK_DATA"}

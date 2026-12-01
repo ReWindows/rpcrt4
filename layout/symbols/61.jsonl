@@ -1,7 +1,7 @@
 {"/rva":799196,"/size":316,"/vaddr":6443250140,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":477204,"/size":0,"/vaddr":6442928148,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
 {"/rva":82512,"/size":96,"/vaddr":6442533456,"@id":"??0SCALL@@QEAA@XZ"}
-{"/rva":519728,"/size":0,"/vaddr":6442970672,"@id":"?GetNetworkAddress@SVR_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/rva":519664,"/size":0,"/vaddr":6442970608,"@id":"?GetNetworkAddress@SVR_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/rva":22684,"/size":44,"/vaddr":6442473628,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
 {"/rva":445600,"/size":112,"/vaddr":6442896544,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":803328,"/size":256,"/vaddr":6443254272,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}

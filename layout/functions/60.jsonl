@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":124048,"/size":149,"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279024,"/size":52,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406504,"/size":181,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728528,"/size":144,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728560,"/size":144,"@id":"I_RpcBindingToStaticStringBindingW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":813840,"/size":96,"@id":"NdrStubGetBuffer"}

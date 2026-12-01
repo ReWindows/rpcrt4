@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":411176,"/size":257,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793360,"/size":112,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731104,"/size":80,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731136,"/size":80,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428384,"/size":16,"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386720,"/size":102,"@id":"?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437704,"/size":88,"@id":"?NdrpHandleAllocate@@YAJPEAPEAX@Z"}

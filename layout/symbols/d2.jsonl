@@ -1,7 +1,7 @@
 {"/rva":971800,"/size":0,"/vaddr":6443422744,"@id":"??_7LRPC_SASSOCIATION_AVRF@@6B@"}
 {"/rva":968968,"/size":0,"/vaddr":6443419912,"@id":"??_C@_1CC@FEGBCKDH@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":729208,"/size":236,"/vaddr":6443180152,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
-{"/rva":859112,"/size":40,"/vaddr":6443310056,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
+{"/rva":729240,"/size":236,"/vaddr":6443180184,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
+{"/rva":859080,"/size":40,"/vaddr":6443310024,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
 {"/rva":292640,"/size":108,"/vaddr":6442743584,"@id":"?FreeObject@OSF_SCONNECTION@@UEAAXXZ"}
 {"/rva":483404,"/size":160,"/vaddr":6442934348,"@id":"?InitializeProcCount@SecurityCacheEntry@@QEAAJK@Z"}
 {"/rva":714704,"/size":212,"/vaddr":6443165648,"@id":"?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"}

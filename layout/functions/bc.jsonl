@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338460,"/size":44,"@id":"??1LRPC_CLIENT_IO@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387936,"/size":695,"@id":"?AcceptFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAU_SecBufferDesc@@1KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731296,"/size":140,"@id":"?DispatchQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731328,"/size":140,"@id":"?DispatchQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89488,"/size":120,"@id":"?HandleCommonFailure@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@HHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":870588,"/size":108,"@id":"?MergeWithQueue@QUEUE@@QEAAHPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330688,"/size":440,"@id":"?PerformGarbageCollection@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}

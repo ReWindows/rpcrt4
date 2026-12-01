@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":114164,"/size":889,"@id":"?AlpcConnect@LRPC_CASSOCIATION@@AEAAJHKHPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706216,"/size":312,"@id":"?AutoRetryCall@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@HPEAVOSF_BINDING_HANDLE@@JPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519184,"/size":16,"@id":"?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519520,"/size":16,"@id":"?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89608,"/size":92,"@id":"?HandleConnectionClose@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99988,"/size":162,"@id":"?ImpersonateClientEx@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476720,"/size":203,"@id":"?NdrpConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}

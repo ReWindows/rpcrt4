@@ -8,7 +8,7 @@
 {"/rva":787888,"/size":160,"/vaddr":6443238832,"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"}
 {"/rva":747696,"/size":128,"/vaddr":6443198640,"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":868224,"/size":112,"/vaddr":6443319168,"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
-{"/rva":840992,"/size":42,"/vaddr":6443291936,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
+{"/rva":840960,"/size":42,"/vaddr":6443291904,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
 {"/rva":393340,"/size":0,"/vaddr":6442844284,"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"}
 {"/rva":374632,"/size":76,"/vaddr":6442825576,"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z"}
 {"/rva":478320,"/size":0,"/vaddr":6442929264,"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"}

@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":729208,"/size":236,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859112,"/size":40,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729240,"/size":236,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859080,"/size":40,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292640,"/size":108,"@id":"?FreeObject@OSF_SCONNECTION@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483404,"/size":160,"@id":"?InitializeProcCount@SecurityCacheEntry@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714704,"/size":212,"@id":"?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"}

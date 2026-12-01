@@ -6,7 +6,7 @@
 {"/rva":782832,"/size":112,"/vaddr":6443233776,"@id":"?LrpcSyncCancelCallback@@YAXPEAXE@Z"}
 {"/rva":438080,"/size":752,"/vaddr":6442889024,"@id":"?Ndr64RangeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":213792,"/size":0,"/vaddr":6442664736,"@id":"?NdrpComplexArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":734240,"/size":880,"/vaddr":6443185184,"@id":"?ProcessSendComplete@OSF_SCALL@@UEAAXJPEAE@Z"}
+{"/rva":734272,"/size":880,"/vaddr":6443185216,"@id":"?ProcessSendComplete@OSF_SCALL@@UEAAXJPEAE@Z"}
 {"/rva":941016,"/size":0,"/vaddr":6443391960,"@id":"?RpcpRpcHandleToAlpcHandleMap@@3QBKB"}
 {"/rva":792432,"/size":560,"/vaddr":6443243376,"@id":"?UpdateStatsIfNecessary@BCache2Stats@@QEAAXXZ"}
 {"/rva":511804,"/size":0,"/vaddr":6442962748,"@id":"IsGetLocalVmAliasNamePresent"}
