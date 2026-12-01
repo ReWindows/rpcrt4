@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21312,"/size":92,"@id":"??_ENORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258480,"/size":138,"@id":"?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390012,"/size":341,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390284,"/size":341,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222524,"/size":36,"@id":"?IsIoStarting@BASE_CONNECTION@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383520,"/size":231,"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399968,"/size":80,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674016,"/size":32,"@id":"I_RpcEnableWmiTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400240,"/size":80,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700576,"/size":32,"@id":"I_RpcEnableWmiTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110720,"/size":736,"@id":"MulNdrpInitializeContextFromProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352992,"/size":208,"@id":"NdrGetUserMarshalInfo"}

@@ -7,6 +7,7 @@
 {"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"]}
 {"@id":"?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z","symbol_ids":["?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"]}
 {"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z","symbol_ids":["?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"]}
+{"@id":"?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z","symbol_ids":["?wil_details_StagingConfig_FireNotification@@YAJPEAUwil_details_StagingConfig@@IGH@Z"]}
 {"@id":"I_RpcDeleteMutex","symbol_ids":["I_RpcDeleteMutex"]}
 {"@id":"InitializeEPMapperClient","symbol_ids":["InitializeEPMapperClient"]}
 {"@id":"NdrConformantStructFree","symbol_ids":["NdrConformantStructFree"]}

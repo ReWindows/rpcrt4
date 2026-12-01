@@ -4,6 +4,7 @@
 {"@id":"?Ndr64MarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64MarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64MarshallHandle"]}
 {"@id":"?Ndr64pMesProcDecodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@W4SYNTAX_TYPE@@KPEAU_NDR_PROC_CONTEXT@@PEAE@Z","symbol_ids":["?Ndr64pMesProcDecodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@W4SYNTAX_TYPE@@KPEAU_NDR_PROC_CONTEXT@@PEAE@Z"]}
 {"@id":"?NdrpVerifyPipe@@YAXPEAX@Z","symbol_ids":["?NdrpVerifyPipe@@YAXPEAX@Z"]}
+{"@id":"?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z","symbol_ids":["?Return_Hr@in1diag3@details@wil@@YAXPEAXIPEBDJ@Z"]}
 {"@id":"?RpcpErrorAddRecord@@YAXKJGK@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGK@Z"]}
 {"@id":"?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","symbol_ids":["?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","OSF_SCONNECTION::TransQueryClientIpAddress"]}
 {"@id":"?Unbind@OSF_BINDING_HANDLE@@UEAAXXZ","symbol_ids":["?Unbind@OSF_BINDING_HANDLE@@UEAAXXZ","OSF_BINDING_HANDLE::Unbind"]}
