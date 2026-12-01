@@ -6009,39 +6009,7 @@ inline void NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* sel
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void NDR_PFNFREE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    function_ptr(self, p0);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-inline void NDR_PFNFREE_POINTER_QUEUE_ELEMENT_vslot_1_Print(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    function_ptr(self);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 inline void NDR_MRSHL_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    function_ptr(self, p0);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void NDR64_MRSHL_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -6065,7 +6033,39 @@ inline void NDR_MINICOMPUTE_QUEUE_vslot_1_Free(void* self, void* p0) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void NDR_PFNFREE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+inline void NDR_PFNFREE_POINTER_QUEUE_ELEMENT_vslot_1_Print(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    function_ptr(self);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 inline void NDR64_FREE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void NDR64_MRSHL_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
