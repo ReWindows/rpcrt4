@@ -23,4 +23,4 @@
 {"/rva":1099784,"/size":0,"/vaddr":6443550728,"@id":"__hmod__ext_ms_win_core_winrt_remote_l1_1_0_dll"}
 {"/rva":971904,"/size":0,"/vaddr":6443422848,"@id":"__imp_NtQueueApcThreadEx"}
 {"/rva":970216,"/size":0,"/vaddr":6443421160,"@id":"__imp_RegOpenKeyExA"}
-{"/rva":1102200,"/size":0,"/vaddr":6443553144,"@id":"g_ListeningForPNPNotifications"}
+{"/rva":1102196,"/size":0,"/vaddr":6443553140,"@id":"g_ListeningForPNPNotifications"}
