@@ -5,6 +5,7 @@
 {"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z","symbol_ids":["?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z","NMP_GetClientProcessBuffer"]}
 {"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z","symbol_ids":["?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"]}
 {"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z","symbol_ids":["?ServerListen@RPC_SERVER@@QEAAJIII@Z","RPC_SERVER::ServerListen"]}
+{"@id":"Feature_175873337__private_IsEnabledFallback","symbol_ids":["Feature_175873337__private_IsEnabledFallback"]}
 {"@id":"I_RpcBindingIsClientLocal","symbol_ids":["I_RpcBindingIsClientLocal"]}
 {"@id":"RpcSmEnableAllocate","symbol_ids":["RpcSmEnableAllocate"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
