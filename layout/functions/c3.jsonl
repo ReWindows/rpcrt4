@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":715104,"/size":40,"@id":"??0OSF_CCALL_AVRF@@QEAA@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":461668,"/size":108,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714800,"/size":40,"@id":"??0OSF_CCALL_AVRF@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463268,"/size":108,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":280800,"/size":60,"@id":"?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128272,"/size":672,"@id":"?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":300912,"/size":242,"@id":"?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407988,"/size":24,"@id":"?GetEntryPoint@DLL@@QEAAPEAXPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302336,"/size":242,"@id":"?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409588,"/size":24,"@id":"?GetEntryPoint@DLL@@QEAAPEAXPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38400,"/size":1438,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874240,"/size":108,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873872,"/size":108,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11336,"/size":156,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737360,"/size":160,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737056,"/size":160,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
