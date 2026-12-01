@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":607556,"/size":128,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751000,"/size":404,"@id":"?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KPEAU_RPC_AUDIT_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607540,"/size":128,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750968,"/size":404,"@id":"?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KPEAU_RPC_AUDIT_DATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156880,"/size":64,"@id":"?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470896,"/size":792,"@id":"?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":635920,"/size":276,"@id":"?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671956,"/size":44,"@id":"?GetEntryPoint@DLL@@QEAAPEAXPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470880,"/size":792,"@id":"?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635904,"/size":276,"@id":"?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671940,"/size":44,"@id":"?GetEntryPoint@DLL@@QEAAPEAXPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54352,"/size":1520,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526480,"/size":112,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526464,"/size":112,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6844,"/size":196,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745284,"/size":140,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745252,"/size":140,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}

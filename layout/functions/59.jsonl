@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":109260,"/size":80,"@id":"??1SECURITY_CREDENTIALS@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705596,"/size":88,"@id":"?AnsiToUnicodeString@@YAJPEAEPEAU_UNICODE_STRING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477672,"/size":312,"@id":"?AsyncSendFailure@LRPC_SCALL@@QEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":571408,"/size":96,"@id":"?GetErrorAndErrorClass@LRPC_FAST_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":618544,"/size":16,"@id":"?Ndr64EmbeddedUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840596,"/size":204,"@id":"?NdrpAsyncHandlePipeError@@YAXPEAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":565232,"/size":56,"@id":"?SetReservedMessageAvailable@LRPC_CASSOCIATION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746040,"/size":116,"@id":"?TransReallocBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869920,"/size":71,"@id":"`NdrpValidateMesHandleReturnStatus'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705580,"/size":88,"@id":"?AnsiToUnicodeString@@YAJPEAEPEAU_UNICODE_STRING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477656,"/size":312,"@id":"?AsyncSendFailure@LRPC_SCALL@@QEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571392,"/size":96,"@id":"?GetErrorAndErrorClass@LRPC_FAST_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618528,"/size":16,"@id":"?Ndr64EmbeddedUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840484,"/size":204,"@id":"?NdrpAsyncHandlePipeError@@YAXPEAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565216,"/size":56,"@id":"?SetReservedMessageAvailable@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746008,"/size":116,"@id":"?TransReallocBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869808,"/size":71,"@id":"`NdrpValidateMesHandleReturnStatus'::`1'::filt$0"}
