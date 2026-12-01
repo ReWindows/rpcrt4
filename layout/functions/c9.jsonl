@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":804552,"/size":301,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":819088,"/size":108,"@id":"?GetAllocContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504512,"/size":16,"@id":"?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504496,"/size":16,"@id":"?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777892,"/size":44,"@id":"?IsClientIoInList@CLIENT_IO_PROVIDER@@IEAAHPEAVLRPC_CLIENT_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190712,"/size":79,"@id":"?LrpcCreateRpcAddress@@YAPEAVRPC_ADDRESS@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700024,"/size":712,"@id":"?ProcessResponse@OSF_CCALL@@AEAAJPEAUrpcconn_response@@PEAU_RPC_MESSAGE@@PEAH@Z"}

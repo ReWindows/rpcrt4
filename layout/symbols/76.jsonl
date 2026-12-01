@@ -7,7 +7,7 @@
 {"/rva":381232,"/size":0,"/vaddr":6442832176,"@id":"?FreeOldLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
 {"/rva":458112,"/size":0,"/vaddr":6442909056,"@id":"?GetAuthorizationContext@OSF_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"}
 {"/rva":428704,"/size":0,"/vaddr":6442879648,"@id":"?GetBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/rva":504352,"/size":0,"/vaddr":6442955296,"@id":"?IsClientSender@LRPC_SERVER_PIPE_SENDER@@EEAAHXZ"}
+{"/rva":504256,"/size":0,"/vaddr":6442955200,"@id":"?IsClientSender@LRPC_SERVER_PIPE_SENDER@@EEAAHXZ"}
 {"/rva":663628,"/size":28,"/vaddr":6443114572,"@id":"?IsSecure@RPC_INTERFACE@@QEAAHXZ"}
 {"/rva":847504,"/size":16,"/vaddr":6443298448,"@id":"?Ndr64TopLevelXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":848688,"/size":304,"/vaddr":6443299632,"@id":"?Ndr64VaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}

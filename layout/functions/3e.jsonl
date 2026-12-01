@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":54912,"/size":480,"@id":"?Ndr64FixedArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143676,"/size":113,"@id":"?NdrpArrayDimensions@@YAJPEAU_MIDL_STUB_MESSAGE@@PEBEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816384,"/size":56,"@id":"?NdrpSystemHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677468,"/size":416,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677620,"/size":416,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355008,"/size":132,"@id":"?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738332,"/size":36,"@id":"?ValidateAuthIdentity@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172544,"/size":236,"@id":"NdrFixedArrayUnmarshall"}

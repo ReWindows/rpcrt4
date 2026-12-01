@@ -9,7 +9,7 @@
 {"/rva":382496,"/size":0,"/vaddr":6442833440,"@id":"?LookupNextChunk@EP_LOOKUP_DATA@@QEAAJXZ"}
 {"/rva":789660,"/size":96,"/vaddr":6443240604,"@id":"?NdrpAreFullPointerFormatsEquivalent@@YAEPEBE0@Z"}
 {"/rva":311024,"/size":48,"/vaddr":6442761968,"@id":"?PrepareForRetry@LRPC_FAST_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"}
-{"/rva":503872,"/size":0,"/vaddr":6442954816,"@id":"?RevertContainerImpersonation@SCALL@@UEAAJXZ"}
+{"/rva":504160,"/size":0,"/vaddr":6442955104,"@id":"?RevertContainerImpersonation@SCALL@@UEAAJXZ"}
 {"/rva":680336,"/size":48,"/vaddr":6443131280,"@id":"I_RpcGetNDRSlot"}
 {"/procedure_size":148,"/rva":286316,"/size":148,"/vaddr":6442737260,"@id":"LrpcCreateFastBindingHandle"}
 {"/rva":135136,"/size":256,"/vaddr":6442586080,"@id":"NdrConformantVaryingArrayUnmarshall"}

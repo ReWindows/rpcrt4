@@ -23,4 +23,4 @@
 {"/rva":1050704,"/size":0,"/vaddr":6443501648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":940808,"/size":0,"/vaddr":6443391752,"@id":"__imp_QueryDepthSList"}
 {"/rva":498192,"/size":32,"/vaddr":6442949136,"@id":"__imp_load_WSASocketW"}
-{"/rva":503612,"/size":12,"/vaddr":6442954556,"@id":"memset"}
+{"/rva":503600,"/size":12,"/vaddr":6442954544,"@id":"memset"}

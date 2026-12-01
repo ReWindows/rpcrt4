@@ -13,7 +13,7 @@
 {"/rva":774024,"/size":280,"/vaddr":6443224968,"@id":"?PrepareForAuditEvent@@YAHHPEAW4_AuditEventPrepareActions@@@Z"}
 {"/rva":258988,"/size":48,"/vaddr":6442709932,"@id":"?ReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAV1@@Z@Z"}
 {"/rva":471904,"/size":208,"/vaddr":6442922848,"@id":"?ResolveBinding@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/rva":504352,"/size":0,"/vaddr":6442955296,"@id":"?RestoreKeepAlivesIfNecessary@BASE_CONNECTION@@UEAAJPEAXH@Z"}
+{"/rva":504256,"/size":0,"/vaddr":6442955200,"@id":"?RestoreKeepAlivesIfNecessary@BASE_CONNECTION@@UEAAJPEAXH@Z"}
 {"/rva":704044,"/size":372,"/vaddr":6443154988,"@id":"?Send@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAU_RPC_ASYNC_STATE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?SetTransportOption@SCALL@@UEAAXK_K@Z"}
 {"/rva":221080,"/size":64,"/vaddr":6442672024,"@id":"?ValidatePacketBasic@@YAJPEAUrpcconn_common@@I@Z"}

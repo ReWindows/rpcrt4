@@ -1,7 +1,7 @@
 {"/rva":949888,"/size":0,"/vaddr":6443400832,"@id":"??_C@_0CB@FAGACENF@I_RpcExtInitializeExtensionPoint@"}
 {"/rva":403332,"/size":0,"/vaddr":6442854276,"@id":"?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z"}
 {"/rva":695008,"/size":32,"/vaddr":6443145952,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
-{"/rva":504352,"/size":0,"/vaddr":6442955296,"@id":"?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/rva":504256,"/size":0,"/vaddr":6442955200,"@id":"?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/rva":504480,"/size":0,"/vaddr":6442955424,"@id":"?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":1068968,"/size":0,"/vaddr":6443519912,"@id":"?LrpcAssociations@@3PEAVHANDLE_TABLE@@EA"}
 {"/rva":7448,"/size":0,"/vaddr":6442458392,"@id":"?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
