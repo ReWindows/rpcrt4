@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":757952,"/size":64,"@id":"??_ELRPC_FAST_CCALL_AVRF@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328780,"/size":31,"@id":"?AsyncCliCallStateTransitionCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757888,"/size":64,"@id":"??_ELRPC_FAST_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":329548,"/size":31,"@id":"?AsyncCliCallStateTransitionCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":199988,"/size":208,"@id":"?InsertSection@LRPC_SECTION_CACHE@@QEAAHPEAX_KU_CLIENT_ID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799936,"/size":32,"@id":"I_RpcNDRSContextEmergencyCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799872,"/size":32,"@id":"I_RpcNDRSContextEmergencyCleanup"}
