@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208792,"/size":182,"@id":"?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42192,"/size":332,"@id":"?Ndr64UnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":277712,"/size":56,"@id":"?Next@SIMPLE_DICT@@QEAAPEAXAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740768,"/size":368,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740800,"/size":368,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15868,"/size":148,"@id":"?QueueIOCompletion@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232496,"/size":39,"@id":"?SetSendBufferSizeIfNecessary@OSF_CCALL@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688112,"/size":96,"@id":"RpcBindingReset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688128,"/size":88,"@id":"RpcBindingReset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499780,"/size":44,"@id":"_DllMainCRTStartupForGS2"}

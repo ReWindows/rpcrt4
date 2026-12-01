@@ -1,9 +1,9 @@
 {"/rva":963136,"/size":0,"/vaddr":6443414080,"@id":"??_C@_0BK@BAMLPMAB@VerifierQueryRuntimeFlags?$AA@"}
-{"/rva":504208,"/size":0,"/vaddr":6442955152,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
-{"/rva":777520,"/size":32,"/vaddr":6443228464,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/rva":504240,"/size":0,"/vaddr":6442955184,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/rva":777552,"/size":32,"/vaddr":6443228496,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":307744,"/size":0,"/vaddr":6442758688,"@id":"?LrpcIoComplete@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_ALPC@@1@Z"}
 {"/rva":384816,"/size":0,"/vaddr":6442835760,"@id":"?LrpcTowerExplode@@YAJPEFAU_FLOOR_234@@PEAEKPEAPEAD22@Z"}
-{"/rva":849392,"/size":16,"/vaddr":6443300336,"@id":"?Ndr64TopLevelXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":849408,"/size":16,"/vaddr":6443300352,"@id":"?Ndr64TopLevelXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":144208,"/size":0,"/vaddr":6442595152,"@id":"?NdrComplexArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":102960,"/size":0,"/vaddr":6442553904,"@id":"?NdrpComputeConformance@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":207564,"/size":60,"/vaddr":6442658508,"@id":"?PostIdleChangeNotification@RPCP_INTERFACE_GROUP@@AEAAXXZ"}
@@ -17,8 +17,8 @@
 {"/procedure_size":42,"/rva":18568,"/size":42,"/vaddr":6442469512,"@id":"Ndr64pCommonTypeHeaderSize"}
 {"/procedure_size":292,"/rva":137904,"/size":292,"/vaddr":6442588848,"@id":"NdrpCheckClientTopLevelConformance"}
 {"/procedure_size":96,"/rva":245604,"/size":96,"/vaddr":6442696548,"@id":"OSF_CASSOCIATION::NotifyConnectionBindCompleted"}
-{"/procedure_size":688,"/rva":463304,"/size":688,"/vaddr":6442914248,"@id":"SECURITY_CONTEXT::InitializeFirstTime"}
-{"/rva":804716,"/size":228,"/vaddr":6443255660,"@id":"Template_zzjd"}
+{"/procedure_size":688,"/rva":463100,"/size":688,"/vaddr":6442914044,"@id":"SECURITY_CONTEXT::InitializeFirstTime"}
+{"/rva":804748,"/size":228,"/vaddr":6443255692,"@id":"Template_zzjd"}
 {"/procedure_size":66,"/rva":307672,"/size":66,"/vaddr":6442758616,"@id":"ThreadSelf"}
 {"/rva":941792,"/size":0,"/vaddr":6443392736,"@id":"__imp_GetTokenInformation"}
 {"/rva":1126776,"/size":0,"/vaddr":6443577720,"@id":"WS2_32_NULL_THUNK_DATA_DLA"}

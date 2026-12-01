@@ -1,10 +1,10 @@
 {"/rva":252240,"/size":0,"/vaddr":6442703184,"@id":"??1CStackUnicode@@QEAA@XZ"}
 {"/rva":934368,"/size":0,"/vaddr":6443385312,"@id":"??_7NMP_CONNECTION@@6B@"}
 {"/rva":292260,"/size":0,"/vaddr":6442743204,"@id":"?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z"}
-{"/rva":692064,"/size":680,"/vaddr":6443143008,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
-{"/rva":462832,"/size":80,"/vaddr":6442913776,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
+{"/rva":692000,"/size":680,"/vaddr":6443142944,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
+{"/rva":462628,"/size":80,"/vaddr":6442913572,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
 {"/rva":441600,"/size":16,"/vaddr":6442892544,"@id":"?NMP_Abort@@YAJPEAX@Z"}
-{"/rva":704080,"/size":76,"/vaddr":6443155024,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":704016,"/size":76,"/vaddr":6443154960,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/procedure_size":522,"/rva":302856,"/size":522,"/vaddr":6442753800,"@id":"DCE_BINDING::StringBindingCompose"}
 {"/procedure_size":425,"/rva":39520,"/size":425,"/vaddr":6442490464,"@id":"Ndr64ComplexArrayFree"}
 {"/procedure_size":397,"/rva":18624,"/size":397,"/vaddr":6442469568,"@id":"Ndr64MesTypeDecode"}
@@ -13,7 +13,7 @@
 {"/rva":184832,"/size":320,"/vaddr":6442635776,"@id":"NdrByteCountPointerUnmarshall"}
 {"/rva":263072,"/size":196,"/vaddr":6442714016,"@id":"NdrServerContextNewMarshall"}
 {"/procedure_size":139,"/rva":19724,"/size":139,"/vaddr":6442470668,"@id":"NdrpReadPicklingBuffer"}
-{"/rva":736512,"/size":32,"/vaddr":6443187456,"@id":"RpcMgmtSetAuthorizationFn"}
+{"/rva":736544,"/size":32,"/vaddr":6443187488,"@id":"RpcMgmtSetAuthorizationFn"}
 {"/procedure_size":89,"/rva":465312,"/size":89,"/vaddr":6442916256,"@id":"SSECURITY_CONTEXT::SSECURITY_CONTEXT"}
 {"/rva":1029212,"/size":0,"/vaddr":6443480156,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_1_dll"}
 {"/procedure_size":65,"/rva":884539,"/size":65,"/vaddr":6443335483,"@id":"`Ndr64StubWorker'::`1'::fin$1"}

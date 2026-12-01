@@ -1,9 +1,9 @@
 {"/rva":466808,"/size":0,"/vaddr":6442917752,"@id":"??0CellSection@@AEAA@PEAJPEAXPEAVCellHeap@@PEAK@Z"}
-{"/rva":750028,"/size":104,"/vaddr":6443200972,"@id":"??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z"}
+{"/rva":750060,"/size":104,"/vaddr":6443201004,"@id":"??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z"}
 {"/rva":950660,"/size":0,"/vaddr":6443401604,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2?$AA?$AA@"}
-{"/rva":504384,"/size":0,"/vaddr":6442955328,"@id":"?CleanupSystemHandles@CALL@@UEAAHK@Z"}
+{"/rva":504592,"/size":0,"/vaddr":6442955536,"@id":"?CleanupSystemHandles@CALL@@UEAAHK@Z"}
 {"/rva":458112,"/size":32,"/vaddr":6442909056,"@id":"?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
-{"/rva":755316,"/size":192,"/vaddr":6443206260,"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ"}
+{"/rva":755348,"/size":192,"/vaddr":6443206292,"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ"}
 {"/procedure_size":194,"/rva":376000,"/size":194,"/vaddr":6442826944,"@id":"CLIENT_AUTH_INFO::IsSupportedAuthInfo"}
 {"/rva":111872,"/size":576,"/vaddr":6442562816,"@id":"NdrComplexArrayUnmarshall"}
 {"/rva":194144,"/size":432,"/vaddr":6442645088,"@id":"NdrVaryingArrayMemorySize"}

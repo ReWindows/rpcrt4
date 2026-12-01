@@ -4,7 +4,7 @@
 {"/rva":961900,"/size":0,"/vaddr":6443412844,"@id":"??_C@_03BCDACGFI@135?$AA@"}
 {"/rva":949792,"/size":0,"/vaddr":6443400736,"@id":"??_C@_1GI@MHIBMOPK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI?$AAN?$AAE?$AA?2?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo@"}
 {"/rva":242400,"/size":0,"/vaddr":6442693344,"@id":"?AcquireTokenForTransport@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z"}
-{"/rva":761924,"/size":336,"/vaddr":6443212868,"@id":"?AlpcPipeSend@LRPC_BASE_CCALL@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KHHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/rva":761956,"/size":336,"/vaddr":6443212900,"@id":"?AlpcPipeSend@LRPC_BASE_CCALL@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KHHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/rva":668848,"/size":664,"/vaddr":6443119792,"@id":"?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":961264,"/size":0,"/vaddr":6443412208,"@id":"?EbcdicToAscii@@3QBEB"}
 {"/rva":1068896,"/size":0,"/vaddr":6443519840,"@id":"?EpContextMutex@@3PEAVMUTEX@@EA"}
@@ -12,10 +12,10 @@
 {"/rva":157264,"/size":48,"/vaddr":6442608208,"@id":"?IsEEInfoEtwEnabled@@YAHXZ"}
 {"/rva":663360,"/size":84,"/vaddr":6443114304,"@id":"?ListFind@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAPEAVHashedSecurityCacheEntry@@AEAU_LUID@@@Z"}
 {"/rva":363372,"/size":200,"/vaddr":6442814316,"@id":"?QueueAPC@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":680208,"/size":99,"/vaddr":6443131152,"@id":"I_RpcCompleteAndFree"}
+{"/rva":680224,"/size":99,"/vaddr":6443131168,"@id":"I_RpcCompleteAndFree"}
 {"/procedure_size":137,"/rva":326896,"/size":137,"/vaddr":6442777840,"@id":"LRPC_BINDING_HANDLE::BindingCopy"}
 {"/rva":129504,"/size":196,"/vaddr":6442580448,"@id":"NdrNonEncapsulatedUnionUnmarshall"}
-{"/rva":687984,"/size":128,"/vaddr":6443138928,"@id":"RpcBindingInqAuthInfoW"}
+{"/rva":688000,"/size":128,"/vaddr":6443138944,"@id":"RpcBindingInqAuthInfoW"}
 {"/rva":942384,"/size":0,"/vaddr":6443393328,"@id":"__imp_RtlReleaseResource"}
 {"/rva":500416,"/size":32,"/vaddr":6442951360,"@id":"__imp_load_ProcessPrng"}
-{"/rva":736624,"/size":160,"/vaddr":6443187568,"@id":"rpc_mgmt_inq_stats"}
+{"/rva":736656,"/size":160,"/vaddr":6443187600,"@id":"rpc_mgmt_inq_stats"}
