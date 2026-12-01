@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448348,"/size":84,"@id":"?InitTransportProtocols@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":45936,"/size":1203,"@id":"?Ndr64ComplexStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422736,"/size":402,"@id":"?Send@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773812,"/size":288,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773796,"/size":288,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660624,"/size":16,"@id":"?TransFreeBuffer@OSF_CCONNECTION@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178464,"/size":112,"@id":"RpcServerSubscribeForNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804976,"/size":88,"@id":"RpcUserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805040,"/size":88,"@id":"RpcUserFree"}

@@ -1,5 +1,5 @@
 {"/rva":367140,"/size":144,"/vaddr":6442818084,"@id":"?BasePrepareForRetry@LRPC_BASE_BINDING_HANDLE@@QEAAJJPEAVLRPC_BIND_CCALL@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
-{"/rva":693788,"/size":116,"/vaddr":6443144732,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":693772,"/size":116,"/vaddr":6443144716,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":312656,"/size":48,"/vaddr":6442763600,"@id":"?FreeEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXXZ"}
 {"/rva":1069312,"/size":0,"/vaddr":6443520256,"@id":"?HTTPCallsMade@@3KA"}
 {"/rva":259764,"/size":0,"/vaddr":6442710708,"@id":"?InvokeCallback@LRPC_CLIENT_IO@@QEAAXXZ"}
@@ -7,13 +7,13 @@
 {"/rva":28864,"/size":0,"/vaddr":6442479808,"@id":"?Ndr64ConformantStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":148472,"/size":0,"/vaddr":6442599416,"@id":"?NdrpValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBE@Z"}
 {"/rva":239832,"/size":0,"/vaddr":6442690776,"@id":"?ReserveSpaceForSecurityIfNecessary@OSF_CCALL@@AEAAJXZ"}
-{"/rva":777744,"/size":32,"/vaddr":6443228688,"@id":"?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"}
-{"/rva":769056,"/size":0,"/vaddr":6443220000,"@id":"?Send@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":777728,"/size":32,"/vaddr":6443228672,"@id":"?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"}
+{"/rva":769104,"/size":0,"/vaddr":6443220048,"@id":"?Send@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":233112,"/size":0,"/vaddr":6442684056,"@id":"?TakeOffQueue@QUEUE@@QEAAPEAXPEAI@Z"}
 {"/procedure_size":17,"/rva":357536,"/size":17,"/vaddr":6442808480,"@id":"LRPC_CCALL::IsCallbackDataPresent"}
 {"/procedure_size":368,"/rva":28480,"/size":368,"/vaddr":6442479424,"@id":"Ndr64TopLevelPointerFree"}
-{"/rva":732608,"/size":48,"/vaddr":6443183552,"@id":"RpcBindingSetAuthInfoA"}
-{"/rva":733568,"/size":400,"/vaddr":6443184512,"@id":"RpcServerUseProtseqIfExA"}
+{"/rva":732592,"/size":48,"/vaddr":6443183536,"@id":"RpcBindingSetAuthInfoA"}
+{"/rva":733552,"/size":400,"/vaddr":6443184496,"@id":"RpcServerUseProtseqIfExA"}
 {"/procedure_size":327,"/rva":309904,"/size":327,"/vaddr":6442760848,"@id":"THREAD::~THREAD"}
 {"/rva":941280,"/size":0,"/vaddr":6443392224,"@id":"__imp_RegQueryInfoKeyA"}
 {"/procedure_size":32,"/rva":508924,"/size":32,"/vaddr":6442959868,"@id":"`NdrSystemHandleFree'::`1'::filt$0"}

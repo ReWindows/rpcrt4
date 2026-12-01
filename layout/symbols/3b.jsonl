@@ -1,13 +1,13 @@
-{"/rva":778800,"/size":48,"/vaddr":6443229744,"@id":"?CancelPrepareIteration@LPC_NORMALIZED_SID@@QEAA?AW4tagLrpcCancelCleansing@@PEAVLRPC_CLIENT_IO@@@Z"}
+{"/rva":778784,"/size":48,"/vaddr":6443229728,"@id":"?CancelPrepareIteration@LPC_NORMALIZED_SID@@QEAA?AW4tagLrpcCancelCleansing@@PEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":269616,"/size":0,"/vaddr":6442720560,"@id":"?GetClientSid@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@PEAPEAX@Z"}
 {"/rva":260308,"/size":44,"/vaddr":6442711252,"@id":"?IsRetryErrorCode@LRPC_BASE_RETRY_THUNK@@QEAAHJ@Z"}
 {"/rva":446876,"/size":0,"/vaddr":6442897820,"@id":"?MapProtocol@LOADABLE_TRANSPORT@@QEAAJPEAGPEAPEAVTRANS_INFO@@@Z"}
 {"/rva":172904,"/size":0,"/vaddr":6442623848,"@id":"?Ndr64GenericHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
-{"/rva":833168,"/size":176,"/vaddr":6443284112,"@id":"?NdrConformantVaryingStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":833232,"/size":176,"/vaddr":6443284176,"@id":"?NdrConformantVaryingStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":70528,"/size":0,"/vaddr":6442521472,"@id":"?NdrpConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
 {"/rva":475072,"/size":32,"/vaddr":6442926016,"@id":"?SleepTime@@YAKK@Z"}
 {"/rva":294372,"/size":92,"/vaddr":6442745316,"@id":"?UnpickleEEInfoFromFault@LRPC_CASSOCIATION@@QEAAPEAUtagExtendedErrorInfo@@PEAU_LRPC_FAULT_MESSAGE@@@Z"}
-{"/rva":778560,"/size":200,"/vaddr":6443229504,"@id":"?UnregisterWithHandleLastIo@CLIENT_IO_PROVIDER@@QEAAHPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@H@Z"}
+{"/rva":778544,"/size":200,"/vaddr":6443229488,"@id":"?UnregisterWithHandleLastIo@CLIENT_IO_PROVIDER@@QEAAHPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@H@Z"}
 {"/procedure_size":546,"/rva":392240,"/size":546,"/vaddr":6442843184,"@id":"COMMON_TowerExplode"}
 {"/procedure_size":366,"/rva":349500,"/size":366,"/vaddr":6442800444,"@id":"LRPC_SYSTEM_HANDLE_DATA::AddSystemHandle"}
 {"/procedure_size":524,"/rva":63280,"/size":524,"/vaddr":6442514224,"@id":"Ndr64ConformantVaryingArrayMarshall"}

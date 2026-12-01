@@ -1,10 +1,10 @@
-{"/rva":744260,"/size":60,"/vaddr":6443195204,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
-{"/rva":721728,"/size":240,"/vaddr":6443172672,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
-{"/rva":695856,"/size":1276,"/vaddr":6443146800,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/rva":718468,"/size":164,"/vaddr":6443169412,"@id":"?GetSaveSlotFixState@@YAXXZ"}
+{"/rva":744244,"/size":60,"/vaddr":6443195188,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
+{"/rva":721712,"/size":240,"/vaddr":6443172656,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
+{"/rva":695840,"/size":1276,"/vaddr":6443146784,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":718452,"/size":164,"/vaddr":6443169396,"@id":"?GetSaveSlotFixState@@YAXXZ"}
 {"/rva":377136,"/size":0,"/vaddr":6442828080,"@id":"?IsSupportedAuthInfo@CLIENT_AUTH_INFO@@QEBAJPEBU1@W4tagNamedPipeType@@HPEAH@Z"}
 {"/rva":501264,"/size":0,"/vaddr":6442952208,"@id":"?LockUnlockMachineAccountProvider@@YAXHPEAX@Z"}
-{"/rva":807256,"/size":232,"/vaddr":6443258200,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":807320,"/size":232,"/vaddr":6443258264,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":477072,"/size":0,"/vaddr":6442928016,"@id":"?PrepareDeactivateAddress@OSF_ADDRESS@@UEAAJXZ"}
 {"/rva":1068752,"/size":0,"/vaddr":6443519696,"@id":"?g_Overlapped@@3U_OVERLAPPED@@A"}
 {"/rva":108800,"/size":3936,"/vaddr":6442559744,"@id":"NdrComplexStructUnmarshall"}
@@ -13,7 +13,7 @@
 {"/procedure_size":154,"/rva":422400,"/size":154,"/vaddr":6442873344,"@id":"OSF_SCALL::RevertToSelf"}
 {"/procedure_size":184,"/rva":486284,"/size":184,"/vaddr":6442937228,"@id":"RpcConfigInquireProtocolSequences"}
 {"/rva":964960,"/size":0,"/vaddr":6443415904,"@id":"RpcHttpLogEventStartEvent"}
-{"/rva":724200,"/size":140,"/vaddr":6443175144,"@id":"Template_jjqq"}
+{"/rva":724184,"/size":140,"/vaddr":6443175128,"@id":"Template_jjqq"}
 {"/rva":941424,"/size":0,"/vaddr":6443392368,"@id":"__imp_AcquireSRWLockExclusive"}
 {"/rva":1126728,"/size":0,"/vaddr":6443577672,"@id":"__imp_bind"}
 {"/rva":497568,"/size":128,"/vaddr":6442948512,"@id":"__tailMerge_ext_ms_win_core_winrt_remote_l1_1_0_dll"}

@@ -9,5 +9,5 @@
 {"/procedure_size":202,"/rva":331304,"/size":202,"/vaddr":6442782248,"@id":"LRPC_SCALL::AsyncSendFailure"}
 {"/procedure_size":178,"/rva":329616,"/size":178,"/vaddr":6442780560,"@id":"LRPC_SCALL::ToStringBinding"}
 {"/procedure_size":127,"/rva":429840,"/size":127,"/vaddr":6442880784,"@id":"OSF_SCALL::GetBuffer"}
-{"/rva":822032,"/size":32,"/vaddr":6443272976,"@id":"RpcSmFree"}
+{"/rva":822096,"/size":32,"/vaddr":6443273040,"@id":"RpcSmFree"}
 {"/procedure_size":565,"/rva":400556,"/size":565,"/vaddr":6442851500,"@id":"RpcpNormalizeSecurityDescriptor"}

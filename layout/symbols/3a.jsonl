@@ -1,11 +1,11 @@
-{"/rva":681140,"/size":84,"/vaddr":6443132084,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
-{"/rva":744704,"/size":48,"/vaddr":6443195648,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
+{"/rva":681124,"/size":84,"/vaddr":6443132068,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
+{"/rva":744688,"/size":48,"/vaddr":6443195632,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
 {"/rva":670200,"/size":56,"/vaddr":6443121144,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
 {"/rva":284620,"/size":0,"/vaddr":6442735564,"@id":"?DeleteCausalFlowEntry@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@H@Z"}
 {"/rva":299304,"/size":68,"/vaddr":6442750248,"@id":"?GetShutdownError@LRPC_CASSOCIATION@@QEAAJXZ"}
 {"/rva":44592,"/size":1344,"/vaddr":6442495536,"@id":"?Ndr64ComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":501264,"/size":0,"/vaddr":6442952208,"@id":"?NdrNoopComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":755428,"/size":92,"/vaddr":6443206372,"@id":"?RemoveRecursiveCall@LRPC_BINDING_HANDLE@@QEAAXH@Z"}
+{"/rva":755412,"/size":92,"/vaddr":6443206356,"@id":"?RemoveRecursiveCall@LRPC_BINDING_HANDLE@@QEAAXH@Z"}
 {"/rva":938832,"/size":0,"/vaddr":6443389776,"@id":"?pfnMarshallRoutines@@3QEBQ6APEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
 {"/procedure_size":299,"/rva":350192,"/size":299,"/vaddr":6442801136,"@id":"LRPC_SYSTEM_HANDLE_DATA::CleanupSystemHandles"}
 {"/rva":875552,"/size":296,"/vaddr":6443326496,"@id":"NdrClientCall3"}

@@ -9,11 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":404780,"/size":361,"@id":"?EnumerateAndCallEachInterface@RPC_SERVER@@QEAAJW4InterfaceCallbackType@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40704,"/size":368,"@id":"?Ndr64pEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":153168,"/size":32,"@id":"?NdrUDTSimpleTypeUnmarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715740,"/size":372,"@id":"?SendFault@OSF_SCONNECTION@@QEAAXJHKG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738636,"/size":104,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838480,"/size":320,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715724,"/size":372,"@id":"?SendFault@OSF_SCONNECTION@@QEAAXJHKG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738620,"/size":104,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838544,"/size":320,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475760,"/size":96,"@id":"I_RpcBindingInqSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4440,"/size":136,"@id":"NdrClientMapCommFault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733488,"/size":80,"@id":"RpcServerUseProtseqIfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733472,"/size":80,"@id":"RpcServerUseProtseqIfA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497536,"/size":32,"@id":"__imp_load_RemoteWinRTActivation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786537,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786521,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

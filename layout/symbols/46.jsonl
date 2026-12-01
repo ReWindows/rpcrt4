@@ -1,8 +1,8 @@
 {"/rva":967400,"/size":0,"/vaddr":6443418344,"@id":"??_C@_0CM@KLGFBMJA@RPC?3?5Listening?5on?5protseq?3?5?$CFS?5en@"}
-{"/rva":505504,"/size":0,"/vaddr":6442956448,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":505488,"/size":0,"/vaddr":6442956432,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1070216,"/size":0,"/vaddr":6443521160,"@id":"?DefaultSecurityDLLRead@@3HA"}
 {"/rva":203664,"/size":0,"/vaddr":6442654608,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
-{"/rva":672772,"/size":1108,"/vaddr":6443123716,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
+{"/rva":672764,"/size":1108,"/vaddr":6443123708,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
 {"/rva":464408,"/size":0,"/vaddr":6442915352,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
 {"/rva":260832,"/size":80,"/vaddr":6442711776,"@id":"?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":10876,"/size":554,"/vaddr":6442461820,"@id":"?NdrpCompleteAsyncServerCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
@@ -10,7 +10,7 @@
 {"/rva":373504,"/size":224,"/vaddr":6442824448,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":486284,"/size":0,"/vaddr":6442937228,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/rva":475172,"/size":144,"/vaddr":6442926116,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/rva":738740,"/size":216,"/vaddr":6443189684,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/rva":738724,"/size":216,"/vaddr":6443189668,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
 {"/procedure_size":41,"/rva":312384,"/size":41,"/vaddr":6442763328,"@id":"LRPC_FAST_BINDING_HANDLE::SetTransportOption"}
 {"/procedure_size":289,"/rva":490020,"/size":289,"/vaddr":6442940964,"@id":"NMP_SetSecurity"}
 {"/rva":13792,"/size":208,"/vaddr":6442464736,"@id":"NdrClearOutParameters"}
