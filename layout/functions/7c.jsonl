@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":33208,"/size":339,"@id":"?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIPEAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":187172,"/size":117,"@id":"?Init@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759124,"/size":116,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697376,"/size":96,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472000,"/size":146,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":105856,"/size":80,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495536,"/size":32,"@id":"__imp_load_AuthzInitializeContextFromSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496032,"/size":36,"@id":"__security_check_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":494256,"/size":128,"@id":"__tailMerge_WS2_32_dll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187108,"/size":117,"@id":"?Init@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759060,"/size":116,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697312,"/size":96,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471936,"/size":146,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105792,"/size":80,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495472,"/size":32,"@id":"__imp_load_AuthzInitializeContextFromSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495968,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494192,"/size":128,"@id":"__tailMerge_WS2_32_dll"}
