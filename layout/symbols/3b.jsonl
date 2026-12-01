@@ -1,4 +1,4 @@
-{"/rva":974128,"/size":0,"/vaddr":6443425072,"@id":"??_C@_1EG@BKEFJKEF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
+{"/rva":974112,"/size":0,"/vaddr":6443425056,"@id":"??_C@_1EG@BKEFJKEF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
 {"/rva":802424,"/size":104,"/vaddr":6443253368,"@id":"?CancelPrepareIteration@LPC_NORMALIZED_SID@@QEAA?AW4tagLrpcCancelCleansing@@PEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":573024,"/size":500,"/vaddr":6443023968,"@id":"?GetClientSid@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@PEAPEAX@Z"}
 {"/rva":627640,"/size":56,"/vaddr":6443078584,"@id":"?IsRetryErrorCode@LRPC_BASE_RETRY_THUNK@@QEAAHJ@Z"}
@@ -10,5 +10,5 @@
 {"/rva":250496,"/size":96,"/vaddr":6442701440,"@id":"?UnpickleEEInfoFromFault@LRPC_CASSOCIATION@@QEAAPEAUtagExtendedErrorInfo@@PEAU_LRPC_FAULT_MESSAGE@@@Z"}
 {"/rva":611596,"/size":224,"/vaddr":6443062540,"@id":"?UnregisterWithHandleLastIo@CLIENT_IO_PROVIDER@@QEAAHPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@H@Z"}
 {"/rva":515680,"/size":84,"/vaddr":6442966624,"@id":"RpcErrorGetNextRecord"}
-{"/rva":955968,"/size":0,"/vaddr":6443406912,"@id":"__imp_RtlImageNtHeader"}
+{"/rva":955952,"/size":0,"/vaddr":6443406896,"@id":"__imp_RtlImageNtHeader"}
 {"/rva":704785,"/size":0,"/vaddr":6443155729,"@id":"__tailMerge_ext_ms_win_authz_context_l1_1_0_dll"}

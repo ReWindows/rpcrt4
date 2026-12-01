@@ -15,5 +15,5 @@
 {"/rva":833136,"/size":16,"/vaddr":6443284080,"@id":"NdrRpcSsDefaultAllocate"}
 {"/rva":634288,"/size":12,"/vaddr":6443085232,"@id":"RpcAsyncRegisterInfo"}
 {"/rva":720400,"/size":160,"/vaddr":6443171344,"@id":"RpcServerInqIf"}
-{"/rva":955944,"/size":0,"/vaddr":6443406888,"@id":"__imp_TpSetDefaultPoolStackInformation"}
+{"/rva":955928,"/size":0,"/vaddr":6443406872,"@id":"__imp_TpSetDefaultPoolStackInformation"}
 {"/rva":774352,"/size":80,"/vaddr":6443225296,"@id":"rpc_mgmt_inq_if_ids"}

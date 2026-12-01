@@ -8,9 +8,8 @@
 {"/rva":211640,"/size":296,"/vaddr":6442662584,"@id":"?Insert@SIMPLE_DICT2@@QEAAHPEAX0@Z"}
 {"/rva":408248,"/size":104,"/vaddr":6442859192,"@id":"?RtlStringCbCopyA@@YAJPEAD_KPEBD@Z"}
 {"/rva":423224,"/size":152,"/vaddr":6442874168,"@id":"?WS_TransportLoad@@YAPEBURPC_CONNECTION_TRANSPORT@@H@Z"}
-{"/rva":1066504,"/size":0,"/vaddr":6443517448,"@id":"Feature_Standalone_25_04_NonSec__private_featureState"}
 {"/rva":347312,"/size":304,"/vaddr":6442798256,"@id":"NdrServerInitialize"}
-{"/rva":969104,"/size":0,"/vaddr":6443420048,"@id":"RpcClientCallEndEvent"}
-{"/rva":953512,"/size":0,"/vaddr":6443404456,"@id":"__imp_GetLastError"}
-{"/rva":954496,"/size":0,"/vaddr":6443405440,"@id":"__imp_WaitForThreadpoolIoCallbacks"}
+{"/rva":969088,"/size":0,"/vaddr":6443420032,"@id":"RpcClientCallEndEvent"}
+{"/rva":953496,"/size":0,"/vaddr":6443404440,"@id":"__imp_GetLastError"}
+{"/rva":954480,"/size":0,"/vaddr":6443405424,"@id":"__imp_WaitForThreadpoolIoCallbacks"}
 {"/rva":705092,"/size":18,"/vaddr":6443156036,"@id":"__imp_load_AuthzFreeAuditEvent"}

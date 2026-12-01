@@ -14,7 +14,7 @@
 {"/rva":716720,"/size":32,"/vaddr":6443167664,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":212184,"/size":132,"/vaddr":6442663128,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
 {"/rva":421192,"/size":104,"/vaddr":6442872136,"@id":"GetFirewallTableCopy"}
-{"/rva":974824,"/size":0,"/vaddr":6443425768,"@id":"Microsoft_Windows_RPC_EventsLevels"}
+{"/rva":974808,"/size":0,"/vaddr":6443425752,"@id":"Microsoft_Windows_RPC_EventsLevels"}
 {"/rva":664464,"/size":32,"/vaddr":6443115408,"@id":"RpcEpRegisterW"}
-{"/rva":954672,"/size":0,"/vaddr":6443405616,"@id":"__imp_MakeSelfRelativeSD"}
+{"/rva":954656,"/size":0,"/vaddr":6443405600,"@id":"__imp_MakeSelfRelativeSD"}
 {"/procedure_size":65,"/rva":898006,"/size":65,"/vaddr":6443348950,"@id":"`Ndr64StubWorker'::`1'::fin$2"}

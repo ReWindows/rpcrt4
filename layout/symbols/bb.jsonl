@@ -9,7 +9,7 @@
 {"/rva":821664,"/size":140,"/vaddr":6443272608,"@id":"?NdrUDTSimpleTypeMemsize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":533024,"/size":80,"/vaddr":6442983968,"@id":"?StringCopyWithEscape@@YAXPEAG0@Z"}
 {"/rva":147884,"/size":216,"/vaddr":6442598828,"@id":"?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z"}
-{"/rva":954144,"/size":0,"/vaddr":6443405088,"@id":"__imp_RegGetValueA"}
-{"/rva":954904,"/size":0,"/vaddr":6443405848,"@id":"__imp_RtlAcquireSRWLockShared"}
-{"/rva":955296,"/size":0,"/vaddr":6443406240,"@id":"__imp_RtlInitializeResource"}
+{"/rva":954128,"/size":0,"/vaddr":6443405072,"@id":"__imp_RegGetValueA"}
+{"/rva":954888,"/size":0,"/vaddr":6443405832,"@id":"__imp_RtlAcquireSRWLockShared"}
+{"/rva":955280,"/size":0,"/vaddr":6443406224,"@id":"__imp_RtlInitializeResource"}
 {"/rva":704364,"/size":18,"/vaddr":6443155308,"@id":"__imp_load_WSAGetOverlappedResult"}

@@ -14,8 +14,8 @@
 {"/rva":1060880,"/size":0,"/vaddr":6443511824,"@id":"?g_SbTableEntry_RpcThreadPoolBranch_AeNamespace@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/rva":641248,"/size":32,"/vaddr":6443092192,"@id":"I_RpcInitNdrImports"}
 {"/procedure_size":50,"/rva":871204,"/size":50,"/vaddr":6443322148,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
-{"/rva":956352,"/size":0,"/vaddr":6443407296,"@id":"__guard_eh_cont_table"}
-{"/rva":956128,"/size":0,"/vaddr":6443407072,"@id":"__imp_RtlAnsiStringToUnicodeString"}
-{"/rva":955808,"/size":0,"/vaddr":6443406752,"@id":"__imp_RtlLookupElementGenericTableAvl"}
+{"/rva":956336,"/size":0,"/vaddr":6443407280,"@id":"__guard_eh_cont_table"}
+{"/rva":956112,"/size":0,"/vaddr":6443407056,"@id":"__imp_RtlAnsiStringToUnicodeString"}
+{"/rva":955792,"/size":0,"/vaddr":6443406736,"@id":"__imp_RtlLookupElementGenericTableAvl"}
 {"/procedure_size":55,"/rva":870513,"/size":55,"/vaddr":6443321457,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}
-{"/rva":953608,"/size":0,"/vaddr":6443404552,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":953592,"/size":0,"/vaddr":6443404536,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

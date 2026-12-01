@@ -1,4 +1,4 @@
-{"/rva":968048,"/size":0,"/vaddr":6443418992,"@id":"??_C@_1BG@OHPGIPDH@?$AAr?$AAp?$AAc?$AAr?$AAt?$AA4?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":968032,"/size":0,"/vaddr":6443418976,"@id":"??_C@_1BG@OHPGIPDH@?$AAr?$AAp?$AAc?$AAr?$AAt?$AA4?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":690612,"/size":396,"/vaddr":6443141556,"@id":"?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z"}
 {"/rva":861008,"/size":32,"/vaddr":6443311952,"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":497712,"/size":424,"/vaddr":6442948656,"@id":"?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z"}
@@ -11,4 +11,4 @@
 {"/rva":669552,"/size":164,"/vaddr":6443120496,"@id":"RpcServerRegisterIf2"}
 {"/rva":663024,"/size":32,"/vaddr":6443113968,"@id":"RpcThreadPoolLegacyBranch"}
 {"/procedure_size":32,"/rva":868375,"/size":32,"/vaddr":6443319319,"@id":"VerifyStackAvailable$filt$0"}
-{"/rva":985176,"/size":0,"/vaddr":6443436120,"@id":"__pfnDliFailureHook2"}
+{"/rva":985160,"/size":0,"/vaddr":6443436104,"@id":"__pfnDliFailureHook2"}

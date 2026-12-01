@@ -1,5 +1,5 @@
 {"/rva":623656,"/size":280,"/vaddr":6443074600,"@id":"??0OSF_ASSOCIATION@@QEAA@PEAVOSF_ADDRESS@@PEAVRPC_CLIENT_PROCESS_IDENTIFIER@@PEAJ@Z"}
-{"/rva":974592,"/size":0,"/vaddr":6443425536,"@id":"??_C@_1FA@KIPHLEFI@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAS?$AAe?$AAn?$AAd@"}
+{"/rva":974576,"/size":0,"/vaddr":6443425520,"@id":"??_C@_1FA@KIPHLEFI@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAS?$AAe?$AAn?$AAd@"}
 {"/rva":256560,"/size":0,"/vaddr":6442707504,"@id":"??_ELRPC_SCALL@@UEAAPEAXI@Z"}
 {"/rva":711472,"/size":56,"/vaddr":6443162416,"@id":"??_GLRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"}
 {"/rva":644892,"/size":272,"/vaddr":6443095836,"@id":"?HandleCallbackRequest@LRPC_CASSOCIATION@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
@@ -13,5 +13,5 @@
 {"/rva":718912,"/size":128,"/vaddr":6443169856,"@id":"I_RpcServerStartService"}
 {"/rva":892368,"/size":672,"/vaddr":6443343312,"@id":"Ndr64pClientInit"}
 {"/rva":567888,"/size":100,"/vaddr":6443018832,"@id":"UuidEqual"}
-{"/rva":954936,"/size":0,"/vaddr":6443405880,"@id":"__imp_AlpcFreeCompletionListMessage"}
-{"/rva":955640,"/size":0,"/vaddr":6443406584,"@id":"__imp_NtAlpcQueryInformation"}
+{"/rva":954920,"/size":0,"/vaddr":6443405864,"@id":"__imp_AlpcFreeCompletionListMessage"}
+{"/rva":955624,"/size":0,"/vaddr":6443406568,"@id":"__imp_NtAlpcQueryInformation"}

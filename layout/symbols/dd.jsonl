@@ -1,5 +1,5 @@
 {"/rva":585500,"/size":644,"/vaddr":6443036444,"@id":"??0LRPC_CASSOCIATION@@QEAA@PEAGHW4tagLrpcImpersonationType@@W4tagLrpcIdentityTracking@@HPEAJ@Z"}
-{"/rva":967120,"/size":0,"/vaddr":6443418064,"@id":"??_C@_1HM@CLLPANPC@?$AAS?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA8?$AA0?$AA?9?$AA5?$AA2?$AA1?$AA3?$AA2?$AA2@"}
+{"/rva":967104,"/size":0,"/vaddr":6443418048,"@id":"??_C@_1HM@CLLPANPC@?$AAS?$AA?9?$AA1?$AA?9?$AA5?$AA?9?$AA8?$AA0?$AA?9?$AA5?$AA2?$AA1?$AA3?$AA2?$AA2@"}
 {"/rva":247248,"/size":0,"/vaddr":6442698192,"@id":"??_ELRPC_CASSOCIATION@@UEAAPEAXI@Z"}
 {"/rva":702392,"/size":92,"/vaddr":6443153336,"@id":"?CheckVerificationTrailer@OSF_SCALL@@QEAAHPEAE0PEAU_RPC_MESSAGE@@@Z"}
 {"/rva":787520,"/size":208,"/vaddr":6443238464,"@id":"?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
@@ -14,6 +14,6 @@
 {"/rva":618912,"/size":64,"/vaddr":6443069856,"@id":"NdrByteCountPointerFree"}
 {"/rva":812480,"/size":112,"/vaddr":6443263424,"@id":"NdrServerContextUnmarshall"}
 {"/rva":644608,"/size":144,"/vaddr":6443095552,"@id":"RpcMgmtIsServerListening"}
-{"/rva":954064,"/size":0,"/vaddr":6443405008,"@id":"__imp_SetThreadStackGuarantee"}
+{"/rva":954048,"/size":0,"/vaddr":6443404992,"@id":"__imp_SetThreadStackGuarantee"}
 {"/rva":704755,"/size":18,"/vaddr":6443155699,"@id":"__imp_load_FreeMibTable"}
-{"/rva":953472,"/size":0,"/vaddr":6443404416,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":953456,"/size":0,"/vaddr":6443404400,"@id":"api-ms-win-core-delayload-l1-1-0_NULL_THUNK_DATA"}

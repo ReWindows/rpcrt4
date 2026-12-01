@@ -16,7 +16,7 @@
 {"/rva":568128,"/size":48,"/vaddr":6443019072,"@id":"NdrCorrelationFree"}
 {"/rva":390288,"/size":560,"/vaddr":6442841232,"@id":"RpcServerInqCallAttributesW"}
 {"/rva":722288,"/size":336,"/vaddr":6443173232,"@id":"RpcServerUseProtseqIfExW"}
-{"/rva":954632,"/size":0,"/vaddr":6443405576,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":954224,"/size":0,"/vaddr":6443405168,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":956208,"/size":0,"/vaddr":6443407152,"@id":"__imp_RtlNumberGenericTableElementsAvl"}
-{"/rva":1028592,"/size":0,"/vaddr":6443479536,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":954616,"/size":0,"/vaddr":6443405560,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":954208,"/size":0,"/vaddr":6443405152,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":956192,"/size":0,"/vaddr":6443407136,"@id":"__imp_RtlNumberGenericTableElementsAvl"}
+{"/rva":1028480,"/size":0,"/vaddr":6443479424,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLB"}

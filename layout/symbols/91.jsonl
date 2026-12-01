@@ -14,8 +14,8 @@
 {"/rva":646052,"/size":180,"/vaddr":6443096996,"@id":"McTemplateU0jjqqqbr4_EtwEventWriteTransfer"}
 {"/rva":634768,"/size":112,"/vaddr":6443085712,"@id":"NdrVaryingArrayFree"}
 {"/rva":815440,"/size":128,"/vaddr":6443266384,"@id":"NdrpCreateProxy"}
-{"/rva":954312,"/size":0,"/vaddr":6443405256,"@id":"__imp_InitializeSRWLock"}
-{"/rva":955752,"/size":0,"/vaddr":6443406696,"@id":"__imp_NtCreateNamedPipeFile"}
-{"/rva":955784,"/size":0,"/vaddr":6443406728,"@id":"__imp_wcstok_s"}
-{"/rva":972496,"/size":0,"/vaddr":6443423440,"@id":"__sz_SspiCli_dll"}
-{"/rva":954552,"/size":0,"/vaddr":6443405496,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":954296,"/size":0,"/vaddr":6443405240,"@id":"__imp_InitializeSRWLock"}
+{"/rva":955736,"/size":0,"/vaddr":6443406680,"@id":"__imp_NtCreateNamedPipeFile"}
+{"/rva":955768,"/size":0,"/vaddr":6443406712,"@id":"__imp_wcstok_s"}
+{"/rva":972480,"/size":0,"/vaddr":6443423424,"@id":"__sz_SspiCli_dll"}
+{"/rva":954536,"/size":0,"/vaddr":6443405480,"@id":"api-ms-win-core-threadpool-l1-2-0_NULL_THUNK_DATA"}
