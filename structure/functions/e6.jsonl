@@ -6,5 +6,6 @@
 {"@id":"?Remove@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@QEAAEAEAVRPC_UUID@@@Z","symbol_ids":["?Remove@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@QEAAEAEAVRPC_UUID@@@Z","GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Remove"]}
 {"@id":"?RpcpSetThreadpoolCallbackInstance@@YAXPEAU_TP_CALLBACK_INSTANCE@@@Z","symbol_ids":["?RpcpSetThreadpoolCallbackInstance@@YAXPEAU_TP_CALLBACK_INSTANCE@@@Z"]}
 {"@id":"?UpdateTargetResource@@YAGPECJG@Z","symbol_ids":["?UpdateTargetResource@@YAGPECJG@Z"]}
+{"@id":"?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z","symbol_ids":["?WilApiImpl_SubscribeFeatureStateChangeNotification@details@wil@@YAXPEAPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@P6AXPEAX@Z1@Z"]}
 {"@id":"CStdStubBuffer_DebugServerRelease","symbol_ids":["CStdStubBuffer_DebugServerRelease"]}
 {"@id":"I_RpcServerSubscribeForDisconnectNotification2","symbol_ids":["I_RpcServerSubscribeForDisconnectNotification2"]}

@@ -5,6 +5,7 @@
 {"@id":"?ProcessBindAckOrNak@OSF_CASSOCIATION@@AEAAJPEAUrpcconn_common@@IPEAVOSF_CCONNECTION@@PEAVOSF_CCALL@@PEAPEAVOSF_BINDING@@PEAW4FAILURE_COUNT_STATE@@@Z","symbol_ids":["?ProcessBindAckOrNak@OSF_CASSOCIATION@@AEAAJPEAUrpcconn_common@@IPEAVOSF_CCONNECTION@@PEAVOSF_CCALL@@PEAPEAVOSF_BINDING@@PEAW4FAILURE_COUNT_STATE@@@Z","OSF_CASSOCIATION::ProcessBindAckOrNak"]}
 {"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z","symbol_ids":["?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z","OSF_CLIENT_MESSAGE_SENDER::SendReceive"]}
 {"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ","symbol_ids":["?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ","OSF_CCALL::SizeVerificationTrailer"]}
+{"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z","symbol_ids":["?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"]}
 {"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF","symbol_ids":["I_RpcMarshalBindingHandleAndInterfaceForNDF"]}
 {"@id":"NdrAsyncServerCall$filt$1","symbol_ids":["NdrAsyncServerCall$filt$1"]}
 {"@id":"NdrpProxySendReceive","symbol_ids":["NdrpProxySendReceive"]}

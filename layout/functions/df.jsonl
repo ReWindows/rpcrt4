@@ -1,10 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275632,"/size":2110,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":888492,"/size":160,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398176,"/size":67,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390360,"/size":310,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914908,"/size":160,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398448,"/size":67,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390632,"/size":310,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204708,"/size":506,"@id":"?ProcessBindAckOrNak@OSF_CASSOCIATION@@AEAAJPEAUrpcconn_common@@IPEAVOSF_CCONNECTION@@PEAVOSF_CCALL@@PEAPEAVOSF_BINDING@@PEAW4FAILURE_COUNT_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213224,"/size":134,"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217404,"/size":64,"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676544,"/size":96,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487592,"/size":156,"@id":"?wil_details_NtUpdateWnfStateData@@YAJPEBU__WIL__WNF_STATE_NAME@@PEBXKPEBU__WIL__WNF_TYPE_ID@@1KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703104,"/size":96,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11832,"/size":77,"@id":"NdrAsyncServerCall$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":390688,"/size":40,"@id":"NdrpProxySendReceive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390960,"/size":40,"@id":"NdrpProxySendReceive"}
