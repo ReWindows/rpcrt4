@@ -2,7 +2,6 @@
 {"@id":"?Compare@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z","symbol_ids":["?Compare@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"]}
 {"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z","symbol_ids":["?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"]}
 {"@id":"?DeactivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXHHH@Z","symbol_ids":["?DeactivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXHHH@Z"]}
-{"@id":"?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z","symbol_ids":["?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z"]}
 {"@id":"?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ","symbol_ids":["?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"]}
 {"@id":"?InquireProcNum@OSF_SCALL@@UEAAGXZ","symbol_ids":["?InquireProcNum@OSF_SCALL@@UEAAGXZ"]}
 {"@id":"?NMP_ConnectionRevertToSelf@@YAJPEAX@Z","symbol_ids":["?NMP_ConnectionRevertToSelf@@YAJPEAX@Z"]}

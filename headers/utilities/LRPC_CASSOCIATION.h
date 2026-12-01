@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 55 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 54 member(s).
 class LRPC_CASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -67,9 +67,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z
     void DropMsgAttributes(_PORT_MESSAGE *, unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DropUnwantedAttrIfNecessary@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z
-    void DropUnwantedAttrIfNecessary(_PORT_MESSAGE *, RPCP_ALPC_MESSAGE_ATTRIBUTES *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ
     void EnableCallbacksIfNecessary();

@@ -1,4 +1,5 @@
 {"@id":"?BlockForcedRundownOnContextCollection@@YAXPEAX@Z","symbol_ids":["?BlockForcedRundownOnContextCollection@@YAXPEAX@Z"]}
+{"@id":"?EatAuthInfoFromPacket_new@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z","symbol_ids":["?EatAuthInfoFromPacket_new@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z"]}
 {"@id":"?FindInterfaceTransfer@RPC_SERVER@@QEAAJPEAU_RPC_SYNTAX_IDENTIFIER@@0I0PEAPEAVRPC_INTERFACE@@PEAH22@Z","symbol_ids":["?FindInterfaceTransfer@RPC_SERVER@@QEAAJPEAU_RPC_SYNTAX_IDENTIFIER@@0I0PEAPEAVRPC_INTERFACE@@PEAH22@Z"]}
 {"@id":"?IsHttpTransport@DCE_BINDING@@QEAAHXZ","symbol_ids":["?IsHttpTransport@DCE_BINDING@@QEAAHXZ"]}
 {"@id":"?Ndr64ConformantStringMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64ConformantStringMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
