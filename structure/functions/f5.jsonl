@@ -12,4 +12,5 @@
 {"@id":"?NdrpConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?SendFault@OSF_CCALL@@AEAAXJH@Z","symbol_ids":["?SendFault@OSF_CCALL@@AEAAXJH@Z"]}
 {"@id":"?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z","symbol_ids":["?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z"]}
+{"@id":"Feature_1607672120__private_IsEnabledFallback","symbol_ids":["Feature_1607672120__private_IsEnabledFallback"]}
 {"@id":"NdrComplexArrayMarshall$fin$0","symbol_ids":["NdrComplexArrayMarshall$fin$0"]}
