@@ -2,7 +2,7 @@
 {"/rva":105028,"/size":44,"/vaddr":6442555972,"@id":"?GenericHandleUnbind@@YAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
 {"/rva":244592,"/size":0,"/vaddr":6442695536,"@id":"?GetBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":101256,"/size":0,"/vaddr":6442552200,"@id":"?InitializeRpcServer@@YAHXZ"}
-{"/rva":449040,"/size":120,"/vaddr":6442899984,"@id":"?InitializeServerSideCellHeap@CellHeap@@QEAAJXZ"}
+{"/rva":449044,"/size":120,"/vaddr":6442899988,"@id":"?InitializeServerSideCellHeap@CellHeap@@QEAAJXZ"}
 {"/rva":155968,"/size":0,"/vaddr":6442606912,"@id":"?Ndr64ComplexArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/procedure_size":95,"/rva":66132,"/size":95,"/vaddr":6442517076,"@id":"CCALL::IssueNotificationEntry"}
 {"/rva":80976,"/size":32,"/vaddr":6442531920,"@id":"DefaultMgmtAuthorizationFn"}

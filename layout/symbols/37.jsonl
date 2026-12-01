@@ -12,7 +12,7 @@
 {"/rva":764960,"/size":120,"/vaddr":6443215904,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/rva":306220,"/size":52,"/vaddr":6442757164,"@id":"?RpcpPurgeEEInfo@@YAXXZ"}
 {"/rva":981488,"/size":0,"/vaddr":6443432432,"@id":"?VarianceDescIncrements@?1??GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z@4QBEB"}
-{"/procedure_size":957,"/rva":315776,"/size":957,"/vaddr":6442766720,"@id":"LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE"}
+{"/procedure_size":116,"/rva":312532,"/size":116,"/vaddr":6442763476,"@id":"LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE"}
 {"/rva":37648,"/size":36,"/vaddr":6442488592,"@id":"NdrNonEncapsulatedUnionMemorySize"}
 {"/procedure_size":38,"/rva":142940,"/size":38,"/vaddr":6442593884,"@id":"NdrpCheckBound"}
 {"/rva":992040,"/size":0,"/vaddr":6443442984,"@id":"RPC_EVENTLOG_NDR_CONSTANT_IID_FAILURE"}

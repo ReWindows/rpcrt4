@@ -16,7 +16,7 @@
 {"/rva":756644,"/size":100,"/vaddr":6443207588,"@id":"?RtlStringCchLengthA@@YAJPEBD_KPEA_K@Z"}
 {"/rva":435024,"/size":0,"/vaddr":6442885968,"@id":"?SetState@TransportProtocol@@AEAAXW4TransportProtocolStates@@H@Z"}
 {"/rva":240320,"/size":16,"/vaddr":6442691264,"@id":"?TestCancel@LRPC_SCALL@@UEAAIXZ"}
-{"/procedure_size":116,"/rva":312532,"/size":116,"/vaddr":6442763476,"@id":"LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE#1"}
+{"/procedure_size":957,"/rva":315776,"/size":957,"/vaddr":6442766720,"@id":"LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE#1"}
 {"/rva":67664,"/size":64,"/vaddr":6442518608,"@id":"NdrCorrelationInitialize"}
 {"/rva":286944,"/size":432,"/vaddr":6442737888,"@id":"NdrRangeUnmarshall"}
 {"/procedure_size":213,"/rva":405992,"/size":213,"/vaddr":6442856936,"@id":"OSF_CCALL::OSF_CCALL"}

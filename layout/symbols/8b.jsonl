@@ -12,7 +12,7 @@
 {"/rva":787424,"/size":80,"/vaddr":6443238368,"@id":"?Send@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1089552,"/size":0,"/vaddr":6443540496,"@id":"?TransportTable@@3PAUTRANSPORT_TABLE_ENTRY@@A"}
 {"/rva":706468,"/size":228,"/vaddr":6443157412,"@id":"?ValidateHttpCredentialsCommon@@YAJPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_W@@@Z"}
-{"/procedure_size":182,"/rva":449236,"/size":182,"/vaddr":6442900180,"@id":"CellHeap::CreateSecurityDescriptor"}
+{"/procedure_size":182,"/rva":449240,"/size":182,"/vaddr":6442900184,"@id":"CellHeap::CreateSecurityDescriptor"}
 {"/procedure_size":610,"/rva":340772,"/size":610,"/vaddr":6442791716,"@id":"LRPC_VIEW_CACHE_BASE::FetchViewsForFreeing"}
 {"/rva":801392,"/size":32,"/vaddr":6443252336,"@id":"NdrSimpleStructFree"}
 {"/rva":805536,"/size":287,"/vaddr":6443256480,"@id":"NdrXmitOrRepAsBufferSize"}
