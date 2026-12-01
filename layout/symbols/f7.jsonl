@@ -1,9 +1,9 @@
 {"/rva":981728,"/size":0,"/vaddr":6443432672,"@id":"??_C@_1EA@HFNFHMHE@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAT?$AAr?$AAu?$AAn?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":124064,"/size":32,"/vaddr":6442575008,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/rva":849968,"/size":0,"/vaddr":6443300912,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/rva":850016,"/size":0,"/vaddr":6443300960,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/rva":310240,"/size":32,"/vaddr":6442761184,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
-{"/rva":748516,"/size":156,"/vaddr":6443199460,"@id":"?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z"}
-{"/rva":748672,"/size":44,"/vaddr":6443199616,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":748564,"/size":156,"/vaddr":6443199508,"@id":"?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z"}
+{"/rva":748720,"/size":44,"/vaddr":6443199664,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1092864,"/size":0,"/vaddr":6443543808,"@id":"?pNdrOleExportForwardTable@@3PEBU_NDR_FWD_ROUTINES@@EB"}
 {"/procedure_size":258,"/rva":80152,"/size":258,"/vaddr":6442531096,"@id":"EP_LOOKUP_DATA::LookupNotifyRoutine"}
 {"/rva":522688,"/size":0,"/vaddr":6442973632,"@id":"I_RpcNsBindingSetEntryNameA"}

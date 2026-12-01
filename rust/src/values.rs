@@ -129,7 +129,7 @@ pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_Hashe
 
 /// Method | PDB Internal | ABI __cdecl | ?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ
 pub unsafe fn GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY_SwitchToTree(this: *mut GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY) -> () {
-    let address = crate::resolve(0xc2f04);
+    let address = crate::resolve(0xc2f34);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY) -> () = ::core::mem::transmute(address);
     f(this)

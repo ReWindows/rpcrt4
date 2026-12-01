@@ -12,7 +12,7 @@
 {"/rva":455196,"/size":0,"/vaddr":6442906140,"@id":"?Ndr64UserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/rva":99296,"/size":108,"/vaddr":6442550240,"@id":"?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"}
 {"/rva":705008,"/size":24,"/vaddr":6443155952,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
-{"/rva":738948,"/size":120,"/vaddr":6443189892,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
+{"/rva":738980,"/size":120,"/vaddr":6443189924,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
 {"/procedure_size":150,"/rva":279920,"/size":150,"/vaddr":6442730864,"@id":"CO_NmpThreadPoolCallback"}
 {"/rva":436844,"/size":52,"/vaddr":6442887788,"@id":"GetFirewallTableCopy"}
 {"/procedure_size":835,"/rva":191008,"/size":835,"/vaddr":6442641952,"@id":"LRPC_FAST_BINDING_HANDLE::NegotiateTransferSyntax"}

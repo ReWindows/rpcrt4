@@ -12,7 +12,7 @@
 {"/procedure_size":118,"/rva":503420,"/size":118,"/vaddr":6442954364,"@id":"NdrpCleanupClientOrphaning"}
 {"/procedure_size":345,"/rva":346960,"/size":345,"/vaddr":6442797904,"@id":"OSF_BINDING_HANDLE::BindingCopy"}
 {"/procedure_size":110,"/rva":349568,"/size":110,"/vaddr":6442800512,"@id":"OSF_BINDING_HANDLE::Unbind"}
-{"/rva":877952,"/size":32,"/vaddr":6443328896,"@id":"SafeAllocaAllocateFromHeap"}
+{"/rva":878000,"/size":32,"/vaddr":6443328944,"@id":"SafeAllocaAllocateFromHeap"}
 {"/procedure_size":24,"/rva":389176,"/size":24,"/vaddr":6442840120,"@id":"ValidatePacket"}
 {"/procedure_size":901,"/rva":415424,"/size":901,"/vaddr":6442866368,"@id":"WS_NewConnection"}
 {"/rva":919512,"/size":0,"/vaddr":6443370456,"@id":"__imp_NtAlpcDisconnectPort"}

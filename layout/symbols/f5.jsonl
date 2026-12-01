@@ -2,9 +2,9 @@
 {"/rva":988032,"/size":0,"/vaddr":6443438976,"@id":"??_C@_1GG@MOEIIHKF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AAS?$AAe?$AAt?$AA?2?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl@"}
 {"/rva":298592,"/size":0,"/vaddr":6442749536,"@id":"??_EOSF_SCONNECTION@@UEAAPEAXI@Z"}
 {"/rva":143648,"/size":96,"/vaddr":6442594592,"@id":"?AlpcNonPipeSend@LRPC_BASE_CCALL@@QEAAJXZ"}
-{"/rva":789600,"/size":96,"/vaddr":6443240544,"@id":"?AsyncSend@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":789648,"/size":96,"/vaddr":6443240592,"@id":"?AsyncSend@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":695536,"/size":200,"/vaddr":6443146480,"@id":"?CleanupSparsePipes@LRPC_SASSOCIATION@@QEAAXXZ"}
-{"/rva":797664,"/size":64,"/vaddr":6443248608,"@id":"?FwRtRegisterAllInterfaces@@YAJXZ"}
+{"/rva":797712,"/size":64,"/vaddr":6443248656,"@id":"?FwRtRegisterAllInterfaces@@YAJXZ"}
 {"/rva":522800,"/size":16,"/vaddr":6442973744,"@id":"?GetProtSeq@LRPC_BASE_BINDING_HANDLE@@UEAAKXZ"}
 {"/rva":308624,"/size":0,"/vaddr":6442759568,"@id":"?InquireAuthClient@OSF_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"}
 {"/rva":522128,"/size":16,"/vaddr":6442973072,"@id":"?IsClientDisconnected@LRPC_SCALL@@UEAAXPEAH@Z"}
@@ -12,8 +12,8 @@
 {"/rva":496768,"/size":28,"/vaddr":6442947712,"@id":"?Ndr64NonConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":475676,"/size":0,"/vaddr":6442926620,"@id":"?Ndr64pConvertTo2GB@@YAI_K@Z"}
 {"/rva":276192,"/size":0,"/vaddr":6442727136,"@id":"?NdrpConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":734972,"/size":200,"/vaddr":6443185916,"@id":"?SendFault@OSF_CCALL@@AEAAXJH@Z"}
-{"/rva":847180,"/size":52,"/vaddr":6443298124,"@id":"?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z"}
+{"/rva":735004,"/size":200,"/vaddr":6443185948,"@id":"?SendFault@OSF_CCALL@@AEAAXJH@Z"}
+{"/rva":847228,"/size":52,"/vaddr":6443298172,"@id":"?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z"}
 {"/procedure_size":226,"/rva":67520,"/size":226,"/vaddr":6442518464,"@id":"Ndr64ConformantStringUnmarshall"}
 {"/procedure_size":237,"/rva":523728,"/size":237,"/vaddr":6442974672,"@id":"NdrComplexArrayMarshall$fin$0"}
 {"/procedure_size":166,"/rva":310600,"/size":166,"/vaddr":6442761544,"@id":"RPC_INTERFACE::WaitForCalls"}

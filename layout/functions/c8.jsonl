@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":689200,"/size":248,"@id":"?Query@SID_CACHE@@QEAAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684920,"/size":472,"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444816,"/size":368,"@id":"NdrConformantStructMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784208,"/size":176,"@id":"Template_jjqqqb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784256,"/size":176,"@id":"Template_jjqqqb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521456,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516816,"/size":32,"@id":"__imp_load_AuthziLogAuditEvent"}
