@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":432276,"/size":32,"@id":"??_GLRPC_C_SECURITY_CONTEXT@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295080,"/size":620,"@id":"?ActivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798260,"/size":312,"@id":"?FindAndAddRefContextHandle@@YAPEAVServerContextHandle@@PEAVContextCollection@@PEAVWIRE_CONTEXT@@PEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431820,"/size":281,"@id":"?GetCurrentUserSid@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368792,"/size":50,"@id":"?IsAddressChangeMonitoringOn@TransportProtocol@@AEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401536,"/size":209,"@id":"?Ndr64ComplexArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72720,"/size":537,"@id":"?Ndr64TopLevelPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745052,"/size":192,"@id":"?RpcpErrorAddRecord@@YAXKJGKKPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50680,"/size":44,"@id":"?RpcpPurgeEEInfoFromThreadIfNecessary@@YAXPEAVTHREAD@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726440,"/size":632,"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748964,"/size":44,"@id":"?SqmPortAllocation@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":155784,"/size":153,"@id":"?TriggerCloseClientPort@LRPC_CASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495120,"/size":52,"@id":"NdrGetUserMarshalInfo$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836608,"/size":64,"@id":"RpcSmGetThreadHandle"}

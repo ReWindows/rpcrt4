@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":796808,"/size":40,"@id":"??_GLRPC_CLIENT_IO@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152268,"/size":144,"@id":"?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263460,"/size":178,"@id":"?BaseClone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258672,"/size":267,"@id":"?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688952,"/size":96,"@id":"?CFCallDispatchFailure@LRPC_SASSOCIATION@@QEAAHPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739328,"/size":100,"@id":"?DelayedDispatch@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341372,"/size":195,"@id":"?InitCCallWithAssociation@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCALL@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683580,"/size":64,"@id":"?ListFind@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAPEAVServerContextHandle@@AEAVWIRE_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58496,"/size":479,"@id":"?NdrFullPointerQueryPointer@@YAHPEAU_FULL_PTR_XLAT_TABLES@@PEAXEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375712,"/size":96,"@id":"?NdrSupplementBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377552,"/size":96,"@id":"?NdrSupplementMarshal@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773568,"/size":240,"@id":"?ReplyWithLargeData@LRPC_CCALLBACK@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434380,"/size":100,"@id":"?RpcpIsWellKnownSid@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756580,"/size":104,"@id":"?SetResourceTypeUuid@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":118800,"/size":1648,"@id":"NdrMesTypeDecode2"}

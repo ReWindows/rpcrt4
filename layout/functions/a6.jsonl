@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":286632,"/size":439,"@id":"??0LRPC_ADDRESS@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709336,"/size":288,"@id":"?AllocateCCall@OSF_CCONNECTION@@QEAAJPEAPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302872,"/size":72,"@id":"?EndCall@RPC_INTERFACE@@QEAAXIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491904,"/size":16,"@id":"?Free@NONOICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276732,"/size":104,"@id":"?Insert@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81216,"/size":168,"@id":"?Ndr64UDTSimpleTypeUnmarshall1@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872456,"/size":413,"@id":"?Ndr64pCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824944,"/size":704,"@id":"?NdrComplexStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418720,"/size":80,"@id":"?NdrSupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43740,"/size":325,"@id":"?OsfDeleteLingeringAssociations@OSF_CASSOCIATION@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424000,"/size":64,"@id":"?PrepareSectionForUse@@YAHPEAVLRPC_CACHED_SECTION@@PEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461664,"/size":829,"@id":"?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855476,"/size":120,"@id":"DoFirewallUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48528,"/size":208,"@id":"I_RpcServerInqLocalConnAddress"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490704,"/size":32,"@id":"RpcInvokeCheckICall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48960,"/size":188,"@id":"RpcServerInqCallAttributesA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483888,"/size":32,"@id":"__imp_load_connect"}

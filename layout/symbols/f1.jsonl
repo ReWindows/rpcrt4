@@ -1,0 +1,13 @@
+{"/rva":677664,"/size":144,"/vaddr":6443128608,"@id":"??1LRPC_CCALL@@UEAA@XZ"}
+{"/rva":919048,"/size":0,"/vaddr":6443369992,"@id":"??_7OSF_SCONNECTION@@6B@"}
+{"/rva":398608,"/size":68,"/vaddr":6442849552,"@id":"??_GLRPC_CAUSAL_FLOW@@UEAAPEAXI@Z"}
+{"/rva":26172,"/size":0,"/vaddr":6442477116,"@id":"?InitSecurityFunctionTable@@YAXPEAU_SECURITY_FUNCTION_TABLE_W@@0PEAVDLL@@@Z"}
+{"/rva":360376,"/size":0,"/vaddr":6442811320,"@id":"?NMP_IsLocalAlias@@YAHQEAG@Z"}
+{"/rva":81120,"/size":96,"/vaddr":6442532064,"@id":"?Ndr64pRangeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":378672,"/size":0,"/vaddr":6442829616,"@id":"?NdrpConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":764760,"/size":496,"/vaddr":6443215704,"@id":"?PullData@LRPC_PIPE_RECEIVER@@QEAAJKPEAKPEAPEAX0PEAHPEAU_LIST_ENTRY@@@Z"}
+{"/procedure_size":52,"/rva":495886,"/size":52,"/vaddr":6442946830,"@id":"I_RpcSystemFunction001$filt$1"}
+{"/procedure_size":175,"/rva":476192,"/size":175,"/vaddr":6442927136,"@id":"Ndr64ConformantStringComputeConformanceSetup"}
+{"/procedure_size":87,"/rva":494363,"/size":87,"/vaddr":6442945307,"@id":"NdrStubCall2$fin$2"}
+{"/rva":965528,"/size":0,"/vaddr":6443416472,"@id":"__imp_UnmapViewOfFile"}
+{"/rva":976864,"/size":0,"/vaddr":6443427808,"@id":"__sz_api_ms_win_security_lsalookup_l1_1_1_dll"}
