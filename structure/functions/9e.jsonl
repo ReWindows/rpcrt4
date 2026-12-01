@@ -13,5 +13,6 @@
 {"@id":"?ProcessRequestOrResponse@OSF_CCALL@@AEAAJPEAUrpcconn_request@@IHPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?ProcessRequestOrResponse@OSF_CCALL@@AEAAJPEAUrpcconn_request@@IHPEAU_RPC_MESSAGE@@@Z","OSF_CCALL::ProcessRequestOrResponse"]}
 {"@id":"NdrCreateServerInterfaceFromStub","symbol_ids":["NdrCreateServerInterfaceFromStub"]}
 {"@id":"NdrSendReceive","symbol_ids":["NdrSendReceive"]}
+{"@id":"NdrStubCall2$fin$4","symbol_ids":["NdrStubCall2$fin$4"]}
 {"@id":"NdrpReleaseTypeFormatString","symbol_ids":["NdrpReleaseTypeFormatString"]}
 {"@id":"__imp_load_WSAProviderConfigChange","symbol_ids":["__imp_load_WSAProviderConfigChange"]}

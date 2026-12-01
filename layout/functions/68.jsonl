@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":230048,"/size":80,"@id":"??_ELRPC_CAUSAL_FLOW@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":243904,"/size":16,"@id":"?CompleteListenAbort@LRPC_ADDRESS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":229852,"/size":108,"@id":"?GetAnonymousToken@@YAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":446100,"/size":485,"@id":"?InitializeThirdLeg@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@KPEAU_SecBufferDesc@@1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":66432,"/size":800,"@id":"?Ndr64UnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":38560,"/size":580,"@id":"?Ndr64pEarlyCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":267020,"/size":109,"@id":"?RemoveReference@OSF_BINDING@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":235908,"/size":68,"@id":"?SignalSync@LRPC_CLIENT_IO@@QEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496777,"/size":58,"@id":"`NdrStubCall2Stack'::`1'::filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431424,"/size":80,"@id":"??_ELRPC_CAUSAL_FLOW@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":317776,"/size":16,"@id":"?CompleteListenAbort@LRPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431228,"/size":108,"@id":"?GetAnonymousToken@@YAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452020,"/size":485,"@id":"?InitializeThirdLeg@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@KPEAU_SecBufferDesc@@1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107952,"/size":800,"@id":"?Ndr64UnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80080,"/size":580,"@id":"?Ndr64pEarlyCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298156,"/size":109,"@id":"?RemoveReference@OSF_BINDING@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437252,"/size":68,"@id":"?SignalSync@LRPC_CLIENT_IO@@QEAAXJ@Z"}
