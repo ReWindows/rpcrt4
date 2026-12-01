@@ -3,8 +3,8 @@
 {"/rva":163824,"/size":60,"/vaddr":6442614768,"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
 {"/rva":1098832,"/size":0,"/vaddr":6443549776,"@id":"?FourLeggedPackages@@3PEAKEA"}
 {"/rva":1097792,"/size":0,"/vaddr":6443548736,"@id":"?GlobalMutex@@3PADA"}
-{"/rva":700036,"/size":76,"/vaddr":6443150980,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
-{"/rva":787344,"/size":64,"/vaddr":6443238288,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":700308,"/size":76,"/vaddr":6443151252,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
+{"/rva":787360,"/size":64,"/vaddr":6443238304,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":302592,"/size":104,"/vaddr":6442753536,"@id":"NdrNonEncapsulatedUnionMarshall"}
 {"/procedure_size":112,"/rva":220600,"/size":112,"/vaddr":6442671544,"@id":"OSF_BINDING_HANDLE::AcquireTokenForTransport"}
 {"/procedure_size":559,"/rva":478596,"/size":559,"/vaddr":6442929540,"@id":"RPCP_INTERFACE_GROUP::PruneForEpRegistration"}

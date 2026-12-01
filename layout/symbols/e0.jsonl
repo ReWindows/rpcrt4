@@ -3,9 +3,9 @@
 {"/rva":992968,"/size":0,"/vaddr":6443443912,"@id":"??_C@_0BN@MNOLOMFL@RPC?3?5Callback?5routine?3?50x?$CFp?6?$AA@"}
 {"/rva":976136,"/size":0,"/vaddr":6443427080,"@id":"??_C@_0CH@JEIFNJMB@Software?2Microsoft?2Rpc?2SecurityS@"}
 {"/rva":984656,"/size":0,"/vaddr":6443435600,"@id":"??_C@_1CI@JDLBJLMC@?$AAR?$AAp?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAP?$AAo?$AAo?$AAl?$AAB?$AAr?$AAa?$AAn?$AAc?$AAh?$AA?$AA@"}
-{"/rva":731136,"/size":356,"/vaddr":6443182080,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":731152,"/size":356,"/vaddr":6443182096,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":428492,"/size":0,"/vaddr":6442879436,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
-{"/rva":695060,"/size":60,"/vaddr":6443146004,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
+{"/rva":695332,"/size":60,"/vaddr":6443146276,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
 {"/rva":361808,"/size":76,"/vaddr":6442812752,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
 {"/rva":361884,"/size":116,"/vaddr":6442812828,"@id":"?NDRSContextInitializeCollection@@YAJPEAPEAVContextCollection@@@Z"}
 {"/rva":1097948,"/size":0,"/vaddr":6443548892,"@id":"?NMPCallsReceived@@3KA"}
@@ -18,7 +18,7 @@
 {"/rva":422656,"/size":48,"/vaddr":6442873600,"@id":"NdrTypeFree"}
 {"/procedure_size":172,"/rva":261440,"/size":172,"/vaddr":6442712384,"@id":"NdrpConformantVaryingArrayBufferSize"}
 {"/procedure_size":280,"/rva":335764,"/size":280,"/vaddr":6442786708,"@id":"OSF_CASSOCIATION::ShutdownRequested"}
-{"/rva":755872,"/size":160,"/vaddr":6443206816,"@id":"RpcEpRegisterNoReplaceW"}
-{"/rva":751472,"/size":16,"/vaddr":6443202416,"@id":"RpcErrorClearInformation"}
+{"/rva":755888,"/size":160,"/vaddr":6443206832,"@id":"RpcEpRegisterNoReplaceW"}
+{"/rva":751488,"/size":16,"/vaddr":6443202432,"@id":"RpcErrorClearInformation"}
 {"/procedure_size":201,"/rva":243724,"/size":201,"/vaddr":6442694668,"@id":"RpcpLookupAccountNameDirect"}
 {"/rva":966160,"/size":0,"/vaddr":6443417104,"@id":"__imp_CloseThreadpoolTimer"}

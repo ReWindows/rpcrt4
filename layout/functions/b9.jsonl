@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":706496,"/size":32,"@id":"?AsyncSend@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706768,"/size":32,"@id":"?AsyncSend@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440288,"/size":168,"@id":"?ExtendSection@CellSection@@AEAAJPEAVCellHeap@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431504,"/size":48,"@id":"?HandleAsyncSendFailure@LRPC_CCALL@@UEAAJJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222380,"/size":328,"@id":"?NMP_AbortHelper@@YAJPEAXH@Z"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":254320,"/size":449,"@id":"?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262784,"/size":384,"@id":"NDRSContextMarshall2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300976,"/size":1200,"@id":"NdrComplexStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836000,"/size":252,"@id":"NdrXmitOrRepAsMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847696,"/size":240,"@id":"NdrpDisableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836016,"/size":252,"@id":"NdrXmitOrRepAsMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847712,"/size":240,"@id":"NdrpDisableAllocate"}

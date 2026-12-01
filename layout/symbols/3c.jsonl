@@ -2,7 +2,7 @@
 {"/rva":449060,"/size":0,"/vaddr":6442900004,"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z"}
 {"/rva":432272,"/size":0,"/vaddr":6442883216,"@id":"?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"}
 {"/rva":432272,"/size":0,"/vaddr":6442883216,"@id":"?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":852080,"/size":88,"/vaddr":6443303024,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
+{"/rva":852096,"/size":88,"/vaddr":6443303040,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
 {"/rva":312800,"/size":40,"/vaddr":6442763744,"@id":"?RpcpGetAndClearEEInfoFromThread@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/rva":722064,"/size":32,"/vaddr":6443173008,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/rva":408916,"/size":0,"/vaddr":6442859860,"@id":"?UnregisterLrpcCallForCancels@THREAD@@QEAAXPEAVCCALL@@0@Z"}
@@ -17,4 +17,4 @@
 {"/procedure_size":314,"/rva":192392,"/size":314,"/vaddr":6442643336,"@id":"OSF_SCALL::CleanupCall"}
 {"/rva":430128,"/size":52,"/vaddr":6442881072,"@id":"RpcFreeAuthorizationContext"}
 {"/rva":433424,"/size":16,"/vaddr":6442884368,"@id":"VerifySignature"}
-{"/procedure_size":85,"/rva":836974,"/size":85,"/vaddr":6443287918,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/procedure_size":85,"/rva":836990,"/size":85,"/vaddr":6443287934,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
