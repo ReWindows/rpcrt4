@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":161472,"/size":52,"@id":"?Clear@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111864,"/size":353,"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444704,"/size":160,"@id":"?Ndr64UserMarshallBufferSizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831380,"/size":124,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724180,"/size":144,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831428,"/size":124,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724228,"/size":144,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215564,"/size":259,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77712,"/size":84,"@id":"NdrNonEncapsulatedUnionFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498820,"/size":37,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}

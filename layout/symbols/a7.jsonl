@@ -5,7 +5,7 @@
 {"/rva":117000,"/size":0,"/vaddr":6442567944,"@id":"?COMMON_ListenForPNPNotifications@@YAXXZ"}
 {"/rva":166920,"/size":0,"/vaddr":6442617864,"@id":"?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/rva":659136,"/size":68,"/vaddr":6443110080,"@id":"?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":829648,"/size":96,"/vaddr":6443280592,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
+{"/rva":829696,"/size":96,"/vaddr":6443280640,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
 {"/rva":484256,"/size":0,"/vaddr":6442935200,"@id":"?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z"}
 {"/rva":287140,"/size":0,"/vaddr":6442738084,"@id":"?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/rva":433968,"/size":0,"/vaddr":6442884912,"@id":"?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -14,9 +14,9 @@
 {"/rva":1069936,"/size":0,"/vaddr":6443520880,"@id":"?g_SbTableEntry_RpcThreadPoolBranch_AeNamespace@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/rva":103664,"/size":32,"/vaddr":6442554608,"@id":"I_RpcInitNdrImports"}
 {"/procedure_size":421,"/rva":149552,"/size":421,"/vaddr":6442600496,"@id":"NMP_NewConnection"}
-{"/procedure_size":48,"/rva":799939,"/size":48,"/vaddr":6443250883,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
+{"/procedure_size":48,"/rva":799987,"/size":48,"/vaddr":6443250931,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
 {"/procedure_size":61,"/rva":452000,"/size":61,"/vaddr":6442902944,"@id":"SECURITY_CONTEXT::UpdateAdditionalSpaceForSecurity"}
 {"/rva":947344,"/size":0,"/vaddr":6443398288,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":946464,"/size":0,"/vaddr":6443397408,"@id":"__imp_RtlLookupElementGenericTableAvl"}
-{"/procedure_size":70,"/rva":691715,"/size":70,"/vaddr":6443142659,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}
+{"/procedure_size":70,"/rva":691731,"/size":70,"/vaddr":6443142675,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}
 {"/rva":944928,"/size":0,"/vaddr":6443395872,"@id":"api-ms-win-core-heap-l1-1-0_NULL_THUNK_DATA"}

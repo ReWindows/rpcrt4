@@ -1,8 +1,8 @@
-{"/rva":786660,"/size":316,"/vaddr":6443237604,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":786708,"/size":316,"/vaddr":6443237652,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":955088,"/size":0,"/vaddr":6443406032,"@id":"??_C@_1GI@MHIBMOPK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":441760,"/size":0,"/vaddr":6442892704,"@id":"?Cancel@CALL@@UEAAJPEAX@Z"}
 {"/rva":282488,"/size":72,"/vaddr":6442733432,"@id":"?CleanupPac@OSF_SCALL@@QEAAXXZ"}
-{"/rva":773200,"/size":208,"/vaddr":6443224144,"@id":"?FwRtUpdateIfDictCopy@@YAXXZ"}
+{"/rva":773248,"/size":208,"/vaddr":6443224192,"@id":"?FwRtUpdateIfDictCopy@@YAXXZ"}
 {"/rva":307308,"/size":68,"/vaddr":6442758252,"@id":"?GetAuthenticationService@BINDING_HANDLE@@QEAAKXZ"}
 {"/rva":441760,"/size":0,"/vaddr":6442892704,"@id":"?GetBindingOptions@SVR_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/rva":104880,"/size":0,"/vaddr":6442555824,"@id":"?GlobalMutexRequest@@YAXXZ"}
@@ -15,10 +15,10 @@
 {"/procedure_size":47,"/rva":496784,"/size":47,"/vaddr":6442947728,"@id":"NdrpClientUnMarshal$fin$0"}
 {"/procedure_size":1528,"/rva":16368,"/size":1528,"/vaddr":6442467312,"@id":"NdrpPointerUnmarshall"}
 {"/procedure_size":258,"/rva":463916,"/size":258,"/vaddr":6442914860,"@id":"OSF_SCALL::ProcessVerificationTrailer"}
-{"/rva":714720,"/size":80,"/vaddr":6443165664,"@id":"RpcServerYield"}
+{"/rva":714768,"/size":80,"/vaddr":6443165712,"@id":"RpcServerYield"}
 {"/rva":67756,"/size":216,"/vaddr":6442518700,"@id":"RpcpInitializeExtension"}
-{"/rva":731472,"/size":160,"/vaddr":6443182416,"@id":"UuidCompare"}
+{"/rva":731520,"/size":160,"/vaddr":6443182464,"@id":"UuidCompare"}
 {"/rva":944800,"/size":0,"/vaddr":6443395744,"@id":"__imp_UnhandledExceptionFilter"}
 {"/rva":946248,"/size":0,"/vaddr":6443397192,"@id":"__imp__itoa_s"}
 {"/procedure_size":37,"/rva":495557,"/size":37,"/vaddr":6442946501,"@id":"`Ndr64pGetAllocateAllNodesContext'::`1'::fin$0"}
-{"/procedure_size":29,"/rva":831983,"/size":29,"/vaddr":6443282927,"@id":"`NdrPipeAlloc'::`1'::filt$0"}
+{"/procedure_size":29,"/rva":832031,"/size":29,"/vaddr":6443282975,"@id":"`NdrPipeAlloc'::`1'::filt$0"}

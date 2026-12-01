@@ -1,10 +1,10 @@
 {"/rva":73940,"/size":76,"/vaddr":6442524884,"@id":"??0SECURITY_CREDENTIALS@@QEAA@XZ"}
-{"/rva":761624,"/size":84,"/vaddr":6443212568,"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ"}
+{"/rva":761672,"/size":84,"/vaddr":6443212616,"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ"}
 {"/rva":671132,"/size":52,"/vaddr":6443122076,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
-{"/rva":850800,"/size":228,"/vaddr":6443301744,"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHH@Z"}
+{"/rva":850848,"/size":228,"/vaddr":6443301792,"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHH@Z"}
 {"/rva":69952,"/size":0,"/vaddr":6442520896,"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/rva":241616,"/size":0,"/vaddr":6442692560,"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":829824,"/size":192,"/vaddr":6443280768,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":829872,"/size":192,"/vaddr":6443280816,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":78608,"/size":0,"/vaddr":6442529552,"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/rva":675632,"/size":64,"/vaddr":6443126576,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
 {"/rva":1073032,"/size":0,"/vaddr":6443523976,"@id":"?ObjectTable@@3PEAV?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@EA"}
@@ -15,7 +15,7 @@
 {"/procedure_size":978,"/rva":23212,"/size":978,"/vaddr":6442474156,"@id":"LRPC_CASSOCIATION::SendReservedMessage"}
 {"/rva":1072512,"/size":0,"/vaddr":6443523456,"@id":"Microsoft_Windows_Networking_ProviderId"}
 {"/procedure_size":192,"/rva":462812,"/size":192,"/vaddr":6442913756,"@id":"NMP_FlushPipe"}
-{"/rva":728480,"/size":848,"/vaddr":6443179424,"@id":"RpcBindingCreateA"}
+{"/rva":728528,"/size":848,"/vaddr":6443179472,"@id":"RpcBindingCreateA"}
 {"/rva":1055888,"/size":0,"/vaddr":6443506832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":947000,"/size":0,"/vaddr":6443397944,"@id":"__imp_NtQueryValueKey"}
 {"/rva":946192,"/size":0,"/vaddr":6443397136,"@id":"__imp_RtlUnicodeToMultiByteN"}

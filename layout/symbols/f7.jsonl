@@ -1,5 +1,5 @@
 {"/rva":44160,"/size":16,"/vaddr":6442495104,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/rva":829792,"/size":0,"/vaddr":6443280736,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/rva":829840,"/size":0,"/vaddr":6443280784,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/rva":442368,"/size":32,"/vaddr":6442893312,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
 {"/rva":451968,"/size":0,"/vaddr":6442902912,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1072728,"/size":0,"/vaddr":6443523672,"@id":"?pNdrOleExportForwardTable@@3PEBU_NDR_FWD_ROUTINES@@EB"}
