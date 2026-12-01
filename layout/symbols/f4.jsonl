@@ -1,7 +1,7 @@
 {"/rva":387472,"/size":88,"/vaddr":6442838416,"@id":"??_GNORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
 {"/rva":409808,"/size":0,"/vaddr":6442860752,"@id":"?BindingFree@OSF_BINDING_HANDLE@@UEAAXXZ"}
 {"/rva":185616,"/size":32,"/vaddr":6442636560,"@id":"?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"}
-{"/rva":730104,"/size":76,"/vaddr":6443181048,"@id":"?InquireInterfaceId@RPC_INTERFACE@@QEAAPEAU_RPC_IF_ID@@XZ"}
+{"/rva":730152,"/size":76,"/vaddr":6443181096,"@id":"?InquireInterfaceId@RPC_INTERFACE@@QEAAPEAU_RPC_IF_ID@@XZ"}
 {"/rva":322144,"/size":0,"/vaddr":6442773088,"@id":"?LookupNotifyRoutine@EP_LOOKUP_DATA@@QEAAXXZ"}
 {"/rva":467952,"/size":48,"/vaddr":6442918896,"@id":"?NMP_CommitDeactivateAddress@@YAXPEAX@Z"}
 {"/rva":28932,"/size":1148,"/vaddr":6442479876,"@id":"?NdrpUnionMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
@@ -10,12 +10,12 @@
 {"/rva":676736,"/size":160,"/vaddr":6443127680,"@id":"?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":445456,"/size":16,"/vaddr":6442896400,"@id":"?WS_Initialize@@YAJPEAXPEAG1H@Z"}
 {"/procedure_size":77,"/rva":351296,"/size":77,"/vaddr":6442802240,"@id":"I_RpcBindingInqCurrentModifiedId"}
-{"/rva":723440,"/size":160,"/vaddr":6443174384,"@id":"I_RpcTransServerNewConnection"}
-{"/rva":792624,"/size":80,"/vaddr":6443243568,"@id":"NDRSContextUnmarshall"}
+{"/rva":723488,"/size":160,"/vaddr":6443174432,"@id":"I_RpcTransServerNewConnection"}
+{"/rva":792672,"/size":80,"/vaddr":6443243616,"@id":"NDRSContextUnmarshall"}
 {"/procedure_size":3488,"/rva":73856,"/size":3488,"/vaddr":6442524800,"@id":"Ndr64ConformantStructMarshall"}
 {"/rva":490496,"/size":176,"/vaddr":6442941440,"@id":"NdrInterfacePointerUnmarshall"}
 {"/rva":399068,"/size":308,"/vaddr":6442850012,"@id":"ResolveEndpointWithEpMapper"}
-{"/rva":737104,"/size":64,"/vaddr":6443188048,"@id":"RpcErrorLoadErrorInfo"}
+{"/rva":737152,"/size":64,"/vaddr":6443188096,"@id":"RpcErrorLoadErrorInfo"}
 {"/rva":684752,"/size":48,"/vaddr":6443135696,"@id":"RpcServerUseAllProtseqs"}
 {"/rva":374100,"/size":176,"/vaddr":6442825044,"@id":"SafeAllocaInitialize"}
 {"/procedure_size":69,"/rva":271988,"/size":69,"/vaddr":6442722932,"@id":"ThreadSelfHelper"}

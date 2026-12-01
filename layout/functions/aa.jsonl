@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431728,"/size":182,"@id":"?PerformIdleChangeNotification@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331232,"/size":46,"@id":"?RpcpStrictAlpcToRpcStatus@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329472,"/size":172,"@id":"I_RpcSendReceive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814992,"/size":224,"@id":"NdrMesSimpleTypeEncode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815040,"/size":224,"@id":"NdrMesSimpleTypeEncode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397360,"/size":284,"@id":"NdrMesTypeAlignSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494819,"/size":12,"@id":"memcpy"}

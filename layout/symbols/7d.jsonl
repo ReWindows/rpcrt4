@@ -1,10 +1,10 @@
-{"/rva":752468,"/size":60,"/vaddr":6443203412,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
+{"/rva":752516,"/size":60,"/vaddr":6443203460,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
 {"/rva":681000,"/size":168,"/vaddr":6443131944,"@id":"??1RPC_SERVER@@QEAA@XZ"}
-{"/rva":729416,"/size":268,"/vaddr":6443180360,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
+{"/rva":729464,"/size":268,"/vaddr":6443180408,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
 {"/rva":697856,"/size":1252,"/vaddr":6443148800,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":300140,"/size":0,"/vaddr":6442751084,"@id":"?IsSupportedAuthInfo@CLIENT_AUTH_INFO@@QEBAJPEBU1@W4tagNamedPipeType@@HPEAH@Z"}
 {"/rva":438144,"/size":0,"/vaddr":6442889088,"@id":"?LockUnlockMachineAccountProvider@@YAXHPEAX@Z"}
-{"/rva":819612,"/size":792,"/vaddr":6443270556,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":819660,"/size":792,"/vaddr":6443270604,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":469520,"/size":0,"/vaddr":6442920464,"@id":"?PrepareDeactivateAddress@OSF_ADDRESS@@UEAAJXZ"}
 {"/rva":1081288,"/size":0,"/vaddr":6443532232,"@id":"?g_Overlapped@@3U_OVERLAPPED@@A"}
 {"/rva":679580,"/size":156,"/vaddr":6443130524,"@id":"McTemplateU0qqxx"}

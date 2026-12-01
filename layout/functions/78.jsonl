@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":689752,"/size":168,"@id":"?AddActiveCall@OSF_CCONNECTION@@QEAAJKPEAVOSF_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":321684,"/size":128,"@id":"?AlpcInitializePortAttributesClient@@YAXW4_SECURITY_IMPERSONATION_LEVEL@@EEW4_LrpcWakePolicy@@PEAU_ALPC_PORT_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666844,"/size":708,"@id":"?AsyncPipeSend@LRPC_SCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799296,"/size":32,"@id":"?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745616,"/size":64,"@id":"?DuplicateAuthIdentity@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799344,"/size":32,"@id":"?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745664,"/size":64,"@id":"?DuplicateAuthIdentity@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17696,"/size":143,"@id":"?I_RpcFixTransferSyntax@@YAXPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673456,"/size":20,"@id":"?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862160,"/size":112,"@id":"?Ndr64TopLevelPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862208,"/size":112,"@id":"?Ndr64TopLevelPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112032,"/size":879,"@id":"?Ndr64UnmarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848528,"/size":128,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848576,"/size":128,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676896,"/size":88,"@id":"?RecordCausalFlowOOMDispatchFailure@LRPC_SCAUSAL_FLOW@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421128,"/size":120,"@id":"?RememberCall@SecurityCacheEntry@@QEAAXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678144,"/size":208,"@id":"?SendDeferredReply@LRPC_SCALL@@QEAAXXZ"}
