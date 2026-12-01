@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225784,"/size":81,"@id":"?InqRemoteConnAddress@@YAJPEAVSCALL@@PEAXPEAK2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438192,"/size":32,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402736,"/size":106,"@id":"?Ndr64pCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764144,"/size":116,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":665040,"/size":24,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866480,"/size":344,"@id":"?WS_ConvertClientAddress@@YAJPEBUsockaddr@@KPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764560,"/size":116,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665456,"/size":24,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866896,"/size":344,"@id":"?WS_ConvertClientAddress@@YAJPEBUsockaddr@@KPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466337,"/size":18,"@id":"__imp_load_GetLocalEndPointMapperCrossVmPipeName"}

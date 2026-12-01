@@ -14,3 +14,4 @@
 {"@id":"RpcMgmtInqComTimeout","symbol_ids":["RpcMgmtInqComTimeout"]}
 {"@id":"__imp_load_SspiLocalFree","symbol_ids":["__imp_load_SspiLocalFree"]}
 {"@id":"__imp_load_setsockopt","symbol_ids":["__imp_load_setsockopt"]}
+{"@id":"wil_details_StagingConfigFeature_HasUniqueState","symbol_ids":["wil_details_StagingConfigFeature_HasUniqueState"]}

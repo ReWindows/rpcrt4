@@ -14,3 +14,4 @@
 {"@id":"NdrDllCanUnloadNow","symbol_ids":["NdrDllCanUnloadNow"]}
 {"@id":"RpcBindingBind","symbol_ids":["RpcBindingBind"]}
 {"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1","symbol_ids":["`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1"]}
+{"@id":"wil_details_FeatureReporting_RecordUsageInCache","symbol_ids":["wil_details_FeatureReporting_RecordUsageInCache"]}

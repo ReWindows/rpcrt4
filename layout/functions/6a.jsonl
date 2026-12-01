@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":470340,"/size":220,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470772,"/size":220,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307920,"/size":56,"@id":"??_EOSF_SCALL@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300812,"/size":223,"@id":"?AcquireCredentialsForTokenIfNecessary@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417656,"/size":292,"@id":"?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751088,"/size":432,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751504,"/size":432,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339704,"/size":355,"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25696,"/size":495,"@id":"?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373328,"/size":374,"@id":"?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}

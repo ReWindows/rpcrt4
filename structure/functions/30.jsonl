@@ -8,3 +8,4 @@
 {"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z","symbol_ids":["?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z"]}
 {"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z","symbol_ids":["?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"]}
 {"@id":"RpcServerUnregisterIf","symbol_ids":["RpcServerUnregisterIf"]}
+{"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}

@@ -1,9 +1,9 @@
-{"/rva":994728,"/size":0,"/vaddr":6443445672,"@id":"??_C@_0BB@LBEKIFNI@CorruptionInject@"}
+{"/rva":994712,"/size":0,"/vaddr":6443445656,"@id":"??_C@_0BB@LBEKIFNI@CorruptionInject@"}
 {"/rva":445856,"/size":0,"/vaddr":6442896800,"@id":"?AllocateCellSection@CellSection@@SAPEAV1@PEAJHPEAU_SECURITY_DESCRIPTOR@@PEAVCellHeap@@@Z"}
-{"/rva":761120,"/size":68,"/vaddr":6443212064,"@id":"?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ"}
-{"/rva":658132,"/size":288,"/vaddr":6443109076,"@id":"?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z"}
+{"/rva":761536,"/size":68,"/vaddr":6443212480,"@id":"?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ"}
+{"/rva":658548,"/size":288,"/vaddr":6443109492,"@id":"?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z"}
 {"/rva":915208,"/size":0,"/vaddr":6443366152,"@id":"?Ndr64pCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
-{"/rva":856416,"/size":76,"/vaddr":6443307360,"@id":"?NdrSupplementComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":856832,"/size":76,"/vaddr":6443307776,"@id":"?NdrSupplementComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":457248,"/size":0,"/vaddr":6442908192,"@id":"?TCP_ServerListenEx@@YAJPEAXPEAGPEAPEAGI0KKH@Z"}
 {"/rva":1099584,"/size":0,"/vaddr":6443550528,"@id":"?g_dwIdleTimerWindow@@3KA"}
 {"/rva":1101688,"/size":0,"/vaddr":6443552632,"@id":"?g_fServerSideDebugInfoEnabled@@3HA"}
@@ -11,6 +11,6 @@
 {"/procedure_size":173,"/rva":419728,"/size":173,"/vaddr":6442870672,"@id":"LrpcpMachineAccountProviderInit"}
 {"/procedure_size":157,"/rva":223712,"/size":157,"/vaddr":6442674656,"@id":"NMP_SubmitConnect"}
 {"/procedure_size":525,"/rva":20144,"/size":525,"/vaddr":6442471088,"@id":"Ndr64pEnquePointerUnmarshall"}
-{"/rva":733840,"/size":320,"/vaddr":6443184784,"@id":"RpcErrorAddRecord"}
+{"/rva":734256,"/size":320,"/vaddr":6443185200,"@id":"RpcErrorAddRecord"}
 {"/procedure_size":387,"/rva":456848,"/size":387,"/vaddr":6442907792,"@id":"WS_SubmitAccept"}
 {"/rva":971672,"/size":0,"/vaddr":6443422616,"@id":"__imp_RtlInitializeGenericTableAvl"}

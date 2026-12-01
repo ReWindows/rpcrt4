@@ -1,15 +1,14 @@
-{"/rva":994880,"/size":0,"/vaddr":6443445824,"@id":"??_C@_0O@OGMIBIDF@CloseAlpcPort@"}
+{"/rva":994864,"/size":0,"/vaddr":6443445808,"@id":"??_C@_0O@OGMIBIDF@CloseAlpcPort@"}
 {"/rva":341776,"/size":0,"/vaddr":6442792720,"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ"}
 {"/rva":303020,"/size":0,"/vaddr":6442753964,"@id":"?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":430896,"/size":172,"/vaddr":6442881840,"@id":"?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z"}
 {"/rva":283356,"/size":0,"/vaddr":6442734300,"@id":"?DestroyContextHandlesForGuard@@YAXPEAXH0@Z"}
-{"/rva":714624,"/size":32,"/vaddr":6443165568,"@id":"?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"}
-{"/rva":1103064,"/size":0,"/vaddr":6443554008,"@id":"?MachineAccountProviderMutex@@3PEAVMUTEX@@EA"}
+{"/rva":715040,"/size":32,"/vaddr":6443165984,"@id":"?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"}
+{"/rva":1103080,"/size":0,"/vaddr":6443554024,"@id":"?MachineAccountProviderMutex@@3PEAVMUTEX@@EA"}
 {"/rva":292512,"/size":0,"/vaddr":6442743456,"@id":"?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":720712,"/size":120,"/vaddr":6443171656,"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ"}
+{"/rva":721128,"/size":120,"/vaddr":6443172072,"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ"}
 {"/rva":456848,"/size":0,"/vaddr":6442907792,"@id":"?WS_SubmitAccept@@YAXPEAUBASE_ADDRESS@@@Z"}
-{"/rva":1103024,"/size":0,"/vaddr":6443553968,"@id":"?gGarbageCollectionTimerLock@@3U_RTL_SRWLOCK@@A"}
-{"/rva":488268,"/size":288,"/vaddr":6442939212,"@id":"?wil_RtlStagingConfig_QueryFeatureState@@YAHPEAUwil_FeatureState@@IHPEAH@Z"}
+{"/rva":1103040,"/size":0,"/vaddr":6443553984,"@id":"?gGarbageCollectionTimerLock@@3U_RTL_SRWLOCK@@A"}
 {"/rva":1101384,"/size":0,"/vaddr":6443552328,"@id":"HotPatchSpareGlobal6"}
 {"/rva":365120,"/size":64,"/vaddr":6442816064,"@id":"I_RpcFreeBuffer"}
 {"/procedure_size":149,"/rva":320864,"/size":149,"/vaddr":6442771808,"@id":"InitializeRpcProtocolOfsClient"}
@@ -18,3 +17,4 @@
 {"/procedure_size":232,"/rva":249892,"/size":232,"/vaddr":6442700836,"@id":"NdrpCheckCorrelation"}
 {"/procedure_size":194,"/rva":915647,"/size":194,"/vaddr":6443366591,"@id":"NdrpClientCall3$fin$1"}
 {"/rva":971104,"/size":0,"/vaddr":6443422048,"@id":"__imp_NtAllocateUuids"}
+{"/rva":1101800,"/size":0,"/vaddr":6443552744,"@id":"g_wil_details_pfnRtlSubscribeWnfStateChangeNotification"}
