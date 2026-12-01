@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":800320,"/size":384,"@id":"?FwRtDoForAllInterfaces@@YAJW4FwRtDoForAllInterfacesAction@@PEAU_GUID@@PEAT_FwCommandData@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458496,"/size":59,"@id":"?GetSelectedTransferSyntaxAndDispatchTable@RPC_INTERFACE@@QEAAXHPEAPEAU_RPC_SYNTAX_IDENTIFIER@@PEAPEAURPC_DISPATCH_TABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481824,"/size":48,"@id":"?I_RpcInitImports@@YAXPEAU_RPC_HELPER_FUNCTION_TABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795344,"/size":540,"@id":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473392,"/size":1109,"@id":"?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":251168,"/size":398,"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450624,"/size":64,"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":244352,"/size":1192,"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833840,"/size":20,"@id":"NdrServerInitializeUnmarshall"}

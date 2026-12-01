@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":394348,"/size":40,"@id":"??_GEVENT@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":235948,"/size":329,"@id":"?CompleteOnePart@LRPC_BASE_BINDING_HANDLE@@QEAAXJJPEAVLRPC_CLIENT_IO@@HHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475116,"/size":204,"@id":"?DuplicateString2@@YAPEAGPEBG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800864,"/size":16,"@id":"?FwRtUmFilteringForInterfaceOn@@YAXPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":170180,"/size":144,"@id":"?GetExtensionFunctionPointers@WS_ADDRESS@@QEAAH_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280592,"/size":268,"@id":"?GetSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJKEKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803168,"/size":64,"@id":"?InquireTransportType@SVR_BINDING_HANDLE@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421024,"/size":472,"@id":"?LookupUser@LRPC_SCONTEXT@@CAJPEAU_SID@@PEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836880,"/size":816,"@id":"?NdrpEmbeddedRepeatPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868992,"/size":80,"@id":"?TCP_CompareResolverHint@@YAHPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754424,"/size":40,"@id":"?UnLink@MTMLinkSymmetric@@QEAAXPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813120,"/size":60,"@id":"NdrXmitOrRepAsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469664,"/size":48,"@id":"RpcBindingInqAuthClientA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197792,"/size":160,"@id":"RpcBindingSetOption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477232,"/size":96,"@id":"RpcMgmtInqServerPrincNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485970,"/size":12,"@id":"__imp_load_WSASocketW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493594,"/size":6,"@id":"memset"}

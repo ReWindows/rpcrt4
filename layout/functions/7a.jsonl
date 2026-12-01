@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":459748,"/size":408,"@id":"?AllocateCellSection@CellSection@@SAPEAV1@PEAJHPEAU_SECURITY_DESCRIPTOR@@PEAVCellHeap@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781340,"/size":60,"@id":"?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703880,"/size":268,"@id":"?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":917840,"/size":67,"@id":"?Ndr64pCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864752,"/size":64,"@id":"?NdrSupplementComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168864,"/size":1315,"@id":"?TCP_ServerListenEx@@YAJPEAXPEAGPEAPEAGI0KKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760112,"/size":336,"@id":"RpcErrorAddRecord"}

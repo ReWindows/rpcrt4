@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":784000,"/size":20,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392848,"/size":684,"@id":"?LookForExistingConnection@OSF_CASSOCIATION@@AEAAJHHKPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@PEAHHPEAPEAVOSF_CCONNECTION@@2PEAW4OSF_CCALL_STATE@@PEAPEAVCSECURITY_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871552,"/size":16,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868976,"/size":16,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354016,"/size":1205,"@id":"?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296116,"/size":204,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259608,"/size":38,"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495304,"/size":419,"@id":"NdrStubCall2$fin$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":201440,"/size":20,"@id":"UuidIsNil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496545,"/size":28,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}

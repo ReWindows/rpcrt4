@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":255872,"/size":112,"@id":"?ActualCancelCall@LRPC_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363920,"/size":901,"@id":"?CO_ConnectionThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456040,"/size":156,"@id":"?InqSecurityContextKeyInfo@SECURITY_CONTEXT@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706980,"/size":1080,"@id":"?KillPipe@LRPC_SCALL@@QEAAXJHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149696,"/size":397,"@id":"?Ndr64MesTypeDecode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":188456,"/size":866,"@id":"?PerformRpcInitialization@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732464,"/size":208,"@id":"?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867536,"/size":16,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":298784,"/size":136,"@id":"I_RpcBindingInqLocalClientPID"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166492,"/size":820,"@id":"RegisterEntries"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200432,"/size":112,"@id":"RpcBindingUnbind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716864,"/size":208,"@id":"RpcServerUseAllProtseqsIfEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469904,"/size":96,"@id":"RpcServerUseProtseqA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485717,"/size":12,"@id":"__imp_load_SspiCopyAuthIdentity"}

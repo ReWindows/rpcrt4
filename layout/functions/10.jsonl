@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":699232,"/size":372,"@id":"?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877200,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":345652,"/size":323,"@id":"?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259728,"/size":20,"@id":"?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693200,"/size":104,"@id":"?LookupBinding@LRPC_SASSOCIATION@@QEAAPEAVLRPC_SBINDING@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828268,"/size":168,"@id":"?NdrpCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323916,"/size":96,"@id":"?PrepareSectionForUse@LRPC_SECTION_CACHE@@AEAAHPEAVLRPC_CACHED_SECTION@@PEAVSectionReadyForUseInfo@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785632,"/size":1384,"@id":"?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302368,"/size":41,"@id":"?SetTransportOption@LRPC_FAST_BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714400,"/size":320,"@id":"RpcMgmtInqStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480416,"/size":160,"@id":"RpcServerRegisterIf2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182096,"/size":32,"@id":"RpcThreadPoolLegacyBranch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496771,"/size":32,"@id":"VerifyStackAvailable$filt$0"}

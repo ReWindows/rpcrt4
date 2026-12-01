@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":779396,"/size":144,"@id":"??0LRPC_CALLBACK@@QEAA@PEAVLRPC_ADDRESS@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412480,"/size":48,"@id":"??_ELRPC_FAST_CAUSAL_FLOW@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36912,"/size":272,"@id":"?Dispatch@NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249616,"/size":16,"@id":"?FreeEndpoint@LRPC_BINDING_HANDLE@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353928,"/size":88,"@id":"?LookupBinding@OSF_SCONNECTION@@QEAAPEAVOSF_SBINDING@@G@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489152,"/size":168,"@id":"?LrpcpMachineAccountProviderInit@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876384,"/size":64,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410160,"/size":245,"@id":"?NdrpRecordCustomUnmarshal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250000,"/size":489,"@id":"?PrepareBindingHandle@LRPC_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":427632,"/size":88,"@id":"NdrByteCountPointerMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142080,"/size":960,"@id":"NdrComplexArrayFree"}

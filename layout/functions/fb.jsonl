@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":801716,"/size":40,"@id":"??_GDLL@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755008,"/size":76,"@id":"?AddComputerNameToChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780340,"/size":120,"@id":"?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867296,"/size":16,"@id":"?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460744,"/size":264,"@id":"?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396480,"/size":2028,"@id":"?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":22080,"/size":585,"@id":"?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480096,"/size":310,"@id":"?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406688,"/size":64,"@id":"IUnknown_AddRef_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809632,"/size":28,"@id":"NDRCContextUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852384,"/size":96,"@id":"NdrRpcSsEnableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18032,"/size":112,"@id":"NdrStubForwardingFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157808,"/size":24,"@id":"RpcRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711864,"/size":136,"@id":"Template_qqxx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496306,"/size":57,"@id":"`Ndr64MesTypeDecode'::`1'::filt$0"}

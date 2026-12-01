@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":771728,"/size":48,"@id":"??_ELRPC_FAST_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198980,"/size":31,"@id":"?AsyncCliCallStateTransitionCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324620,"/size":196,"@id":"?InsertSection@LRPC_SECTION_CACHE@@QEAAHPEAX_KU_CLIENT_ID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810048,"/size":32,"@id":"I_RpcNDRSContextEmergencyCleanup"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":224004,"/size":112,"@id":"?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723968,"/size":668,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456376,"/size":72,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735568,"/size":68,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14408,"/size":212,"@id":"NdrAsyncServerCall$fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424080,"/size":308,"@id":"NdrByteCountPointerUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814912,"/size":192,"@id":"NdrServerContextNewMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766624,"/size":32,"@id":"RpcMgmtSetAuthorizationFn"}

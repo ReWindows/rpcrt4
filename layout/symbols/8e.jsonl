@@ -1,0 +1,13 @@
+{"/rva":989520,"/size":0,"/vaddr":6443440464,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension?$AA@"}
+{"/rva":441232,"/size":0,"/vaddr":6442892176,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
+{"/rva":159032,"/size":0,"/vaddr":6442609976,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":260880,"/size":0,"/vaddr":6442711824,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
+{"/rva":1110120,"/size":0,"/vaddr":6443561064,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
+{"/procedure_size":61,"/rva":420952,"/size":61,"/vaddr":6442871896,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
+{"/procedure_size":84,"/rva":428632,"/size":84,"/vaddr":6442879576,"@id":"Ndr64UserMarshalMemorySize"}
+{"/rva":157312,"/size":80,"/vaddr":6442608256,"@id":"NdrFreeBuffer"}
+{"/rva":992848,"/size":0,"/vaddr":6443443792,"@id":"NdrTypeFlags"}
+{"/rva":714784,"/size":48,"/vaddr":6443165728,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":979688,"/size":0,"/vaddr":6443430632,"@id":"__imp_RtlIntegerToUnicodeString"}
+{"/rva":485789,"/size":133,"/vaddr":6442936733,"@id":"__imp_load_ntohs"}
+{"/procedure_size":52,"/rva":496912,"/size":52,"/vaddr":6442947856,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

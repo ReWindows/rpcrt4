@@ -1,0 +1,16 @@
+{"/rva":442000,"/size":32,"/vaddr":6442892944,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":747788,"/size":84,"/vaddr":6443198732,"@id":"?CancelCall@THREAD@@QEAAJHJ@Z"}
+{"/rva":401476,"/size":76,"/vaddr":6442852420,"@id":"?EnableLrpcSecurityCacheCleanup@@YAJXZ"}
+{"/rva":800720,"/size":16,"/vaddr":6443251664,"@id":"?FwRtEpAdd@@YAXPEAT_FwCommandData@@@Z"}
+{"/rva":864816,"/size":148,"/vaddr":6443315760,"@id":"?NdrpEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":196148,"/size":0,"/vaddr":6442647092,"@id":"?RpcpSetEEInfoUnsafe@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/rva":318048,"/size":116,"/vaddr":6442768992,"@id":"?SetDisconnectNotificationEvent@LRPC_SASSOCIATION@@QEAAJPEAX@Z"}
+{"/rva":872800,"/size":52,"/vaddr":6443323744,"@id":"?SetStateToLoadedAndMonitorProtocolIfNecessary@TransportProtocol@@AEAAXH@Z"}
+{"/procedure_size":901,"/rva":363920,"/size":901,"/vaddr":6442814864,"@id":"CO_ConnectionThreadPoolCallback"}
+{"/rva":430960,"/size":32,"/vaddr":6442881904,"@id":"I_RpcMgmtQueryDedicatedThreadPool"}
+{"/procedure_size":2004,"/rva":262944,"/size":2004,"/vaddr":6442713888,"@id":"LRPC_SCALL::FreeObject"}
+{"/rva":13056,"/size":96,"/vaddr":6442464000,"@id":"NdrClientZeroOut"}
+{"/rva":831344,"/size":80,"/vaddr":6443282288,"@id":"NdrMesSimpleTypeAlignSize"}
+{"/rva":214256,"/size":1708,"/vaddr":6442665200,"@id":"RpcBindingFromStringBindingW"}
+{"/rva":979168,"/size":0,"/vaddr":6443430112,"@id":"__imp_RtlRunOnceBeginInitialize"}
+{"/rva":990512,"/size":0,"/vaddr":6443441456,"@id":"__sz_WS2_32_dll"}

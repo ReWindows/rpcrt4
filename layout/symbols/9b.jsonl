@@ -1,0 +1,13 @@
+{"/rva":989416,"/size":0,"/vaddr":6443440360,"@id":"??_C@_1BE@OMAOMKE@?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$DN?$AA?$AA@"}
+{"/rva":255984,"/size":0,"/vaddr":6442706928,"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"}
+{"/rva":728848,"/size":24,"/vaddr":6443179792,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
+{"/rva":176324,"/size":36,"/vaddr":6442627268,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
+{"/rva":410408,"/size":0,"/vaddr":6442861352,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":441728,"/size":16,"/vaddr":6442892672,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/procedure_size":168,"/rva":168240,"/size":168,"/vaddr":6442619184,"@id":"GetSelectiveBindingSettings"}
+{"/rva":713840,"/size":80,"/vaddr":6443164784,"@id":"I_RpcSessionStrictContextHandle"}
+{"/procedure_size":538,"/rva":251896,"/size":538,"/vaddr":6442702840,"@id":"LRPC_CCALL::LRPC_CCALL"}
+{"/rva":153792,"/size":80,"/vaddr":6442604736,"@id":"NdrConformantVaryingArrayFree"}
+{"/rva":479888,"/size":96,"/vaddr":6442930832,"@id":"NdrpGetTypeFormatString"}
+{"/rva":1167488,"/size":0,"/vaddr":6443618432,"@id":"__imp_SeciAllocateAndSetIPAddress"}
+{"/rva":485067,"/size":21,"/vaddr":6442936011,"@id":"__imp_load_WaitRemotePipe"}

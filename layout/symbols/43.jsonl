@@ -1,0 +1,25 @@
+{"/rva":242224,"/size":0,"/vaddr":6442693168,"@id":"??1CALL@@UEAA@XZ"}
+{"/rva":931344,"/size":0,"/vaddr":6443382288,"@id":"??_7OSF_CCONNECTION@@6B@"}
+{"/rva":1003576,"/size":0,"/vaddr":6443454520,"@id":"??_C@_0BB@FLMDOLBE@?$CFs?5?3?5type?5?$CI0x?$CFx?$CJ?$AA@"}
+{"/rva":1003976,"/size":0,"/vaddr":6443454920,"@id":"??_C@_1CO@LLPFLINA@?$AAP?$AAo?$AAr?$AAt?$AAs?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AAA?$AAv?$AAa?$AAi?$AAl?$AAa?$AAb?$AAl?$AAe?$AA?$AA@"}
+{"/rva":771680,"/size":0,"/vaddr":6443222624,"@id":"??_ELRPC_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":441520,"/size":0,"/vaddr":6442892464,"@id":"?GetDefaultIdentityTracking@LRPC_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"}
+{"/rva":775200,"/size":128,"/vaddr":6443226144,"@id":"?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z"}
+{"/rva":988920,"/size":0,"/vaddr":6443439864,"@id":"?LocalService@@3U_SID@@B"}
+{"/rva":773664,"/size":176,"/vaddr":6443224608,"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/rva":694944,"/size":172,"/vaddr":6443145888,"@id":"?MaybeQueueThisCall@OSF_SCONNECTION@@QEAAHPEAVOSF_SCALL@@@Z"}
+{"/rva":1110160,"/size":0,"/vaddr":6443561104,"@id":"?NTLMCallsMade@@3KA"}
+{"/rva":406992,"/size":0,"/vaddr":6442857936,"@id":"?Ndr64FixedArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":1111024,"/size":0,"/vaddr":6443561968,"@id":"?NullPackageList@@3PAKA"}
+{"/rva":804324,"/size":276,"/vaddr":6443255268,"@id":"?PrepareForAuditEvent@@YAHHPEAW4_AuditEventPrepareActions@@@Z"}
+{"/rva":465328,"/size":208,"/vaddr":6442916272,"@id":"?ResolveBinding@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/rva":441200,"/size":0,"/vaddr":6442892144,"@id":"?RestoreKeepAlivesIfNecessary@BASE_CONNECTION@@UEAAJPEAXH@Z"}
+{"/rva":735636,"/size":364,"/vaddr":6443186580,"@id":"?Send@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAU_RPC_ASYNC_STATE@@PEAVOSF_BINDING_HANDLE@@@Z"}
+{"/rva":441232,"/size":0,"/vaddr":6442892176,"@id":"?SetTransportOption@SCALL@@UEAAXK_K@Z"}
+{"/rva":393944,"/size":60,"/vaddr":6442844888,"@id":"?ValidatePacketBasic@@YAJPEAUrpcconn_common@@I@Z"}
+{"/procedure_size":317,"/rva":250496,"/size":317,"/vaddr":6442701440,"@id":"LRPC_BINDING_HANDLE::`scalar deleting destructor'"}
+{"/rva":826368,"/size":128,"/vaddr":6443277312,"@id":"Ndr64DcomAsyncStubCall"}
+{"/procedure_size":132,"/rva":34032,"/size":132,"/vaddr":6442484976,"@id":"NdrFullPointerFree"}
+{"/rva":831424,"/size":240,"/vaddr":6443282368,"@id":"NdrMesSimpleTypeDecode"}
+{"/rva":979528,"/size":0,"/vaddr":6443430472,"@id":"__imp_NtAlpcSendWaitReceivePort"}
+{"/procedure_size":52,"/rva":14620,"/size":52,"/vaddr":6442465564,"@id":"`NdrpCompleteAsyncServerCall'::`1'::filt$0"}

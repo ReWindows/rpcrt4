@@ -1,0 +1,17 @@
+{"@id":"?COMMON_ServerCompleteListen@@YAXPEAX@Z","symbol_ids":["?COMMON_ServerCompleteListen@@YAXPEAX@Z"]}
+{"@id":"?EndpointToPortNumber@@YAJPEAGAEAG@Z","symbol_ids":["?EndpointToPortNumber@@YAJPEAGAEAG@Z"]}
+{"@id":"?FindSecurityPackage@@YAJKKPEAI0@Z","symbol_ids":["?FindSecurityPackage@@YAJKKPEAI0@Z","FindSecurityPackage"]}
+{"@id":"?FixWireRepForDComVerGTE54@@YAKPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?FixWireRepForDComVerGTE54@@YAKPEAU_MIDL_STUB_MESSAGE@@@Z","FixWireRepForDComVerGTE54"]}
+{"@id":"?FwRtSyncInterfaceFiltering@@YAXXZ","symbol_ids":["?FwRtSyncInterfaceFiltering@@YAXXZ"]}
+{"@id":"?NMP_ServerAbortListen@@YAXPEAX@Z","symbol_ids":["?NMP_ServerAbortListen@@YAXPEAX@Z","NMP_ServerAbortListen"]}
+{"@id":"?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
+{"@id":"?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ","symbol_ids":["?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ","BINDING_HANDLE::ReAcquireCredentialsIfNecessary"]}
+{"@id":"?RemoveRecursiveCall@OSF_BINDING_HANDLE@@QEAAXPEAVOSF_CCALL@@@Z","symbol_ids":["?RemoveRecursiveCall@OSF_BINDING_HANDLE@@QEAAXPEAVOSF_CCALL@@@Z","OSF_BINDING_HANDLE::RemoveRecursiveCall"]}
+{"@id":"?RpcpAlpcInitializeMessageAttribute@@YAJKPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@_KPEA_K@Z","symbol_ids":["?RpcpAlpcInitializeMessageAttribute@@YAJKPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@_KPEA_K@Z"]}
+{"@id":"?ToStringBinding@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z","symbol_ids":["?ToStringBinding@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z","SVR_BINDING_HANDLE::ToStringBinding"]}
+{"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z","symbol_ids":["?UnmarshallChunkCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"]}
+{"@id":"I_RpcBindingInqClientTokenAttributes","symbol_ids":["I_RpcBindingInqClientTokenAttributes"]}
+{"@id":"NdrAsyncClientCall$filt$0","symbol_ids":["NdrAsyncClientCall$filt$0"]}
+{"@id":"NdrpDcomClientExceptionHandling","symbol_ids":["NdrpDcomClientExceptionHandling"]}
+{"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0","symbol_ids":["`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"]}
+{"@id":"`Ndr64pCompleteAsyncClientCall'::`1'::filt$0","symbol_ids":["`Ndr64pCompleteAsyncClientCall'::`1'::filt$0"]}

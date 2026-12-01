@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":815476,"/size":301,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":255392,"/size":151,"@id":"?AbortCall@LRPC_CCALL@@UEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":238260,"/size":598,"@id":"?BaseUnbind@LRPC_BASE_BINDING_HANDLE@@QEAAXHPEAPEAVLRPC_CASSOCIATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":458388,"/size":108,"@id":"?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453644,"/size":187,"@id":"?CleanupCall@OSF_SCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273120,"/size":591,"@id":"?DoSendReceive@LRPC_BASE_CCALL@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743724,"/size":100,"@id":"?FindCall@OSF_SCONNECTION@@QEAAPEAVOSF_SCALL@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726960,"/size":48,"@id":"?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800832,"/size":16,"@id":"?FwRtSyncEpAddAddresses@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774732,"/size":296,"@id":"?KillPipe@LRPC_C_IN_OUT_PIPE@@QEAAXJPEAUtagExtendedErrorInfo@@HPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787016,"/size":1596,"@id":"?SendReceiveLoop@LRPC_CALLBACK@@QEAAJHPEAU_RPC_SYNTAX_IDENTIFIER@@PEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@KHPEAVRPC_UUID@@PEAVLRPC_SBINDING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406752,"/size":64,"@id":"IUnknown_Release_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480640,"/size":40,"@id":"I_RpcServerCheckClientRestriction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741408,"/size":64,"@id":"I_RpcTransIoCancelled"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486006,"/size":12,"@id":"__imp_load_bind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492539,"/size":85,"@id":"`Ndr64pEnquePointerMemorySize'::`1'::fin$0"}
