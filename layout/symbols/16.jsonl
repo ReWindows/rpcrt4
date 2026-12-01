@@ -1,9 +1,9 @@
 {"/rva":355296,"/size":0,"/vaddr":6442806240,"@id":"??1DCE_BINDING@@QEAA@XZ"}
 {"/rva":984056,"/size":0,"/vaddr":6443435000,"@id":"??_7LRPC_S_OUT_PIPE@@6B@"}
-{"/rva":800960,"/size":0,"/vaddr":6443251904,"@id":"??_ELRPC_FAST_BIND_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":800944,"/size":0,"/vaddr":6443251888,"@id":"??_ELRPC_FAST_BIND_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":271696,"/size":816,"/vaddr":6442722640,"@id":"?AddBinding@LRPC_SASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@@Z"}
-{"/rva":739812,"/size":844,"/vaddr":6443190756,"@id":"?FwFilter@OSF_SCALL@@QEAAJPEAU_GUID@@GPEAGPEAH@Z"}
-{"/rva":774016,"/size":144,"/vaddr":6443224960,"@id":"?GenerateCorrelationID@LRPC_FAST_CCALL@@UEAAXAEAU_GUID@@@Z"}
+{"/rva":739764,"/size":844,"/vaddr":6443190708,"@id":"?FwFilter@OSF_SCALL@@QEAAJPEAU_GUID@@GPEAGPEAH@Z"}
+{"/rva":774000,"/size":144,"/vaddr":6443224944,"@id":"?GenerateCorrelationID@LRPC_FAST_CCALL@@UEAAXAEAU_GUID@@@Z"}
 {"/rva":694156,"/size":264,"/vaddr":6443145100,"@id":"?HandlePipeAckOrPull@LRPC_SCALL@@QEAAJPEAPEAU_LRPC_PIPE_ACK@@@Z"}
 {"/rva":1093136,"/size":0,"/vaddr":6443544080,"@id":"?LsaFree@@3P6AXPEAX@ZEA"}
 {"/rva":284680,"/size":0,"/vaddr":6442735624,"@id":"?MessageReceivedWithClosePending@LRPC_CASSOCIATION@@AEAAXXZ"}
@@ -12,10 +12,10 @@
 {"/rva":62304,"/size":0,"/vaddr":6442513248,"@id":"?ToStringBinding@OSF_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/procedure_size":176,"/rva":352724,"/size":176,"/vaddr":6442803668,"@id":"DCE_BINDING::CompareWithoutSecurityOptions"}
 {"/procedure_size":673,"/rva":248984,"/size":673,"/vaddr":6442699928,"@id":"EP_LOOKUP_DATA::LookupNextChunk"}
-{"/rva":805312,"/size":32,"/vaddr":6443256256,"@id":"I_RpcSsDontSerializeContext"}
+{"/rva":805296,"/size":32,"/vaddr":6443256240,"@id":"I_RpcSsDontSerializeContext"}
 {"/rva":445712,"/size":96,"/vaddr":6442896656,"@id":"NdrByteCountPointerBufferSize"}
 {"/rva":505052,"/size":100,"/vaddr":6442955996,"@id":"RpcpDestroyEpmGroupRegistration"}
 {"/rva":919672,"/size":0,"/vaddr":6443370616,"@id":"__imp_AlpcRegisterCompletionList"}
 {"/rva":917624,"/size":0,"/vaddr":6443368568,"@id":"__imp_DuplicateHandle"}
 {"/rva":919712,"/size":0,"/vaddr":6443370656,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":57,"/rva":857399,"/size":57,"/vaddr":6443308343,"@id":"`NdrpPullPipeForClient'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":857383,"/size":57,"/vaddr":6443308327,"@id":"`NdrpPullPipeForClient'::`1'::filt$0"}

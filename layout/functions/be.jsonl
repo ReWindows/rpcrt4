@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358400,"/size":80,"@id":"?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279448,"/size":174,"@id":"?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467484,"/size":177,"@id":"?DCEEvaluateExpr@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781732,"/size":148,"@id":"?HandleCallbackRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781716,"/size":148,"@id":"?HandleCallbackRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518856,"/size":1076,"@id":"?KillPipe@LRPC_BASE_CCALL@@QEAAXJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7684,"/size":68,"@id":"?NdrLastAsyncReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53880,"/size":53,"@id":"?NdrpSetTracingActivityIDIfEnabled@@YAHAEAU_GUID@@0@Z"}

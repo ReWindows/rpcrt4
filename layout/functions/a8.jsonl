@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":146240,"/size":95,"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":865820,"/size":132,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508064,"/size":176,"@id":"I_RpcGetPortAllocationData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710992,"/size":80,"@id":"I_RpcNsBindingSetEntryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711248,"/size":72,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492896,"/size":112,"@id":"RpcEpResolveBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517360,"/size":32,"@id":"__imp_load_AuthziInitializeAuditParams"}

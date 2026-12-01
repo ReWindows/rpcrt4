@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":323920,"/size":318,"@id":"??_ELRPC_BINDING_HANDLE@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775264,"/size":144,"@id":"?AllocateSentPipeChunkInfo@LRPC_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864512,"/size":48,"@id":"?CO_NmpDirectConnectThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775248,"/size":144,"@id":"?AllocateSentPipeChunkInfo@LRPC_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864496,"/size":48,"@id":"?CO_NmpDirectConnectThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442208,"/size":320,"@id":"?Dispatch@NDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185852,"/size":133,"@id":"?InsureSecuritySupportLoaded@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801744,"/size":160,"@id":"?LrpcRetryEpResolveFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801728,"/size":160,"@id":"?LrpcRetryEpResolveFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504200,"/size":68,"@id":"?MatchSyntaxIdentifiers@@YAIPEAU_RPC_SYNTAX_IDENTIFIER@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838384,"/size":48,"@id":"?NdrpPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":757632,"/size":152,"@id":"?RpcpErrorAddRecord@@YAXKJG_K000@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838368,"/size":48,"@id":"?NdrpPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757616,"/size":152,"@id":"?RpcpErrorAddRecord@@YAXKJG_K000@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173240,"/size":36,"@id":"?Wait@EVENT@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454016,"/size":64,"@id":"I_RpcMapWin32Status"}

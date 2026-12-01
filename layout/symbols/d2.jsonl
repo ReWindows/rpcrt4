@@ -1,6 +1,6 @@
 {"/rva":984104,"/size":0,"/vaddr":6443435048,"@id":"??_7LRPC_SASSOCIATION_AVRF@@6B@"}
 {"/rva":981272,"/size":0,"/vaddr":6443432216,"@id":"??_C@_1CC@FEGBCKDH@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":737288,"/size":236,"/vaddr":6443188232,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
+{"/rva":737240,"/size":236,"/vaddr":6443188184,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
 {"/rva":869560,"/size":40,"/vaddr":6443320504,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
 {"/rva":132896,"/size":108,"/vaddr":6442583840,"@id":"?FreeObject@OSF_SCONNECTION@@UEAAXXZ"}
 {"/rva":490684,"/size":160,"/vaddr":6442941628,"@id":"?InitializeProcCount@SecurityCacheEntry@@QEAAJK@Z"}
@@ -13,7 +13,7 @@
 {"/procedure_size":275,"/rva":308588,"/size":275,"/vaddr":6442759532,"@id":"LRPC_BASE_CCALL::AlpcSend"}
 {"/procedure_size":126,"/rva":313936,"/size":126,"/vaddr":6442764880,"@id":"LRPC_BASE_CCALL::SetAsyncHandle"}
 {"/procedure_size":196,"/rva":118768,"/size":196,"/vaddr":6442569712,"@id":"NMP_ConnectionQueryClientAddress"}
-{"/rva":810736,"/size":160,"/vaddr":6443261680,"@id":"NdrInterfacePointerBufferSize"}
+{"/rva":810720,"/size":160,"/vaddr":6443261664,"@id":"NdrInterfacePointerBufferSize"}
 {"/rva":23024,"/size":96,"/vaddr":6442473968,"@id":"RpcServerInqDefaultPrincNameA"}
 {"/rva":917944,"/size":0,"/vaddr":6443368888,"@id":"__imp_CreateNamedPipeW"}
 {"/rva":919776,"/size":0,"/vaddr":6443370720,"@id":"__imp_NtSetInformationFile"}
@@ -23,5 +23,5 @@
 {"/rva":515728,"/size":32,"/vaddr":6442966672,"@id":"__imp_load_SspiIsAuthIdentityEncrypted"}
 {"/rva":515568,"/size":32,"/vaddr":6442966512,"@id":"__imp_load_SspiZeroAuthIdentity"}
 {"/procedure_size":85,"/rva":525091,"/size":85,"/vaddr":6442976035,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
-{"/procedure_size":338,"/rva":849551,"/size":338,"/vaddr":6443300495,"@id":"`NdrStubCall2Stack'::`1'::fin$4"}
-{"/procedure_size":52,"/rva":755918,"/size":52,"/vaddr":6443206862,"@id":"`PickleEEInfo'::`1'::filt$0"}
+{"/procedure_size":338,"/rva":849535,"/size":338,"/vaddr":6443300479,"@id":"`NdrStubCall2Stack'::`1'::fin$4"}
+{"/procedure_size":52,"/rva":755902,"/size":52,"/vaddr":6443206846,"@id":"`PickleEEInfo'::`1'::filt$0"}

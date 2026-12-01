@@ -1,13 +1,13 @@
 {"/rva":65544,"/size":200,"/vaddr":6442516488,"@id":"??0BINDING_HANDLE@@QEAA@XZ"}
 {"/rva":109520,"/size":0,"/vaddr":6442560464,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
 {"/rva":985864,"/size":0,"/vaddr":6443436808,"@id":"??_7LRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@6B@"}
-{"/rva":711572,"/size":44,"/vaddr":6443162516,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
+{"/rva":711564,"/size":52,"/vaddr":6443162508,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
 {"/rva":1093732,"/size":0,"/vaddr":6443544676,"@id":"?AsyncPipeCallsReceived@@3KA"}
 {"/rva":160340,"/size":0,"/vaddr":6442611284,"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z"}
 {"/rva":258912,"/size":0,"/vaddr":6442709856,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":331952,"/size":0,"/vaddr":6442782896,"@id":"?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":482828,"/size":92,"/vaddr":6442933772,"@id":"?IsPortWithSharedSection@@YAHPEAX@Z"}
-{"/rva":779560,"/size":784,"/vaddr":6443230504,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
+{"/rva":779544,"/size":784,"/vaddr":6443230488,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
 {"/rva":95608,"/size":108,"/vaddr":6442546552,"@id":"?MinPacketLength@@YAIPEAUrpcconn_common@@@Z"}
 {"/rva":481552,"/size":136,"/vaddr":6442932496,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":504268,"/size":0,"/vaddr":6442955212,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}

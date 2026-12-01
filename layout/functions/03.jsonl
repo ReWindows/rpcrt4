@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":850592,"/size":160,"@id":"?BufferSizeType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850576,"/size":160,"@id":"?BufferSizeType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287048,"/size":376,"@id":"?CompleteOnePart@LRPC_CASSOCIATION@@QEAAXJJPEAVLRPC_CLIENT_IO@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684848,"/size":340,"@id":"?CreateBindingHandle@DCE_BINDING@@QEAAPEAVBINDING_HANDLE@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513936,"/size":48,"@id":"?FullReinitSync@LRPC_CLIENT_IO@@QEAAXXZ"}
@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":467780,"/size":94,"@id":"?NdrpCastExprValueToExprValue@@YA?AUDCE_EXPR_VALUE@@DU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496852,"/size":221,"@id":"?ValidateCallbackReply@@YAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_ADDRESS@@PEAPEAVCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":909376,"/size":1632,"@id":"Ndr64pServerUnMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763520,"/size":80,"@id":"UuidHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763504,"/size":80,"@id":"UuidHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516496,"/size":32,"@id":"__imp_load_GetNameInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516656,"/size":32,"@id":"__imp_load_getaddrinfo"}

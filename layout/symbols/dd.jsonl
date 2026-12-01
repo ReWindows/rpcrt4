@@ -4,11 +4,11 @@
 {"/rva":993352,"/size":0,"/vaddr":6443444296,"@id":"??_C@_0M@NMCAKEBO@?$CINull?5Uuid?$CJ?$AA@"}
 {"/rva":988288,"/size":0,"/vaddr":6443439232,"@id":"??_C@_1CC@MDEIIGAJ@?$AAU?$AAs?$AAe?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AAP?$AAo?$AAr?$AAt?$AAs?$AA?$AA@"}
 {"/rva":289264,"/size":0,"/vaddr":6442740208,"@id":"??_ELRPC_CASSOCIATION@@UEAAPEAXI@Z"}
-{"/rva":786704,"/size":320,"/vaddr":6443237648,"@id":"?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":523664,"/size":16,"/vaddr":6442974608,"@id":"?GetRpcVerifierSettings@@YAPEAU_tRpcVerifierSettings@@XZ"}
+{"/rva":786768,"/size":320,"/vaddr":6443237712,"@id":"?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":523632,"/size":16,"/vaddr":6442974576,"@id":"?GetRpcVerifierSettings@@YAPEAU_tRpcVerifierSettings@@XZ"}
 {"/rva":474976,"/size":96,"/vaddr":6442925920,"@id":"?ListRemove@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAEAEA_K@Z"}
 {"/rva":410672,"/size":0,"/vaddr":6442861616,"@id":"?NdrpValidateCorrelatedValue@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE_JH@Z"}
-{"/rva":782368,"/size":176,"/vaddr":6443233312,"@id":"?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
+{"/rva":782352,"/size":176,"/vaddr":6443233296,"@id":"?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
 {"/rva":37648,"/size":64,"/vaddr":6442488592,"@id":"?Send@WS_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":140224,"/size":0,"/vaddr":6442591168,"@id":"?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"FreeContextBuffer"}
@@ -16,7 +16,7 @@
 {"/procedure_size":422,"/rva":23504,"/size":422,"/vaddr":6442474448,"@id":"NMP_CompleteListenAbort"}
 {"/rva":494160,"/size":80,"/vaddr":6442945104,"@id":"NdrByteCountPointerFree"}
 {"/procedure_size":317,"/rva":236240,"/size":317,"/vaddr":6442687184,"@id":"NdrSafeAllocate"}
-{"/rva":816800,"/size":112,"/vaddr":6443267744,"@id":"NdrServerContextUnmarshall"}
+{"/rva":816784,"/size":112,"/vaddr":6443267728,"@id":"NdrServerContextUnmarshall"}
 {"/procedure_size":287,"/rva":438296,"/size":287,"/vaddr":6442889240,"@id":"NdrpAllocPicklingBuffer"}
 {"/procedure_size":445,"/rva":97180,"/size":445,"/vaddr":6442548124,"@id":"OSF_CASSOCIATION::UnBind"}
 {"/procedure_size":144,"/rva":145056,"/size":144,"/vaddr":6442596000,"@id":"OSF_SCALL::InquireAuthClient"}

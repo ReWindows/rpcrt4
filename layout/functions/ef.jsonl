@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":441792,"/size":398,"@id":"?Ndr64MesTypeDecode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175100,"/size":875,"@id":"?PerformRpcInitialization@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726640,"/size":224,"@id":"?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863712,"/size":16,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863696,"/size":16,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55584,"/size":128,"@id":"I_RpcBindingInqLocalClientPID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75960,"/size":828,"@id":"RegisterEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56032,"/size":128,"@id":"RpcBindingUnbind"}

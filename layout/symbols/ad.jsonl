@@ -6,7 +6,7 @@
 {"/procedure_size":43,"/rva":261488,"/size":43,"/vaddr":6442712432,"@id":"LRPC_ADDRESS::CleanupIdleSContexts"}
 {"/rva":481008,"/size":208,"/vaddr":6442931952,"@id":"NdrFixedArrayMemorySize"}
 {"/procedure_size":104,"/rva":176120,"/size":104,"/vaddr":6442627064,"@id":"ReadPolicySettings"}
-{"/rva":844496,"/size":48,"/vaddr":6443295440,"@id":"RpcSmDisableAllocate"}
+{"/rva":844480,"/size":48,"/vaddr":6443295424,"@id":"RpcSmDisableAllocate"}
 {"/rva":1078420,"/size":0,"/vaddr":6443529364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":1151048,"/size":0,"/vaddr":6443601992,"@id":"__imp_SspiCopyAuthIdentity"}
 {"/rva":917968,"/size":0,"/vaddr":6443368912,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}
