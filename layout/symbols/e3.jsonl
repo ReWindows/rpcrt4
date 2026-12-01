@@ -5,7 +5,7 @@
 {"/rva":870368,"/size":48,"/vaddr":6443321312,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
 {"/rva":860352,"/size":664,"/vaddr":6443311296,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
 {"/rva":211828,"/size":0,"/vaddr":6442662772,"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"}
-{"/rva":384796,"/size":84,"/vaddr":6442835740,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
+{"/rva":384804,"/size":84,"/vaddr":6442835748,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
 {"/rva":515296,"/size":0,"/vaddr":6442966240,"@id":"?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":393160,"/size":0,"/vaddr":6442844104,"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}
 {"/rva":306468,"/size":0,"/vaddr":6442757412,"@id":"?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z"}

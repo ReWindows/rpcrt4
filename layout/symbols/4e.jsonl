@@ -15,7 +15,7 @@
 {"/procedure_size":396,"/rva":379056,"/size":396,"/vaddr":6442830000,"@id":"NMP_SyncSendRecv"}
 {"/procedure_size":183,"/rva":361572,"/size":183,"/vaddr":6442812516,"@id":"OSF_CCALL::GetBufferWithoutCleanup"}
 {"/rva":721600,"/size":112,"/vaddr":6443172544,"@id":"RpcCertGeneratePrincipalNameW"}
-{"/procedure_size":28,"/rva":385040,"/size":28,"/vaddr":6442835984,"@id":"SIMPLE_DICT2::~SIMPLE_DICT2"}
+{"/procedure_size":28,"/rva":385048,"/size":28,"/vaddr":6442835992,"@id":"SIMPLE_DICT2::~SIMPLE_DICT2"}
 {"/rva":1163864,"/size":0,"/vaddr":6443614808,"@id":"__imp_FreeCertificate"}
 {"/rva":927800,"/size":0,"/vaddr":6443378744,"@id":"__imp_RtlGetLastNtStatus"}
 {"/rva":1163544,"/size":0,"/vaddr":6443614488,"@id":"__imp_ntohs"}

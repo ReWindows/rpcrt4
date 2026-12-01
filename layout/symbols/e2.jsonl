@@ -11,5 +11,5 @@
 {"/rva":838112,"/size":24,"/vaddr":6443289056,"@id":"NdrServerInitializeUnmarshall"}
 {"/procedure_size":684,"/rva":233552,"/size":684,"/vaddr":6442684496,"@id":"NdrpComputeConformance"}
 {"/procedure_size":86,"/rva":380592,"/size":86,"/vaddr":6442831536,"@id":"SECURITY_CONTEXT::RevertToSelf"}
-{"/procedure_size":256,"/rva":384432,"/size":256,"/vaddr":6442835376,"@id":"SECURITY_CONTEXT::SignOrSeal"}
+{"/procedure_size":256,"/rva":384440,"/size":256,"/vaddr":6442835384,"@id":"SECURITY_CONTEXT::SignOrSeal"}
 {"/rva":998168,"/size":0,"/vaddr":6443449112,"@id":"pfnFreeRoutines"}

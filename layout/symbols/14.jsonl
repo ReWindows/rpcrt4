@@ -11,7 +11,7 @@
 {"/rva":319176,"/size":32,"/vaddr":6442770120,"@id":"?Size@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAKXZ"}
 {"/rva":480848,"/size":0,"/vaddr":6442931792,"@id":"?WS_CheckForShutdowns@@YAJPEAX@Z"}
 {"/rva":1105624,"/size":0,"/vaddr":6443556568,"@id":"?gDefaultSecurityDescriptor@@3PEAXEA"}
-{"/procedure_size":396,"/rva":385460,"/size":396,"/vaddr":6442836404,"@id":"DestroyContextHandlesForGuard"}
+{"/procedure_size":396,"/rva":385468,"/size":396,"/vaddr":6442836412,"@id":"DestroyContextHandlesForGuard"}
 {"/rva":500384,"/size":32,"/vaddr":6442951328,"@id":"I_RpcServerDisableExceptionFilter"}
 {"/procedure_size":42,"/rva":91024,"/size":42,"/vaddr":6442541968,"@id":"LRPC_ADDRESS::CleanupCachedSections"}
 {"/procedure_size":171,"/rva":143792,"/size":171,"/vaddr":6442594736,"@id":"LRPC_BASE_CCALL::HandleReply"}

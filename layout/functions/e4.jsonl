@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":339768,"/size":200,"@id":"??0BINDING_HANDLE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385040,"/size":28,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385048,"/size":28,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":723444,"/size":44,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315820,"/size":313,"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89408,"/size":90,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}

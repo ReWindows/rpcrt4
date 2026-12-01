@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":870368,"/size":48,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":860352,"/size":664,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211828,"/size":89,"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384796,"/size":84,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384804,"/size":84,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393160,"/size":64,"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306468,"/size":253,"@id":"?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248240,"/size":640,"@id":"NdrUserMarshalBufferSize"}
