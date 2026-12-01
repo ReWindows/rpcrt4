@@ -1,8 +1,8 @@
-{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":522688,"/size":0,"/vaddr":6442973632,"@id":"?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1093232,"/size":0,"/vaddr":6443544176,"@id":"?AvailableProviders@@3KA"}
 {"/rva":871984,"/size":144,"/vaddr":6443322928,"@id":"?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
-{"/rva":317012,"/size":188,"/vaddr":6442767956,"@id":"?InterfaceExported@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAU_UUID_VECTOR@@PEAEH@Z"}
-{"/rva":473232,"/size":0,"/vaddr":6442924176,"@id":"?NdrSystemHandleMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":325520,"/size":188,"/vaddr":6442776464,"@id":"?InterfaceExported@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAU_UUID_VECTOR@@PEAEH@Z"}
+{"/rva":475904,"/size":0,"/vaddr":6442926848,"@id":"?NdrSystemHandleMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":202528,"/size":48,"/vaddr":6442653472,"@id":"?NdrpSimpleTypeLongMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":22332,"/size":0,"/vaddr":6442473276,"@id":"?ProcessFaultPacket@@YAJPEAUrpcconn_fault@@I@Z"}
 {"/rva":1094128,"/size":0,"/vaddr":6443545072,"@id":"?ReserveStackSize@RPC_THREAD_POOL@@0_KA"}
@@ -13,7 +13,7 @@
 {"/procedure_size":104,"/rva":27040,"/size":104,"/vaddr":6442477984,"@id":"Ndr64pEmbeddedPointerComputeConformanceSetup"}
 {"/procedure_size":32,"/rva":7508,"/size":32,"/vaddr":6442458452,"@id":"NdrAsyncSend"}
 {"/procedure_size":1151,"/rva":249696,"/size":1151,"/vaddr":6442700640,"@id":"NdrUnmarshallHandle"}
-{"/rva":765472,"/size":176,"/vaddr":6443216416,"@id":"RpcBindingInqAuthInfoExA"}
-{"/rva":1078620,"/size":0,"/vaddr":6443529564,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
+{"/rva":765488,"/size":176,"/vaddr":6443216432,"@id":"RpcBindingInqAuthInfoExA"}
+{"/rva":1078572,"/size":0,"/vaddr":6443529516,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":919992,"/size":0,"/vaddr":6443370936,"@id":"__imp_RtlMultiByteToUnicodeN"}
-{"/rva":513152,"/size":32,"/vaddr":6442964096,"@id":"__imp_load_getsockname"}
+{"/rva":515824,"/size":32,"/vaddr":6442966768,"@id":"__imp_load_getsockname"}

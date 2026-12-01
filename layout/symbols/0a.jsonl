@@ -1,16 +1,16 @@
 {"/rva":931456,"/size":0,"/vaddr":6443382400,"@id":"??_C@_1O@PHBPFLKB@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AA?$AA@"}
-{"/rva":778736,"/size":0,"/vaddr":6443229680,"@id":"??_ELRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
+{"/rva":778752,"/size":0,"/vaddr":6443229696,"@id":"??_ELRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
 {"/rva":299776,"/size":32,"/vaddr":6442750720,"@id":"?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"}
-{"/rva":388312,"/size":0,"/vaddr":6442839256,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
-{"/rva":726176,"/size":32,"/vaddr":6443177120,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
+{"/rva":390984,"/size":0,"/vaddr":6442841928,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
+{"/rva":725984,"/size":32,"/vaddr":6443176928,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
 {"/rva":873296,"/size":96,"/vaddr":6443324240,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":270720,"/size":0,"/vaddr":6442721664,"@id":"?NdrpReadPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
 {"/rva":1092872,"/size":0,"/vaddr":6443543816,"@id":"?pNdrOleExtensionsTable@@3PEBU_NDROLE_EXTENSION_ROUTINES_TABLE@@EB"}
-{"/rva":476928,"/size":108,"/vaddr":6442927872,"@id":"I_RpcAsyncAbortCall"}
-{"/rva":439760,"/size":32,"/vaddr":6442890704,"@id":"I_RpcLogEvent"}
+{"/rva":479600,"/size":108,"/vaddr":6442930544,"@id":"I_RpcAsyncAbortCall"}
+{"/rva":442432,"/size":32,"/vaddr":6442893376,"@id":"I_RpcLogEvent"}
 {"/procedure_size":489,"/rva":155280,"/size":489,"/vaddr":6442606224,"@id":"LRPC_BINDING_HANDLE::PrepareBindingHandle"}
 {"/procedure_size":350,"/rva":159648,"/size":350,"/vaddr":6442610592,"@id":"LRPC_CCALL::`scalar deleting destructor'"}
 {"/procedure_size":338,"/rva":196656,"/size":338,"/vaddr":6442647600,"@id":"Ndr64SimpleStructMarshall"}
-{"/procedure_size":458,"/rva":460032,"/size":458,"/vaddr":6442910976,"@id":"NdrSaveContextHandle"}
-{"/rva":459920,"/size":112,"/vaddr":6442910864,"@id":"RpcServerTestCancel"}
+{"/procedure_size":458,"/rva":462704,"/size":458,"/vaddr":6442913648,"@id":"NdrSaveContextHandle"}
+{"/rva":462592,"/size":112,"/vaddr":6442913536,"@id":"RpcServerTestCancel"}
 {"/rva":919928,"/size":0,"/vaddr":6443370872,"@id":"__imp_NtCreateWnfStateName"}

@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":809296,"/size":316,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477188,"/size":69,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":85812,"/size":96,"@id":"??0SCALL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809312,"/size":316,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479860,"/size":69,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":85696,"/size":96,"@id":"??0SCALL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22684,"/size":44,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":444736,"/size":112,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813520,"/size":256,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703136,"/size":576,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436352,"/size":192,"@id":"I_RpcBindingInqTransportType"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471392,"/size":16,"@id":"I_RpcClearMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447408,"/size":112,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813536,"/size":256,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702960,"/size":576,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439024,"/size":192,"@id":"I_RpcBindingInqTransportType"}
