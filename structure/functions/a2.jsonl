@@ -4,7 +4,7 @@
 {"@id":"?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ","symbol_ids":["?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ"]}
 {"@id":"?IsCurrentUserAdmin@@YAJXZ","symbol_ids":["?IsCurrentUserAdmin@@YAJXZ"]}
 {"@id":"?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z","symbol_ids":["?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z","Ndr64ServerInitializeCommon"]}
-{"@id":"?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z","symbol_ids":["?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z","NdrpUnionUnmarshall"]}
+{"@id":"?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z","symbol_ids":["?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z"]}
 {"@id":"?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z","symbol_ids":["?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z","ReceiveMessage"]}
 {"@id":"?Unbind@BINDING_HANDLE@@UEAAXXZ","symbol_ids":["?Unbind@BINDING_HANDLE@@UEAAXXZ"]}
 {"@id":"NdrFixedArrayFree","symbol_ids":["NdrFixedArrayFree"]}
