@@ -15,6 +15,7 @@
 {"/rva":855360,"/size":112,"/vaddr":6443306304,"@id":"NdrRpcSmClientFree"}
 {"/rva":446144,"/size":240,"/vaddr":6442897088,"@id":"NdrpSendReceive"}
 {"/procedure_size":1311,"/rva":419296,"/size":1311,"/vaddr":6442870240,"@id":"TCP_ServerListenEx"}
+{"/procedure_size":46,"/rva":698096,"/size":46,"/vaddr":6443149040,"@id":"WS_CONNECTION__Send"}
 {"/rva":927376,"/size":0,"/vaddr":6443378320,"@id":"__imp_AlpcGetOutstandingCompletionListMessageCount"}
 {"/rva":925896,"/size":0,"/vaddr":6443376840,"@id":"__imp_InterlockedFlushSList"}
 {"/rva":925880,"/size":0,"/vaddr":6443376824,"@id":"__imp_LocalFree"}
