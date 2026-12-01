@@ -3,7 +3,7 @@
 {"@id":"?InqSecurityContextKeyInfo@SECURITY_CONTEXT@@QEAAJPEAX@Z","symbol_ids":["?InqSecurityContextKeyInfo@SECURITY_CONTEXT@@QEAAJPEAX@Z"]}
 {"@id":"?KillPipe@LRPC_SCALL@@QEAAXJHH@Z","symbol_ids":["?KillPipe@LRPC_SCALL@@QEAAXJHH@Z"]}
 {"@id":"?Ndr64MesTypeDecode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z","symbol_ids":["?Ndr64MesTypeDecode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z","Ndr64MesTypeDecode"]}
-{"@id":"?PerformRpcInitialization@@YAJXZ","symbol_ids":["?PerformRpcInitialization@@YAJXZ","PerformRpcInitialization"]}
+{"@id":"?PerformRpcInitialization@@YAJXZ","symbol_ids":["?PerformRpcInitialization@@YAJXZ"]}
 {"@id":"?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z","symbol_ids":["?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"]}
 {"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"]}
 {"@id":"I_RpcBindingInqLocalClientPID","symbol_ids":["I_RpcBindingInqLocalClientPID"]}
