@@ -1,14 +1,14 @@
 {"/rva":975768,"/size":0,"/vaddr":6443426712,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension?$AA@"}
-{"/rva":488016,"/size":0,"/vaddr":6442938960,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
-{"/rva":411908,"/size":0,"/vaddr":6442862852,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":489952,"/size":0,"/vaddr":6442940896,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
+{"/rva":413716,"/size":0,"/vaddr":6442864660,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":25804,"/size":44,"/vaddr":6442476748,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
 {"/rva":143168,"/size":0,"/vaddr":6442594112,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":1093760,"/size":0,"/vaddr":6443544704,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
-{"/procedure_size":61,"/rva":409484,"/size":61,"/vaddr":6442860428,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
-{"/procedure_size":84,"/rva":427344,"/size":84,"/vaddr":6442878288,"@id":"Ndr64UserMarshalMemorySize"}
-{"/rva":387680,"/size":68,"/vaddr":6442838624,"@id":"NdrFreeBuffer"}
+{"/procedure_size":61,"/rva":411288,"/size":61,"/vaddr":6442862232,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
+{"/procedure_size":84,"/rva":429264,"/size":84,"/vaddr":6442880208,"@id":"Ndr64UserMarshalMemorySize"}
+{"/rva":388320,"/size":68,"/vaddr":6442839264,"@id":"NdrFreeBuffer"}
 {"/rva":979696,"/size":0,"/vaddr":6443430640,"@id":"NdrTypeFlags"}
-{"/rva":701088,"/size":48,"/vaddr":6443152032,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":700816,"/size":48,"/vaddr":6443151760,"@id":"RpcMgmtWaitServerListen"}
 {"/rva":967336,"/size":0,"/vaddr":6443418280,"@id":"__imp_RtlIntegerToUnicodeString"}
-{"/rva":485792,"/size":32,"/vaddr":6442936736,"@id":"__imp_load_ntohs"}
-{"/procedure_size":52,"/rva":497136,"/size":52,"/vaddr":6442948080,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/rva":487728,"/size":32,"/vaddr":6442938672,"@id":"__imp_load_ntohs"}
+{"/procedure_size":52,"/rva":498960,"/size":52,"/vaddr":6442949904,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
