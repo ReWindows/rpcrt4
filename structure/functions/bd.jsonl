@@ -4,5 +4,4 @@
 {"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z","symbol_ids":["?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"]}
 {"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z","symbol_ids":["?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"]}
-{"@id":"Ndr64pPointerLayoutBufferSizeCallback","symbol_ids":["Ndr64pPointerLayoutBufferSizeCallback"]}
 {"@id":"`Ndr64pValidateMesHandle'::`1'::filt$0","symbol_ids":["`Ndr64pValidateMesHandle'::`1'::filt$0"]}
