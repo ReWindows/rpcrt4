@@ -10,7 +10,7 @@
 {"/rva":833552,"/size":144,"/vaddr":6443284496,"@id":"RpcSsAllocate"}
 {"/rva":833744,"/size":96,"/vaddr":6443284688,"@id":"RpcSsGetThreadHandle"}
 {"/rva":834160,"/size":128,"/vaddr":6443285104,"@id":"RpcSsSwapClientAllocFree"}
-{"/rva":954832,"/size":0,"/vaddr":6443405776,"@id":"__imp_AllocateAndInitializeSid"}
-{"/rva":955512,"/size":0,"/vaddr":6443406456,"@id":"__imp_NtAlpcCreateResourceReserve"}
-{"/rva":953576,"/size":0,"/vaddr":6443404520,"@id":"__imp_RaiseException"}
-{"/rva":955896,"/size":0,"/vaddr":6443406840,"@id":"__imp__vsnwprintf"}
+{"/rva":954800,"/size":0,"/vaddr":6443405744,"@id":"__imp_AllocateAndInitializeSid"}
+{"/rva":955480,"/size":0,"/vaddr":6443406424,"@id":"__imp_NtAlpcCreateResourceReserve"}
+{"/rva":953544,"/size":0,"/vaddr":6443404488,"@id":"__imp_RaiseException"}
+{"/rva":955864,"/size":0,"/vaddr":6443406808,"@id":"__imp__vsnwprintf"}

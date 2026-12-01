@@ -11,7 +11,7 @@
 {"/rva":846744,"/size":376,"/vaddr":6443297688,"@id":"?HVSOCKET_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@@Z"}
 {"/rva":674988,"/size":308,"/vaddr":6443125932,"@id":"?KillPipe@LRPC_C_IN_OUT_PIPE@@QEAAXJPEAUtagExtendedErrorInfo@@HPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"}
 {"/rva":476236,"/size":1620,"/vaddr":6442927180,"@id":"?SendReceiveLoop@LRPC_CALLBACK@@QEAAJHPEAU_RPC_SYNTAX_IDENTIFIER@@PEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@KHPEAVRPC_UUID@@PEAVLRPC_SBINDING@@@Z"}
-{"/rva":1066600,"/size":0,"/vaddr":6443517544,"@id":"Feature_Standalone_25_02_NonSec__private_featureState"}
+{"/rva":1066584,"/size":0,"/vaddr":6443517528,"@id":"Feature_Standalone_25_02_NonSec__private_featureState"}
 {"/rva":445408,"/size":80,"/vaddr":6442896352,"@id":"IUnknown_Release_Proxy"}
 {"/rva":765504,"/size":92,"/vaddr":6443216448,"@id":"I_RpcServerCheckClientRestriction"}
 {"/rva":686128,"/size":64,"/vaddr":6443137072,"@id":"I_RpcTransIoCancelled"}

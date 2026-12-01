@@ -7,6 +7,6 @@
 {"/rva":706120,"/size":2220,"/vaddr":6443157064,"@id":"?InitializeRpcVerifier@@YAXXZ"}
 {"/rva":693776,"/size":212,"/vaddr":6443144720,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":1064448,"/size":0,"/vaddr":6443515392,"@id":"Microsoft_Windows_RPC_EventsEnableBits"}
-{"/rva":955760,"/size":0,"/vaddr":6443406704,"@id":"__imp_NtAlpcDisconnectPort"}
-{"/rva":954208,"/size":0,"/vaddr":6443405152,"@id":"__imp_RegSetValueExA"}
+{"/rva":955728,"/size":0,"/vaddr":6443406672,"@id":"__imp_NtAlpcDisconnectPort"}
+{"/rva":954176,"/size":0,"/vaddr":6443405120,"@id":"__imp_RegSetValueExA"}
 {"/rva":1062824,"/size":0,"/vaddr":6443513768,"@id":"__security_cookie_complement"}

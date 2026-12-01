@@ -14,12 +14,12 @@
 {"/rva":1066056,"/size":0,"/vaddr":6443517000,"@id":"?RpcSsDefaults@@3U_MALLOC_FREE_STRUCT@@A"}
 {"/rva":754192,"/size":636,"/vaddr":6443205136,"@id":"?SendReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1065472,"/size":0,"/vaddr":6443516416,"@id":"?gfDCOMAppIdInitialized@@3HA"}
-{"/rva":945184,"/size":0,"/vaddr":6443396128,"@id":"?pfnUnmarshallRoutines@@3QEBQ6APEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@ZEB"}
+{"/rva":945160,"/size":0,"/vaddr":6443396104,"@id":"?pfnUnmarshallRoutines@@3QEBQ6APEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@ZEB"}
 {"/rva":654336,"/size":28,"/vaddr":6443105280,"@id":"GlobalMutexClearExternal"}
 {"/rva":303040,"/size":528,"/vaddr":6442753984,"@id":"I_RpcParseSecurity"}
 {"/rva":505360,"/size":116,"/vaddr":6442956304,"@id":"I_RpcRequestMutex"}
 {"/rva":58096,"/size":256,"/vaddr":6442509040,"@id":"NdrTypeSize"}
-{"/rva":976800,"/size":0,"/vaddr":6443427744,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
+{"/rva":976768,"/size":0,"/vaddr":6443427712,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
 {"/rva":411968,"/size":96,"/vaddr":6442862912,"@id":"RpcServerUseProtseqEpW"}
 {"/rva":865520,"/size":139,"/vaddr":6443316464,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":621520,"/size":16,"/vaddr":6443072464,"@id":"_guard_check_icall_nop"}

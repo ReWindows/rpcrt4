@@ -9,7 +9,6 @@
 {"/rva":490752,"/size":560,"/vaddr":6442941696,"@id":"?Ndr64pClientMiniComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":636700,"/size":116,"/vaddr":6443087644,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":116276,"/size":44,"/vaddr":6442567220,"@id":"EpFreeLookupHandle"}
-{"/rva":1025696,"/size":0,"/vaddr":6443476640,"@id":"Feature_TestValidate__private_descriptor"}
 {"/rva":796016,"/size":0,"/vaddr":6443246960,"@id":"QueryCredentialsAttributesW"}
 {"/rva":1110192,"/size":0,"/vaddr":6443561136,"@id":"__imp_WSARecv"}
 {"/procedure_size":52,"/rva":870870,"/size":52,"/vaddr":6443321814,"@id":"`TrimEEInfoToLengthByRemovingRecords'::`1'::filt$0"}
