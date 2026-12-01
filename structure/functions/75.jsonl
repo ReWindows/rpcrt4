@@ -1,5 +1,5 @@
 {"@id":"?HandleBrokenPipeMessage@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_PIPE_MESSAGE@@@Z","symbol_ids":["?HandleBrokenPipeMessage@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_PIPE_MESSAGE@@@Z"]}
-{"@id":"?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z","symbol_ids":["?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z","LRPC_ADDRESS::HandleFailureNoAssociation"]}
+{"@id":"?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z","symbol_ids":["?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z"]}
 {"@id":"?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z","symbol_ids":["?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"]}
 {"@id":"?Link@MTMLinkSymmetric@@QEAAHPEAV1@@Z","symbol_ids":["?Link@MTMLinkSymmetric@@QEAAHPEAV1@@Z"]}
 {"@id":"?NdrpEmbeddedPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpEmbeddedPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}

@@ -185,9 +185,6 @@ pub struct LRPC_C_IN_SENT_PIPE_BUFFER_INFO { _opaque: [u8; 0] }
 pub struct LRPC_C_OUT_SENT_PIPE_BUFFER_INFO { _opaque: [u8; 0] }
 
 #[repr(C)]
-pub struct LRPC_C_SECURITY_CONTEXT { _opaque: [u8; 0] }
-
-#[repr(C)]
 pub struct LRPC_FAST_BINDING_HANDLE { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -357,6 +354,9 @@ pub struct NDR_POINTER_CONTEXT_class_OICF_POINTER_QUEUE_STATE { _opaque: [u8; 0]
 
 #[repr(C)]
 pub struct NDR_POINTER_QUEUE { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NDR_POINTER_QUEUE_STORAGE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NDR_UNMRSHL_POINTER_QUEUE_ELEMENT { _opaque: [u8; 0] }

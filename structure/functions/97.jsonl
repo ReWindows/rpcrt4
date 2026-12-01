@@ -13,3 +13,4 @@
 {"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ","symbol_ids":["?RpcpSetThreadHoldsParentLock@@YAXXZ"]}
 {"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z","symbol_ids":["?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"]}
 {"@id":"UuidToStringA","symbol_ids":["UuidToStringA"]}
+{"@id":"__guard_ss_verify_sp_default","symbol_ids":["__guard_ss_verify_sp_default"]}

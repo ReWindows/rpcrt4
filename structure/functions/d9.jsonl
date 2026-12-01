@@ -11,4 +11,3 @@
 {"@id":"NdrContextHandleMemorySize","symbol_ids":["NdrContextHandleMemorySize"]}
 {"@id":"NdrGetTypeFlags","symbol_ids":["NdrGetTypeFlags"]}
 {"@id":"RpcNetworkIsProtseqValidW","symbol_ids":["RpcNetworkIsProtseqValidW"]}
-{"@id":"__tailMerge_SspiCli_dll","symbol_ids":["__tailMerge_SspiCli_dll"]}

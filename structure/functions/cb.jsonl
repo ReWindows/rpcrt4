@@ -12,4 +12,5 @@
 {"@id":"?RemoveReference@OSF_SCALL@@UEAAXXZ","symbol_ids":["?RemoveReference@OSF_SCALL@@UEAAXXZ","OSF_SCALL::RemoveReference"]}
 {"@id":"?RestartIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ","symbol_ids":["?RestartIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"]}
 {"@id":"?SendNextFragment@OSF_SCALL@@QEAAJXZ","symbol_ids":["?SendNextFragment@OSF_SCALL@@QEAAJXZ","OSF_SCALL::SendNextFragment"]}
+{"@id":"NdrStubCall2$filt$1","symbol_ids":["NdrStubCall2$filt$1"]}
 {"@id":"RpcEpRegisterA","symbol_ids":["RpcEpRegisterA"]}

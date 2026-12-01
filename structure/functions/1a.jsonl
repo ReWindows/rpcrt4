@@ -1,8 +1,8 @@
-{"@id":"?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch"]}
 {"@id":"?GetMachineAccountSidWorker@@YAXPEAVLRPC_CLIENT_IO@@@Z","symbol_ids":["?GetMachineAccountSidWorker@@YAXPEAVLRPC_CLIENT_IO@@@Z"]}
 {"@id":"?GotoNextParam@NDR_PIPE_HELPER32@@UEAA_NXZ","symbol_ids":["?GotoNextParam@NDR_PIPE_HELPER32@@UEAA_NXZ"]}
-{"@id":"?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KPEAVRPCP_ALPC_HANDLE_ATTR@@@Z","symbol_ids":["?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KPEAVRPCP_ALPC_HANDLE_ATTR@@@Z","LRPC_SCALL::HandleRequest"]}
-{"@id":"?IsRpcProtocolSequenceSupported@@YAJPEBG@Z","symbol_ids":["?IsRpcProtocolSequenceSupported@@YAJPEBG@Z"]}
+{"@id":"?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KPEAVRPCP_ALPC_HANDLE_ATTR@@@Z","symbol_ids":["?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KPEAVRPCP_ALPC_HANDLE_ATTR@@@Z"]}
+{"@id":"?IsRpcProtocolSequenceSupported@@YAJPEBG@Z","symbol_ids":["?IsRpcProtocolSequenceSupported@@YAJPEBG@Z","IsRpcProtocolSequenceSupported"]}
 {"@id":"?MakeSureWeHaveNonPipeArgs@@YAXPEAU_MIDL_STUB_MESSAGE@@K@Z","symbol_ids":["?MakeSureWeHaveNonPipeArgs@@YAXPEAU_MIDL_STUB_MESSAGE@@K@Z"]}
 {"@id":"?MonitorFunctionalProtocolForAddressChange@TransportProtocol@@AEAAHH@Z","symbol_ids":["?MonitorFunctionalProtocolForAddressChange@TransportProtocol@@AEAAHH@Z"]}
 {"@id":"?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
@@ -15,5 +15,4 @@
 {"@id":"RpcServerUseAllProtseqsIf","symbol_ids":["RpcServerUseAllProtseqsIf"]}
 {"@id":"RpcTestCancel","symbol_ids":["RpcTestCancel"]}
 {"@id":"VerifyStackAvailable","symbol_ids":["VerifyStackAvailable"]}
-{"@id":"__tailMerge_api_ms_win_security_lsalookup_l1_1_1_dll","symbol_ids":["__tailMerge_api_ms_win_security_lsalookup_l1_1_1_dll"]}
 {"@id":"`NdrpFreeOlePointer'::`1'::fin$0","symbol_ids":["`NdrpFreeOlePointer'::`1'::fin$0"]}

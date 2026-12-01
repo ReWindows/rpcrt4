@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 17 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 18 member(s).
 class RPC_ADDRESS {
 public:
     // Category: Method | Source: PE Export
@@ -43,6 +43,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SameEndpointAndProtocolSequence@RPC_ADDRESS@@QEAAHPEAG00@Z
     int SameEndpointAndProtocolSequence(unsigned short *, unsigned short *, unsigned short *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?SameSecurityDescriptor@RPC_ADDRESS@@QEAAHPEAX@Z
+    int SameSecurityDescriptor(void *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetEndpointAndStuff@RPC_ADDRESS@@QEAAJPEAG00IIPEAXKKPEAVRPCP_INTERFACE_GROUP@@@Z
     long SetEndpointAndStuff(unsigned short *, unsigned short *, unsigned short *, unsigned int, unsigned int, void *, unsigned long, unsigned long, RPCP_INTERFACE_GROUP *);

@@ -2,9 +2,7 @@
 {"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z","symbol_ids":["?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"]}
 {"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z","symbol_ids":["?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z","OSF_CASSOCIATION::LockAssocGroupId"]}
 {"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z","symbol_ids":["?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"]}
-{"@id":"?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z","symbol_ids":["?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z"]}
-{"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z","symbol_ids":["?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"]}
-{"@id":"NdrStubCall2$filt$2","symbol_ids":["NdrStubCall2$filt$2"]}
+{"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z","symbol_ids":["?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z","NdrpRangeMemorySize"]}
 {"@id":"RegisterEntries$filt$1","symbol_ids":["RegisterEntries$filt$1"]}
 {"@id":"RpcSmSetThreadHandle","symbol_ids":["RpcSmSetThreadHandle"]}
 {"@id":"__imp_load_GetEndPointMapperCrossVmPipeNamespace","symbol_ids":["__imp_load_GetEndPointMapperCrossVmPipeNamespace"]}

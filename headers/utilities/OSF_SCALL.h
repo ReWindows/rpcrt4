@@ -38,6 +38,9 @@ public:
     // Symbol: ?CleanupFailedCall@OSF_SCALL@@QEAAHJPEAUrpcconn_common@@@Z
     int CleanupFailedCall(long, rpcconn_common *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?CleanupPac@OSF_SCALL@@QEAAXXZ
+    void CleanupPac();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ConvertToServerBinding@OSF_SCALL@@UEAAJPEAPEAX@Z
     virtual long ConvertToServerBinding(void * *);
     // Category: Method | Source: PDB Internal
@@ -226,9 +229,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TurnOnOffKeepAlives@OSF_SCALL@@UEAAJHKK@Z
     virtual long TurnOnOffKeepAlives(int, unsigned long, unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?UnBlockNewCallsIfNecessary@OSF_SCALL@@QEAAXXZ
-    void UnBlockNewCallsIfNecessary();
     // Category: Method | Source: PDB Internal
     // Symbol: ?WakeUpPipeThreadIfNecessary@OSF_SCALL@@QEAAHJ@Z
     int WakeUpPipeThreadIfNecessary(long);

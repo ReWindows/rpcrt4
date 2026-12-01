@@ -4,7 +4,7 @@
 // Reconstructed from rpcrt4.dll by Windissect. 2 member(s).
 class MUTEX {
 public:
-    // Category: Method | Source: PE Export
-    // Symbol: ?Clear@MUTEX@@QEAAXXZ
-    void Clear();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?Request@MUTEX@@QEAAXXZ
+    void Request();
 };

@@ -1,4 +1,3 @@
-{"@id":"??1IP_ADDRESS_RESOLVER@@QEAA@XZ","symbol_ids":["??1IP_ADDRESS_RESOLVER@@QEAA@XZ"]}
 {"@id":"?Attach@CHeapAnsi@@QEAAJPEAG@Z","symbol_ids":["?Attach@CHeapAnsi@@QEAAJPEAG@Z"]}
 {"@id":"?BindingToLrpcScall@@YAJPEAXPEAPEAVLRPC_SCALL@@@Z","symbol_ids":["?BindingToLrpcScall@@YAJPEAXPEAPEAVLRPC_SCALL@@@Z","BindingToLrpcScall"]}
 {"@id":"?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
@@ -9,4 +8,3 @@
 {"@id":"I_RpcTransValidateOsfRpcHttpPacket","symbol_ids":["I_RpcTransValidateOsfRpcHttpPacket"]}
 {"@id":"NdrpServerMarshal","symbol_ids":["NdrpServerMarshal"]}
 {"@id":"__imp_load_ValidatePrincipalName","symbol_ids":["__imp_load_ValidatePrincipalName"]}
-{"@id":"__tailMerge_IPHLPAPI_DLL","symbol_ids":["__tailMerge_IPHLPAPI_DLL"]}

@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":779944,"/size":301,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":287796,"/size":69,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407104,"/size":96,"@id":"??0SCALL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":484332,"/size":44,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":260320,"/size":112,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785088,"/size":256,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674864,"/size":576,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":251392,"/size":256,"@id":"I_RpcBindingInqTransportType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810500,"/size":301,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698896,"/size":76,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363528,"/size":88,"@id":"??0SCALL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472904,"/size":40,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30304,"/size":112,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816864,"/size":532,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709200,"/size":576,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163424,"/size":256,"@id":"I_RpcBindingInqTransportType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416768,"/size":8,"@id":"I_RpcClearMutex"}

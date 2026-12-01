@@ -5,5 +5,5 @@
 {"@id":"?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z","symbol_ids":["?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z","NMP_ServerListen"]}
 {"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","LRPC_CCALL::SendReceive"]}
 {"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","symbol_ids":["?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"]}
-{"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z","symbol_ids":["?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"]}
+{"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z","symbol_ids":["?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z","LRPC_BINDING_HANDLE::Unbind"]}
 {"@id":"NdrServerInitializeUnmarshall","symbol_ids":["NdrServerInitializeUnmarshall"]}

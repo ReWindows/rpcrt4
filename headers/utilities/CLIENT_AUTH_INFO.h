@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 8 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 7 member(s).
 class CLIENT_AUTH_INFO {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -22,9 +22,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSupportedHttpTransAuthInfo@CLIENT_AUTH_INFO@@QEBAHPEBU1@@Z
     int IsSupportedHttpTransAuthInfo(CLIENT_AUTH_INFO const *) const;
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ReferenceCredentials@CLIENT_AUTH_INFO@@QEBAXXZ
-    void ReferenceCredentials() const;
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1CLIENT_AUTH_INFO@@QEAA@XZ
     ~CLIENT_AUTH_INFO();

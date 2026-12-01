@@ -1,4 +1,3 @@
-{"@id":"??1SIMPLE_DICT@@QEAA@XZ","symbol_ids":["??1SIMPLE_DICT@@QEAA@XZ"]}
 {"@id":"?AsyncCliCallStateInCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?AsyncCliCallStateInCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z","AsyncCliCallStateInCompletion"]}
 {"@id":"?CredentialsMatch@CLIENT_AUTH_INFO@@QEBAHPEAVSECURITY_CREDENTIALS@@@Z","symbol_ids":["?CredentialsMatch@CLIENT_AUTH_INFO@@QEBAHPEAVSECURITY_CREDENTIALS@@@Z"]}
 {"@id":"?Delete@SIMPLE_DICT2@@QEAAPEAXPEAX@Z","symbol_ids":["?Delete@SIMPLE_DICT2@@QEAAPEAXPEAX@Z","SIMPLE_DICT2::Delete"]}

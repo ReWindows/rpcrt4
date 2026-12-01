@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 32 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
 class RPC_SERVER {
 public:
     // Category: Method | Source: PDB Internal
@@ -44,8 +44,8 @@ public:
     // Symbol: ?FindInterfaceTransfer@RPC_SERVER@@QEAAJPEAU_RPC_SYNTAX_IDENTIFIER@@0I0PEAPEAVRPC_INTERFACE@@PEAH22@Z
     long FindInterfaceTransfer(_RPC_SYNTAX_IDENTIFIER *, _RPC_SYNTAX_IDENTIFIER *, unsigned int, _RPC_SYNTAX_IDENTIFIER *, RPC_INTERFACE * *, int *, int *, int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?InquireBindings@RPC_SERVER@@QEAAJPEAPEAU_RPC_BINDING_VECTOR@@PEAVRPCP_INTERFACE_GROUP@@@Z
-    long InquireBindings(_RPC_BINDING_VECTOR * *, RPCP_INTERFACE_GROUP *);
+    // Symbol: ?InquireBindings@RPC_SERVER@@QEAAJPEAPEAU_RPC_BINDING_VECTOR@@PEAVRPCP_INTERFACE_GROUP@@PEAX@Z
+    long InquireBindings(_RPC_BINDING_VECTOR * *, RPCP_INTERFACE_GROUP *, void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z
     long InquireInterfaceIds(RPC_IF_ID_VECTOR * *);
@@ -91,6 +91,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?WaitServerListen@RPC_SERVER@@QEAAJXZ
     long WaitServerListen();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1RPC_SERVER@@QEAA@XZ
+    ~RPC_SERVER();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z

@@ -1,6 +1,5 @@
 {"@id":"??0DLL@@QEAA@PEAGPEAJ@Z","symbol_ids":["??0DLL@@QEAA@PEAGPEAJ@Z","DLL::DLL"]}
 {"@id":"??0RPC_ADDRESS@@IEAA@XZ","symbol_ids":["??0RPC_ADDRESS@@IEAA@XZ"]}
-{"@id":"??1REFERENCED_CLIENT_IO@@UEAA@XZ","symbol_ids":["??1REFERENCED_CLIENT_IO@@UEAA@XZ"]}
 {"@id":"??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z","??_GLRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"]}
 {"@id":"?GetCallStatus@CALL@@UEAAJXZ","symbol_ids":["?GetCallStatus@CALL@@UEAAJXZ"]}
 {"@id":"?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z","symbol_ids":["?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z","LRPC_SCALL::InquireObjectUuid"]}

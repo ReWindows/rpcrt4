@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 5 member(s).
 class OSF_ASSOCIATION {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -10,4 +10,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveConnection@OSF_ASSOCIATION@@QEAAXXZ
     void RemoveConnection();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1OSF_ASSOCIATION@@UEAA@XZ
+    virtual ~OSF_ASSOCIATION();
 };

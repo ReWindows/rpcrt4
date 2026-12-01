@@ -1,24 +1,21 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 11 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 10 member(s).
 class LRPC_CLIENT_IO {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AddEEInfoFromThread@LRPC_CLIENT_IO@@QEAAXXZ
-    void AddEEInfoFromThread();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z
     void FullReinitAsync(void ( *)(void *), void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FullReinitSync@LRPC_CLIENT_IO@@QEAAXXZ
     void FullReinitSync();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetRole@LRPC_CLIENT_IO@@QEAA?AW4tagLrpcClientIoRoles@@XZ
+    int GetRole();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InvokeCallback@LRPC_CLIENT_IO@@QEAAXXZ
     void InvokeCallback();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAV1@@Z@Z
-    void ReinitAsync(void ( *)(LRPC_CLIENT_IO *));
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReinitCommon@LRPC_CLIENT_IO@@QEAAXXZ
     void ReinitCommon();

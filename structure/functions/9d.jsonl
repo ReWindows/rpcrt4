@@ -4,5 +4,4 @@
 {"@id":"?SqmSelectiveBindingUsage@@YAXXZ","symbol_ids":["?SqmSelectiveBindingUsage@@YAXXZ"]}
 {"@id":"IsGetEndPointMapperCrossVmPipeNamespacePresent","symbol_ids":["IsGetEndPointMapperCrossVmPipeNamespacePresent","IsGetLocalEndPointMapperCrossVmPipeNamePresent","IsGetLocalVmAliasNamePresent","IsRemoteWinRTActivationPresent"]}
 {"@id":"RpcServerUseAllProtseqsEx","symbol_ids":["RpcServerUseAllProtseqsEx"]}
-{"@id":"__imp_load_SeciAllocateAndSetCallTarget","symbol_ids":["__imp_load_SeciAllocateAndSetCallTarget"]}
 {"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0","symbol_ids":["`GetLengthOfPickledEEInfo'::`1'::filt$0"]}

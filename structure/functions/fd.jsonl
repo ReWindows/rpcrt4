@@ -5,7 +5,6 @@
 {"@id":"?InitializeAsyncLrpc@@YAJXZ","symbol_ids":["?InitializeAsyncLrpc@@YAJXZ","InitializeAsyncLrpc"]}
 {"@id":"?ResolveEndpoint@EP_LOOKUP_DATA@@QEAAJPEAG00IKKPEAVRPC_HTTP_RDR_DATA@@PEAPEAG@Z","symbol_ids":["?ResolveEndpoint@EP_LOOKUP_DATA@@QEAAJPEAG00IKKPEAVRPC_HTTP_RDR_DATA@@PEAPEAG@Z","EP_LOOKUP_DATA::ResolveEndpoint"]}
 {"@id":"?TransSecondary@OSF_ADDRESS@@UEAAJPEAEI@Z","symbol_ids":["?TransSecondary@OSF_ADDRESS@@UEAAJPEAEI@Z"]}
-{"@id":"?UnBlockNewCallsIfNecessary@OSF_SCALL@@QEAAXXZ","symbol_ids":["?UnBlockNewCallsIfNecessary@OSF_SCALL@@QEAAXXZ"]}
 {"@id":"DceErrorInqTextA","symbol_ids":["DceErrorInqTextA"]}
 {"@id":"IUnknown_QueryInterface_Proxy","symbol_ids":["IUnknown_QueryInterface_Proxy"]}
 {"@id":"I_RpcBCacheAllocate","symbol_ids":["I_RpcBCacheAllocate"]}

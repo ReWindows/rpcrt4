@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 72 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 71 member(s).
 class OSF_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -136,8 +136,8 @@ private:
     // Symbol: ?CalculateSendLength@OSF_CCALL@@AEAAKXZ
     unsigned long CalculateSendLength();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CallFailed@OSF_CCALL@@AEAAXJHH@Z
-    void CallFailed(long, int, int);
+    // Symbol: ?CallFailed@OSF_CCALL@@AEAAXJH@Z
+    void CallFailed(long, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckAsyncEpResolutionProgress@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAH@Z
     long CheckAsyncEpResolutionProgress(_RPC_MESSAGE *, int *);
@@ -186,9 +186,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z
     long ReceiveReply(rpcconn_request *, _RPC_MESSAGE *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RegisterCallForCancels@OSF_CCALL@@AEAAJXZ
-    long RegisterCallForCancels();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReserveSpaceForSecurityIfNecessary@OSF_CCALL@@AEAAJXZ
     long ReserveSpaceForSecurityIfNecessary();

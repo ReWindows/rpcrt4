@@ -4,7 +4,6 @@
 {"@id":"?HandleCommonFailure@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@HHH@Z","symbol_ids":["?HandleCommonFailure@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@HHH@Z"]}
 {"@id":"?PerformGarbageCollection@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?PerformGarbageCollection@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","PerformGarbageCollection"]}
 {"@id":"?PnpNotify@OSF_ADDRESS@@UEAAXXZ","symbol_ids":["?PnpNotify@OSF_ADDRESS@@UEAAXXZ"]}
-{"@id":"?ReferenceCredentials@CLIENT_AUTH_INFO@@QEBAXXZ","symbol_ids":["?ReferenceCredentials@CLIENT_AUTH_INFO@@QEBAXXZ"]}
 {"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z","symbol_ids":["?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"]}
 {"@id":"?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z","symbol_ids":["?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z","RPC_INTERFACE::WaitForCalls"]}
 {"@id":"NdrProxyFreeBuffer","symbol_ids":["NdrProxyFreeBuffer"]}

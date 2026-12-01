@@ -9,6 +9,6 @@
 {"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z","symbol_ids":["?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z","NdrpCompleteAsyncClientCall"]}
 {"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ","symbol_ids":["?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ","LRPC_SCALL::NotifyAssociationClosePending"]}
 {"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"]}
-{"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z","symbol_ids":["?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z","SetAutoPolicySettings"]}
+{"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z","symbol_ids":["?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"]}
 {"@id":"I_RpcBindingToStaticStringBindingW","symbol_ids":["I_RpcBindingToStaticStringBindingW"]}
 {"@id":"NdrStubGetBuffer","symbol_ids":["NdrStubGetBuffer"]}

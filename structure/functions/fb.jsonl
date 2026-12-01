@@ -3,7 +3,7 @@
 {"@id":"?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z","symbol_ids":["?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z"]}
 {"@id":"?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z","symbol_ids":["?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z"]}
 {"@id":"?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z","symbol_ids":["?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z","CellHeap::FreeCell"]}
-{"@id":"?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z","symbol_ids":["?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z","NMP_Open"]}
+{"@id":"?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z","symbol_ids":["?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z"]}
 {"@id":"?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrComplexStructComputeConformanceSetup"]}
 {"@id":"?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z","symbol_ids":["?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z","RpcpCreateResourceManager"]}
 {"@id":"IUnknown_AddRef_Proxy","symbol_ids":["IUnknown_AddRef_Proxy"]}

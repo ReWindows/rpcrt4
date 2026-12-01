@@ -1,5 +1,4 @@
 {"@id":"??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z","symbol_ids":["??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z","DCE_BINDING::DCE_BINDING"]}
-{"@id":"??1QUEUE@@QEAA@XZ","symbol_ids":["??1QUEUE@@QEAA@XZ","QUEUE::~QUEUE"]}
 {"@id":"?CallBound@LRPC_CCALL@@UEAAJH@Z","symbol_ids":["?CallBound@LRPC_CCALL@@UEAAJH@Z","LRPC_CCALL::CallBound"]}
 {"@id":"?DispatchRequest@LRPC_SCALL@@QEAAJPEAH@Z","symbol_ids":["?DispatchRequest@LRPC_SCALL@@QEAAJPEAH@Z","LRPC_SCALL::DispatchRequest"]}
 {"@id":"?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z","symbol_ids":["?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z","OSF_CCONNECTION::FreeCCall"]}
@@ -8,5 +7,4 @@
 {"@id":"?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z","symbol_ids":["?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z","NdrpSystemHandleUnmarshallCommon"]}
 {"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z","symbol_ids":["?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"]}
 {"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z","symbol_ids":["?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"]}
-{"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z","symbol_ids":["?ULongLongMult@@YAJ_K0PEA_K@Z"]}
 {"@id":"RpcServerInterfaceGroupCreateA","symbol_ids":["RpcServerInterfaceGroupCreateA"]}

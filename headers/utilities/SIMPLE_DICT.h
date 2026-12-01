@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 7 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 6 member(s).
 class SIMPLE_DICT {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,7 +22,4 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?NextWithKey@SIMPLE_DICT@@QEAAPEAXAEAIPEAI@Z
     void * NextWithKey(unsigned int &, unsigned int *);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1SIMPLE_DICT@@QEAA@XZ
-    ~SIMPLE_DICT();
 };

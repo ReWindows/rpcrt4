@@ -11,4 +11,3 @@
 {"@id":"I_RpcSystemFunction001$filt$0","symbol_ids":["I_RpcSystemFunction001$filt$0"]}
 {"@id":"NdrRpcSmSetClientToOsf","symbol_ids":["NdrRpcSmSetClientToOsf"]}
 {"@id":"OsfTowerConstruct","symbol_ids":["OsfTowerConstruct"]}
-{"@id":"SafeAllocaFreeToHeap","symbol_ids":["SafeAllocaFreeToHeap"]}

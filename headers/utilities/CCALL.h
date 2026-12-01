@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 5 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
 class CCALL {
 public:
     // Category: Method | Source: PE Export
     // Symbol: ?BindingHandleIsDestroyed@CCALL@@UEAAXXZ
     virtual void BindingHandleIsDestroyed();
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0CCALL@@QEAA@XZ
-    CCALL();
     // Category: Method | Source: PDB Internal
     // Symbol: ?IssueNotification@CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z
     virtual int IssueNotification(int);
