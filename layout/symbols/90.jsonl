@@ -12,7 +12,7 @@
 {"/rva":380168,"/size":0,"/vaddr":6442831112,"@id":"?NdrSend@@YAJPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@H@Z"}
 {"/rva":699296,"/size":224,"/vaddr":6443150240,"@id":"?NegotiateTransferSyntaxAndGetBuffer@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAU_GUID@@@Z"}
 {"/rva":745316,"/size":652,"/vaddr":6443196260,"@id":"?PipeAckReceived@LRPC_PIPE_SENDER@@QEAAJPEAU_LRPC_PIPE_ACK@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@PEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@PEA_KPEAH@Z"}
-{"/rva":678260,"/size":220,"/vaddr":6443129204,"@id":"?ReplyWithPipeFault@LRPC_SCALL@@AEAAJPEAU_LRPC_FAULT_MESSAGE@@HJ@Z"}
+{"/rva":678412,"/size":228,"/vaddr":6443129356,"@id":"?ReplyWithPipeFault@LRPC_SCALL@@AEAAJPEAU_LRPC_FAULT_MESSAGE@@HJ@Z"}
 {"/rva":230444,"/size":0,"/vaddr":6442681388,"@id":"?ValidateHeader@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@K@Z"}
 {"/procedure_size":961,"/rva":303392,"/size":961,"/vaddr":6442754336,"@id":"DCE_BINDING::DCE_BINDING#1"}
 {"/rva":723504,"/size":0,"/vaddr":6443174448,"@id":"I_RpcNsInterfaceExported"}

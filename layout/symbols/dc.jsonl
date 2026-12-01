@@ -6,7 +6,7 @@
 {"/rva":322896,"/size":80,"/vaddr":6442773840,"@id":"?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
 {"/rva":839012,"/size":172,"/vaddr":6443289956,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z"}
 {"/rva":663412,"/size":120,"/vaddr":6443114356,"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"}
-{"/rva":835040,"/size":16,"/vaddr":6443285984,"@id":"?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":836496,"/size":16,"/vaddr":6443287440,"@id":"?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":406452,"/size":0,"/vaddr":6442857396,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
 {"/rva":177760,"/size":128,"/vaddr":6442628704,"@id":"I_RpcBindingIsClientLocal"}
 {"/procedure_size":65,"/rva":198592,"/size":65,"/vaddr":6442649536,"@id":"ImplicitBindHandleMgr"}
@@ -16,4 +16,4 @@
 {"/rva":820736,"/size":48,"/vaddr":6443271680,"@id":"RpcSmEnableAllocate"}
 {"/rva":679460,"/size":172,"/vaddr":6443130404,"@id":"Template_ccxxx"}
 {"/procedure_size":252,"/rva":483728,"/size":252,"/vaddr":6442934672,"@id":"WS_SetSocketSendBuffersize"}
-{"/rva":503624,"/size":24,"/vaddr":6442954568,"@id":"wcscmp"}
+{"/rva":503612,"/size":36,"/vaddr":6442954556,"@id":"wcscmp"}

@@ -12,7 +12,7 @@
 {"/rva":481420,"/size":0,"/vaddr":6442932364,"@id":"?WS_ClientBind@@YAJ_KPEATWS_SOCKADDR@@H@Z"}
 {"/procedure_size":224,"/rva":445740,"/size":224,"/vaddr":6442896684,"@id":"LOADABLE_TRANSPORT::MapProtocol"}
 {"/rva":874944,"/size":192,"/vaddr":6443325888,"@id":"Ndr64ClientInitializeContext"}
-{"/rva":502576,"/size":24,"/vaddr":6442953520,"@id":"NdrpNsSendReceive"}
+{"/rva":502640,"/size":24,"/vaddr":6442953584,"@id":"NdrpNsSendReceive"}
 {"/procedure_size":574,"/rva":229488,"/size":574,"/vaddr":6442680432,"@id":"OSF_CCONNECTION::TransSendReceive"}
 {"/rva":199344,"/size":112,"/vaddr":6442650288,"@id":"RpcAsyncCancelCall"}
 {"/rva":485808,"/size":224,"/vaddr":6442936752,"@id":"RpcMgmtInqServerPrincNameW"}

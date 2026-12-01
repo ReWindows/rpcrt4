@@ -13,7 +13,7 @@
 {"/procedure_size":444,"/rva":405456,"/size":444,"/vaddr":6442856400,"@id":"RPC_SERVER::FindInterfaceTransfer"}
 {"/rva":200384,"/size":80,"/vaddr":6442651328,"@id":"RpcServerInterfaceGroupDeactivate"}
 {"/rva":400704,"/size":168,"/vaddr":6442851648,"@id":"RpcServerRegisterIf3"}
-{"/rva":503332,"/size":100,"/vaddr":6442954276,"@id":"__GSHandlerCheckCommon"}
+{"/rva":503320,"/size":100,"/vaddr":6442954264,"@id":"__GSHandlerCheckCommon"}
 {"/rva":1126928,"/size":0,"/vaddr":6443577872,"@id":"__imp_AuthzInitializeContextFromToken"}
 {"/rva":942480,"/size":0,"/vaddr":6443393424,"@id":"__imp_NtAlpcCancelMessage"}
 {"/rva":942320,"/size":0,"/vaddr":6443393264,"@id":"__imp_RtlAcquireResourceExclusive"}

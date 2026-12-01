@@ -11,7 +11,7 @@
 {"/rva":856080,"/size":0,"/vaddr":6443307024,"@id":"?Ndr64ClearOutParameters@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXPEAE@Z"}
 {"/rva":801988,"/size":104,"/vaddr":6443252932,"@id":"?NdrpCheckPossibleIncorrectWireFormat@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEPEAW4UDTAlignmentWorkaroundAction@@@Z"}
 {"/rva":783920,"/size":32,"/vaddr":6443234864,"@id":"?NdrpSimpleTypeInvalidMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/rva":504048,"/size":16,"/vaddr":6442954992,"@id":"I_RpcTransIsClientConnectionAsync"}
+{"/rva":504032,"/size":16,"/vaddr":6442954976,"@id":"I_RpcTransIsClientConnectionAsync"}
 {"/procedure_size":159,"/rva":186676,"/size":159,"/vaddr":6442637620,"@id":"InitializeAsyncLrpc"}
 {"/rva":172960,"/size":60,"/vaddr":6442623904,"@id":"InitializeDLL"}
 {"/procedure_size":108,"/rva":288828,"/size":108,"/vaddr":6442739772,"@id":"LRPC_CASSOCIATION::AbortAssociation"}
