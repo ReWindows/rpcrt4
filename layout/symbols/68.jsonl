@@ -8,7 +8,7 @@
 {"/rva":67232,"/size":288,"/vaddr":6442518176,"@id":"?Ndr64pEarlyCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/rva":421312,"/size":124,"/vaddr":6442872256,"@id":"?RemoveReference@OSF_BINDING@@QEAAHXZ"}
 {"/rva":630124,"/size":84,"/vaddr":6443081068,"@id":"?SignalSync@LRPC_CLIENT_IO@@QEAAXJ@Z"}
-{"/rva":837516,"/size":20,"/vaddr":6443288460,"@id":"Feature_3035072827__private_IsEnabledFallback"}
+{"/rva":837532,"/size":20,"/vaddr":6443288476,"@id":"Feature_3035072827__private_IsEnabledFallback"}
 {"/rva":432532,"/size":236,"/vaddr":6442883476,"@id":"McTemplateU0zdzj_EtwEventWriteTransfer"}
 {"/rva":947576,"/size":0,"/vaddr":6443398520,"@id":"__imp_EtwEventWriteTransfer"}
 {"/rva":946896,"/size":0,"/vaddr":6443397840,"@id":"__imp_NtAlertThreadByThreadId"}

@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":376648,"/size":80,"@id":"?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":586176,"/size":48,"@id":"?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251688,"/size":208,"@id":"?SendReceiveHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802328,"/size":20,"@id":"Feature_4001078585__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734352,"/size":48,"@id":"FreeTokenFromTransportIfNecessary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802344,"/size":20,"@id":"Feature_4001078585__private_IsEnabledFallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734368,"/size":48,"@id":"FreeTokenFromTransportIfNecessary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866496,"/size":1392,"@id":"Ndr64AsyncClientCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764384,"/size":48,"@id":"RpcServerUseProtseqExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823024,"/size":192,"@id":"RpcSsSetThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764400,"/size":48,"@id":"RpcServerUseProtseqExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823040,"/size":192,"@id":"RpcSsSetThreadHandle"}

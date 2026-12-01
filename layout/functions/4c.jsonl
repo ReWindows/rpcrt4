@@ -7,6 +7,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":443848,"/size":280,"@id":"?IssueNotification@CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698652,"/size":616,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":655668,"/size":124,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770960,"/size":64,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770976,"/size":64,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17280,"/size":144,"@id":"NdrpGetProcFormatString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702416,"/size":380,"@id":"__report_gsfailure"}

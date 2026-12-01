@@ -11,8 +11,8 @@
 {"/rva":1050688,"/size":0,"/vaddr":6443501632,"@id":"?gfRPCVerifierEnabled@@3HA"}
 {"/rva":113276,"/size":116,"/vaddr":6442564220,"@id":"EpCopyLookupHandle"}
 {"/rva":567920,"/size":256,"/vaddr":6443018864,"@id":"I_RpcOpenClientProcess"}
-{"/rva":718480,"/size":112,"/vaddr":6443169424,"@id":"RpcCertGeneratePrincipalNameW"}
+{"/rva":718496,"/size":112,"/vaddr":6443169440,"@id":"RpcCertGeneratePrincipalNameW"}
 {"/rva":1098376,"/size":0,"/vaddr":6443549320,"@id":"__imp_FreeCertificate"}
 {"/rva":947696,"/size":0,"/vaddr":6443398640,"@id":"__imp_RtlGetLastNtStatus"}
 {"/rva":1097928,"/size":0,"/vaddr":6443548872,"@id":"__imp_ntohs"}
-{"/rva":853565,"/size":12,"/vaddr":6443304509,"@id":"memmove"}
+{"/rva":853581,"/size":12,"/vaddr":6443304525,"@id":"memmove"}

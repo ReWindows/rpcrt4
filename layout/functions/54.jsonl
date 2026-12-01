@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639024,"/size":64,"@id":"?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686824,"/size":504,"@id":"?LoadRpcShim@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848672,"/size":160,"@id":"?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848688,"/size":160,"@id":"?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328716,"/size":516,"@id":"?Ndr64pPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202000,"/size":864,"@id":"?NotifyBHStateChange@LRPC_BIND_CCALL@@QEAAJW4tagLrpcBHStates@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751236,"/size":796,"@id":"?ReadPackageLegInfo@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751252,"/size":796,"@id":"?ReadPackageLegInfo@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440688,"/size":44,"@id":"?RpcpIsFatalError@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269856,"/size":1448,"@id":"?SendHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189312,"/size":272,"@id":"?SingleThreadedAddReference@REFERENCED_OBJECT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516384,"/size":112,"@id":"?StringCopyEscapeCharacters@@YAPEAGPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789392,"/size":16,"@id":"AcceptSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789408,"/size":16,"@id":"AcceptSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693424,"/size":12,"@id":"SwapTokenFromTransportIfNecessary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858482,"/size":74,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858498,"/size":74,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

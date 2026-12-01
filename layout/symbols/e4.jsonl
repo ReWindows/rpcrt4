@@ -3,7 +3,7 @@
 {"/rva":245920,"/size":56,"/vaddr":6442696864,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
 {"/rva":934360,"/size":0,"/vaddr":6443385304,"@id":"??_7LRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@6B@"}
 {"/rva":968224,"/size":0,"/vaddr":6443419168,"@id":"??_C@_1CC@MDEIIGAJ@?$AAU?$AAs?$AAe?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AAP?$AAo?$AAr?$AAt?$AAs@"}
-{"/rva":719992,"/size":48,"/vaddr":6443170936,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
+{"/rva":720008,"/size":48,"/vaddr":6443170952,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
 {"/rva":1053432,"/size":0,"/vaddr":6443504376,"@id":"?AsyncPipeCallsReceived@@3KA"}
 {"/rva":480532,"/size":420,"/vaddr":6442931476,"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z"}
 {"/rva":647512,"/size":104,"/vaddr":6443098456,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}

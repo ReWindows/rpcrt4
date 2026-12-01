@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":720496,"/size":100,"@id":"?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772256,"/size":192,"@id":"?AstLogRpcNTLMLessConnection@@YAX_N0II@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723552,"/size":72,"@id":"?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720512,"/size":100,"@id":"?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772272,"/size":192,"@id":"?AstLogRpcNTLMLessConnection@@YAX_N0II@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723568,"/size":72,"@id":"?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681680,"/size":1120,"@id":"?DoSecurityCallbackAndAccessCheck@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAU_RPC_AUDIT_DATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493216,"/size":992,"@id":"?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661604,"/size":536,"@id":"?HandlePipeAck@LRPC_BASE_CCALL@@QEAAXPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}

@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":639328,"/size":96,"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428348,"/size":316,"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612976,"/size":148,"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837464,"/size":52,"@id":"Feature_3035072827__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837480,"/size":52,"@id":"Feature_3035072827__private_IsEnabledDeviceUsageNoInline"}

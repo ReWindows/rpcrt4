@@ -4,12 +4,12 @@
 {"/rva":492492,"/size":100,"/vaddr":6442943436,"@id":"?AddRecursiveCall@LRPC_BINDING_HANDLE@@QEAAHPEAVLRPC_CCALL@@@Z"}
 {"/rva":105664,"/size":780,"/vaddr":6442556608,"@id":"?FindOrCreateAssociation@OSF_BINDING_HANDLE@@QEAAPEAVOSF_CASSOCIATION@@PEAVDCE_BINDING@@PEAVTRANS_INFO@@PEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":409680,"/size":116,"/vaddr":6442860624,"@id":"?Flush@BCACHE@@QEAAXXZ"}
-{"/rva":729064,"/size":136,"/vaddr":6443180008,"@id":"?GetBufferDo@OSF_CCALL@@QEAAJIPEAPEAX@Z"}
+{"/rva":729080,"/size":136,"/vaddr":6443180024,"@id":"?GetBufferDo@OSF_CCALL@@QEAAJIPEAPEAX@Z"}
 {"/rva":653296,"/size":32,"/vaddr":6443104240,"@id":"?GetNetworkAddressVector@OSF_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ"}
-{"/rva":782444,"/size":180,"/vaddr":6443233388,"@id":"?InitializeOutPipeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAXPEAU_LRPC_PIPE_ACK@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/rva":782460,"/size":180,"/vaddr":6443233404,"@id":"?InitializeOutPipeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAXPEAU_LRPC_PIPE_ACK@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/rva":446760,"/size":112,"/vaddr":6442897704,"@id":"?Lock@CSpinLock@@QEAAXXZ"}
 {"/rva":707616,"/size":32,"/vaddr":6443158560,"@id":"?LrpcSAssociationIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
-{"/rva":756292,"/size":236,"/vaddr":6443207236,"@id":"?ReadAuditPolicySetting@@YAJXZ"}
+{"/rva":756308,"/size":236,"/vaddr":6443207252,"@id":"?ReadAuditPolicySetting@@YAJXZ"}
 {"/rva":377136,"/size":204,"/vaddr":6442828080,"@id":"?RemoveReference@OSF_SCALL@@UEAAXXZ"}
 {"/rva":482488,"/size":60,"/vaddr":6442933432,"@id":"?RestartIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":373088,"/size":880,"/vaddr":6442824032,"@id":"?SendNextFragment@OSF_SCALL@@QEAAJXZ"}
@@ -18,8 +18,8 @@
 {"/rva":1054016,"/size":0,"/vaddr":6443504960,"@id":"?g_ExtensionPoints@@3PAU_RPC_EXTENSION_POINT_ENTRY@@A"}
 {"/rva":1053792,"/size":0,"/vaddr":6443504736,"@id":"Feature_4001078585__private_reporting"}
 {"/rva":683352,"/size":56,"/vaddr":6443134296,"@id":"McGenEventUnregister_EtwEventUnregister"}
-{"/rva":756988,"/size":100,"/vaddr":6443207932,"@id":"McTemplateU0d_EtwEventWriteTransfer"}
-{"/procedure_size":34,"/rva":854693,"/size":34,"/vaddr":6443305637,"@id":"NdrStubCall2$filt$1"}
-{"/rva":764928,"/size":48,"/vaddr":6443215872,"@id":"RpcEpRegisterA"}
+{"/rva":757004,"/size":100,"/vaddr":6443207948,"@id":"McTemplateU0d_EtwEventWriteTransfer"}
+{"/procedure_size":34,"/rva":854709,"/size":34,"/vaddr":6443305653,"@id":"NdrStubCall2$filt$1"}
+{"/rva":764944,"/size":48,"/vaddr":6443215888,"@id":"RpcEpRegisterA"}
 {"/rva":1050728,"/size":0,"/vaddr":6443501672,"@id":"__hmod__ext_ms_win_authz_context_l1_1_0_dll"}
 {"/rva":1012880,"/size":0,"/vaddr":6443463824,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}

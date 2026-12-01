@@ -8,10 +8,10 @@
 {"/rva":515876,"/size":196,"/vaddr":6442966820,"@id":"?MessageReceivedWithClosePending@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/rva":410468,"/size":108,"/vaddr":6442861412,"@id":"?RemoveAssociationDictionaryReference@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/rva":625600,"/size":96,"/vaddr":6443076544,"@id":"?ToStringBinding@OSF_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
-{"/rva":796224,"/size":32,"/vaddr":6443247168,"@id":"I_RpcSsDontSerializeContext"}
+{"/rva":796240,"/size":32,"/vaddr":6443247184,"@id":"I_RpcSsDontSerializeContext"}
 {"/rva":604592,"/size":112,"/vaddr":6443055536,"@id":"NdrByteCountPointerBufferSize"}
 {"/rva":646164,"/size":108,"/vaddr":6443097108,"@id":"RpcpDestroyEpmGroupRegistration"}
 {"/rva":947896,"/size":0,"/vaddr":6443398840,"@id":"__imp_AlpcRegisterCompletionList"}
 {"/rva":945384,"/size":0,"/vaddr":6443396328,"@id":"__imp_DuplicateHandle"}
 {"/rva":947656,"/size":0,"/vaddr":6443398600,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":71,"/rva":860226,"/size":71,"/vaddr":6443311170,"@id":"`NdrpPullPipeForClient'::`1'::filt$0"}
+{"/procedure_size":71,"/rva":860242,"/size":71,"/vaddr":6443311186,"@id":"`NdrpPullPipeForClient'::`1'::filt$0"}

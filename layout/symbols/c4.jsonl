@@ -13,11 +13,11 @@
 {"/rva":376648,"/size":80,"/vaddr":6442827592,"@id":"?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":586176,"/size":0,"/vaddr":6443037120,"@id":"?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":251688,"/size":208,"/vaddr":6442702632,"@id":"?SendReceiveHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
-{"/rva":802328,"/size":20,"/vaddr":6443253272,"@id":"Feature_4001078585__private_IsEnabledFallback"}
-{"/rva":734352,"/size":48,"/vaddr":6443185296,"@id":"FreeTokenFromTransportIfNecessary"}
+{"/rva":802344,"/size":20,"/vaddr":6443253288,"@id":"Feature_4001078585__private_IsEnabledFallback"}
+{"/rva":734368,"/size":48,"/vaddr":6443185312,"@id":"FreeTokenFromTransportIfNecessary"}
 {"/rva":866496,"/size":1392,"/vaddr":6443317440,"@id":"Ndr64AsyncClientCall"}
-{"/rva":764384,"/size":48,"/vaddr":6443215328,"@id":"RpcServerUseProtseqExA"}
-{"/rva":823024,"/size":192,"/vaddr":6443273968,"@id":"RpcSsSetThreadHandle"}
+{"/rva":764400,"/size":48,"/vaddr":6443215344,"@id":"RpcServerUseProtseqExA"}
+{"/rva":823040,"/size":192,"/vaddr":6443273984,"@id":"RpcSsSetThreadHandle"}
 {"/rva":946984,"/size":0,"/vaddr":6443397928,"@id":"__imp_NtAlpcCreateSecurityContext"}
 {"/rva":947672,"/size":0,"/vaddr":6443398616,"@id":"__imp_atoi"}
 {"/rva":1010960,"/size":0,"/vaddr":6443461904,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLN"}

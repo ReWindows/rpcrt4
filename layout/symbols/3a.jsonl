@@ -8,7 +8,7 @@
 {"/rva":609952,"/size":0,"/vaddr":6443060896,"@id":"?NdrNoopComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":666052,"/size":92,"/vaddr":6443116996,"@id":"?RemoveRecursiveCall@LRPC_BINDING_HANDLE@@QEAAXH@Z"}
 {"/rva":936904,"/size":0,"/vaddr":6443387848,"@id":"?pfnMarshallRoutines@@3QEBQ6APEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
-{"/rva":799072,"/size":52,"/vaddr":6443250016,"@id":"Feature_469475642__private_IsEnabledDeviceUsageNoInline"}
+{"/rva":799088,"/size":52,"/vaddr":6443250032,"@id":"Feature_469475642__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":878816,"/size":352,"/vaddr":6443329760,"@id":"NdrClientCall3"}
 {"/rva":631904,"/size":128,"/vaddr":6443082848,"@id":"RpcProtseqVectorFreeW"}
 {"/rva":946064,"/size":0,"/vaddr":6443397008,"@id":"__imp_ResetEvent"}

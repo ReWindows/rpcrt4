@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":227756,"/size":280,"@id":"?Query@SID_CACHE@@QEAAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137984,"/size":2688,"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696608,"/size":32,"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849392,"/size":497,"@id":"CreateNewEventEntry"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747776,"/size":52,"@id":"Feature_1611546937__private_IsEnabledDeviceUsageNoInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752672,"/size":308,"@id":"McTemplateU0zdzzjd_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849408,"/size":497,"@id":"CreateNewEventEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747792,"/size":52,"@id":"Feature_1611546937__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752688,"/size":308,"@id":"McTemplateU0zdzzjd_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24064,"/size":352,"@id":"NdrConformantStructMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853264,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853280,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702149,"/size":18,"@id":"__imp_load_AuthziLogAuditEvent"}

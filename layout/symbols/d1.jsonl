@@ -1,8 +1,8 @@
 {"/rva":963560,"/size":0,"/vaddr":6443414504,"@id":"??_C@_1CI@EHJPDAKD@?$AAT?$AAo?$AAt?$AAa?$AAl?$AAE?$AAn?$AAt?$AAr?$AAi?$AAe?$AAs?$AAF?$AAl?$AAu?$AAs@"}
 {"/rva":384704,"/size":56,"/vaddr":6442835648,"@id":"??_GLRPC_SCAUSAL_FLOW@@UEAAPEAXI@Z"}
-{"/rva":757388,"/size":36,"/vaddr":6443208332,"@id":"?AllocatePublicInfoMemory@@YAPEAX_K@Z"}
+{"/rva":757404,"/size":36,"/vaddr":6443208348,"@id":"?AllocatePublicInfoMemory@@YAPEAX_K@Z"}
 {"/rva":609088,"/size":464,"/vaddr":6443060032,"@id":"?ConvertToServerBinding@OSF_SCALL@@UEAAJPEAPEAX@Z"}
-{"/rva":824224,"/size":32,"/vaddr":6443275168,"@id":"?GetParamTypeFormat@NDR_PIPE_HELPER32@@UEAAPEBEXZ"}
+{"/rva":824240,"/size":32,"/vaddr":6443275184,"@id":"?GetParamTypeFormat@NDR_PIPE_HELPER32@@UEAAPEBEXZ"}
 {"/rva":692808,"/size":36,"/vaddr":6443143752,"@id":"?IsHTTPv2Protocol@@YAHH@Z"}
 {"/rva":543296,"/size":396,"/vaddr":6442994240,"@id":"?Ndr64ConformantVaryingArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":574656,"/size":112,"/vaddr":6443025600,"@id":"?NdrpRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
@@ -10,11 +10,11 @@
 {"/rva":1053156,"/size":0,"/vaddr":6443504100,"@id":"?OsfLingeredAssociations@@3JA"}
 {"/rva":107392,"/size":212,"/vaddr":6442558336,"@id":"?PrepareBindingHandle@OSF_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/rva":114544,"/size":312,"/vaddr":6442565488,"@id":"?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ"}
-{"/rva":745088,"/size":192,"/vaddr":6443196032,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/rva":766752,"/size":16,"/vaddr":6443217696,"@id":"?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/procedure_size":44,"/rva":858251,"/size":44,"/vaddr":6443309195,"@id":"NDRCContextMarshall$filt$0"}
+{"/rva":745104,"/size":192,"/vaddr":6443196048,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":766768,"/size":16,"/vaddr":6443217712,"@id":"?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/procedure_size":44,"/rva":858267,"/size":44,"/vaddr":6443309211,"@id":"NDRCContextMarshall$filt$0"}
 {"/rva":960208,"/size":0,"/vaddr":6443411152,"@id":"RPC_EVENTLOG_ASYNC_HWND_USE_ERR"}
-{"/rva":763632,"/size":112,"/vaddr":6443214576,"@id":"RpcNetworkInqProtseqsA"}
+{"/rva":763648,"/size":112,"/vaddr":6443214592,"@id":"RpcNetworkInqProtseqsA"}
 {"/rva":475056,"/size":60,"/vaddr":6442926000,"@id":"RpcServerInterfaceGroupActivate"}
 {"/rva":656144,"/size":140,"/vaddr":6443107088,"@id":"RpcServerRegisterIf"}
 {"/rva":946072,"/size":0,"/vaddr":6443397016,"@id":"__imp_InitializeCriticalSection"}

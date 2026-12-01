@@ -4,12 +4,12 @@
 {"/rva":514828,"/size":280,"/vaddr":6442965772,"@id":"?HandleCallbackRequest@LRPC_CASSOCIATION@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":233376,"/size":396,"/vaddr":6442684320,"@id":"?InitializeCallbackEnvironmentIfNecessary@RPC_THREAD_POOL@@CAJXZ"}
 {"/rva":401888,"/size":136,"/vaddr":6442852832,"@id":"?Insert@SIMPLE_DICT@@QEAAIPEAX@Z"}
-{"/rva":795264,"/size":160,"/vaddr":6443246208,"@id":"?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
+{"/rva":795280,"/size":160,"/vaddr":6443246224,"@id":"?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":393684,"/size":588,"/vaddr":6442844628,"@id":"?MaybeQueueCall@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAHPEAPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/rva":544704,"/size":140,"/vaddr":6442995648,"@id":"?Ndr64UserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
 {"/rva":625696,"/size":0,"/vaddr":6443076640,"@id":"?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/rva":655824,"/size":320,"/vaddr":6443106768,"@id":"?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z"}
-{"/rva":713408,"/size":128,"/vaddr":6443164352,"@id":"I_RpcServerStartService"}
+{"/rva":713424,"/size":128,"/vaddr":6443164368,"@id":"I_RpcServerStartService"}
 {"/rva":883360,"/size":704,"/vaddr":6443334304,"@id":"Ndr64pClientInit"}
 {"/rva":550304,"/size":112,"/vaddr":6443001248,"@id":"UuidEqual"}
 {"/rva":946744,"/size":0,"/vaddr":6443397688,"@id":"__imp_AlpcFreeCompletionListMessage"}

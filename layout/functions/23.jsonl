@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159264,"/size":336,"@id":"?AllocWrapper@@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580744,"/size":104,"@id":"?CompRpcpErrorAddRecord@@YAXKKG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":636704,"/size":128,"@id":"?IsMyAssocGroupId@OSF_ASSOCIATION@@QEAAHKPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845872,"/size":80,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845888,"/size":80,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126352,"/size":464,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503904,"/size":336,"@id":"MesHandleFree"}

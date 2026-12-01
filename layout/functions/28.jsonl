@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":465704,"/size":160,"@id":"??1SECURITY_CONTEXT@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772860,"/size":84,"@id":"?AllocateCellSection@CellHeap@@AEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772876,"/size":84,"@id":"?AllocateCellSection@CellHeap@@AEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455720,"/size":2980,"@id":"?AssociationRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234776,"/size":708,"@id":"?FetchViewsForFreeing@LRPC_VIEW_CACHE_BASE@@QEAAXHPEAU_LIST_ENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375164,"/size":32,"@id":"?GetAuthLevel@OSF_SCALL@@QEAAKXZ"}
@@ -7,12 +7,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":871360,"/size":3280,"@id":"?Ndr64StubWorker@@YAJPEAX0PEAU_RPC_MESSAGE@@PEAU_MIDL_SERVER_INFO_@@PEBQ6AJXZPEAU_MIDL_SYNTAX_INFO@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97072,"/size":92,"@id":"?RpcpErrorAddRecord@@YAXKJGKFK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110340,"/size":1712,"@id":"?SendReservedMessage@LRPC_CASSOCIATION@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746928,"/size":64,"@id":"?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746944,"/size":64,"@id":"?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233296,"/size":80,"@id":"?TrySubmitWork@RPC_THREAD_POOL@@SAJP6AXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":589580,"/size":852,"@id":"?WS_ClientBind@@YAJ_KPEATWS_SOCKADDR@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802204,"/size":52,"@id":"Feature_3837496632__private_IsEnabledDeviceUsageNoInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802220,"/size":52,"@id":"Feature_3837496632__private_IsEnabledDeviceUsageNoInline"}
 {"/cfg_edges":[],"/instructions":[],"/rva":864592,"/size":176,"@id":"Ndr64ClientInitializeContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821248,"/size":32,"@id":"NdrpNsSendReceive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821264,"/size":32,"@id":"NdrpNsSendReceive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366544,"/size":208,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":467024,"/size":252,"@id":"RpcMgmtInqServerPrincNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703796,"/size":18,"@id":"__imp_load_GetAddrInfoW"}

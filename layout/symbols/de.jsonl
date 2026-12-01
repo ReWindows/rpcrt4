@@ -12,7 +12,7 @@
 {"/rva":540388,"/size":156,"/vaddr":6442991332,"@id":"?ShiftRecordBy@LRPC_SCROLLING_RECORD@@IEAAHKH@Z"}
 {"/rva":615264,"/size":128,"/vaddr":6443066208,"@id":"?TransAsyncReceive@OSF_SCONNECTION@@UEAAJXZ"}
 {"/rva":970896,"/size":0,"/vaddr":6443421840,"@id":"Feature_3837496632_logged_traits"}
-{"/rva":807184,"/size":112,"/vaddr":6443258128,"@id":"NdrStubInitializeMarshall"}
+{"/rva":807200,"/size":112,"/vaddr":6443258144,"@id":"NdrStubInitializeMarshall"}
 {"/rva":1032548,"/size":0,"/vaddr":6443483492,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
 {"/rva":700850,"/size":18,"/vaddr":6443151794,"@id":"__imp_load_SspiGetComputerNameForSPN"}
-{"/procedure_size":71,"/rva":860149,"/size":71,"/vaddr":6443311093,"@id":"`NdrReadPipeElements'::`1'::filt$0"}
+{"/procedure_size":71,"/rva":860165,"/size":71,"/vaddr":6443311109,"@id":"`NdrReadPipeElements'::`1'::filt$0"}

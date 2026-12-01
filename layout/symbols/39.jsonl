@@ -1,9 +1,9 @@
 {"/rva":967528,"/size":0,"/vaddr":6443418472,"@id":"??_C@_1CI@NIFHINLK@?$AAB?$AAr?$AAe?$AAa?$AAk?$AAO?$AAn?$AAS?$AAu?$AAs?$AAp?$AAe?$AAn?$AAd?$AA?$DN?$AAt@"}
 {"/rva":959080,"/size":0,"/vaddr":6443410024,"@id":"??_C@_1O@PHBPFLKB@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_@"}
 {"/rva":450232,"/size":200,"/vaddr":6442901176,"@id":"?AbortConnection@OSF_SCONNECTION@@QEAAXXZ"}
-{"/rva":723168,"/size":384,"/vaddr":6443174112,"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/rva":723184,"/size":384,"/vaddr":6443174128,"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/rva":576052,"/size":192,"/vaddr":6443026996,"@id":"?AttemptRetry@LRPC_BIND_CCALL@@QEAAHJ@Z"}
-{"/rva":839476,"/size":140,"/vaddr":6443290420,"@id":"?CancelAddressChangeRequestIfNecessary@TransportProtocol@@AEAAXHH@Z"}
+{"/rva":839492,"/size":140,"/vaddr":6443290436,"@id":"?CancelAddressChangeRequestIfNecessary@TransportProtocol@@AEAAXHH@Z"}
 {"/rva":120928,"/size":1472,"/vaddr":6442571872,"@id":"?DoAsyncSend@LRPC_BASE_CCALL@@IEAAJH@Z"}
 {"/rva":694252,"/size":140,"/vaddr":6443145196,"@id":"?GetServerPrincipalName@OSF_SCALL@@QEAAJKPEAPEAG@Z"}
 {"/rva":705936,"/size":0,"/vaddr":6443156880,"@id":"?ImpersonateClientContainer@SCALL@@UEAAJXZ"}
@@ -13,9 +13,9 @@
 {"/rva":1053360,"/size":0,"/vaddr":6443504304,"@id":"?NoSecCallbackCallsReceived@@3KA"}
 {"/rva":556564,"/size":196,"/vaddr":6443007508,"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/rva":428264,"/size":84,"/vaddr":6442879208,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
-{"/rva":835856,"/size":320,"/vaddr":6443286800,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
-{"/rva":762032,"/size":432,"/vaddr":6443212976,"@id":"I_RpcServerUseProtseq2A"}
-{"/rva":798192,"/size":112,"/vaddr":6443249136,"@id":"NdrPartialIgnoreClientMarshall"}
+{"/rva":835872,"/size":320,"/vaddr":6443286816,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
+{"/rva":762048,"/size":432,"/vaddr":6443212992,"@id":"I_RpcServerUseProtseq2A"}
+{"/rva":798208,"/size":112,"/vaddr":6443249152,"@id":"NdrPartialIgnoreClientMarshall"}
 {"/rva":609952,"/size":0,"/vaddr":6443060896,"@id":"NdrServerInitializeMarshall"}
-{"/rva":763280,"/size":64,"/vaddr":6443214224,"@id":"RpcBindingInqAuthInfoA"}
+{"/rva":763296,"/size":64,"/vaddr":6443214240,"@id":"RpcBindingInqAuthInfoA"}
 {"/rva":701547,"/size":18,"/vaddr":6443152491,"@id":"__imp_load_WSARecv"}
