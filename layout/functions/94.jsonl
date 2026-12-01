@@ -1,2 +1,15 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":708864,"/size":40,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":586360,"/size":100,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":30880,"/size":1240,"@id":"sub_000078A0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":122080,"/size":48,"@id":"sub_0001DCE0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129688,"/size":1639,"@id":"sub_0001FA98"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276824,"/size":100,"@id":"sub_00043958"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316720,"/size":254,"@id":"sub_0004D530"}
+{"/cfg_edges":[],"/instructions":[],"/rva":564604,"/size":204,"@id":"sub_00089D7C"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634052,"/size":183,"@id":"sub_0009ACC4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675488,"/size":58,"@id":"sub_000A4EA0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697004,"/size":32,"@id":"sub_000AA2AC"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720416,"/size":8,"@id":"sub_000AFE20"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766816,"/size":7,"@id":"sub_000BB360"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785012,"/size":76,"@id":"sub_000BFA74"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787512,"/size":492,"@id":"sub_000C0438"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797936,"/size":8,"@id":"sub_000C2CF0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843668,"/size":588,"@id":"sub_000CDF94"}

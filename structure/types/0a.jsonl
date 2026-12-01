@@ -1,1 +1,0 @@
-{"@id":"LRPC_BASE_RETRY_THUNK","confidence":"certain","evidence_symbol":"?ResolveEndpoint@LRPC_BASE_BINDING_HANDLE@@QEAAJPEAVLRPC_CLIENT_IO@@PEAU_RPC_CLIENT_INTERFACE@@HK@Z","identity":"constructor","kind":"allocation-size-evidence","name":"LRPC_BASE_RETRY_THUNK","size":64,"source":"pe-allocation-constructor-dataflow"}

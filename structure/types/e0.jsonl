@@ -1,1 +1,0 @@
-{"@id":"LRPC_C_OUT_SENT_PIPE_BUFFER_INFO","confidence":"certain","evidence_symbol":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_C_OUT_SENT_PIPE_BUFFER_INFO","size":200,"source":"pe-allocation-vftable-dataflow"}
