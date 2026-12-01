@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":194884,"/size":144,"@id":"?BasePrepareForRetry@LRPC_BASE_BINDING_HANDLE@@QEAAJJPEAVLRPC_BIND_CCALL@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700028,"/size":116,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700044,"/size":116,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204704,"/size":48,"@id":"?FreeEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250084,"/size":63,"@id":"?InvokeCallback@LRPC_CLIENT_IO@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445660,"/size":68,"@id":"?IsAccessDeniedError@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37952,"/size":913,"@id":"?Ndr64ConformantStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404844,"/size":187,"@id":"?NdrpValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325832,"/size":167,"@id":"?ReserveSpaceForSecurityIfNecessary@OSF_CCALL@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784000,"/size":32,"@id":"?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784016,"/size":32,"@id":"?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319112,"/size":17,"@id":"?TakeOffQueue@QUEUE@@QEAAPEAXPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738864,"/size":48,"@id":"RpcBindingSetAuthInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739824,"/size":400,"@id":"RpcServerUseProtseqIfExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738880,"/size":48,"@id":"RpcBindingSetAuthInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739840,"/size":400,"@id":"RpcServerUseProtseqIfExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505665,"/size":32,"@id":"`NdrSystemHandleFree'::`1'::filt$0"}
