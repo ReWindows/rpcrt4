@@ -2,15 +2,15 @@
 {"/rva":1002224,"/size":0,"/vaddr":6443453168,"@id":"??_C@_1BI@FCMLLAGN@?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":332268,"/size":0,"/vaddr":6442783212,"@id":"?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIPEAHK@Z"}
 {"/rva":241016,"/size":0,"/vaddr":6442691960,"@id":"?Init@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAJXZ"}
-{"/rva":777740,"/size":112,"/vaddr":6443228684,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
-{"/rva":700896,"/size":0,"/vaddr":6443151840,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
+{"/rva":777820,"/size":112,"/vaddr":6443228764,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
+{"/rva":700976,"/size":0,"/vaddr":6443151920,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
 {"/rva":354464,"/size":0,"/vaddr":6442805408,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/rva":202480,"/size":80,"/vaddr":6442653424,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
 {"/procedure_size":387,"/rva":33872,"/size":387,"/vaddr":6442484816,"@id":"InitializeRpcAllocator"}
 {"/procedure_size":409,"/rva":231504,"/size":409,"/vaddr":6442682448,"@id":"LRPC_FAST_BINDING_HANDLE::`scalar deleting destructor'"}
-{"/procedure_size":310,"/rva":447456,"/size":310,"/vaddr":6442898400,"@id":"OSF_ADDRESS::DestroyContextHandlesForInterface"}
+{"/procedure_size":310,"/rva":447536,"/size":310,"/vaddr":6442898480,"@id":"OSF_ADDRESS::DestroyContextHandlesForInterface"}
 {"/procedure_size":200,"/rva":345956,"/size":200,"/vaddr":6442796900,"@id":"OSF_CCALL::ActuallyProcessPDU"}
 {"/rva":1103864,"/size":0,"/vaddr":6443554808,"@id":"__hmod__api_ms_win_security_sddl_l1_1_0_dll"}
-{"/rva":466976,"/size":12,"/vaddr":6442917920,"@id":"__imp_load_AuthzInitializeContextFromSid"}
+{"/rva":467056,"/size":12,"/vaddr":6442918000,"@id":"__imp_load_AuthzInitializeContextFromSid"}
 {"/rva":1003624,"/size":0,"/vaddr":6443454568,"@id":"__pfnDefaultDliFailureHook2"}
-{"/rva":467248,"/size":32,"/vaddr":6442918192,"@id":"__security_check_cookie"}
+{"/rva":467328,"/size":32,"/vaddr":6442918272,"@id":"__security_check_cookie"}
