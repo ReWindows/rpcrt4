@@ -1,10 +1,10 @@
-{"/rva":676320,"/size":276,"/vaddr":6443127264,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
+{"/rva":676336,"/size":276,"/vaddr":6443127280,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
 {"/rva":904948,"/size":0,"/vaddr":6443355892,"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"}
-{"/rva":831888,"/size":160,"/vaddr":6443282832,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":833712,"/size":208,"/vaddr":6443284656,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":831904,"/size":160,"/vaddr":6443282848,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":833728,"/size":208,"/vaddr":6443284672,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":343524,"/size":0,"/vaddr":6442794468,"@id":"?NdrMesTypeFree@@YAXPEAXPEBU_MIDL_STUB_DESC@@PEBE0@Z"}
-{"/rva":834400,"/size":48,"/vaddr":6443285344,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":826752,"/size":112,"/vaddr":6443277696,"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":834416,"/size":48,"/vaddr":6443285360,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":826768,"/size":112,"/vaddr":6443277712,"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":214272,"/size":0,"/vaddr":6442665216,"@id":"?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":152496,"/size":0,"/vaddr":6442603440,"@id":"?ParseAndCopyEndpointField@@YAJPEAPEAGPEAG@Z"}
 {"/rva":198056,"/size":0,"/vaddr":6442649000,"@id":"?RestoreOldThreadToken@@YAXPEAX@Z"}
@@ -17,4 +17,4 @@
 {"/procedure_size":882,"/rva":239712,"/size":882,"/vaddr":6442690656,"@id":"RPC_INTERFACE::DispatchToStubWithObject"}
 {"/rva":961424,"/size":0,"/vaddr":6443412368,"@id":"__imp_FormatMessageW"}
 {"/rva":963128,"/size":0,"/vaddr":6443414072,"@id":"__imp_RtlCheckForOrphanedCriticalSections"}
-{"/procedure_size":85,"/rva":811913,"/size":85,"/vaddr":6443262857,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}
+{"/procedure_size":85,"/rva":811929,"/size":85,"/vaddr":6443262873,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}

@@ -1,12 +1,12 @@
 {"/rva":297576,"/size":0,"/vaddr":6442748520,"@id":"??1OSF_CASSOCIATION@@UEAA@XZ"}
 {"/rva":437072,"/size":48,"/vaddr":6442888016,"@id":"?AssociationReady@LRPC_FAST_BINDING_HANDLE@@EEAAXXZ"}
 {"/rva":427496,"/size":252,"/vaddr":6442878440,"@id":"?DeleteFlowsFromRequest@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_DELETE_FLOW_INFO@@K@Z"}
-{"/rva":875792,"/size":100,"/vaddr":6443326736,"@id":"?DuplicateStringA@@YAPEADPEBD@Z"}
-{"/rva":465272,"/size":0,"/vaddr":6442916216,"@id":"?GetPackageLegCount@@YA?AW4PACKAGE_LEG_COUNT@@K@Z"}
+{"/rva":875808,"/size":100,"/vaddr":6443326752,"@id":"?DuplicateStringA@@YAPEADPEBD@Z"}
+{"/rva":465288,"/size":0,"/vaddr":6442916232,"@id":"?GetPackageLegCount@@YA?AW4PACKAGE_LEG_COUNT@@K@Z"}
 {"/rva":436112,"/size":0,"/vaddr":6442887056,"@id":"?InquireTransportType@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}
 {"/rva":436112,"/size":0,"/vaddr":6442887056,"@id":"?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"}
-{"/rva":851808,"/size":220,"/vaddr":6443302752,"@id":"?NdrpPipesInitialize32@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
-{"/rva":771612,"/size":168,"/vaddr":6443222556,"@id":"?PrepareForCallbackIfNecessary@LRPC_CASSOCIATION@@QEAAJXZ"}
+{"/rva":851824,"/size":220,"/vaddr":6443302768,"@id":"?NdrpPipesInitialize32@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
+{"/rva":771628,"/size":168,"/vaddr":6443222572,"@id":"?PrepareForCallbackIfNecessary@LRPC_CASSOCIATION@@QEAAJXZ"}
 {"/rva":298780,"/size":144,"/vaddr":6442749724,"@id":"?RpcpErrorAddRecord@@YAXKJGKFKK@Z"}
 {"/rva":1089408,"/size":0,"/vaddr":6443540352,"@id":"?SecuritySupportLoaded@@3HA"}
 {"/rva":1090072,"/size":0,"/vaddr":6443541016,"@id":"?g_NotificationHandle@@3PEAXEA"}
@@ -15,6 +15,6 @@
 {"/procedure_size":150,"/rva":300316,"/size":150,"/vaddr":6442751260,"@id":"LRPC_BIND_CCALL::AttemptRetry"}
 {"/procedure_size":1708,"/rva":69072,"/size":1708,"/vaddr":6442520016,"@id":"Ndr64ConformantArrayMarshall"}
 {"/rva":43536,"/size":256,"/vaddr":6442494480,"@id":"NdrConformantArrayMarshall"}
-{"/rva":817968,"/size":80,"/vaddr":6443268912,"@id":"NdrProxySendReceive"}
+{"/rva":817984,"/size":80,"/vaddr":6443268928,"@id":"NdrProxySendReceive"}
 {"/rva":962032,"/size":0,"/vaddr":6443412976,"@id":"__imp_GetTickCount64"}
 {"/rva":1053208,"/size":0,"/vaddr":6443504152,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

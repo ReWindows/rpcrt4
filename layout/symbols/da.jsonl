@@ -4,7 +4,7 @@
 {"/rva":295912,"/size":0,"/vaddr":6442746856,"@id":"?FreeCCall@OSF_CCALL@@QEAAXJ@Z"}
 {"/rva":435904,"/size":0,"/vaddr":6442886848,"@id":"?GetDefaultEffectiveOnly@LRPC_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":300096,"/size":0,"/vaddr":6442751040,"@id":"?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
-{"/rva":479868,"/size":0,"/vaddr":6442930812,"@id":"?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z"}
+{"/rva":479884,"/size":0,"/vaddr":6442930828,"@id":"?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z"}
 {"/rva":87920,"/size":0,"/vaddr":6442538864,"@id":"?Ndr64UnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":222032,"/size":44,"/vaddr":6442672976,"@id":"?Next@SIMPLE_DICT@@QEAAPEAXAEAI@Z"}
 {"/rva":403928,"/size":0,"/vaddr":6442854872,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
@@ -12,8 +12,8 @@
 {"/rva":256428,"/size":0,"/vaddr":6442707372,"@id":"?SetSendBufferSizeIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/rva":435920,"/size":0,"/vaddr":6442886864,"@id":"?ToStringBinding@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/procedure_size":120,"/rva":378124,"/size":120,"/vaddr":6442829068,"@id":"RPC_THREAD_POOL::CreateTimer"}
-{"/rva":696816,"/size":96,"/vaddr":6443147760,"@id":"RpcBindingReset"}
-{"/rva":487076,"/size":44,"/vaddr":6442938020,"@id":"_DllMainCRTStartupForGS2"}
+{"/rva":696832,"/size":96,"/vaddr":6443147776,"@id":"RpcBindingReset"}
+{"/rva":487092,"/size":44,"/vaddr":6442938036,"@id":"_DllMainCRTStartupForGS2"}
 {"/rva":1072496,"/size":0,"/vaddr":6443523440,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
 {"/rva":1073036,"/size":0,"/vaddr":6443523980,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":961440,"/size":0,"/vaddr":6443412384,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

@@ -3,11 +3,11 @@
 {"/rva":435904,"/size":0,"/vaddr":6442886848,"@id":"?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":430000,"/size":0,"/vaddr":6442880944,"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z"}
 {"/rva":362304,"/size":208,"/vaddr":6442813248,"@id":"?Ndr64UserMarshallBufferSizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":847428,"/size":124,"/vaddr":6443298372,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
-{"/rva":741716,"/size":144,"/vaddr":6443192660,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
+{"/rva":847444,"/size":124,"/vaddr":6443298388,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
+{"/rva":741732,"/size":144,"/vaddr":6443192676,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
 {"/rva":150464,"/size":0,"/vaddr":6442601408,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
 {"/procedure_size":357,"/rva":216204,"/size":357,"/vaddr":6442667148,"@id":"CLIENT_IO_PROVIDER::SignalAllIos"}
-{"/procedure_size":54,"/rva":483648,"/size":54,"/vaddr":6442934592,"@id":"COMMON_AddressChangeThreadPoolCallback"}
+{"/procedure_size":54,"/rva":483664,"/size":54,"/vaddr":6442934608,"@id":"COMMON_AddressChangeThreadPoolCallback"}
 {"/procedure_size":162,"/rva":434128,"/size":162,"/vaddr":6442885072,"@id":"LRPC_BASE_CCALL::HandleCancelMessage"}
 {"/procedure_size":116,"/rva":324320,"/size":116,"/vaddr":6442775264,"@id":"LRPC_CCALL::NotifyPreStateChange"}
 {"/rva":1090240,"/size":0,"/vaddr":6443541184,"@id":"Microsoft_Windows_RPCEnableBits"}
@@ -16,4 +16,4 @@
 {"/procedure_size":35,"/rva":399580,"/size":35,"/vaddr":6442850524,"@id":"SetThreadSecurityContext"}
 {"/rva":963392,"/size":0,"/vaddr":6443414336,"@id":"__imp_NtWaitForAlertByThreadId"}
 {"/rva":961480,"/size":0,"/vaddr":6443412424,"@id":"__imp_VirtualProtect"}
-{"/procedure_size":37,"/rva":495834,"/size":37,"/vaddr":6442946778,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}
+{"/procedure_size":37,"/rva":495850,"/size":37,"/vaddr":6442946794,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}

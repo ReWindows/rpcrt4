@@ -1,4 +1,4 @@
-{"/rva":475076,"/size":92,"/vaddr":6442926020,"@id":"??0IP_ADDRESS_RESOLVER@@QEAA@PEAGW4tagClientOrServer@@W4tagIPVersionToUse@@@Z"}
+{"/rva":475092,"/size":92,"/vaddr":6442926036,"@id":"??0IP_ADDRESS_RESOLVER@@QEAA@PEAGW4tagClientOrServer@@W4tagIPVersionToUse@@@Z"}
 {"/rva":980088,"/size":0,"/vaddr":6443431032,"@id":"??_C@_17JGBLHMKF@?$AA5?$AA9?$AA3?$AA?$AA@"}
 {"/rva":264380,"/size":0,"/vaddr":6442715324,"@id":"?AddAssociation@OSF_ADDRESS@@QEAAHPEAVOSF_ASSOCIATION@@@Z"}
 {"/rva":423248,"/size":0,"/vaddr":6442874192,"@id":"?CleanupIdleSContexts@LRPC_ADDRESS@@EEAAXXZ"}
@@ -8,5 +8,5 @@
 {"/procedure_size":138,"/rva":287224,"/size":138,"/vaddr":6442738168,"@id":"CloneEEInfoChain"}
 {"/procedure_size":202,"/rva":328276,"/size":202,"/vaddr":6442779220,"@id":"LRPC_SCALL::AsyncSendFailure"}
 {"/procedure_size":103,"/rva":236192,"/size":103,"/vaddr":6442687136,"@id":"OSF_SCALL::GetBuffer"}
-{"/rva":843920,"/size":32,"/vaddr":6443294864,"@id":"RpcSmFree"}
+{"/rva":843936,"/size":32,"/vaddr":6443294880,"@id":"RpcSmFree"}
 {"/procedure_size":643,"/rva":159412,"/size":643,"/vaddr":6442610356,"@id":"RpcpNormalizeSecurityDescriptor"}

@@ -1,10 +1,10 @@
-{"/rva":780496,"/size":72,"/vaddr":6443231440,"@id":"?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":487864,"/size":312,"/vaddr":6442938808,"@id":"?CallFailed@OSF_CCALL@@AEAAXJHH@Z"}
+{"/rva":780512,"/size":72,"/vaddr":6443231456,"@id":"?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":487880,"/size":312,"/vaddr":6442938824,"@id":"?CallFailed@OSF_CCALL@@AEAAXJHH@Z"}
 {"/rva":436208,"/size":32,"/vaddr":6442887152,"@id":"?Cancel@OSF_CCALL@@UEAAJPEAX@Z"}
 {"/rva":332848,"/size":0,"/vaddr":6442783792,"@id":"?FreeWrapper@@YAXPEAX@Z"}
 {"/rva":370272,"/size":32,"/vaddr":6442821216,"@id":"?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"}
-{"/rva":679992,"/size":200,"/vaddr":6443130936,"@id":"?ImpersonateClient@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
-{"/rva":738672,"/size":68,"/vaddr":6443189616,"@id":"?LinkToInterfaceIfNecessary@RPC_ADDRESS@@QEAAHPEAVMTMLinkSymmetric@@@Z"}
+{"/rva":680008,"/size":200,"/vaddr":6443130952,"@id":"?ImpersonateClient@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
+{"/rva":738688,"/size":68,"/vaddr":6443189632,"@id":"?LinkToInterfaceIfNecessary@RPC_ADDRESS@@QEAAHPEAVMTMLinkSymmetric@@@Z"}
 {"/rva":244232,"/size":340,"/vaddr":6442695176,"@id":"?LrpcDeleteLingeringAssociations@LRPC_CASSOCIATION@@SAXXZ"}
 {"/rva":1089728,"/size":0,"/vaddr":6443540672,"@id":"?SyncCallsMade@@3KA"}
 {"/rva":14760,"/size":0,"/vaddr":6442465704,"@id":"?ThreadHandle@THREAD@@QEAAPEAXXZ"}
@@ -16,5 +16,5 @@
 {"/rva":305440,"/size":44,"/vaddr":6442756384,"@id":"RpcServerInterfaceGroupClose"}
 {"/procedure_size":485,"/rva":446740,"/size":485,"/vaddr":6442897684,"@id":"SECURITY_CONTEXT::InitializeThirdLeg"}
 {"/rva":1090744,"/size":0,"/vaddr":6443541688,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUgizmhUxlnnlmUwzbglmzUlyquivUznwGEUkivxlnkOlyq@rpctrans"}
-{"/procedure_size":101,"/rva":803744,"/size":101,"/vaddr":6443254688,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/procedure_size":101,"/rva":803760,"/size":101,"/vaddr":6443254704,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/rva":959360,"/size":0,"/vaddr":6443410304,"@id":"pfnMarshallRoutines"}
