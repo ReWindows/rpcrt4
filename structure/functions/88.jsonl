@@ -8,3 +8,4 @@
 {"@id":"?SetSelectiveBindingBuffer@@YAKKPEAX@Z","symbol_ids":["?SetSelectiveBindingBuffer@@YAKKPEAX@Z"]}
 {"@id":"NdrpClientUnMarshal","symbol_ids":["NdrpClientUnMarshal"]}
 {"@id":"NdrpProxyGetBuffer","symbol_ids":["NdrpProxyGetBuffer"]}
+{"@id":"__imp_load_CredUnmarshalTargetInfo","symbol_ids":["__imp_load_CredUnmarshalTargetInfo"]}
