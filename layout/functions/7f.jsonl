@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456444,"/size":84,"@id":"?FindSecurityContext@OSF_SCONNECTION@@QEAAPEAVSSECURITY_CONTEXT@@KKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474180,"/size":108,"@id":"?IsSecureClient@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362812,"/size":125,"@id":"?IssueNotificationMain@CALL@@IEAAXW4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@W4_RPC_ASYNC_EVENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786256,"/size":112,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786336,"/size":112,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23304,"/size":575,"@id":"?NdrpUnionMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704724,"/size":176,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317456,"/size":768,"@id":"NdrpClientInit"}

@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":709776,"/size":128,"@id":"I_RpcBindingInqMarshalledTargetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681056,"/size":48,"@id":"I_RpcMgmtEnableDedicatedThreadPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148832,"/size":80,"@id":"NdrVaryingArrayFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797056,"/size":128,"@id":"NdrpCreateProxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797136,"/size":128,"@id":"NdrpCreateProxy"}

@@ -5,11 +5,11 @@
 {"/rva":495936,"/size":136,"/vaddr":6442946880,"@id":"?GenerateCorrelationID@LRPC_CCALL@@UEAAXAEAU_GUID@@@Z"}
 {"/rva":386112,"/size":52,"/vaddr":6442837056,"@id":"?Lookup@?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAPEAU_REFID_TO_FULLPTR_ELEMENT@@_K@Z"}
 {"/rva":22048,"/size":160,"/vaddr":6442472992,"@id":"?Ndr64PointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/rva":821652,"/size":212,"/vaddr":6443272596,"@id":"?NdrpArrayElements@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":832432,"/size":48,"/vaddr":6443283376,"@id":"?NdrpEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":821732,"/size":212,"/vaddr":6443272676,"@id":"?NdrpArrayElements@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":832512,"/size":48,"/vaddr":6443283456,"@id":"?NdrpEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?NdrpNoopFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":1069148,"/size":0,"/vaddr":6443520092,"@id":"?PrivatePool@RPC_THREAD_POOL@@0HA"}
-{"/rva":677392,"/size":0,"/vaddr":6443128336,"@id":"?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":678880,"/size":0,"/vaddr":6443129824,"@id":"?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":1070008,"/size":0,"/vaddr":6443520952,"@id":"?RpcEvents@@3PEAURPC_EVENT@@EA"}
 {"/rva":1070272,"/size":0,"/vaddr":6443521216,"@id":"?RpcSsDefaults@@3U_MALLOC_FREE_STRUCT@@A"}
 {"/rva":459600,"/size":0,"/vaddr":6442910544,"@id":"?SendReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
@@ -24,5 +24,5 @@
 {"/procedure_size":289,"/rva":230148,"/size":289,"/vaddr":6442681092,"@id":"OSF_CCONNECTION::TransOpen"}
 {"/rva":966680,"/size":0,"/vaddr":6443417624,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
 {"/rva":187536,"/size":80,"/vaddr":6442638480,"@id":"RpcServerUseProtseqEpW"}
-{"/rva":503432,"/size":156,"/vaddr":6442954376,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":503420,"/size":156,"/vaddr":6442954364,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":500128,"/size":12,"/vaddr":6442951072,"@id":"_guard_check_icall_nop"}

@@ -1,6 +1,6 @@
-{"/rva":804552,"/size":301,"/vaddr":6443255496,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/rva":819088,"/size":108,"/vaddr":6443270032,"@id":"?GetAllocContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
-{"/rva":504512,"/size":0,"/vaddr":6442955456,"@id":"?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
+{"/rva":804632,"/size":301,"/vaddr":6443255576,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":819168,"/size":108,"/vaddr":6443270112,"@id":"?GetAllocContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
+{"/rva":504464,"/size":0,"/vaddr":6442955408,"@id":"?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
 {"/rva":777892,"/size":44,"/vaddr":6443228836,"@id":"?IsClientIoInList@CLIENT_IO_PROVIDER@@IEAAHPEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":190712,"/size":0,"/vaddr":6442641656,"@id":"?LrpcCreateRpcAddress@@YAPEAVRPC_ADDRESS@@XZ"}
 {"/rva":700024,"/size":712,"/vaddr":6443150968,"@id":"?ProcessResponse@OSF_CCALL@@AEAAJPEAUrpcconn_response@@PEAU_RPC_MESSAGE@@PEAH@Z"}
@@ -11,11 +11,11 @@
 {"/rva":1066784,"/size":0,"/vaddr":6443517728,"@id":"?pRpcSsDefaults@@3PEAU_MALLOC_FREE_STRUCT@@EA"}
 {"/rva":453936,"/size":100,"/vaddr":6442904880,"@id":"I_RpcBindingInqSecurityContextKeyInfo"}
 {"/procedure_size":193,"/rva":16880,"/size":193,"/vaddr":6442467824,"@id":"I_RpcOpenClientThread"}
-{"/rva":787424,"/size":144,"/vaddr":6443238368,"@id":"NdrEncapsulatedUnionBufferSize"}
+{"/rva":787504,"/size":144,"/vaddr":6443238448,"@id":"NdrEncapsulatedUnionBufferSize"}
 {"/rva":783216,"/size":128,"/vaddr":6443234160,"@id":"NdrEncapsulatedUnionFree"}
-{"/rva":820944,"/size":32,"/vaddr":6443271888,"@id":"RpcSmSwapClientAllocFree"}
+{"/rva":821024,"/size":32,"/vaddr":6443271968,"@id":"RpcSmSwapClientAllocFree"}
 {"/procedure_size":53,"/rva":213440,"/size":53,"/vaddr":6442664384,"@id":"RpcpPurgeAndSetEEInfo"}
 {"/procedure_size":40,"/rva":232216,"/size":40,"/vaddr":6442683160,"@id":"SwapTokenIfNecessary"}
 {"/rva":1028956,"/size":0,"/vaddr":6443479900,"@id":"__DELAY_IMPORT_DESCRIPTOR_WS2_32_dll"}
 {"/rva":942528,"/size":0,"/vaddr":6443393472,"@id":"__imp_RtlGetCurrentProcessorNumber"}
-{"/procedure_size":51,"/rva":791112,"/size":51,"/vaddr":6443242056,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}
+{"/procedure_size":51,"/rva":791192,"/size":51,"/vaddr":6443242136,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}

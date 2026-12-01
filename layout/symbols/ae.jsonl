@@ -1,7 +1,7 @@
 {"/rva":466776,"/size":0,"/vaddr":6442917720,"@id":"??0CellSection@@AEAA@PEAJPEAXPEAVCellHeap@@PEAK@Z"}
 {"/rva":749324,"/size":104,"/vaddr":6443200268,"@id":"??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z"}
 {"/rva":950644,"/size":0,"/vaddr":6443401588,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2?$AA?$AA@"}
-{"/rva":504464,"/size":0,"/vaddr":6442955408,"@id":"?CleanupSystemHandles@CALL@@UEAAHK@Z"}
+{"/rva":504496,"/size":0,"/vaddr":6442955440,"@id":"?CleanupSystemHandles@CALL@@UEAAHK@Z"}
 {"/rva":458080,"/size":32,"/vaddr":6442909024,"@id":"?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
 {"/rva":754612,"/size":192,"/vaddr":6443205556,"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ"}
 {"/procedure_size":194,"/rva":376000,"/size":194,"/vaddr":6442826944,"@id":"CLIENT_AUTH_INFO::IsSupportedAuthInfo"}

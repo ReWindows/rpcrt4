@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":175312,"/size":136,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198064,"/size":118,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491556,"/size":137,"@id":"?RpcpCopyUuidVector@@YAJPEAPEAU_UUID_VECTOR@@PEBU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838752,"/size":112,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838832,"/size":112,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120112,"/size":2784,"@id":"NdrComplexStructMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253344,"/size":96,"@id":"RpcBindingToStringBindingA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":885025,"/size":66,"@id":"`Ndr64AsyncServerWorker'::`1'::filt$0"}

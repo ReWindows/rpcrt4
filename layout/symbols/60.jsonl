@@ -14,7 +14,7 @@
 {"/rva":710208,"/size":128,"/vaddr":6443161152,"@id":"I_RpcBindingToStaticStringBindingW"}
 {"/procedure_size":233,"/rva":292676,"/size":233,"/vaddr":6442743620,"@id":"LRPC_CASSOCIATION::EnableAsync"}
 {"/procedure_size":362,"/rva":43360,"/size":362,"/vaddr":6442494304,"@id":"NDR_POINTER_QUEUE::Dispatch"}
-{"/rva":796720,"/size":96,"/vaddr":6443247664,"@id":"NdrStubGetBuffer"}
+{"/rva":796800,"/size":96,"/vaddr":6443247744,"@id":"NdrStubGetBuffer"}
 {"/procedure_size":370,"/rva":379144,"/size":370,"/vaddr":6442830088,"@id":"SID_CACHE::Add"}
 {"/rva":1126600,"/size":0,"/vaddr":6443577544,"@id":"__imp_WSAEnumProtocolsW"}
 {"/rva":1126936,"/size":0,"/vaddr":6443577880,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLA"}

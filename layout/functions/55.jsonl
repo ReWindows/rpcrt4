@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":504448,"/size":16,"@id":"??0BucketStats@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504416,"/size":16,"@id":"??0BucketStats@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448112,"/size":56,"@id":"??0OSF_ASSOCIATION_DICT@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417184,"/size":510,"@id":"?DispatchToStub@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175136,"/size":159,"@id":"?Ndr64NonConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":164608,"/size":80,"@id":"NdrCStdStubBuffer_Release"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135664,"/size":112,"@id":"NdrConformantStringMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170848,"/size":176,"@id":"NdrFixedArrayMarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842160,"/size":224,"@id":"NdrMesSimpleTypeAlignSizeAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842240,"/size":224,"@id":"NdrMesSimpleTypeAlignSizeAll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497872,"/size":32,"@id":"__imp_load_LogonUserExExW"}

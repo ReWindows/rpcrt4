@@ -11,9 +11,9 @@
 {"/rva":174816,"/size":24,"/vaddr":6442625760,"@id":"?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":158752,"/size":0,"/vaddr":6442609696,"@id":"?Ndr64UserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
 {"/rva":201360,"/size":1376,"/vaddr":6442652304,"@id":"?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
-{"/rva":797848,"/size":364,"/vaddr":6443248792,"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":797928,"/size":364,"/vaddr":6443248872,"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":91104,"/size":176,"/vaddr":6442542048,"@id":"?NdrpRangeMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":817776,"/size":80,"/vaddr":6443268720,"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/rva":817856,"/size":80,"/vaddr":6443268800,"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
 {"/rva":746584,"/size":564,"/vaddr":6443197528,"@id":"?RequestBufferReceived@LRPC_PIPE_RECEIVER@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAXKPEAU_PORT_MESSAGE@@PEAH3@Z"}
 {"/rva":1070240,"/size":0,"/vaddr":6443521184,"@id":"?SyncPipeCallsMade@@3KA"}
 {"/procedure_size":255,"/rva":167044,"/size":255,"/vaddr":6442617988,"@id":"CloneEEInfoRecord"}
@@ -21,10 +21,10 @@
 {"/procedure_size":216,"/rva":144208,"/size":216,"/vaddr":6442595152,"@id":"NdrComplexArrayComputeConformanceSetup"}
 {"/procedure_size":96,"/rva":505785,"/size":96,"/vaddr":6442956729,"@id":"NdrMesTypeDecode2$fin$1"}
 {"/rva":148912,"/size":992,"/vaddr":6442599856,"@id":"NdrNonEncapsulatedUnionBufferSize"}
-{"/rva":504432,"/size":0,"/vaddr":6442955376,"@id":"QuerySecurityPackageInfoW"}
+{"/rva":504400,"/size":0,"/vaddr":6442955344,"@id":"QuerySecurityPackageInfoW"}
 {"/rva":967656,"/size":0,"/vaddr":6443418600,"@id":"RpcPacketSentEvent"}
-{"/rva":821120,"/size":16,"/vaddr":6443272064,"@id":"RpcSsDisableAllocate"}
-{"/rva":840904,"/size":144,"/vaddr":6443291848,"@id":"UnpickleEEInfo"}
+{"/rva":821200,"/size":16,"/vaddr":6443272144,"@id":"RpcSsDisableAllocate"}
+{"/rva":840984,"/size":144,"/vaddr":6443291928,"@id":"UnpickleEEInfo"}
 {"/rva":940800,"/size":0,"/vaddr":6443391744,"@id":"__imp_InitializeSListHead"}
 {"/procedure_size":140,"/rva":11472,"/size":140,"/vaddr":6442462416,"@id":"`NdrpClientCall2'::`1'::filt$0"}
 {"/rva":941680,"/size":0,"/vaddr":6443392624,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
