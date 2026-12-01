@@ -17,6 +17,6 @@
 {"/rva":769616,"/size":96,"/vaddr":6443220560,"@id":"?UnpickleEEInfoFromBuffer@@YAXPEAX_K@Z"}
 {"/rva":647264,"/size":48,"/vaddr":6443098208,"@id":"?WS_CONNECTION__Send@@YAJPEAVWS_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":102512,"/size":736,"/vaddr":6442553456,"@id":"NdrpServerOutInit"}
-{"/rva":967080,"/size":0,"/vaddr":6443418024,"@id":"RpcUseProtocolEvent"}
+{"/rva":967048,"/size":0,"/vaddr":6443417992,"@id":"RpcUseProtocolEvent"}
 {"/rva":419720,"/size":488,"/vaddr":6442870664,"@id":"RpcpEpReRaiseTriggers"}
-{"/rva":955296,"/size":0,"/vaddr":6443406240,"@id":"__imp_TpWorkOnBehalfSetTicket"}
+{"/rva":955264,"/size":0,"/vaddr":6443406208,"@id":"__imp_TpWorkOnBehalfSetTicket"}

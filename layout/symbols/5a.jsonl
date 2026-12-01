@@ -1,5 +1,5 @@
-{"/rva":984744,"/size":0,"/vaddr":6443435688,"@id":"??_C@_1BK@CEOEAFD@?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAR?$AAp?$AAc?$AAD?$AAl?$AAl@"}
-{"/rva":971632,"/size":0,"/vaddr":6443422576,"@id":"??_C@_1O@MLMILHIB@?$AAp?$AAa?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":984712,"/size":0,"/vaddr":6443435656,"@id":"??_C@_1BK@CEOEAFD@?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAR?$AAp?$AAc?$AAD?$AAl?$AAl@"}
+{"/rva":971600,"/size":0,"/vaddr":6443422544,"@id":"??_C@_1O@MLMILHIB@?$AAp?$AAa?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":853316,"/size":32,"/vaddr":6443304260,"@id":"?FirewallTableNeedsUpdating@TransportProtocol@@AEAAHXZ"}
 {"/rva":775744,"/size":0,"/vaddr":6443226688,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":802000,"/size":32,"/vaddr":6443252944,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
@@ -13,5 +13,5 @@
 {"/rva":1065104,"/size":0,"/vaddr":6443516048,"@id":"?TransportProtocolArray@@3PEAVTransportProtocol@@EA"}
 {"/rva":1064784,"/size":0,"/vaddr":6443515728,"@id":"?WmiTraceData@@3U_WMILIB_REG_STRUCT@@A"}
 {"/rva":888384,"/size":1616,"/vaddr":6443339328,"@id":"Ndr64pClientSetupTransferSyntax"}
-{"/rva":954744,"/size":0,"/vaddr":6443405688,"@id":"__imp_GetTokenInformation"}
+{"/rva":954712,"/size":0,"/vaddr":6443405656,"@id":"__imp_GetTokenInformation"}
 {"/rva":1110392,"/size":0,"/vaddr":6443561336,"@id":"WS2_32_NULL_THUNK_DATA_DLA"}

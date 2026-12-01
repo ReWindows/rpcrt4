@@ -11,9 +11,9 @@
 {"/rva":524960,"/size":96,"/vaddr":6442975904,"@id":"?NdrpSimpleTypeHyperMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":781056,"/size":120,"/vaddr":6443232000,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/rva":363492,"/size":124,"/vaddr":6442814436,"@id":"?RpcpPurgeEEInfo@@YAXXZ"}
-{"/rva":964192,"/size":0,"/vaddr":6443415136,"@id":"?VarianceDescIncrements@?1??GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z@4QBEB"}
+{"/rva":964160,"/size":0,"/vaddr":6443415104,"@id":"?VarianceDescIncrements@?1??GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z@4QBEB"}
 {"/rva":435568,"/size":48,"/vaddr":6442886512,"@id":"NdrNonEncapsulatedUnionMemorySize"}
-{"/rva":977632,"/size":0,"/vaddr":6443428576,"@id":"RPC_EVENTLOG_NDR_CONSTANT_IID_FAILURE"}
+{"/rva":977600,"/size":0,"/vaddr":6443428544,"@id":"RPC_EVENTLOG_NDR_CONSTANT_IID_FAILURE"}
 {"/procedure_size":52,"/rva":870928,"/size":52,"/vaddr":6443321872,"@id":"RpcErrorSaveErrorInfo$filt$0"}
 {"/rva":505476,"/size":92,"/vaddr":6442956420,"@id":"RpcpRaiseException"}
-{"/rva":954384,"/size":0,"/vaddr":6443405328,"@id":"__imp_GetSystemTimeAsFileTime"}
+{"/rva":954352,"/size":0,"/vaddr":6443405296,"@id":"__imp_GetSystemTimeAsFileTime"}

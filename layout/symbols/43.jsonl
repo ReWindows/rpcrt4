@@ -1,10 +1,10 @@
 {"/rva":306132,"/size":264,"/vaddr":6442757076,"@id":"??1CALL@@UEAA@XZ"}
 {"/rva":917048,"/size":0,"/vaddr":6443367992,"@id":"??_7OSF_CCONNECTION@@6B@"}
-{"/rva":969384,"/size":0,"/vaddr":6443420328,"@id":"??_C@_1BO@FJJMOBHP@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAh?$AAv?$AAs?$AAo?$AAc?$AAk?$AAe?$AAt@"}
+{"/rva":969352,"/size":0,"/vaddr":6443420296,"@id":"??_C@_1BO@FJJMOBHP@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAh?$AAv?$AAs?$AAo?$AAc?$AAk?$AAe?$AAt@"}
 {"/rva":305632,"/size":0,"/vaddr":6442756576,"@id":"??_ELRPC_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":653952,"/size":0,"/vaddr":6443104896,"@id":"?GetDefaultIdentityTracking@LRPC_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"}
 {"/rva":675808,"/size":124,"/vaddr":6443126752,"@id":"?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z"}
-{"/rva":964528,"/size":0,"/vaddr":6443415472,"@id":"?LocalService@@3U_SID@@B"}
+{"/rva":964496,"/size":0,"/vaddr":6443415440,"@id":"?LocalService@@3U_SID@@B"}
 {"/rva":784080,"/size":124,"/vaddr":6443235024,"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/rva":698952,"/size":188,"/vaddr":6443149896,"@id":"?MaybeQueueThisCall@OSF_SCONNECTION@@QEAAHPEAVOSF_SCALL@@@Z"}
 {"/rva":1065612,"/size":0,"/vaddr":6443516556,"@id":"?NTLMCallsMade@@3KA"}
@@ -20,6 +20,6 @@
 {"/rva":813952,"/size":128,"/vaddr":6443264896,"@id":"Ndr64DcomAsyncStubCall"}
 {"/rva":15792,"/size":208,"/vaddr":6442466736,"@id":"NdrFullPointerFree"}
 {"/rva":818992,"/size":320,"/vaddr":6443269936,"@id":"NdrMesSimpleTypeDecode"}
-{"/rva":1048376,"/size":0,"/vaddr":6443499320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
-{"/rva":955632,"/size":0,"/vaddr":6443406576,"@id":"__imp_NtAlpcSendWaitReceivePort"}
+{"/rva":1048264,"/size":0,"/vaddr":6443499208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":955600,"/size":0,"/vaddr":6443406544,"@id":"__imp_NtAlpcSendWaitReceivePort"}
 {"/procedure_size":52,"/rva":13927,"/size":52,"/vaddr":6442464871,"@id":"`NdrpCompleteAsyncServerCall'::`1'::filt$0"}

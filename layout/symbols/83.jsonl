@@ -1,4 +1,4 @@
-{"/rva":977304,"/size":0,"/vaddr":6443428248,"@id":"??_C@_00CNPNBAHC@@"}
+{"/rva":977272,"/size":0,"/vaddr":6443428216,"@id":"??_C@_00CNPNBAHC@@"}
 {"/rva":527776,"/size":0,"/vaddr":6442978720,"@id":"??_ELRPC_FAST_CCALL@@UEAAPEAXI@Z"}
 {"/rva":740528,"/size":164,"/vaddr":6443191472,"@id":"?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"}
 {"/rva":649728,"/size":296,"/vaddr":6443100672,"@id":"?AlpcSendReply@@YAJPEAXPEAU_PORT_MESSAGE@@H00_K@Z"}
@@ -14,12 +14,12 @@
 {"/procedure_size":57,"/rva":867408,"/size":57,"/vaddr":6443318352,"@id":"NdrMesTypeDecode2$filt$0"}
 {"/rva":814816,"/size":80,"/vaddr":6443265760,"@id":"NdrProxyGetBuffer"}
 {"/rva":681824,"/size":12,"/vaddr":6443132768,"@id":"NdrpClientExceptionHandling"}
-{"/rva":977680,"/size":0,"/vaddr":6443428624,"@id":"RPC_EVENTLOG_NDR_ALLOCATE_LEAK_FAILURE"}
+{"/rva":977648,"/size":0,"/vaddr":6443428592,"@id":"RPC_EVENTLOG_NDR_ALLOCATE_LEAK_FAILURE"}
 {"/procedure_size":52,"/rva":870323,"/size":52,"/vaddr":6443321267,"@id":"RpcMgmtEpEltInqDone$filt$0"}
 {"/rva":219440,"/size":84,"/vaddr":6442670384,"@id":"RpcServerUnsubscribeForNotification"}
-{"/rva":964208,"/size":0,"/vaddr":6443415152,"@id":"SimpleTypeMemorySize"}
-{"/rva":953696,"/size":0,"/vaddr":6443404640,"@id":"__imp_GetProcAddress"}
-{"/rva":954624,"/size":0,"/vaddr":6443405568,"@id":"__imp_GetSidIdentifierAuthority"}
-{"/rva":956120,"/size":0,"/vaddr":6443407064,"@id":"__imp_RtlInitAnsiString"}
+{"/rva":964176,"/size":0,"/vaddr":6443415120,"@id":"SimpleTypeMemorySize"}
+{"/rva":953664,"/size":0,"/vaddr":6443404608,"@id":"__imp_GetProcAddress"}
+{"/rva":954592,"/size":0,"/vaddr":6443405536,"@id":"__imp_GetSidIdentifierAuthority"}
+{"/rva":956088,"/size":0,"/vaddr":6443407032,"@id":"__imp_RtlInitAnsiString"}
 {"/procedure_size":52,"/rva":868463,"/size":52,"/vaddr":6443319407,"@id":"`NDRSRundownContextHandle'::`1'::filt$0"}
 {"/procedure_size":35,"/rva":872013,"/size":35,"/vaddr":6443322957,"@id":"`NdrMesProcDecode3'::`1'::fin$0"}

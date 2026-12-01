@@ -14,7 +14,7 @@
 {"/rva":698060,"/size":156,"/vaddr":6443149004,"@id":"?RpcpErrorAddRecord@@YAXKJG_K000@Z"}
 {"/rva":144988,"/size":52,"/vaddr":6442595932,"@id":"?Wait@EVENT@@QEAAHJ@Z"}
 {"/rva":142768,"/size":60,"/vaddr":6442593712,"@id":"I_RpcMapWin32Status"}
-{"/rva":954864,"/size":0,"/vaddr":6443405808,"@id":"__imp_RtlClearAllBits"}
-{"/rva":955328,"/size":0,"/vaddr":6443406272,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":954832,"/size":0,"/vaddr":6443405776,"@id":"__imp_RtlClearAllBits"}
+{"/rva":955296,"/size":0,"/vaddr":6443406240,"@id":"__imp_RtlNtStatusToDosError"}
 {"/rva":1110368,"/size":0,"/vaddr":6443561312,"@id":"__imp_WSAGetOverlappedResult"}
 {"/rva":1110376,"/size":0,"/vaddr":6443561320,"@id":"__imp_htons"}

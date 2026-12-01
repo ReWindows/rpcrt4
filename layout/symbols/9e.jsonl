@@ -1,6 +1,6 @@
 {"/rva":451484,"/size":232,"/vaddr":6442902428,"@id":"??0?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":481672,"/size":124,"/vaddr":6442932616,"@id":"??0LRPC_C_IN_OUT_PIPE@@QEAA@PEAJ@Z"}
-{"/rva":973640,"/size":0,"/vaddr":6443424584,"@id":"??_C@_1DE@KGNNCOEJ@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
+{"/rva":973608,"/size":0,"/vaddr":6443424552,"@id":"??_C@_1DE@KGNNCOEJ@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
 {"/rva":159376,"/size":0,"/vaddr":6442610320,"@id":"??_EOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":578556,"/size":512,"/vaddr":6443029500,"@id":"?AddSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXEKPEAK@Z"}
 {"/rva":243272,"/size":304,"/vaddr":6442694216,"@id":"?AddToActiveContextHandles@SCALL@@QEAAJPEAVServerContextHandle@@@Z"}
@@ -17,6 +17,6 @@
 {"/rva":505104,"/size":256,"/vaddr":6442956048,"@id":"NdrSendReceive"}
 {"/procedure_size":76,"/rva":868248,"/size":76,"/vaddr":6443319192,"@id":"NdrStubCall2$fin$4"}
 {"/rva":450912,"/size":96,"/vaddr":6442901856,"@id":"NdrpReleaseTypeFormatString"}
-{"/rva":954720,"/size":0,"/vaddr":6443405664,"@id":"__imp_FreeSid"}
-{"/rva":954320,"/size":0,"/vaddr":6443405264,"@id":"__imp_WakeByAddressAll"}
+{"/rva":954688,"/size":0,"/vaddr":6443405632,"@id":"__imp_FreeSid"}
+{"/rva":954288,"/size":0,"/vaddr":6443405232,"@id":"__imp_WakeByAddressAll"}
 {"/rva":704508,"/size":18,"/vaddr":6443155452,"@id":"__imp_load_WSAProviderConfigChange"}

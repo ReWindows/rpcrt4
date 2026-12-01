@@ -15,5 +15,5 @@
 {"/rva":736316,"/size":196,"/vaddr":6443187260,"@id":"?SendFault@OSF_CCALL@@AEAAXJH@Z"}
 {"/rva":832772,"/size":76,"/vaddr":6443283716,"@id":"?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z"}
 {"/procedure_size":197,"/rva":866624,"/size":197,"/vaddr":6443317568,"@id":"NdrComplexArrayMarshall$fin$0"}
-{"/rva":953472,"/size":0,"/vaddr":6443404416,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":953552,"/size":0,"/vaddr":6443404496,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":953440,"/size":0,"/vaddr":6443404384,"@id":"__imp_SetUnhandledExceptionFilter"}
+{"/rva":953520,"/size":0,"/vaddr":6443404464,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

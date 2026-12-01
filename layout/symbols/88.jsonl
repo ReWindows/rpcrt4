@@ -10,6 +10,6 @@
 {"/rva":863376,"/size":180,"/vaddr":6443314320,"@id":"?SetSelectiveBindingBuffer@@YAKKPEAX@Z"}
 {"/rva":90128,"/size":944,"/vaddr":6442541072,"@id":"NdrpClientUnMarshal"}
 {"/rva":599472,"/size":48,"/vaddr":6443050416,"@id":"NdrpProxyGetBuffer"}
-{"/rva":1048696,"/size":0,"/vaddr":6443499640,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
-{"/rva":954008,"/size":0,"/vaddr":6443404952,"@id":"__imp_OpenProcessToken"}
+{"/rva":1048584,"/size":0,"/vaddr":6443499528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":953976,"/size":0,"/vaddr":6443404920,"@id":"__imp_OpenProcessToken"}
 {"/rva":704057,"/size":0,"/vaddr":6443155001,"@id":"__tailMerge_ws2_32_dll"}

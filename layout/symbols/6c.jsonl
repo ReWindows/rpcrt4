@@ -1,4 +1,4 @@
-{"/rva":972224,"/size":0,"/vaddr":6443423168,"@id":"??_C@_1EI@DBNKCABH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
+{"/rva":972192,"/size":0,"/vaddr":6443423136,"@id":"??_C@_1EI@DBNKCABH@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAc?$AAo?$AAr?$AAe@"}
 {"/rva":653552,"/size":0,"/vaddr":6443104496,"@id":"??_ELRPC_ADDRESS_AVRF@@UEAAPEAXI@Z"}
 {"/rva":625264,"/size":56,"/vaddr":6443076208,"@id":"??_GOSF_ASSOCIATION@@UEAAPEAXI@Z"}
 {"/rva":250808,"/size":184,"/vaddr":6442701752,"@id":"?BlockForcedRundownOnContextCollection@@YAXPEAX@Z"}
@@ -10,7 +10,7 @@
 {"/rva":653152,"/size":240,"/vaddr":6443104096,"@id":"?NdrContextHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":527904,"/size":160,"/vaddr":6442978848,"@id":"?NotifyPreStateChange@LRPC_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
 {"/rva":767200,"/size":140,"/vaddr":6443218144,"@id":"?PickleEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEAE_K@Z"}
-{"/rva":1036137,"/size":0,"/vaddr":6443487081,"@id":"I_RpcBindingInqDynamicEndpoint"}
+{"/rva":1036025,"/size":0,"/vaddr":6443486969,"@id":"I_RpcBindingInqDynamicEndpoint"}
 {"/rva":428752,"/size":528,"/vaddr":6442879696,"@id":"NdrConformantStringUnmarshall"}
 {"/rva":806304,"/size":336,"/vaddr":6443257248,"@id":"NdrConformantVaryingStructMarshall"}
 {"/rva":458320,"/size":368,"/vaddr":6442909264,"@id":"NdrMesTypeEncode3"}

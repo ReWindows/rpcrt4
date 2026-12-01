@@ -9,7 +9,7 @@
 {"/rva":679744,"/size":224,"/vaddr":6443130688,"@id":"?SetPrivateOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/rva":640976,"/size":188,"/vaddr":6443091920,"@id":"?TransReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAPEAXPEAIK@Z"}
 {"/rva":557200,"/size":80,"/vaddr":6443008144,"@id":"DispatchToStubInCAvrf"}
-{"/rva":955856,"/size":0,"/vaddr":6443406800,"@id":"__imp_RtlCaptureContext"}
+{"/rva":955824,"/size":0,"/vaddr":6443406768,"@id":"__imp_RtlCaptureContext"}
 {"/rva":1110200,"/size":0,"/vaddr":6443561144,"@id":"__imp_WSASend"}
-{"/rva":985184,"/size":0,"/vaddr":6443436128,"@id":"_fltused"}
-{"/rva":1028992,"/size":0,"/vaddr":6443479936,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLB"}
+{"/rva":985152,"/size":0,"/vaddr":6443436096,"@id":"_fltused"}
+{"/rva":1028880,"/size":0,"/vaddr":6443479824,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLB"}

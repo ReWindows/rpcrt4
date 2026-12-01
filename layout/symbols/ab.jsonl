@@ -9,10 +9,9 @@
 {"/rva":1065740,"/size":0,"/vaddr":6443516684,"@id":"?fEnableIdleConnectionCleanup@@3IA"}
 {"/rva":1064576,"/size":0,"/vaddr":6443515520,"@id":"?gLocalComputerName@@3PEAGEA"}
 {"/rva":1065164,"/size":0,"/vaddr":6443516108,"@id":"?g_fIgnoreDelegationFailure@@3HA"}
-{"/rva":1066496,"/size":0,"/vaddr":6443517440,"@id":"Feature_Standalone_25_05_NonSec__private_featureState"}
-{"/rva":974792,"/size":0,"/vaddr":6443425736,"@id":"Microsoft_Windows_RPC_EventsKeywords"}
+{"/rva":974760,"/size":0,"/vaddr":6443425704,"@id":"Microsoft_Windows_RPC_EventsKeywords"}
 {"/rva":692080,"/size":16,"/vaddr":6443143024,"@id":"RestoreTokenFromTransportIfNecessary"}
-{"/rva":956096,"/size":0,"/vaddr":6443407040,"@id":"__imp_RtlCreateAcl"}
-{"/rva":954760,"/size":0,"/vaddr":6443405704,"@id":"__imp_SetSecurityDescriptorDacl"}
-{"/rva":954024,"/size":0,"/vaddr":6443404968,"@id":"__imp_TlsSetValue"}
-{"/rva":955880,"/size":0,"/vaddr":6443406824,"@id":"__imp_TpReleaseAlpcCompletion"}
+{"/rva":956064,"/size":0,"/vaddr":6443407008,"@id":"__imp_RtlCreateAcl"}
+{"/rva":954728,"/size":0,"/vaddr":6443405672,"@id":"__imp_SetSecurityDescriptorDacl"}
+{"/rva":953992,"/size":0,"/vaddr":6443404936,"@id":"__imp_TlsSetValue"}
+{"/rva":955848,"/size":0,"/vaddr":6443406792,"@id":"__imp_TpReleaseAlpcCompletion"}
