@@ -11,7 +11,6 @@
 {"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"]}
 {"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z","symbol_ids":["?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z","OSF_CCONNECTION::TransferDefaultSecurityContextToCall"]}
 {"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","symbol_ids":["?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"]}
-{"@id":"?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z","symbol_ids":["?wil_details_FeatureReporting_RecordUsageInCache@@YA?AUwil_details_RecordUsageResult@@PEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@II@Z"]}
 {"@id":"Ndr64pSizing","symbol_ids":["Ndr64pSizing"]}
 {"@id":"NdrpClientCall3","symbol_ids":["NdrpClientCall3"]}
 {"@id":"NdrpServerInit","symbol_ids":["NdrpServerInit"]}
