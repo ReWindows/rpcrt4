@@ -1,11 +1,11 @@
 {"/rva":971040,"/size":0,"/vaddr":6443421984,"@id":"??_C@_0O@OGMIBIDF@CloseAlpcPort?$AA@"}
 {"/rva":127776,"/size":0,"/vaddr":6442578720,"@id":"??_GLRPC_BINDING_HANDLE@@UEAAPEAXI@Z"}
-{"/rva":721936,"/size":64,"/vaddr":6443172880,"@id":"??_GOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
-{"/rva":700304,"/size":208,"/vaddr":6443151248,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/rva":722016,"/size":64,"/vaddr":6443172960,"@id":"??_GOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":700384,"/size":208,"/vaddr":6443151328,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/rva":1074968,"/size":0,"/vaddr":6443525912,"@id":"?DefaultSecurityDLL@@3PEAGEA"}
 {"/rva":478168,"/size":132,"/vaddr":6442929112,"@id":"?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
-{"/rva":732700,"/size":20,"/vaddr":6443183644,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
-{"/rva":503824,"/size":0,"/vaddr":6442954768,"@id":"?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
+{"/rva":732780,"/size":20,"/vaddr":6443183724,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
+{"/rva":503856,"/size":0,"/vaddr":6442954800,"@id":"?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
 {"/rva":682400,"/size":56,"/vaddr":6443133344,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL_AVRF@@EEAAJJ@Z"}
 {"/rva":763276,"/size":92,"/vaddr":6443214220,"@id":"?HandleCallbackReply@LRPC_SCALL@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":871504,"/size":0,"/vaddr":6443322448,"@id":"?Ndr64ClientInitialize@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEAU_MIDL_STUBLESS_PROXY_INFO@@I@Z"}
@@ -18,7 +18,7 @@
 {"/rva":897200,"/size":100,"/vaddr":6443348144,"@id":"Ndr64ClientZeroOut"}
 {"/procedure_size":1203,"/rva":284192,"/size":1203,"/vaddr":6442735136,"@id":"Ndr64ComplexStructFree"}
 {"/rva":346608,"/size":80,"/vaddr":6442797552,"@id":"NdrConformantArrayFree"}
-{"/rva":817168,"/size":304,"/vaddr":6443268112,"@id":"NdrNonConformantStringMemorySize"}
+{"/rva":817248,"/size":304,"/vaddr":6443268192,"@id":"NdrNonConformantStringMemorySize"}
 {"/procedure_size":265,"/rva":467232,"/size":265,"/vaddr":6442918176,"@id":"OSF_SCALL::SendReceive"}
 {"/rva":439856,"/size":60,"/vaddr":6442890800,"@id":"__delayLoadHelper2"}
 {"/rva":950888,"/size":0,"/vaddr":6443401832,"@id":"__imp_RtlInitializeCriticalSectionAndSpinCount"}

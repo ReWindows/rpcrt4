@@ -9,9 +9,9 @@
 {"/procedure_size":127,"/rva":408112,"/size":127,"/vaddr":6442859056,"@id":"ExplicitBindHandleMgr"}
 {"/procedure_size":490,"/rva":97816,"/size":490,"/vaddr":6442548760,"@id":"LRPC_CASSOCIATION::~LRPC_CASSOCIATION"}
 {"/rva":692912,"/size":144,"/vaddr":6443143856,"@id":"RpcImpersonateClientContainer"}
-{"/rva":830784,"/size":144,"/vaddr":6443281728,"@id":"RpcSsAllocate"}
-{"/rva":830976,"/size":96,"/vaddr":6443281920,"@id":"RpcSsGetThreadHandle"}
-{"/rva":831344,"/size":128,"/vaddr":6443282288,"@id":"RpcSsSwapClientAllocFree"}
+{"/rva":830864,"/size":144,"/vaddr":6443281808,"@id":"RpcSsAllocate"}
+{"/rva":831056,"/size":96,"/vaddr":6443282000,"@id":"RpcSsGetThreadHandle"}
+{"/rva":831424,"/size":128,"/vaddr":6443282368,"@id":"RpcSsSwapClientAllocFree"}
 {"/procedure_size":46,"/rva":440692,"/size":46,"/vaddr":6442891636,"@id":"RpcpStrictAlpcToRpcStatus"}
 {"/rva":949984,"/size":0,"/vaddr":6443400928,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":950680,"/size":0,"/vaddr":6443401624,"@id":"__imp_NtAlpcCreateResourceReserve"}

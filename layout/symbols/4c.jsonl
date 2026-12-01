@@ -14,5 +14,5 @@
 {"/procedure_size":633,"/rva":86284,"/size":633,"/vaddr":6442537228,"@id":"LRPC_SASSOCIATION::GetClientName"}
 {"/rva":489600,"/size":124,"/vaddr":6442940544,"@id":"NdrpGetProcFormatString"}
 {"/procedure_size":1524,"/rva":53964,"/size":1524,"/vaddr":6442504908,"@id":"OSF_CASSOCIATION::AllocateOrInitCCall"}
-{"/rva":504192,"/size":0,"/vaddr":6442955136,"@id":"SealMessage"}
+{"/rva":504224,"/size":0,"/vaddr":6442955168,"@id":"SealMessage"}
 {"/rva":498576,"/size":336,"/vaddr":6442949520,"@id":"__report_gsfailure"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":682456,"/size":200,"@id":"?HandleBrokenPipeMessage@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_PIPE_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":70448,"/size":115,"@id":"?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708720,"/size":80,"@id":"?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733732,"/size":80,"@id":"?Link@MTMLinkSymmetric@@QEAAHPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708800,"/size":80,"@id":"?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733812,"/size":80,"@id":"?Link@MTMLinkSymmetric@@QEAAHPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501832,"/size":232,"@id":"?NdrpEmbeddedPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449220,"/size":648,"@id":"?NdrpUnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429832,"/size":136,"@id":"?RemoveCredentialsFromCache@@YAJK@Z"}

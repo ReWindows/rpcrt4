@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":434364,"/size":84,"@id":"?AdvanceRecord@LRPC_CANCEL_HISTORY_INFORMATION@@QEAAXKPEAVMUTEX@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133872,"/size":228,"@id":"?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256884,"/size":313,"@id":"?COMMON_ListenForPNPNotifications@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501536,"/size":24,"@id":"?EnsureNSLoaded@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501808,"/size":24,"@id":"?EnsureNSLoaded@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":40,"@id":"?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682080,"/size":64,"@id":"?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832576,"/size":64,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832656,"/size":64,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487616,"/size":265,"@id":"?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84228,"/size":130,"@id":"?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314384,"/size":357,"@id":"?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458064,"/size":16,"@id":"?WS_Abort@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804737,"/size":48,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710442,"/size":70,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804817,"/size":48,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710522,"/size":70,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}

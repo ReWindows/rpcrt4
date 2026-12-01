@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":785496,"/size":280,"@id":"?PrepareForAuditEvent@@YAHHPEAW4_AuditEventPrepareActions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195268,"/size":60,"@id":"?ReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAV1@@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476528,"/size":208,"@id":"?ResolveBinding@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715340,"/size":372,"@id":"?Send@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAU_RPC_ASYNC_STATE@@PEAVOSF_BINDING_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715420,"/size":372,"@id":"?Send@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAU_RPC_ASYNC_STATE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27812,"/size":64,"@id":"?ValidatePacketBasic@@YAJPEAUrpcconn_common@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805616,"/size":128,"@id":"Ndr64DcomAsyncStubCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810832,"/size":240,"@id":"NdrMesSimpleTypeDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805696,"/size":128,"@id":"Ndr64DcomAsyncStubCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810912,"/size":240,"@id":"NdrMesSimpleTypeDecode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11992,"/size":52,"@id":"`NdrpCompleteAsyncServerCall'::`1'::filt$0"}

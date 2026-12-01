@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":752280,"/size":568,"@id":"?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47752,"/size":851,"@id":"?AllocateCCall@OSF_BINDING_HANDLE@@QEAAJPEAPEAVOSF_CCALL@@PEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":859072,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705544,"/size":560,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705624,"/size":560,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23508,"/size":104,"@id":"?GetRpcIdleTimerWindow@@YAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27368,"/size":40,"@id":"?IsAuthenticationOn@@YAHPEAUCLIENT_AUTH_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262720,"/size":113,"@id":"?Ndr64TopLevelUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}

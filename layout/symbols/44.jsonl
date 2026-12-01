@@ -1,8 +1,8 @@
 {"/rva":189012,"/size":32,"/vaddr":6442639956,"@id":"??1CHeapAnsi@@QEAA@XZ"}
 {"/rva":53284,"/size":0,"/vaddr":6442504228,"@id":"?CleanupConnectionList@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z"}
 {"/rva":498912,"/size":0,"/vaddr":6442949856,"@id":"?ConvertType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
-{"/rva":774496,"/size":32,"/vaddr":6443225440,"@id":"?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"}
-{"/rva":845584,"/size":20,"/vaddr":6443296528,"@id":"?HVSOCKET_QueryClientAddress@@YAJPEAXPEAPEAG@Z"}
+{"/rva":774560,"/size":32,"/vaddr":6443225504,"@id":"?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"}
+{"/rva":845680,"/size":20,"/vaddr":6443296624,"@id":"?HVSOCKET_QueryClientAddress@@YAJPEAXPEAPEAG@Z"}
 {"/rva":187124,"/size":0,"/vaddr":6442638068,"@id":"?Init@?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAJXZ"}
 {"/rva":481200,"/size":0,"/vaddr":6442932144,"@id":"?NMP_PrepareDeactivateAddress@@YAJPEAX@Z"}
 {"/rva":308384,"/size":560,"/vaddr":6442759328,"@id":"?Ndr64ConformantStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
@@ -12,11 +12,11 @@
 {"/rva":783560,"/size":176,"/vaddr":6443234504,"@id":"?Remove@SID_CACHE@@QEAAJPEBG@Z"}
 {"/rva":84904,"/size":140,"/vaddr":6442535848,"@id":"?RemoveActiveCall@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCALL@@@Z"}
 {"/rva":689904,"/size":272,"/vaddr":6443140848,"@id":"?SaveClientToken@LRPC_SCALL@@QEAAJPEAPEAX@Z"}
-{"/rva":856832,"/size":128,"/vaddr":6443307776,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/rva":856912,"/size":128,"/vaddr":6443307856,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/rva":425088,"/size":128,"/vaddr":6442876032,"@id":"I_RpcGetSystemHandle"}
 {"/procedure_size":263,"/rva":317696,"/size":263,"/vaddr":6442768640,"@id":"Ndr64pLateCheckCorrelation"}
 {"/procedure_size":220,"/rva":403936,"/size":220,"/vaddr":6442854880,"@id":"NdrConformantVaryingArrayComputeConformanceSetup"}
-{"/rva":816384,"/size":368,"/vaddr":6443267328,"@id":"NdrConformantVaryingStructMemorySize"}
+{"/rva":816464,"/size":368,"/vaddr":6443267408,"@id":"NdrConformantVaryingStructMemorySize"}
 {"/procedure_size":71,"/rva":219584,"/size":71,"/vaddr":6442670528,"@id":"RPC_INTERFACE::EndAutoListenCall"}
 {"/rva":440384,"/size":48,"/vaddr":6442891328,"@id":"RpcBindingSetAuthInfoW"}
 {"/rva":440752,"/size":80,"/vaddr":6442891696,"@id":"RpcBindingSetObject"}

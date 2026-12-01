@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":266592,"/size":537,"@id":"?Ndr64TopLevelPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737580,"/size":192,"@id":"?RpcpErrorAddRecord@@YAXKJGKKPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188904,"/size":44,"@id":"?RpcpPurgeEEInfoFromThreadIfNecessary@@YAXPEAVTHREAD@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718468,"/size":632,"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718548,"/size":632,"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741492,"/size":44,"@id":"?SqmPortAllocation@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92376,"/size":153,"@id":"?TriggerCloseClientPort@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508112,"/size":52,"@id":"NdrGetUserMarshalInfo$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830624,"/size":64,"@id":"RpcSmGetThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830704,"/size":64,"@id":"RpcSmGetThreadHandle"}

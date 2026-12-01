@@ -1,9 +1,9 @@
 {"/rva":959712,"/size":0,"/vaddr":6443410656,"@id":"??_C@_1BG@OHPGIPDH@?$AAr?$AAp?$AAc?$AAr?$AAt?$AA4?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
 {"/rva":249568,"/size":0,"/vaddr":6442700512,"@id":"?COMMON_TowerExplode@@YAJPEAE0KPEAPEAD11@Z"}
-{"/rva":776604,"/size":260,"/vaddr":6443227548,"@id":"?HandlePipeFault@LRPC_BASE_CCALL@@QEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/rva":776668,"/size":260,"/vaddr":6443227612,"@id":"?HandlePipeFault@LRPC_BASE_CCALL@@QEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/rva":684576,"/size":128,"/vaddr":6443135520,"@id":"?HandleReservedMessageRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":431908,"/size":0,"/vaddr":6442882852,"@id":"?InquireDefaultPrincName@SECURITY_CREDENTIALS@@QEAAJPEAPEAG@Z"}
-{"/rva":504672,"/size":16,"/vaddr":6442955616,"@id":"?NMP_ListenAborted@@YAPEAUCO_ADDRESS@@PEAU1@@Z"}
+{"/rva":504688,"/size":16,"/vaddr":6442955632,"@id":"?NMP_ListenAborted@@YAPEAUCO_ADDRESS@@PEAU1@@Z"}
 {"/rva":273136,"/size":608,"/vaddr":6442724080,"@id":"?Ndr64ConformantStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":309552,"/size":464,"/vaddr":6442760496,"@id":"?Ndr64EmbeddedPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":793344,"/size":80,"/vaddr":6443244288,"@id":"?Print@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXXZ"}
@@ -13,10 +13,10 @@
 {"/rva":749616,"/size":28,"/vaddr":6443200560,"@id":"?WipeOutAuthIdentity@@YAXPEAX@Z"}
 {"/procedure_size":193,"/rva":106704,"/size":193,"/vaddr":6442557648,"@id":"DuplicateString"}
 {"/rva":185256,"/size":136,"/vaddr":6442636200,"@id":"ExtractStringFromUntrustedPacket"}
-{"/rva":721200,"/size":112,"/vaddr":6443172144,"@id":"I_RpcBindingInqWireIdForSnego"}
+{"/rva":721280,"/size":112,"/vaddr":6443172224,"@id":"I_RpcBindingInqWireIdForSnego"}
 {"/procedure_size":68,"/rva":75192,"/size":68,"/vaddr":6442526136,"@id":"LRPC_ADDRESS::AlpcFreeView"}
 {"/procedure_size":1611,"/rva":99456,"/size":1611,"/vaddr":6442550400,"@id":"LRPC_CASSOCIATION::IoCompleted"}
-{"/rva":811296,"/size":320,"/vaddr":6443262240,"@id":"NdrMesTypeDecode"}
+{"/rva":811376,"/size":320,"/vaddr":6443262320,"@id":"NdrMesTypeDecode"}
 {"/procedure_size":57,"/rva":506091,"/size":57,"/vaddr":6442957035,"@id":"NdrMesTypeDecode3$filt$0"}
 {"/rva":337904,"/size":416,"/vaddr":6442788848,"@id":"NdrPointerFree"}
 {"/rva":795248,"/size":295,"/vaddr":6443246192,"@id":"NdrXmitOrRepAsMarshall"}
