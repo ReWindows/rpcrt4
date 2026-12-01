@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":270272,"/size":209,"@id":"?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269904,"/size":209,"@id":"?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177840,"/size":202,"@id":"?CancelAsyncCall@LRPC_BASE_CCALL@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187064,"/size":232,"@id":"?CleanupOrphanedCasaulFlowEntries@LRPC_BINDING_HANDLE@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":230912,"/size":32,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230544,"/size":32,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166176,"/size":315,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701712,"/size":2004,"@id":"?InitializeRpcVerifier@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501736,"/size":196,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884560,"/size":32,"@id":"SafeAllocaAllocateFromHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701088,"/size":2004,"@id":"?InitializeRpcVerifier@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501384,"/size":196,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883936,"/size":32,"@id":"SafeAllocaAllocateFromHeap"}
