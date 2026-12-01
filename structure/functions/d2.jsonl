@@ -13,5 +13,4 @@
 {"@id":"__imp_load_SspiIsAuthIdentityEncrypted","symbol_ids":["__imp_load_SspiIsAuthIdentityEncrypted"]}
 {"@id":"__imp_load_SspiZeroAuthIdentity","symbol_ids":["__imp_load_SspiZeroAuthIdentity"]}
 {"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0","symbol_ids":["`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"]}
-{"@id":"`NdrStubCall2Stack'::`1'::fin$4","symbol_ids":["`NdrStubCall2Stack'::`1'::fin$4"]}
 {"@id":"`PickleEEInfo'::`1'::filt$0","symbol_ids":["`PickleEEInfo'::`1'::filt$0"]}
