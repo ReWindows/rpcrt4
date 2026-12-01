@@ -11,4 +11,5 @@
 {"@id":"NdrTypeUnmarshall","symbol_ids":["NdrTypeUnmarshall"]}
 {"@id":"RpcServerUseProtseqEpExA","symbol_ids":["RpcServerUseProtseqEpExA"]}
 {"@id":"__imp_load_LookupAccountSidLocalW","symbol_ids":["__imp_load_LookupAccountSidLocalW"]}
+{"@id":"`EP_LOOKUP_DATA::ProcessNextChunk'::`1'::filt$0","symbol_ids":["`EP_LOOKUP_DATA::ProcessNextChunk'::`1'::filt$0"]}
 {"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0","symbol_ids":["`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0"]}

@@ -12,3 +12,4 @@
 {"@id":"?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ"]}
 {"@id":"NdrSimpleStructMarshall","symbol_ids":["NdrSimpleStructMarshall"]}
 {"@id":"RpcBindingCreateW","symbol_ids":["RpcBindingCreateW"]}
+{"@id":"ept_lookup_handle_free","symbol_ids":["ept_lookup_handle_free"]}
