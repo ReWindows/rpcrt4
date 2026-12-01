@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":46104,"/size":213,"@id":"??0OSF_CCALL@@AEAA@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":127072,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127136,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":849980,"/size":196,"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":319248,"/size":304,"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319312,"/size":304,"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20128,"/size":12,"@id":"?NdrpPerformRpcInitialization@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850500,"/size":160,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":451136,"/size":32,"@id":"UuidCreateNil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496400,"/size":32,"@id":"__imp_load_SspiEncryptAuthIdentity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":451200,"/size":32,"@id":"UuidCreateNil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496464,"/size":32,"@id":"__imp_load_SspiEncryptAuthIdentity"}
