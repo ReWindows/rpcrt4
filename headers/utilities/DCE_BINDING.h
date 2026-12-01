@@ -17,11 +17,11 @@ public:
     // Symbol: ?CreateBindingHandle@DCE_BINDING@@QEAAPEAVBINDING_HANDLE@@PEAJ@Z
     BINDING_HANDLE * CreateBindingHandle(long *);
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DCE_BINDING@@QEAA@PEAGPEAJ@Z
-    DCE_BINDING(unsigned short *, long *);
-    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z
     DCE_BINDING(unsigned short *, unsigned short const *, unsigned short const *, unsigned short const *, unsigned short const *, long *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0DCE_BINDING@@QEAA@PEAGPEAJ@Z
+    DCE_BINDING(unsigned short *, long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DuplicateDceBinding@DCE_BINDING@@QEAAPEAV1@XZ
     DCE_BINDING * DuplicateDceBinding();
