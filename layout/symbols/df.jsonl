@@ -1,9 +1,9 @@
 {"/rva":906120,"/size":0,"/vaddr":6443357064,"@id":"??_7LRPC_SCALL@@6B@"}
 {"/rva":912112,"/size":0,"/vaddr":6443363056,"@id":"??_7LRPC_S_IN_PIPE@@6B@"}
 {"/rva":965240,"/size":0,"/vaddr":6443416184,"@id":"??_C@_1CE@IMMKOAPG@?$AA?2?$AAR?$AAP?$AAC?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?2?$AAD?$AAS?$AAE?$AAC?$AA?$AA@"}
-{"/rva":431248,"/size":0,"/vaddr":6442882192,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
-{"/rva":390256,"/size":0,"/vaddr":6442841200,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
-{"/rva":471248,"/size":160,"/vaddr":6442922192,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
+{"/rva":430784,"/size":0,"/vaddr":6442881728,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
+{"/rva":389792,"/size":0,"/vaddr":6442840736,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
+{"/rva":470784,"/size":160,"/vaddr":6442921728,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
 {"/rva":1085324,"/size":0,"/vaddr":6443536268,"@id":"?LoadedProviders@@3KA"}
 {"/rva":310784,"/size":0,"/vaddr":6442761728,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":33856,"/size":0,"/vaddr":6442484800,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
@@ -11,7 +11,7 @@
 {"/rva":106552,"/size":0,"/vaddr":6442557496,"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/rva":122324,"/size":0,"/vaddr":6442573268,"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ"}
 {"/procedure_size":196,"/rva":229952,"/size":196,"/vaddr":6442680896,"@id":"CALL::FreeReservedNotificationInfo"}
-{"/rva":702640,"/size":96,"/vaddr":6443153584,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
+{"/rva":701920,"/size":96,"/vaddr":6443152864,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
 {"/procedure_size":77,"/rva":11603,"/size":77,"/vaddr":6442462547,"@id":"NdrAsyncServerCall$filt$1"}
 {"/rva":62272,"/size":48,"/vaddr":6442513216,"@id":"NdrpProxySendReceive"}
 {"/procedure_size":77,"/rva":175592,"/size":77,"/vaddr":6442626536,"@id":"OSF_SCONNECTION::TransQueryClientProcess"}
