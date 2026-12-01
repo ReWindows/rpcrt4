@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":66252,"/size":308,"@id":"?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709536,"/size":128,"@id":"DceErrorInqTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824224,"/size":376,"@id":"NdrMesTypeEncode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829920,"/size":80,"@id":"NdrPointerMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":350496,"/size":208,"@id":"RpcBindingFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":524884,"/size":85,"@id":"`Ndr64EnquePointeeFree'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709568,"/size":128,"@id":"DceErrorInqTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824272,"/size":376,"@id":"NdrMesTypeEncode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829968,"/size":80,"@id":"NdrPointerMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350448,"/size":208,"@id":"RpcBindingFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524836,"/size":85,"@id":"`Ndr64EnquePointeeFree'::`1'::fin$0"}
