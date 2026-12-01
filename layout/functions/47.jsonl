@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":826688,"/size":288,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":286064,"/size":56,"@id":"??_EOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826832,"/size":288,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286320,"/size":56,"@id":"??_EOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124784,"/size":36,"@id":"?GetBindingHandleTimeout@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766544,"/size":224,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":328636,"/size":36,"@id":"?IsNullUuid@RPC_UUID@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708788,"/size":44,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766608,"/size":224,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328892,"/size":36,"@id":"?IsNullUuid@RPC_UUID@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708820,"/size":44,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76896,"/size":496,"@id":"?NdrpPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162896,"/size":84,"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257296,"/size":32,"@id":"?RpcFreeBuffer@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87552,"/size":80,"@id":"NdrOleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726000,"/size":80,"@id":"RpcServerUseProtseqIfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726032,"/size":80,"@id":"RpcServerUseProtseqIfW"}

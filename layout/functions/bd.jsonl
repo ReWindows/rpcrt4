@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":416680,"/size":152,"@id":"??0SVR_BINDING_HANDLE@@QEAA@PEAVDCE_BINDING@@PEAGI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475344,"/size":44,"@id":"??1SecurityCacheEntry@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416712,"/size":152,"@id":"??0SVR_BINDING_HANDLE@@QEAA@PEAVDCE_BINDING@@PEAGI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475376,"/size":44,"@id":"??1SecurityCacheEntry@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123820,"/size":888,"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":549040,"/size":112,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819108,"/size":60,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842652,"/size":260,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548640,"/size":296,"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383956,"/size":456,"@id":"Ndr64pPointerLayoutBufferSizeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":871567,"/size":71,"@id":"`Ndr64pValidateMesHandle'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":549072,"/size":112,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819252,"/size":60,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842796,"/size":260,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548672,"/size":296,"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384212,"/size":456,"@id":"Ndr64pPointerLayoutBufferSizeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871711,"/size":71,"@id":"`Ndr64pValidateMesHandle'::`1'::filt$0"}
