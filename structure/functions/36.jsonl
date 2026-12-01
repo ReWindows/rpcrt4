@@ -2,7 +2,7 @@
 {"@id":"??_GLRPC_C_IN_OUT_PIPE@@QEAAPEAXI@Z","symbol_ids":["??_GLRPC_C_IN_OUT_PIPE@@QEAAPEAXI@Z"]}
 {"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ","symbol_ids":["?CreateSecurityDescriptor@CellHeap@@AEAAJXZ","CellHeap::CreateSecurityDescriptor"]}
 {"@id":"?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ","symbol_ids":["?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ"]}
-{"@id":"?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","Ndr64EmbeddedPointerMemorySize"]}
+{"@id":"?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
 {"@id":"?Ndr64pCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64pCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
 {"@id":"?PutOnFrontOfQueue@QUEUE@@QEAAHPEAXI@Z","symbol_ids":["?PutOnFrontOfQueue@QUEUE@@QEAAHPEAXI@Z"]}
 {"@id":"?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z","symbol_ids":["?QueueBackgroundSRUMUsageReporting@FeatureStateManager@details@wil@@QEAAXIGI@Z"]}
