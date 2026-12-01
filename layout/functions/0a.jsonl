@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":652816,"/size":32,"@id":"?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":409592,"/size":192,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733864,"/size":32,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614720,"/size":80,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":119712,"/size":176,"@id":"?NdrpReadPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354288,"/size":196,"@id":"I_RpcAsyncAbortCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657104,"/size":20,"@id":"I_RpcLogEvent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":599168,"/size":96,"@id":"RpcServerTestCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645904,"/size":32,"@id":"?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152904,"/size":192,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732616,"/size":32,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619296,"/size":80,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461872,"/size":176,"@id":"?NdrpReadPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408352,"/size":196,"@id":"I_RpcAsyncAbortCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650144,"/size":20,"@id":"I_RpcLogEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604768,"/size":92,"@id":"RpcServerTestCancel"}

@@ -7,3 +7,4 @@
 {"@id":"?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z","symbol_ids":["?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z"]}
 {"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z","symbol_ids":["?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"]}
 {"@id":"RpcServerUnregisterIf","symbol_ids":["RpcServerUnregisterIf"]}
+{"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}

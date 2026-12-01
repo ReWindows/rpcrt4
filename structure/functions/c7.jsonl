@@ -1,4 +1,3 @@
-{"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z","symbol_ids":["?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z"]}
 {"@id":"?GetDceInfo@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAK@Z","symbol_ids":["?GetDceInfo@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAK@Z"]}
 {"@id":"?InitializeCellHeap@@YAJXZ","symbol_ids":["?InitializeCellHeap@@YAJXZ"]}
 {"@id":"?NDRSConvertUserContextToContextHandle@@YAPEAVServerContextHandle@@PEAVSCALL@@PEAX@Z","symbol_ids":["?NDRSConvertUserContextToContextHandle@@YAPEAVServerContextHandle@@PEAVSCALL@@PEAX@Z"]}

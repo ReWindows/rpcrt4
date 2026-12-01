@@ -1,8 +1,10 @@
 {"@id":"?CancelConnectOnePart@LRPC_CASSOCIATION@@QEAA?AW4tagLrpcCancelCleansing@@XZ","symbol_ids":["?CancelConnectOnePart@LRPC_CASSOCIATION@@QEAA?AW4tagLrpcCancelCleansing@@XZ"]}
+{"@id":"?CheckAuditCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z","symbol_ids":["?CheckAuditCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"]}
 {"@id":"?FwRtDoForAllInterfaces@@YAJW4FwRtDoForAllInterfacesAction@@PEAU_GUID@@PEAT_FwCommandData@@@Z","symbol_ids":["?FwRtDoForAllInterfaces@@YAJW4FwRtDoForAllInterfacesAction@@PEAU_GUID@@PEAT_FwCommandData@@@Z"]}
 {"@id":"?GetSelectedTransferSyntaxAndDispatchTable@RPC_INTERFACE@@QEAAXHPEAPEAU_RPC_SYNTAX_IDENTIFIER@@PEAPEAURPC_DISPATCH_TABLE@@@Z","symbol_ids":["?GetSelectedTransferSyntaxAndDispatchTable@RPC_INTERFACE@@QEAAXHPEAPEAU_RPC_SYNTAX_IDENTIFIER@@PEAPEAURPC_DISPATCH_TABLE@@@Z"]}
 {"@id":"?I_RpcInitImports@@YAXPEAU_RPC_HELPER_FUNCTION_TABLE@@@Z","symbol_ids":["?I_RpcInitImports@@YAXPEAU_RPC_HELPER_FUNCTION_TABLE@@@Z","I_RpcInitImports"]}
 {"@id":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z","symbol_ids":["?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z"]}
+{"@id":"?IsAuditCacheEnabled@@YAHXZ","symbol_ids":["?IsAuditCacheEnabled@@YAHXZ"]}
 {"@id":"?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z","symbol_ids":["?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"]}
 {"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","symbol_ids":["?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"]}

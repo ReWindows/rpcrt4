@@ -10,3 +10,4 @@
 {"@id":"NdrMesTypeFree2","symbol_ids":["NdrMesTypeFree2"]}
 {"@id":"NdrPointerUnmarshall","symbol_ids":["NdrPointerUnmarshall"]}
 {"@id":"_resetstkoflw_static","symbol_ids":["_resetstkoflw_static"]}
+{"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath","symbol_ids":["wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"]}
