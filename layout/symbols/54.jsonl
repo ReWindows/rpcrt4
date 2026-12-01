@@ -1,5 +1,5 @@
-{"/rva":973040,"/size":0,"/vaddr":6443423984,"@id":"??_C@_1DC@CIMBGPPM@?$AAP?$AAa?$AAg?$AAe?$AAH?$AAe?$AAa?$AAp?$AAF?$AAa?$AAu?$AAl?$AAt?$AAP?$AAr@"}
-{"/rva":974104,"/size":0,"/vaddr":6443425048,"@id":"??_C@_1DG@BPJDDBKM@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAl?$AAa@"}
+{"/rva":973008,"/size":0,"/vaddr":6443423952,"@id":"??_C@_1DC@CIMBGPPM@?$AAP?$AAa?$AAg?$AAe?$AAH?$AAe?$AAa?$AAp?$AAF?$AAa?$AAu?$AAl?$AAt?$AAP?$AAr@"}
+{"/rva":974072,"/size":0,"/vaddr":6443425016,"@id":"??_C@_1DG@BPJDDBKM@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAl?$AAa@"}
 {"/rva":863876,"/size":76,"/vaddr":6443314820,"@id":"?ConvertProtocolIdToString@@YAPEAGK@Z"}
 {"/rva":679680,"/size":64,"/vaddr":6443130624,"@id":"?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z"}
 {"/rva":132412,"/size":72,"/vaddr":6442583356,"@id":"?InitializeServerDLL@@YAHXZ"}

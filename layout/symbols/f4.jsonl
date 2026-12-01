@@ -17,9 +17,9 @@
 {"/rva":769968,"/size":64,"/vaddr":6443220912,"@id":"RpcErrorLoadErrorInfo"}
 {"/rva":721520,"/size":48,"/vaddr":6443172464,"@id":"RpcServerUseAllProtseqs"}
 {"/rva":630732,"/size":228,"/vaddr":6443081676,"@id":"SafeAllocaInitialize"}
-{"/rva":954720,"/size":0,"/vaddr":6443405664,"@id":"__imp_IsValidSecurityDescriptor"}
-{"/rva":955200,"/size":0,"/vaddr":6443406144,"@id":"__imp_RtlFreeUnicodeString"}
-{"/rva":955064,"/size":0,"/vaddr":6443406008,"@id":"__imp_RtlIpv4StringToAddressW"}
+{"/rva":954688,"/size":0,"/vaddr":6443405632,"@id":"__imp_IsValidSecurityDescriptor"}
+{"/rva":955168,"/size":0,"/vaddr":6443406112,"@id":"__imp_RtlFreeUnicodeString"}
+{"/rva":955032,"/size":0,"/vaddr":6443405976,"@id":"__imp_RtlIpv4StringToAddressW"}
 {"/rva":1110160,"/size":0,"/vaddr":6443561104,"@id":"__imp_SeciAllocateAndSetCallTarget"}
 {"/rva":1110224,"/size":0,"/vaddr":6443561168,"@id":"__imp_getaddrinfo"}
 {"/rva":711088,"/size":148,"/vaddr":6443162032,"@id":"wil_details_IsEnabledFallback"}

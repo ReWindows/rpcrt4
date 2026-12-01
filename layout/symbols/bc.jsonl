@@ -11,11 +11,11 @@
 {"/rva":137816,"/size":24,"/vaddr":6442588760,"@id":"?ReferenceCredentials@CLIENT_AUTH_INFO@@QEBAXXZ"}
 {"/rva":675588,"/size":220,"/vaddr":6443126532,"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"}
 {"/rva":225848,"/size":184,"/vaddr":6442676792,"@id":"?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z"}
-{"/rva":1026144,"/size":0,"/vaddr":6443477088,"@id":"Feature_GatePerf__private_descriptor"}
+{"/rva":1025904,"/size":0,"/vaddr":6443476848,"@id":"Feature_GatePerf__private_descriptor"}
 {"/rva":814736,"/size":80,"/vaddr":6443265680,"@id":"NdrProxyFreeBuffer"}
 {"/rva":94032,"/size":608,"/vaddr":6442544976,"@id":"NdrSimpleStructUnmarshall"}
 {"/rva":696544,"/size":180,"/vaddr":6443147488,"@id":"RpcBindingInqAuthClientExA"}
-{"/rva":974920,"/size":0,"/vaddr":6443425864,"@id":"RpcHttpLogEventStopEvent"}
-{"/rva":956192,"/size":0,"/vaddr":6443407136,"@id":"__imp_RtlFreeHeap"}
-{"/rva":953136,"/size":0,"/vaddr":6443404080,"@id":"_load_config_used"}
+{"/rva":974888,"/size":0,"/vaddr":6443425832,"@id":"RpcHttpLogEventStopEvent"}
+{"/rva":956160,"/size":0,"/vaddr":6443407104,"@id":"__imp_RtlFreeHeap"}
+{"/rva":953104,"/size":0,"/vaddr":6443404048,"@id":"_load_config_used"}
 {"/procedure_size":85,"/rva":866430,"/size":85,"/vaddr":6443317374,"@id":"`Ndr64pEnquePointerBufferSize'::`1'::fin$0"}

@@ -1,8 +1,8 @@
-{"/rva":967304,"/size":0,"/vaddr":6443418248,"@id":"??_C@_1DE@HBIJNF@?$AAU?$AAn?$AAa?$AAb?$AAl?$AAe?$AA?5?$AAT?$AAo?$AA?5?$AAG?$AAe?$AAt?$AA?5?$AAM@"}
+{"/rva":967272,"/size":0,"/vaddr":6443418216,"@id":"??_C@_1DE@HBIJNF@?$AAU?$AAn?$AAa?$AAb?$AAl?$AAe?$AA?5?$AAT?$AAo?$AA?5?$AAG?$AAe?$AAt?$AA?5?$AAM@"}
 {"/rva":673248,"/size":772,"/vaddr":6443124192,"@id":"?AsyncPipeReceive@LRPC_BASE_CCALL@@IEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":248724,"/size":32,"/vaddr":6442699668,"@id":"?BlockForcedRundown@ASSOCIATION_HANDLE@@QEAAXXZ"}
 {"/rva":729544,"/size":492,"/vaddr":6443180488,"@id":"?EatAuthInfoFromDroppedPacket@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@I@Z"}
 {"/rva":1065772,"/size":0,"/vaddr":6443516716,"@id":"?EnableCachedLrpcViewsCleanupCount@@3KA"}
 {"/rva":838564,"/size":256,"/vaddr":6443289508,"@id":"?NdrpPipeElementConvertAndUnmarshal@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAPEAEJPEAJ@Z"}
 {"/rva":703220,"/size":0,"/vaddr":6443154164,"@id":"IsProcessAndProvisionCertificatePresent"}
-{"/rva":953856,"/size":0,"/vaddr":6443404800,"@id":"__imp_VirtualQuery"}
+{"/rva":953824,"/size":0,"/vaddr":6443404768,"@id":"__imp_VirtualQuery"}

@@ -1,4 +1,4 @@
-{"/rva":979816,"/size":0,"/vaddr":6443430760,"@id":"??_C@_03BCDACGFI@135@"}
+{"/rva":979784,"/size":0,"/vaddr":6443430728,"@id":"??_C@_03BCDACGFI@135@"}
 {"/rva":794220,"/size":968,"/vaddr":6443245164,"@id":"?AcceptThirdLeg@SECURITY_CONTEXT@@QEAAJKPEAU_SecBufferDesc@@0@Z"}
 {"/rva":743776,"/size":96,"/vaddr":6443194720,"@id":"?CommitDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":860048,"/size":16,"/vaddr":6443310992,"@id":"?GetParamTypeFormat@NDR_PIPE_HELPER64@@UEAAPEBEXZ"}
@@ -16,5 +16,5 @@
 {"/rva":11808,"/size":976,"/vaddr":6442462752,"@id":"NdrAsyncServerCall"}
 {"/rva":831088,"/size":288,"/vaddr":6443282032,"@id":"NdrConvert"}
 {"/rva":76016,"/size":896,"/vaddr":6442526960,"@id":"NdrMesTypeAlignSize2"}
-{"/rva":955336,"/size":0,"/vaddr":6443406280,"@id":"__imp_TpWorkOnBehalfClearTicket"}
+{"/rva":955304,"/size":0,"/vaddr":6443406248,"@id":"__imp_TpWorkOnBehalfClearTicket"}
 {"/rva":938344,"/size":0,"/vaddr":6443389288,"@id":"g_SbModuleTable_AeNamespace"}
