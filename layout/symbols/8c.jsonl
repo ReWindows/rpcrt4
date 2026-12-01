@@ -3,7 +3,7 @@
 {"/rva":182588,"/size":0,"/vaddr":6442633532,"@id":"?FindSecurityPackage@@YAJKKPEAI0@Z"}
 {"/rva":147788,"/size":0,"/vaddr":6442598732,"@id":"?FixWireRepForDComVerGTE54@@YAKPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":770992,"/size":32,"/vaddr":6443221936,"@id":"?FwRtSyncInterfaceFiltering@@YAXXZ"}
-{"/rva":505696,"/size":12,"/vaddr":6442956640,"@id":"?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"}
+{"/rva":505024,"/size":16,"/vaddr":6442955968,"@id":"?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"}
 {"/rva":487312,"/size":0,"/vaddr":6442938256,"@id":"?NMP_ServerAbortListen@@YAXPEAX@Z"}
 {"/rva":832716,"/size":88,"/vaddr":6443283660,"@id":"?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":376224,"/size":0,"/vaddr":6442827168,"@id":"?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"}
@@ -11,7 +11,7 @@
 {"/rva":263028,"/size":84,"/vaddr":6442713972,"@id":"?RpcpAlpcInitializeMessageAttribute@@YAJKPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@_KPEA_K@Z"}
 {"/rva":260912,"/size":0,"/vaddr":6442711856,"@id":"?ToStringBinding@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":848096,"/size":96,"/vaddr":6443299040,"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"ApplyControlToken"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"ApplyControlToken"}
 {"/procedure_size":167,"/rva":467912,"/size":167,"/vaddr":6442918856,"@id":"CellSection::CellSection"}
 {"/rva":308112,"/size":224,"/vaddr":6442759056,"@id":"I_RpcBindingInqClientTokenAttributes"}
 {"/rva":193632,"/size":64,"/vaddr":6442644576,"@id":"I_RpcUninitializeNdrOle"}

@@ -1,7 +1,7 @@
 {"/rva":167584,"/size":64,"/vaddr":6442618528,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
 {"/rva":774300,"/size":48,"/vaddr":6443225244,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
 {"/rva":394820,"/size":156,"/vaddr":6442845764,"@id":"?GetMaxRpcSize@@YAXXZ"}
-{"/rva":505376,"/size":0,"/vaddr":6442956320,"@id":"?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"}
+{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"}
 {"/rva":1068944,"/size":0,"/vaddr":6443519888,"@id":"?LrpcAsyncInitialized@@3HA"}
 {"/rva":714624,"/size":208,"/vaddr":6443165568,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
 {"/rva":185152,"/size":0,"/vaddr":6442636096,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}

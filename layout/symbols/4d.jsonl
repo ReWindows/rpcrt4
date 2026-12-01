@@ -1,4 +1,4 @@
-{"/rva":505088,"/size":0,"/vaddr":6442956032,"@id":"?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":505152,"/size":0,"/vaddr":6442956096,"@id":"?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1069064,"/size":0,"/vaddr":6443520008,"@id":"?AvailableProviders@@3KA"}
 {"/rva":847200,"/size":144,"/vaddr":6443298144,"@id":"?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/rva":836396,"/size":164,"/vaddr":6443287340,"@id":"?HVSOCKET_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@PEATWS_SOCKADDR@@@Z"}

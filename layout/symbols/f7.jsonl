@@ -7,7 +7,7 @@
 {"/rva":466092,"/size":0,"/vaddr":6442917036,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1068712,"/size":0,"/vaddr":6443519656,"@id":"?pNdrOleExportForwardTable@@3PEBU_NDR_FWD_ROUTINES@@EB"}
 {"/procedure_size":252,"/rva":382948,"/size":252,"/vaddr":6442833892,"@id":"EP_LOOKUP_DATA::LookupNotifyRoutine"}
-{"/rva":505088,"/size":0,"/vaddr":6442956032,"@id":"I_RpcNsBindingSetEntryNameA"}
+{"/rva":505152,"/size":0,"/vaddr":6442956096,"@id":"I_RpcNsBindingSetEntryNameA"}
 {"/procedure_size":114,"/rva":330672,"/size":114,"/vaddr":6442781616,"@id":"LRPC_SCALL::AbortAsyncCall"}
 {"/rva":154272,"/size":160,"/vaddr":6442605216,"@id":"MesDecodeIncrementalHandleCreate"}
 {"/procedure_size":220,"/rva":137776,"/size":220,"/vaddr":6442588720,"@id":"NdrConformantArrayComputeConformanceSetup"}

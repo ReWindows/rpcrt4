@@ -15,6 +15,6 @@
 {"/rva":952576,"/size":0,"/vaddr":6443403520,"@id":"RPCLogEvent"}
 {"/rva":949704,"/size":0,"/vaddr":6443400648,"@id":"RpcEEInfoEvent"}
 {"/procedure_size":454,"/rva":279080,"/size":454,"/vaddr":6442730024,"@id":"SWMRLock::Wake"}
-{"/rva":504406,"/size":14,"/vaddr":6442955350,"@id":"__C_specific_handler"}
+{"/rva":504418,"/size":14,"/vaddr":6442955362,"@id":"__C_specific_handler"}
 {"/rva":942648,"/size":0,"/vaddr":6443393592,"@id":"__imp_NtAlpcQueryInformationMessage"}
 {"/rva":498816,"/size":32,"/vaddr":6442949760,"@id":"__imp_load_SspiFreeAuthIdentity"}

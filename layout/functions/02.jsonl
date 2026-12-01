@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":172800,"/size":104,"@id":"I_RpcRequestMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158304,"/size":48,"@id":"NdrTypeSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189584,"/size":80,"@id":"RpcServerUseProtseqEpW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504556,"/size":156,"@id":"__GSHandlerCheck_SEH"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504568,"/size":156,"@id":"__GSHandlerCheck_SEH"}

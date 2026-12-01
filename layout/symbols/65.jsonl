@@ -1,6 +1,6 @@
 {"/rva":449232,"/size":16,"/vaddr":6442900176,"@id":"??1OSF_ASSOCIATION_DICT@@QEAA@XZ"}
 {"/rva":171056,"/size":0,"/vaddr":6442622000,"@id":"?AlpcAllocateSectionAndView@@YAJPEAX_KPEAPEAX2PEA_K@Z"}
-{"/rva":505920,"/size":96,"/vaddr":6442956864,"@id":"?HVSOCKET_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
+{"/rva":505936,"/size":96,"/vaddr":6442956880,"@id":"?HVSOCKET_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/rva":394664,"/size":0,"/vaddr":6442845608,"@id":"?InitializeRpcProtocolOfsClient@@YAHXZ"}
 {"/rva":878632,"/size":568,"/vaddr":6443329576,"@id":"?Ndr64pCompleteAsyncServerCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/rva":52752,"/size":0,"/vaddr":6442503696,"@id":"?Ndr64pMemoryIncrement@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXH@Z"}

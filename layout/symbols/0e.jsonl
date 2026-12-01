@@ -1,6 +1,6 @@
 {"/rva":169036,"/size":148,"/vaddr":6442619980,"@id":"??0LRPC_CAUSAL_FLOW@@QEAA@PEAVLRPC_BINDING_HANDLE@@@Z"}
 {"/rva":752520,"/size":120,"/vaddr":6443203464,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/rva":505088,"/size":0,"/vaddr":6442956032,"@id":"?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"}
+{"/rva":505152,"/size":0,"/vaddr":6442956096,"@id":"?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"}
 {"/rva":374896,"/size":32,"/vaddr":6442825840,"@id":"?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
 {"/rva":485920,"/size":0,"/vaddr":6442936864,"@id":"?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":480832,"/size":224,"/vaddr":6442931776,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}

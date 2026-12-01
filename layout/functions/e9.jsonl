@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":171600,"/size":88,"@id":"??_ELRPC_SCAUSAL_FLOW@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395760,"/size":180,"@id":"?GetBasicSystemInfo@@YAHPEAUtagBasicSystemInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505264,"/size":16,"@id":"?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505296,"/size":16,"@id":"?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376208,"/size":16,"@id":"?InquireAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444128,"/size":154,"@id":"?NMP_ConnectionQueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700240,"/size":48,"@id":"?OsfBindToServer@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}

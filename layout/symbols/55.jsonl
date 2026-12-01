@@ -12,7 +12,7 @@
 {"/rva":853728,"/size":144,"/vaddr":6443304672,"@id":"?SetSelectiveBindingSubnets@@YAKKPEAKH@Z"}
 {"/rva":186496,"/size":0,"/vaddr":6442637440,"@id":"?UTIL_WriteFile@@YAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":687768,"/size":120,"/vaddr":6443138712,"@id":"?ValidateSChannelFullAuthIdentity@@YAJKPEAU_SEC_WINNT_AUTH_IDENTITY_W@@@Z"}
-{"/rva":506096,"/size":22,"/vaddr":6442957040,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":505872,"/size":16,"/vaddr":6442956816,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":1068860,"/size":0,"/vaddr":6443519804,"@id":"?gEnableSaveSlotFix@@3HA"}
 {"/rva":1070220,"/size":0,"/vaddr":6443521164,"@id":"?g_AuditCacheSettingRead@@3HA"}
 {"/procedure_size":197,"/rva":382368,"/size":197,"/vaddr":6442833312,"@id":"EP_LOOKUP_DATA::FreeOldLookupData"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":186268,"/size":84,"@id":"?AdvanceRecord@LRPC_CANCEL_HISTORY_INFORMATION@@QEAAXKPEAVMUTEX@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334768,"/size":228,"@id":"?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450148,"/size":313,"@id":"?COMMON_ListenForPNPNotifications@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503776,"/size":24,"@id":"?EnsureNSLoaded@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503712,"/size":24,"@id":"?EnsureNSLoaded@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233392,"/size":40,"@id":"?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671376,"/size":64,"@id":"?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823744,"/size":64,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}

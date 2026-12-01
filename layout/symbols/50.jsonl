@@ -9,7 +9,7 @@
 {"/rva":434656,"/size":1592,"/vaddr":6442885600,"@id":"?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z"}
 {"/rva":264116,"/size":220,"/vaddr":6442715060,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
 {"/rva":360020,"/size":0,"/vaddr":6442810964,"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"}
-{"/rva":505088,"/size":0,"/vaddr":6442956032,"@id":"I_RpcTransDatagramAllocate2"}
+{"/rva":505152,"/size":0,"/vaddr":6442956096,"@id":"I_RpcTransDatagramAllocate2"}
 {"/procedure_size":155,"/rva":171688,"/size":155,"/vaddr":6442622632,"@id":"LRPC_SCAUSAL_FLOW::FailQueuedCalls"}
 {"/rva":1069256,"/size":0,"/vaddr":6443520200,"@id":"Microsoft_Windows_RPCHandle"}
 {"/procedure_size":87,"/rva":507764,"/size":87,"/vaddr":6442958708,"@id":"NdrStubCall2$fin$3"}

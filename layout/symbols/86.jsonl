@@ -4,7 +4,7 @@
 {"/rva":356928,"/size":32,"/vaddr":6442807872,"@id":"?GetPresentationContext@LRPC_CCALL@@EEAAHXZ"}
 {"/rva":16480,"/size":0,"/vaddr":6442467424,"@id":"?HandleCancelMessage@LRPC_BASE_CCALL@@UEAAXH@Z"}
 {"/rva":177632,"/size":164,"/vaddr":6442628576,"@id":"?InqRemoteConnAddress@@YAJPEAVSCALL@@PEAXPEAK2@Z"}
-{"/rva":505184,"/size":0,"/vaddr":6442956128,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
+{"/rva":505216,"/size":0,"/vaddr":6442956160,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/rva":194080,"/size":0,"/vaddr":6442645024,"@id":"?Ndr64pCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/rva":754640,"/size":116,"/vaddr":6443205584,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
 {"/rva":679168,"/size":32,"/vaddr":6443130112,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}

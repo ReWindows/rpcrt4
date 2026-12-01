@@ -4,7 +4,7 @@
 {"/rva":689580,"/size":148,"/vaddr":6443140524,"@id":"?AddActiveCall@OSF_CCONNECTION@@QEAAJKPEAVOSF_CCALL@@@Z"}
 {"/rva":177876,"/size":128,"/vaddr":6442628820,"@id":"?AlpcInitializePortAttributesClient@@YAXW4_SECURITY_IMPERSONATION_LEVEL@@EEW4_LrpcWakePolicy@@PEAU_ALPC_PORT_ATTRIBUTES@@@Z"}
 {"/rva":668720,"/size":720,"/vaddr":6443119664,"@id":"?AsyncPipeSend@LRPC_SCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":505088,"/size":0,"/vaddr":6442956032,"@id":"?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"}
+{"/rva":505152,"/size":0,"/vaddr":6442956096,"@id":"?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"}
 {"/rva":787344,"/size":32,"/vaddr":6443238288,"@id":"?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":737456,"/size":64,"/vaddr":6443188400,"@id":"?DuplicateAuthIdentity@@YAPEAXPEAX@Z"}
 {"/rva":680656,"/size":0,"/vaddr":6443131600,"@id":"?I_RpcFixTransferSyntax@@YAXPEAU_RPC_MESSAGE@@@Z"}

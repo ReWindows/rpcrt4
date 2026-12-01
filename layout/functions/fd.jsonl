@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":216784,"/size":88,"@id":"??0CSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":717248,"/size":48,"@id":"?CancelExAPCRoutine@@YAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358388,"/size":208,"@id":"?Free@BCACHE@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":506080,"/size":16,"@id":"?GetPipeDesc@NDR_PIPE_HELPER32@@UEAAPEAU_NDR_PIPE_DESC@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506096,"/size":22,"@id":"?GetPipeDesc@NDR_PIPE_HELPER32@@UEAAPEAU_NDR_PIPE_DESC@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188728,"/size":159,"@id":"?InitializeAsyncLrpc@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384264,"/size":575,"@id":"?ResolveEndpoint@EP_LOOKUP_DATA@@QEAAJPEAG00IKKPEAVRPC_HTTP_RDR_DATA@@PEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397904,"/size":96,"@id":"?TransSecondary@OSF_ADDRESS@@UEAAJPEAEI@Z"}

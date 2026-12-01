@@ -10,7 +10,7 @@
 {"/rva":137512,"/size":0,"/vaddr":6442588456,"@id":"?NdrpCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBEH@Z"}
 {"/rva":803340,"/size":176,"/vaddr":6443254284,"@id":"?NdrpGetDisableClientHardeningAndLog@@YAHXZ"}
 {"/rva":714528,"/size":96,"/vaddr":6443165472,"@id":"?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z"}
-{"/rva":505424,"/size":80,"/vaddr":6442956368,"@id":"?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
+{"/rva":505408,"/size":80,"/vaddr":6442956352,"@id":"?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
 {"/rva":436352,"/size":3680,"/vaddr":6442887296,"@id":"?ProcessReceiveComplete@OSF_SCONNECTION@@QEAAXJPEAEI@Z"}
 {"/rva":454612,"/size":0,"/vaddr":6442905556,"@id":"?_LockSpin@CSpinLock@@AEAAXXZ"}
 {"/rva":469808,"/size":80,"/vaddr":6442920752,"@id":"NdrConformantVaryingArrayMemorySize"}

@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":659500,"/size":468,"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150320,"/size":400,"@id":"NdrConformantStructMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":749540,"/size":176,"@id":"Template_jjqqqb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504420,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504432,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500576,"/size":32,"@id":"__imp_load_AuthziLogAuditEvent"}

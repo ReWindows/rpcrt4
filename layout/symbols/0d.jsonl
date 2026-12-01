@@ -3,12 +3,12 @@
 {"/rva":192656,"/size":48,"/vaddr":6442643600,"@id":"??1REFERENCED_CLIENT_IO@@UEAA@XZ"}
 {"/rva":667504,"/size":0,"/vaddr":6443118448,"@id":"??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"}
 {"/rva":260992,"/size":84,"/vaddr":6442711936,"@id":"??_GSVR_BINDING_HANDLE@@UEAAPEAXI@Z"}
-{"/rva":505072,"/size":16,"/vaddr":6442956016,"@id":"?GetCallStatus@CALL@@UEAAJXZ"}
+{"/rva":505104,"/size":16,"/vaddr":6442956048,"@id":"?GetCallStatus@CALL@@UEAAJXZ"}
 {"/rva":329808,"/size":0,"/vaddr":6442780752,"@id":"?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
 {"/rva":851360,"/size":472,"/vaddr":6443302304,"@id":"?Ndr64XmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/rva":343400,"/size":0,"/vaddr":6442794344,"@id":"?SetState@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCallStates@@@Z"}
 {"/rva":221896,"/size":0,"/vaddr":6442672840,"@id":"?ValidatePacket@@YAJPEAUrpcconn_common@@I@Z"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"AcquireCredentialsHandleW"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"AcquireCredentialsHandleW"}
 {"/rva":253200,"/size":52,"/vaddr":6442704144,"@id":"I_RpcIfInqTransferSyntaxes"}
 {"/rva":870624,"/size":1888,"/vaddr":6443321568,"@id":"Ndr64pClientMarshal"}
 {"/rva":797408,"/size":112,"/vaddr":6443248352,"@id":"NdrGetBaseInterfaceFromStub"}

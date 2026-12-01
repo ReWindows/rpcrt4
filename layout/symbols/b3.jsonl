@@ -8,7 +8,7 @@
 {"/procedure_size":94,"/rva":175236,"/size":94,"/vaddr":6442626180,"@id":"GenericTable<HashedSecurityCacheEntry,4,&HashedSecurityCacheEntry::CompareLuid>::Insert"}
 {"/rva":186048,"/size":28,"/vaddr":6442636992,"@id":"I_RpcFreeSystemHandle"}
 {"/procedure_size":133,"/rva":330800,"/size":133,"/vaddr":6442781744,"@id":"LRPC_SCALL::SetAsyncHandle"}
-{"/rva":503776,"/size":0,"/vaddr":6442954720,"@id":"NdrNsSendReceive"}
+{"/rva":503712,"/size":0,"/vaddr":6442954656,"@id":"NdrNsSendReceive"}
 {"/procedure_size":1230,"/rva":124496,"/size":1230,"/vaddr":6442575440,"@id":"NdrpConformantArrayUnmarshall"}
 {"/rva":819856,"/size":32,"/vaddr":6443270800,"@id":"NdrpPipeSendReceive"}
 {"/rva":1028928,"/size":0,"/vaddr":6443479872,"@id":"RegVulcanWorkaround"}

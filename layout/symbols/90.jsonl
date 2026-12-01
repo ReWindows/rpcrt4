@@ -22,7 +22,7 @@
 {"/rva":821648,"/size":64,"/vaddr":6443272592,"@id":"NdrRpcSsDisableAllocate"}
 {"/procedure_size":203,"/rva":180256,"/size":203,"/vaddr":6442631200,"@id":"NdrpConformantArrayMarshall"}
 {"/rva":105024,"/size":304,"/vaddr":6442555968,"@id":"NdrpSizing"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"QuerySecurityContextToken"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"QuerySecurityContextToken"}
 {"/procedure_size":620,"/rva":411912,"/size":620,"/vaddr":6442862856,"@id":"RPC_SERVER::ActivateInterfaceGroup"}
 {"/rva":732896,"/size":96,"/vaddr":6443183840,"@id":"RpcCertGeneratePrincipalNameA"}
 {"/rva":480304,"/size":16,"/vaddr":6442931248,"@id":"RpcProtseqVectorFreeA"}
