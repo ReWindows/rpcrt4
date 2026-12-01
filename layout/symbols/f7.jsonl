@@ -1,7 +1,7 @@
 {"/rva":963792,"/size":0,"/vaddr":6443414736,"@id":"??_C@_1EA@HFNFHMHE@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAT?$AAr?$AAu?$AAn?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":968416,"/size":0,"/vaddr":6443419360,"@id":"??_C@_1M@LMJPBINB@?$AA?$CF?$AAs?$AA?0?$AA?$CF?$AAu?$AA?$AA@"}
 {"/rva":300544,"/size":24,"/vaddr":6442751488,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/rva":846256,"/size":0,"/vaddr":6443297200,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/rva":846160,"/size":0,"/vaddr":6443297104,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/rva":429792,"/size":32,"/vaddr":6442880736,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
 {"/rva":190800,"/size":32,"/vaddr":6442641744,"@id":"?RpcpSetThreadContext@@YAXPEAX@Z"}
 {"/rva":464956,"/size":0,"/vaddr":6442915900,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}

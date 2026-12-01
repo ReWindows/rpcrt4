@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142688,"/size":656,"@id":"?NdrpPointerMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":660508,"/size":148,"@id":"?SetAsyncHandle@CALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429840,"/size":76,"@id":"?SetSecurityContext@OSF_SCALL@@QEAAXPEAVSSECURITY_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854064,"/size":100,"@id":"I_RpcTransValidateRpcHttpBindOrAlterContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734272,"/size":154,"@id":"RpcMgmtEpEltInqDone"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854048,"/size":100,"@id":"I_RpcTransValidateRpcHttpBindOrAlterContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734256,"/size":154,"@id":"RpcMgmtEpEltInqDone"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":439296,"/size":110,"@id":"?AbortConnection@OSF_SCONNECTION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690280,"/size":328,"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690264,"/size":328,"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377744,"/size":169,"@id":"?AttemptRetry@LRPC_BIND_CCALL@@QEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":448012,"/size":63,"@id":"?CancelAddressChangeRequestIfNecessary@TransportProtocol@@AEAAXHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339552,"/size":1115,"@id":"?DoAsyncSend@LRPC_BASE_CCALL@@IEAAJH@Z"}
@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":457788,"/size":81,"@id":"?GetServerPrincipalName@OSF_SCALL@@QEAAJKPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21808,"/size":128,"@id":"?Ndr64SimpleStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176072,"/size":216,"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709304,"/size":84,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836800,"/size":304,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709288,"/size":84,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836704,"/size":304,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":452832,"/size":432,"@id":"I_RpcServerUseProtseq2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784624,"/size":48,"@id":"NdrPartialIgnoreClientMarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":731760,"/size":64,"@id":"RpcBindingInqAuthInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784608,"/size":48,"@id":"NdrPartialIgnoreClientMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731744,"/size":64,"@id":"RpcBindingInqAuthInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498544,"/size":32,"@id":"__imp_load_WSARecv"}

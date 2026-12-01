@@ -5,11 +5,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267856,"/size":192,"@id":"?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469204,"/size":315,"@id":"?DealWithCallback@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363716,"/size":386,"@id":"?DriveStateForwardAsyncCallback@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772328,"/size":88,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753564,"/size":144,"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772312,"/size":88,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753548,"/size":144,"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344560,"/size":1154,"@id":"?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":778468,"/size":204,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748744,"/size":188,"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778452,"/size":204,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748728,"/size":188,"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285420,"/size":92,"@id":"?Next@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAPEAVLRPC_SCAUSAL_FLOW@@E@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494500,"/size":540,"@id":"?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378984,"/size":151,"@id":"?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z"}
