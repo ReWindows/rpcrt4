@@ -9,6 +9,7 @@
 {"@id":"?TestCancel@OSF_SCALL@@UEAAIXZ","symbol_ids":["?TestCancel@OSF_SCALL@@UEAAIXZ"]}
 {"@id":"?TransSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIHHK@Z","symbol_ids":["?TransSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIHHK@Z"]}
 {"@id":"?UnlockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z","symbol_ids":["?UnlockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z","OSF_CASSOCIATION::UnlockAssocGroupId"]}
+{"@id":"Feature_330508601__private_IsEnabledDeviceUsage","symbol_ids":["Feature_330508601__private_IsEnabledDeviceUsage"]}
 {"@id":"RpcCancelThread","symbol_ids":["RpcCancelThread"]}
 {"@id":"RpcErrorGetNumberOfRecords","symbol_ids":["RpcErrorGetNumberOfRecords"]}
 {"@id":"`NdrAsyncPipePush'::`1'::filt$0","symbol_ids":["`NdrAsyncPipePush'::`1'::filt$0"]}

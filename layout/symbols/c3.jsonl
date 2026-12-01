@@ -1,4 +1,4 @@
-{"/rva":353144,"/size":0,"/vaddr":6442804088,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
+{"/rva":353176,"/size":0,"/vaddr":6442804120,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
 {"/rva":70596,"/size":0,"/vaddr":6442521540,"@id":"?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
 {"/rva":297152,"/size":748,"/vaddr":6442748096,"@id":"?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
 {"/rva":44704,"/size":0,"/vaddr":6442495648,"@id":"?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
@@ -6,14 +6,14 @@
 {"/rva":246048,"/size":1264,"/vaddr":6442696992,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":237472,"/size":112,"/vaddr":6442688416,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":13548,"/size":196,"/vaddr":6442464492,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
-{"/rva":648380,"/size":164,"/vaddr":6443099324,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
-{"/rva":1057232,"/size":0,"/vaddr":6443508176,"@id":"?UnsecureCallsMade@@3KA"}
+{"/rva":648460,"/size":164,"/vaddr":6443099404,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
+{"/rva":1057240,"/size":0,"/vaddr":6443508184,"@id":"?UnsecureCallsMade@@3KA"}
 {"/rva":1057088,"/size":0,"/vaddr":6443508032,"@id":"Feature_Servicing_WfpRpcFiltersAuthIssue__private_featureState"}
-{"/rva":1057816,"/size":0,"/vaddr":6443508760,"@id":"Feature_Servicing_WfpRpcFiltersAuthIssue__private_reporting"}
-{"/rva":969216,"/size":0,"/vaddr":6443420160,"@id":"HV_GUID_ZERO"}
-{"/procedure_size":191,"/rva":345048,"/size":191,"/vaddr":6442795992,"@id":"NdrpSystemHandleMarshallCommon"}
+{"/rva":1057880,"/size":0,"/vaddr":6443508824,"@id":"Feature_Servicing_WfpRpcFiltersAuthIssue__private_reporting"}
+{"/rva":969232,"/size":0,"/vaddr":6443420176,"@id":"HV_GUID_ZERO"}
+{"/procedure_size":191,"/rva":345080,"/size":191,"/vaddr":6442796024,"@id":"NdrpSystemHandleMarshallCommon"}
 {"/procedure_size":30,"/rva":53168,"/size":30,"/vaddr":6442504112,"@id":"OSF_CCALL::FreeBufferDo"}
-{"/procedure_size":51,"/rva":404156,"/size":51,"/vaddr":6442855100,"@id":"OSF_SCALL::GetServerPrincipalName"}
+{"/procedure_size":51,"/rva":404188,"/size":51,"/vaddr":6442855132,"@id":"OSF_SCALL::GetServerPrincipalName"}
 {"/rva":935664,"/size":0,"/vaddr":6443386608,"@id":"__guard_xfg_check_icall_fptr"}
 {"/rva":933384,"/size":0,"/vaddr":6443384328,"@id":"__imp_GetThreadId"}
 {"/rva":934928,"/size":0,"/vaddr":6443385872,"@id":"__imp_NtSetIoCompletionEx"}
