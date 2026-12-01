@@ -8,7 +8,7 @@
 {"/rva":704720,"/size":404,"/vaddr":6443155664,"@id":"?DealWithCallback@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
 {"/rva":355368,"/size":312,"/vaddr":6442806312,"@id":"?DriveStateForwardAsyncCallback@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@JH@Z"}
 {"/rva":441136,"/size":0,"/vaddr":6442892080,"@id":"?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"}
-{"/rva":810424,"/size":80,"/vaddr":6443261368,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
+{"/rva":810428,"/size":80,"/vaddr":6443261372,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
 {"/rva":784336,"/size":140,"/vaddr":6443235280,"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":295232,"/size":0,"/vaddr":6442746176,"@id":"?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z"}
 {"/rva":816232,"/size":200,"/vaddr":6443267176,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}

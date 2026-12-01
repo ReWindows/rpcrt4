@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420496,"/size":184,"@id":"?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704720,"/size":404,"@id":"?DealWithCallback@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355368,"/size":312,"@id":"?DriveStateForwardAsyncCallback@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810424,"/size":80,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810428,"/size":80,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":784336,"/size":140,"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295232,"/size":802,"@id":"?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816232,"/size":200,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}

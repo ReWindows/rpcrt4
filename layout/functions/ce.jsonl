@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":382640,"/size":32,"@id":"?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346724,"/size":108,"@id":"?I_NdrMesMessageInit@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798536,"/size":212,"@id":"?IsInterfaceNegotiated@LRPC_BINDING@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810504,"/size":92,"@id":"?LoadHttpExtensionIfNecessary@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810508,"/size":92,"@id":"?LoadHttpExtensionIfNecessary@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345264,"/size":176,"@id":"?Ndr64ConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852960,"/size":480,"@id":"?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392176,"/size":88,"@id":"?NdrSystemHandleUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
