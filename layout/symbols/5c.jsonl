@@ -11,7 +11,7 @@
 {"/rva":784704,"/size":160,"/vaddr":6443235648,"@id":"?PrepareForCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
 {"/rva":740464,"/size":296,"/vaddr":6443191408,"@id":"?TransAsyncSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXI1@Z"}
 {"/rva":870640,"/size":96,"/vaddr":6443321584,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
-{"/procedure_size":264,"/rva":462504,"/size":264,"/vaddr":6442913448,"@id":"CellHeap::FreeCell"}
+{"/procedure_size":267,"/rva":462504,"/size":267,"/vaddr":6442913448,"@id":"CellHeap::FreeCell"}
 {"/rva":436960,"/size":116,"/vaddr":6442887904,"@id":"I_RpcTransConnectionReallocPacket"}
 {"/rva":486872,"/size":0,"/vaddr":6442937816,"@id":"IsGeneratePrincipalNamePresent"}
 {"/procedure_size":225,"/rva":377480,"/size":225,"/vaddr":6442828424,"@id":"LRPC_SASSOCIATION::HandleCancelMessage"}

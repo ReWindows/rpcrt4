@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 553537942U || rva >= image_size) return nullptr;
+if (live_timestamp != 2158813622U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "21f46ffa30b06c80e911366172ec3e313a05409d2f78daf3a60dbf91fab57cc9"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "7efadffcef307fbaa5919871233167d67e466e4c3a90ed3adaf615eda7cdf2e9"; }
 
 // RVA 0x214C; ?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_NdrpCompleteAsyncClientCall(void* p0, void* p1, void* p2) {
@@ -8800,38 +8800,38 @@ inline void CellHeap_FreeCell(void* self, void* p0, void* p1) {
     target(self, p0, p1);
 }
 
-// RVA 0x70FB0; ?InitializeServerSideCellHeap@CellHeap@@QEAAJXZ; PDB internal.
+// RVA 0x70FB4; ?InitializeServerSideCellHeap@CellHeap@@QEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CellHeap_InitializeServerSideCellHeap(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70FB0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x70FB4U)));
     return target(self);
 }
 
-// RVA 0x71024; ?AllocateCellSection@CellHeap@@AEAAJH@Z; PDB internal.
+// RVA 0x71028; ?AllocateCellSection@CellHeap@@AEAAJH@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CellHeap_AllocateCellSection(void* self, std::int32_t p0) {
     using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71024U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71028U)));
     return target(self, p0);
 }
 
-// RVA 0x71068; ?CreateSecurityDescriptor@CellHeap@@AEAAJXZ; PDB internal.
+// RVA 0x7106C; ?CreateSecurityDescriptor@CellHeap@@AEAAJXZ; PDB internal.
 [[nodiscard]] inline std::int32_t CellHeap_CreateSecurityDescriptor(void* self) {
     using Fn = std::int32_t (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71068U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x7106CU)));
     return target(self);
 }
 
-// RVA 0x71120; ?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z; PDB internal.
+// RVA 0x71124; ?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z; PDB internal.
 [[nodiscard]] inline std::int32_t CellHeap_SectionCreatedNotify(void* self, void* p0, void* p1, void* p2, void* p3) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71120U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71124U)));
     return target(self, p0, p1, p2, p3);
 }
 
-// RVA 0x71264; ?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z; PDB internal.
+// RVA 0x71268; ?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z; PDB internal.
 [[nodiscard]] inline void* CellHeap_AllocateCell(void* self, void* p0) {
     using Fn = void* (*)(void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71264U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x71268U)));
     return target(self, p0);
 }
 

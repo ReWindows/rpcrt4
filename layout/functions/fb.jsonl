@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":755424,"/size":76,"@id":"?AddComputerNameToChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":780756,"/size":120,"@id":"?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":867728,"/size":16,"@id":"?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":462504,"/size":264,"@id":"?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462504,"/size":267,"@id":"?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176608,"/size":2028,"@id":"?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22096,"/size":585,"@id":"?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481808,"/size":310,"@id":"?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z"}

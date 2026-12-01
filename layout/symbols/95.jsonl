@@ -9,7 +9,7 @@
 {"/rva":34048,"/size":0,"/vaddr":6442484992,"@id":"?NdrFullPointerFree@@YAHPEAU_FULL_PTR_XLAT_TABLES@@PEAX@Z"}
 {"/rva":115088,"/size":0,"/vaddr":6442566032,"@id":"?NdrpConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
 {"/rva":270168,"/size":0,"/vaddr":6442721112,"@id":"?SendNextFragment@OSF_CCALL@@AEAAJEHPEAPEAXPEAI@Z"}
-{"/procedure_size":257,"/rva":463460,"/size":257,"/vaddr":6442914404,"@id":"CellHeap::AllocateCell"}
+{"/procedure_size":257,"/rva":463464,"/size":257,"/vaddr":6442914408,"@id":"CellHeap::AllocateCell"}
 {"/rva":191252,"/size":160,"/vaddr":6442642196,"@id":"EpAllocateLookupHandle"}
 {"/rva":713056,"/size":36,"/vaddr":6443164000,"@id":"I_RpcFwThisIsTheManager"}
 {"/procedure_size":800,"/rva":325328,"/size":800,"/vaddr":6442776272,"@id":"LRPC_CCALL::FreeObject"}
