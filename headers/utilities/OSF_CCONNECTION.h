@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 48 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 50 member(s).
 class OSF_CCONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -106,6 +106,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransClose@OSF_CCONNECTION@@QEAAXXZ
     void TransClose();
+    // Category: Method | Source: PE Export
+    // Symbol: ?TransFreeBuffer@OSF_CCONNECTION@@QEAAXPEAX@Z
+    void TransFreeBuffer(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z
     long TransGetBuffer(void * *, unsigned int);
@@ -142,4 +145,8 @@ public:
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1OSF_CCONNECTION@@UEAA@XZ
     virtual ~OSF_CCONNECTION();
+private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z
+    void TransQueryServerIpAddress(RPC_CLIENT_IP_ADDRESS *);
 };
