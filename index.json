@@ -1601,6 +1601,12 @@
       "first_windows": "10.0.22621.2428",
       "key": "2066856325-F92C640E4595C640A19D7AEA190CB611-1",
       "sha256": "d3bbb7287669d83bcd1f8279fc7d33993597e5a8c581396f5b4ceb7cc80aa19c"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.22621.2506",
+      "key": "529209525-5F234FF3E2E547336BF4888C2F4C7EDD-1",
+      "sha256": "52b0f01ff816e78f7823a6390ad89696a1c57f2203c4da9ddcdb7bdeae56b7ec"
     }
   ],
   "format": 2,
