@@ -1,11 +1,11 @@
 {"/rva":985772,"/size":0,"/vaddr":6443436716,"@id":"??_C@_11LOCGONAA@@"}
 {"/rva":986120,"/size":0,"/vaddr":6443437064,"@id":"??_C@_1BO@FPPLIEBI@?$AAi?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":1000192,"/size":0,"/vaddr":6443451136,"@id":"??_C@_1EA@GDFDKEGN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
-{"/rva":734672,"/size":152,"/vaddr":6443185616,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
+{"/rva":734704,"/size":152,"/vaddr":6443185648,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
 {"/rva":442272,"/size":0,"/vaddr":6442893216,"@id":"?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"}
-{"/rva":766724,"/size":160,"/vaddr":6443217668,"@id":"?HandleAckOrNackCallback@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
-{"/rva":863712,"/size":0,"/vaddr":6443314656,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
-{"/rva":892264,"/size":88,"/vaddr":6443343208,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
+{"/rva":766756,"/size":160,"/vaddr":6443217700,"@id":"?HandleAckOrNackCallback@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
+{"/rva":863744,"/size":0,"/vaddr":6443314688,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
+{"/rva":892296,"/size":88,"/vaddr":6443343240,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
 {"/rva":1109664,"/size":0,"/vaddr":6443560608,"@id":"?UuidCachedValues@@3U_UUID_CACHED_VALUES_STRUCT@@A"}
 {"/rva":1109888,"/size":0,"/vaddr":6443560832,"@id":"?g_wil_details_pfnRtlSubscribeWnfStateChangeNotification@@3P6AJPEAPEAU__WIL__WNF_USER_SUBSCRIPTION@@U__WIL__WNF_STATE_NAME@@KP6AJ1KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z32KK@ZEA"}
 {"/procedure_size":179,"/rva":265416,"/size":179,"/vaddr":6442716360,"@id":"BINDING_HANDLE::BaseClone"}
@@ -18,4 +18,4 @@
 {"/rva":975056,"/size":0,"/vaddr":6443426000,"@id":"__imp_RtlDosPathNameToNtPathName_U"}
 {"/rva":976088,"/size":0,"/vaddr":6443427032,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":471181,"/size":18,"/vaddr":6442922125,"@id":"__imp_load_SeciAllocateAndSetCallTarget"}
-{"/procedure_size":52,"/rva":735464,"/size":52,"/vaddr":6443186408,"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0"}
+{"/procedure_size":52,"/rva":735496,"/size":52,"/vaddr":6443186440,"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0"}

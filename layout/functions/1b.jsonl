@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":494348,"/size":500,"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500336,"/size":79,"@id":"DispatchToStubInCNoAvrf$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":910512,"/size":2080,"@id":"Ndr64pFreeParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812000,"/size":288,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812032,"/size":288,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471734,"/size":18,"@id":"__imp_load_htons"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499824,"/size":94,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

@@ -1,10 +1,10 @@
-{"/rva":755640,"/size":100,"/vaddr":6443206584,"@id":"??0LRPC_CCALL_AVRF@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
+{"/rva":755672,"/size":100,"/vaddr":6443206616,"@id":"??0LRPC_CCALL_AVRF@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
 {"/rva":988584,"/size":0,"/vaddr":6443439528,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotif@"}
 {"/rva":237760,"/size":0,"/vaddr":6442688704,"@id":"?DispatchToStubWorker@RPC_INTERFACE@@AEAAJPEAU_RPC_MESSAGE@@IHPEAJ@Z"}
-{"/rva":719228,"/size":128,"/vaddr":6443170172,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
+{"/rva":719244,"/size":128,"/vaddr":6443170188,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
 {"/rva":442416,"/size":16,"/vaddr":6442893360,"@id":"?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"}
 {"/rva":673676,"/size":68,"/vaddr":6443124620,"@id":"?LoadFirewallExtensionInternal@@YAJXZ"}
-{"/rva":815244,"/size":510,"/vaddr":6443266188,"@id":"?NdrpEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
+{"/rva":815276,"/size":510,"/vaddr":6443266220,"@id":"?NdrpEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
 {"/rva":27416,"/size":0,"/vaddr":6442478360,"@id":"?RegisterAuthInfoHelper@RPC_SERVER@@QEAAJPEAGKP6AXPEAX0KPEAPEAXPEAJ@Z1@Z"}
 {"/rva":64740,"/size":60,"/vaddr":6442515684,"@id":"?ResetLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
 {"/rva":490484,"/size":104,"/vaddr":6442941428,"@id":"?acquire@?$mutex_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEBA?AV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@@2@PEAKKH@Z"}
@@ -13,9 +13,9 @@
 {"/procedure_size":111,"/rva":191108,"/size":111,"/vaddr":6442642052,"@id":"GenericTable<LRPC_SCAUSAL_FLOW,4,&LRPC_SCAUSAL_FLOW::CompareFlowId>::Insert"}
 {"/procedure_size":244,"/rva":407536,"/size":244,"/vaddr":6442858480,"@id":"LRPC_CCALL::HandleSendReceiveFailure"}
 {"/rva":1107472,"/size":0,"/vaddr":6443558416,"@id":"MgmtAuthorizationFn"}
-{"/rva":820832,"/size":112,"/vaddr":6443271776,"@id":"NdrDllRegisterProxy"}
+{"/rva":820864,"/size":112,"/vaddr":6443271808,"@id":"NdrDllRegisterProxy"}
 {"/procedure_size":69,"/rva":7184,"/size":69,"/vaddr":6442458128,"@id":"NdrLastAsyncReceive"}
-{"/rva":746144,"/size":112,"/vaddr":6443197088,"@id":"RpcMgmtEpEltInqNextW"}
+{"/rva":746176,"/size":112,"/vaddr":6443197120,"@id":"RpcMgmtEpEltInqNextW"}
 {"/rva":410160,"/size":120,"/vaddr":6442861104,"@id":"RpcSsContextLockExclusive"}
 {"/rva":1003336,"/size":0,"/vaddr":6443454280,"@id":"RpcUnregisterEvent"}
 {"/procedure_size":22,"/rva":673012,"/size":22,"/vaddr":6443123956,"@id":"RpcpReportFatalError$filt$0"}
