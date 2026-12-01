@@ -1,11 +1,11 @@
 {"/rva":962504,"/size":0,"/vaddr":6443413448,"@id":"??_7LRPC_C_IN_SENT_PIPE_BUFFER_INFO@@6B@"}
 {"/rva":120992,"/size":0,"/vaddr":6442571936,"@id":"??_GLRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
-{"/rva":432816,"/size":0,"/vaddr":6442883760,"@id":"?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/rva":441916,"/size":100,"/vaddr":6442892860,"@id":"?InitializeNewPage@CellSection@@AEAAXPEAX@Z"}
-{"/rva":744564,"/size":264,"/vaddr":6443195508,"@id":"?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z"}
+{"/rva":432672,"/size":0,"/vaddr":6442883616,"@id":"?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":441772,"/size":100,"/vaddr":6442892716,"@id":"?InitializeNewPage@CellSection@@AEAAXPEAX@Z"}
+{"/rva":744548,"/size":264,"/vaddr":6443195492,"@id":"?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z"}
 {"/rva":130512,"/size":32,"/vaddr":6442581456,"@id":"?LrpcServerIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
-{"/rva":842832,"/size":176,"/vaddr":6443293776,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":433104,"/size":16,"/vaddr":6442884048,"@id":"?ServerStoppedListening@OSF_ADDRESS@@UEAAXXZ"}
+{"/rva":842816,"/size":176,"/vaddr":6443293760,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":432960,"/size":16,"/vaddr":6442883904,"@id":"?ServerStoppedListening@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":1098224,"/size":0,"/vaddr":6443549168,"@id":"?gpstrComputerName@@3PAGA"}
 {"/procedure_size":137,"/rva":403236,"/size":137,"/vaddr":6442854180,"@id":"BCache2::AllocFromTheHeap"}
 {"/procedure_size":95,"/rva":110996,"/size":95,"/vaddr":6442561940,"@id":"LrpcCreateBindingHandle"}
@@ -13,7 +13,7 @@
 {"/rva":394256,"/size":192,"/vaddr":6442845200,"@id":"NdrContextHandleInitialize"}
 {"/rva":260400,"/size":288,"/vaddr":6442711344,"@id":"NdrUserMarshalMarshall"}
 {"/rva":295296,"/size":672,"/vaddr":6442746240,"@id":"NdrpFreeParams"}
-{"/rva":433552,"/size":0,"/vaddr":6442884496,"@id":"QueryContextAttributesW"}
+{"/rva":433408,"/size":0,"/vaddr":6442884352,"@id":"QueryContextAttributesW"}
 {"/rva":967952,"/size":0,"/vaddr":6443418896,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":966144,"/size":0,"/vaddr":6443417088,"@id":"__imp_SubmitThreadpoolWork"}
 {"/rva":1155384,"/size":0,"/vaddr":6443606328,"@id":"__imp_WSASocketW"}
