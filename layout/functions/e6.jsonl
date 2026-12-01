@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":776512,"/size":236,"@id":"?ActualCancelCall@LRPC_FAST_BIND_CCALL@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772880,"/size":128,"@id":"?AlpcFreeCallbackSection@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776528,"/size":236,"@id":"?ActualCancelCall@LRPC_FAST_BIND_CCALL@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772896,"/size":128,"@id":"?AlpcFreeCallbackSection@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863200,"/size":116,"@id":"?MarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447072,"/size":400,"@id":"?NdrpConformantVaryingArrayMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145136,"/size":128,"@id":"?PrepareForRetry@LRPC_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408680,"/size":92,"@id":"?Remove@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@QEAAEAEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":334240,"/size":64,"@id":"?RpcpSetThreadpoolCallbackInstance@@YAXPEAU_TP_CALLBACK_INSTANCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484836,"/size":90,"@id":"?UpdateTargetResource@@YAGPECJG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811952,"/size":80,"@id":"CStdStubBuffer_DebugServerRelease"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811968,"/size":80,"@id":"CStdStubBuffer_DebugServerRelease"}

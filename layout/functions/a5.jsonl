@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341424,"/size":84,"@id":"??_ESVR_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315304,"/size":44,"@id":"?BeginNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260880,"/size":633,"@id":"?Dispatch@NDR_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765812,"/size":92,"@id":"?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765828,"/size":92,"@id":"?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337408,"/size":238,"@id":"?HandleReply@LRPC_BIND_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787888,"/size":160,"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747696,"/size":128,"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787904,"/size":160,"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747712,"/size":128,"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868224,"/size":112,"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840960,"/size":42,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840976,"/size":42,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393340,"/size":238,"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374632,"/size":76,"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478320,"/size":350,"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"}

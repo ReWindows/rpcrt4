@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142752,"/size":32,"@id":"?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112420,"/size":127,"@id":"?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752692,"/size":84,"@id":"?FreeSecurityQOSThunk@@YAXPEAU_RPC_SECURITY_QOS_V5_W@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752708,"/size":84,"@id":"?FreeSecurityQOSThunk@@YAXPEAU_RPC_SECURITY_QOS_V5_W@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481616,"/size":139,"@id":"?HandleCallbackReply@LRPC_CALLBACK@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499468,"/size":100,"@id":"?LrpcMapRpcStatus@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863120,"/size":80,"@id":"?MarshallChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":864328,"/size":276,"@id":"?Ndr64XmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784352,"/size":96,"@id":"?Send@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784368,"/size":96,"@id":"?Send@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725872,"/size":96,"@id":"?SendReceive@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496832,"/size":112,"@id":"?TCP_QueryLocalAddress@@YAJPEAX0PEAK1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":856736,"/size":288,"@id":"?WS_TurnOnOffKeepAlivesOpt@@YAJPEAXW4KAWorkerOption@@HHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339120,"/size":40,"@id":"FreeEEInfoChain"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490208,"/size":192,"@id":"I_RpcServerUseProtseq2W"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839184,"/size":96,"@id":"RpcSsSetClientAllocFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839200,"/size":96,"@id":"RpcSsSetClientAllocFree"}

@@ -6,11 +6,11 @@
 {"/rva":519280,"/size":16,"/vaddr":6442970224,"@id":"?Cancel@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/rva":122896,"/size":96,"/vaddr":6442573840,"@id":"?ConvertToServerBinding@LRPC_SCALL@@UEAAJPEAPEAX@Z"}
 {"/rva":314832,"/size":0,"/vaddr":6442765776,"@id":"?DoSyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
-{"/rva":519664,"/size":0,"/vaddr":6442970608,"@id":"?IsLargeBufferInGetBuffer@LRPC_CCALLBACK@@UEAAHXZ"}
+{"/rva":519552,"/size":0,"/vaddr":6442970496,"@id":"?IsLargeBufferInGetBuffer@LRPC_CCALLBACK@@UEAAHXZ"}
 {"/rva":36120,"/size":536,"/vaddr":6442487064,"@id":"?Ndr64pPointerLayoutUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE2@Z"}
-{"/rva":830176,"/size":272,"/vaddr":6443281120,"@id":"?NdrUserMarshalConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":830192,"/size":272,"/vaddr":6443281136,"@id":"?NdrUserMarshalConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":192960,"/size":112,"/vaddr":6442643904,"@id":"?NdrpSimpleTypeHyperMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/rva":769504,"/size":120,"/vaddr":6443220448,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/rva":769520,"/size":120,"/vaddr":6443220464,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/rva":339052,"/size":68,"/vaddr":6442789996,"@id":"?RpcpPurgeEEInfo@@YAXXZ"}
 {"/rva":933104,"/size":0,"/vaddr":6443384048,"@id":"?VarianceDescIncrements@?1??GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z@4QBEB"}
 {"/procedure_size":1053,"/rva":185536,"/size":1053,"/vaddr":6442636480,"@id":"LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE"}
@@ -18,7 +18,7 @@
 {"/procedure_size":76,"/rva":473392,"/size":76,"/vaddr":6442924336,"@id":"NdrSystemHandleMarshall"}
 {"/procedure_size":38,"/rva":72844,"/size":38,"/vaddr":6442523788,"@id":"NdrpCheckBound"}
 {"/rva":977704,"/size":0,"/vaddr":6443428648,"@id":"RPC_EVENTLOG_NDR_CONSTANT_IID_FAILURE"}
-{"/procedure_size":52,"/rva":752382,"/size":52,"/vaddr":6443203326,"@id":"RpcErrorSaveErrorInfo$filt$0"}
+{"/procedure_size":52,"/rva":752398,"/size":52,"/vaddr":6443203342,"@id":"RpcErrorSaveErrorInfo$filt$0"}
 {"/rva":454268,"/size":76,"/vaddr":6442905212,"@id":"RpcpRaiseException"}
 {"/rva":1065216,"/size":0,"/vaddr":6443516160,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-2-0"}
 {"/rva":1065296,"/size":0,"/vaddr":6443516240,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}

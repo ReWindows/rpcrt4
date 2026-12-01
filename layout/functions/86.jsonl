@@ -3,9 +3,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97904,"/size":333,"@id":"?FindOrCreateCausalFlow@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCAUSAL_FLOW@@_KHHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162080,"/size":32,"@id":"?GetPresentationContext@LRPC_CCALL@@EEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":141904,"/size":181,"@id":"?HandleCancelMessage@LRPC_BASE_CCALL@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519056,"/size":32,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519312,"/size":32,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483264,"/size":92,"@id":"?Ndr64pCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479808,"/size":128,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693280,"/size":32,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693120,"/size":32,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492608,"/size":268,"@id":"?WS_ConvertClientAddress@@YAJPEBUsockaddr@@KPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":512144,"/size":32,"@id":"__imp_load_GetLocalEndPointMapperCrossVmPipeName"}

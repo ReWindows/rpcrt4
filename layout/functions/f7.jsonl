@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":120768,"/size":32,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":862864,"/size":32,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306640,"/size":32,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737012,"/size":156,"@id":"?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737168,"/size":44,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737028,"/size":156,"@id":"?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737184,"/size":44,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435584,"/size":160,"@id":"MesDecodeIncrementalHandleCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237888,"/size":192,"@id":"NdrSimpleStructMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330160,"/size":256,"@id":"RpcBindingInqAuthClientExW"}

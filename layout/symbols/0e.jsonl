@@ -1,10 +1,10 @@
 {"/rva":460160,"/size":140,"/vaddr":6442911104,"@id":"??0LRPC_CAUSAL_FLOW@@QEAA@PEAVLRPC_BINDING_HANDLE@@@Z"}
 {"/rva":156756,"/size":140,"/vaddr":6442607700,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/rva":519376,"/size":0,"/vaddr":6442970320,"@id":"?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"}
+{"/rva":519056,"/size":0,"/vaddr":6442970000,"@id":"?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"}
 {"/rva":178992,"/size":32,"/vaddr":6442629936,"@id":"?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
 {"/rva":279024,"/size":52,"/vaddr":6442729968,"@id":"?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":430416,"/size":224,"/vaddr":6442881360,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
-{"/rva":771348,"/size":88,"/vaddr":6443222292,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
+{"/rva":771364,"/size":88,"/vaddr":6443222308,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
 {"/procedure_size":75,"/rva":349240,"/size":75,"/vaddr":6442800184,"@id":"CLIENT_AUTH_INFO::IsSupportedHttpTransAuthInfo"}
 {"/procedure_size":102,"/rva":336528,"/size":102,"/vaddr":6442787472,"@id":"CLIENT_IO_PROVIDER::SyncWait"}
 {"/procedure_size":33,"/rva":495792,"/size":33,"/vaddr":6442946736,"@id":"FwManInstalledStateChangeNotification"}
@@ -20,5 +20,5 @@
 {"/rva":907016,"/size":0,"/vaddr":6443357960,"@id":"__imp_NtQuerySystemTime"}
 {"/rva":906040,"/size":0,"/vaddr":6443356984,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":923328,"/size":0,"/vaddr":6443374272,"@id":"__sz_ext_ms_win_authz_context_l1_1_0_dll"}
-{"/procedure_size":22,"/rva":847794,"/size":22,"/vaddr":6443298738,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
+{"/procedure_size":22,"/rva":847810,"/size":22,"/vaddr":6443298754,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
 {"/rva":1044264,"/size":0,"/vaddr":6443495208,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLN"}

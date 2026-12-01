@@ -1,13 +1,13 @@
 {"/rva":483564,"/size":36,"/vaddr":6442934508,"@id":"??1SecurityCacheEntry@@QEAA@XZ"}
 {"/rva":968336,"/size":0,"/vaddr":6443419280,"@id":"??_7NDR64_FREE_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":373032,"/size":0,"/vaddr":6442823976,"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z"}
-{"/rva":778360,"/size":88,"/vaddr":6443229304,"@id":"?CleanupSystemHandle@LRPC_BASE_CCALL@@QEAAXXZ"}
+{"/rva":778376,"/size":88,"/vaddr":6443229320,"@id":"?CleanupSystemHandle@LRPC_BASE_CCALL@@QEAAXXZ"}
 {"/rva":28608,"/size":160,"/vaddr":6442479552,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":86980,"/size":0,"/vaddr":6442537924,"@id":"?FreeWaiterData@SWMRWaiter@@QEAAXXZ"}
-{"/rva":519520,"/size":16,"/vaddr":6442970464,"@id":"?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"}
+{"/rva":519184,"/size":16,"/vaddr":6442970128,"@id":"?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"}
 {"/rva":1080896,"/size":0,"/vaddr":6443531840,"@id":"?LrpcEmergencyMessageMutex@@3PEAVMUTEX@@EA"}
-{"/rva":814736,"/size":60,"/vaddr":6443265680,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
-{"/rva":849408,"/size":252,"/vaddr":6443300352,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":814752,"/size":60,"/vaddr":6443265696,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
+{"/rva":849424,"/size":252,"/vaddr":6443300368,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":1081080,"/size":0,"/vaddr":6443532024,"@id":"?fFirewallInited@@3HA"}
 {"/procedure_size":184,"/rva":181456,"/size":184,"/vaddr":6442632400,"@id":"DCE_BINDING::DuplicateDceBinding"}
 {"/procedure_size":36,"/rva":113860,"/size":36,"/vaddr":6442564804,"@id":"LRPC_CASSOCIATION::UnpickleEEInfoFromFault"}

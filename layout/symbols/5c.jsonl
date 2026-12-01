@@ -1,13 +1,13 @@
 {"/rva":919880,"/size":0,"/vaddr":6443370824,"@id":"??_C@_1BA@IMNFKOC@?$AAd?$AAy?$AAn?$AAa?$AAm?$AAi?$AAc?$AA?$AA@"}
-{"/rva":764292,"/size":44,"/vaddr":6443215236,"@id":"??_GLRPC_BROKEN_PIPE_DATA@@QEAAPEAXI@Z"}
+{"/rva":764308,"/size":44,"/vaddr":6443215252,"@id":"??_GLRPC_BROKEN_PIPE_DATA@@QEAAPEAXI@Z"}
 {"/rva":467168,"/size":144,"/vaddr":6442918112,"@id":"?A2WAttachHelper@@YAJPEADPEAPEAG@Z"}
 {"/rva":706528,"/size":224,"/vaddr":6443157472,"@id":"?BindingReset@OSF_BINDING_HANDLE@@UEAAJXZ"}
 {"/rva":315136,"/size":0,"/vaddr":6442766080,"@id":"?EndAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
-{"/rva":760268,"/size":92,"/vaddr":6443211212,"@id":"?GetDecryptedAuthIdentity@BINDING_HANDLE@@KAJPEAXPEAPEAX@Z"}
+{"/rva":760284,"/size":92,"/vaddr":6443211228,"@id":"?GetDecryptedAuthIdentity@BINDING_HANDLE@@KAJPEAXPEAPEAX@Z"}
 {"/rva":1080752,"/size":0,"/vaddr":6443531696,"@id":"?GlobalMutexInitialized@@3HA"}
 {"/rva":279232,"/size":0,"/vaddr":6442730176,"@id":"?NMP_ConnectionImpersonateClient@@YAJPEAX@Z"}
 {"/rva":505296,"/size":0,"/vaddr":6442956240,"@id":"?Ndr64ContextHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":828944,"/size":136,"/vaddr":6443279888,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":828960,"/size":136,"/vaddr":6443279904,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":143648,"/size":164,"/vaddr":6442594592,"@id":"?PrepareForCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
 {"/rva":726592,"/size":332,"/vaddr":6443177536,"@id":"?TransAsyncSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXI1@Z"}
 {"/rva":855984,"/size":128,"/vaddr":6443306928,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
@@ -15,7 +15,7 @@
 {"/rva":499152,"/size":128,"/vaddr":6442950096,"@id":"I_RpcTransConnectionReallocPacket"}
 {"/rva":512220,"/size":0,"/vaddr":6442963164,"@id":"IsGeneratePrincipalNamePresent"}
 {"/procedure_size":230,"/rva":99752,"/size":230,"/vaddr":6442550696,"@id":"LRPC_SASSOCIATION::HandleCancelMessage"}
-{"/rva":835344,"/size":32,"/vaddr":6443286288,"@id":"NdrGetSimpleTypeBufferAlignment"}
+{"/rva":835360,"/size":32,"/vaddr":6443286304,"@id":"NdrGetSimpleTypeBufferAlignment"}
 {"/procedure_size":570,"/rva":424652,"/size":570,"/vaddr":6442875596,"@id":"WS_ServerListenCommon"}
 {"/rva":907344,"/size":0,"/vaddr":6443358288,"@id":"__imp_NtFsControlFile"}
 {"/rva":907272,"/size":0,"/vaddr":6443358216,"@id":"__imp_RtlDeleteCriticalSection"}

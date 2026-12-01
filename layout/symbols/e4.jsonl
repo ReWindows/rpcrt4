@@ -7,7 +7,7 @@
 {"/rva":87472,"/size":0,"/vaddr":6442538416,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":160512,"/size":0,"/vaddr":6442611456,"@id":"?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":475804,"/size":92,"/vaddr":6442926748,"@id":"?IsPortWithSharedSection@@YAHPEAX@Z"}
-{"/rva":771592,"/size":784,"/vaddr":6443222536,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
+{"/rva":771608,"/size":784,"/vaddr":6443222552,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
 {"/rva":385784,"/size":108,"/vaddr":6442836728,"@id":"?MinPacketLength@@YAIPEAUrpcconn_common@@@Z"}
 {"/rva":472912,"/size":136,"/vaddr":6442923856,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":501100,"/size":0,"/vaddr":6442952044,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}

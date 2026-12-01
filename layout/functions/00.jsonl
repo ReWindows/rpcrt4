@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":79436,"/size":212,"@id":"??0EP_LOOKUP_DATA@@QEAA@P6AXPEAVEP_LOOKUP@@@ZPEAXPEAUCLIENT_AUTH_INFO@@HPEAU_GUID@@PEAG5PEAU_RPC_CLIENT_INTERFACE@@PEAVMUTEX@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185536,"/size":1053,"@id":"??0LRPC_FAST_BINDING_HANDLE@@QEAA@PEAU_RPC_BINDING_HANDLE_TEMPLATE_V1_W@@PEAU_RPC_BINDING_HANDLE_SECURITY_V1_W@@PEAU_RPC_BINDING_HANDLE_OPTIONS_V1@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767440,"/size":96,"@id":"?AllocateSentPipeChunkInfo@LRPC_SERVER_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767456,"/size":96,"@id":"?AllocateSentPipeChunkInfo@LRPC_SERVER_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386948,"/size":27,"@id":"?AsyncCliCallStateTransition@@YAHPEAU_RPC_ASYNC_STATE@@W4_CLI_ASYNC_CALL_STATE@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336944,"/size":88,"@id":"?Bind@LRPC_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151760,"/size":16,"@id":"?CommitBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":520000,"/size":16,"@id":"?ConvertRuntimeTimeoutToWSTimeout@@YAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791800,"/size":328,"@id":"?ConvertToShared@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520016,"/size":16,"@id":"?ConvertRuntimeTimeoutToWSTimeout@@YAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791816,"/size":328,"@id":"?ConvertToShared@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453972,"/size":259,"@id":"?GenericHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":387756,"/size":137,"@id":"?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368644,"/size":183,"@id":"?GetBufferWithoutCleanup@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}

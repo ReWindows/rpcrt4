@@ -3,14 +3,14 @@
 {"/rva":977456,"/size":0,"/vaddr":6443428400,"@id":"??_C@_0BN@MNOLOMFL@RPC?3?5Callback?5routine?3?50x?$CFp?6?$AA@"}
 {"/rva":920072,"/size":0,"/vaddr":6443371016,"@id":"??_C@_0CH@JEIFNJMB@Software?2Microsoft?2Rpc?2SecurityS@"}
 {"/rva":944544,"/size":0,"/vaddr":6443395488,"@id":"??_C@_1CI@JDLBJLMC@?$AAR?$AAp?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAP?$AAo?$AAo?$AAl?$AAB?$AAr?$AAa?$AAn?$AAc?$AAh?$AA?$AA@"}
-{"/rva":729632,"/size":340,"/vaddr":6443180576,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":729648,"/size":340,"/vaddr":6443180592,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":315216,"/size":0,"/vaddr":6442766160,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/rva":695472,"/size":60,"/vaddr":6443146416,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
 {"/rva":122576,"/size":96,"/vaddr":6442573520,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
 {"/rva":393164,"/size":112,"/vaddr":6442844108,"@id":"?NDRSContextInitializeCollection@@YAJPEAPEAVContextCollection@@@Z"}
 {"/rva":1081456,"/size":0,"/vaddr":6443532400,"@id":"?NMPCallsReceived@@3KA"}
 {"/rva":931328,"/size":0,"/vaddr":6443382272,"@id":"?Ndr64SimpleTypeMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAE@ZB"}
-{"/rva":744840,"/size":168,"/vaddr":6443195784,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
+{"/rva":744856,"/size":168,"/vaddr":6443195800,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
 {"/rva":339160,"/size":176,"/vaddr":6442790104,"@id":"FreeEEInfoRecord"}
 {"/procedure_size":209,"/rva":328448,"/size":209,"/vaddr":6442779392,"@id":"NDRHash<_REFID_TO_FULLPTR_ELEMENT>::~NDRHash<_REFID_TO_FULLPTR_ELEMENT>"}
 {"/procedure_size":132,"/rva":473744,"/size":132,"/vaddr":6442924688,"@id":"Ndr64SystemHandleUnmarshall"}
@@ -18,8 +18,8 @@
 {"/rva":261792,"/size":64,"/vaddr":6442712736,"@id":"NdrConformantStringMarshall"}
 {"/rva":490528,"/size":44,"/vaddr":6442941472,"@id":"NdrTypeFree"}
 {"/procedure_size":273,"/rva":360248,"/size":273,"/vaddr":6442811192,"@id":"OSF_CASSOCIATION::ShutdownRequested"}
-{"/rva":755984,"/size":160,"/vaddr":6443206928,"@id":"RpcEpRegisterNoReplaceW"}
-{"/rva":751808,"/size":16,"/vaddr":6443202752,"@id":"RpcErrorClearInformation"}
+{"/rva":756000,"/size":160,"/vaddr":6443206944,"@id":"RpcEpRegisterNoReplaceW"}
+{"/rva":751824,"/size":16,"/vaddr":6443202768,"@id":"RpcErrorClearInformation"}
 {"/procedure_size":195,"/rva":482496,"/size":195,"/vaddr":6442933440,"@id":"RpcpLookupAccountNameDirect"}
 {"/rva":906144,"/size":0,"/vaddr":6443357088,"@id":"__imp_CloseThreadpoolTimer"}
 {"/rva":905320,"/size":0,"/vaddr":6443356264,"@id":"api-ms-win-core-file-l1-2-1_NULL_THUNK_DATA"}
