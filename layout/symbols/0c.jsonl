@@ -23,5 +23,5 @@
 {"/rva":970776,"/size":0,"/vaddr":6443421720,"@id":"__imp_ImpersonateAnonymousToken"}
 {"/rva":971296,"/size":0,"/vaddr":6443422240,"@id":"__imp_NtAlpcSetInformation"}
 {"/rva":467230,"/size":18,"/vaddr":6442918174,"@id":"__imp_load_AuthzFreeContext"}
-{"/rva":1102196,"/size":0,"/vaddr":6443553140,"@id":"g_AddressChangeNotification"}
+{"/rva":1102200,"/size":0,"/vaddr":6443553144,"@id":"g_AddressChangeNotification"}
 {"/rva":1101304,"/size":0,"/vaddr":6443552248,"@id":"g_pfnFree"}
