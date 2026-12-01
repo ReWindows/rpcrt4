@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 35 member(s).
 class RPC_INTERFACE {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BeginNullManagerCall@RPC_INTERFACE@@QEAAXXZ
     void BeginNullManagerCall();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CheckAuditCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z
+    int CheckAuditCachedSuccess(SCALL *, SecurityCacheEntry *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z
     int CheckForCachedSuccess(SCALL *, SecurityCacheEntry *);
@@ -22,6 +25,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z
     long DoAsyncSecurityCallback(void *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?DoAuditCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z
+    void DoAuditCacheSuccess(SCALL *, SecurityCacheEntry *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z
     void DoCacheSuccess(SCALL *, SecurityCacheEntry *);
