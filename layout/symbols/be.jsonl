@@ -12,7 +12,7 @@
 {"/rva":264880,"/size":0,"/vaddr":6442715824,"@id":"?UnlockCompletionListZone@LRPC_ADDRESS@@AEAAXXZ"}
 {"/rva":1068728,"/size":0,"/vaddr":6443519672,"@id":"?gNdrOleLoaded@@3W4_NdrOleStatus@@C"}
 {"/rva":173776,"/size":0,"/vaddr":6442624720,"@id":"I_RpcExceptionFilter"}
-{"/rva":820736,"/size":32,"/vaddr":6443271680,"@id":"RpcSmDestroyClientContext"}
+{"/rva":820656,"/size":32,"/vaddr":6443271600,"@id":"RpcSmDestroyClientContext"}
 {"/rva":173020,"/size":212,"/vaddr":6442623964,"@id":"_InitializeDLL"}
 {"/rva":941616,"/size":0,"/vaddr":6443392560,"@id":"__imp_TrySubmitThreadpoolCallback"}
 {"/rva":941216,"/size":0,"/vaddr":6443392160,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

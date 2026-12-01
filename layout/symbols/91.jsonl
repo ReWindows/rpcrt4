@@ -13,9 +13,9 @@
 {"/rva":681056,"/size":48,"/vaddr":6443132000,"@id":"I_RpcMgmtEnableDedicatedThreadPool"}
 {"/procedure_size":63,"/rva":356320,"/size":63,"/vaddr":6442807264,"@id":"LRPC_CCALL::CopyLargeDataIfNecessary"}
 {"/procedure_size":192,"/rva":309508,"/size":192,"/vaddr":6442760452,"@id":"LRPC_FAST_BINDING_HANDLE::ResetBindState"}
-{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"MakeSignature"}
+{"/rva":504400,"/size":0,"/vaddr":6442955344,"@id":"MakeSignature"}
 {"/rva":148832,"/size":80,"/vaddr":6442599776,"@id":"NdrVaryingArrayFree"}
-{"/rva":797136,"/size":128,"/vaddr":6443248080,"@id":"NdrpCreateProxy"}
+{"/rva":797056,"/size":128,"/vaddr":6443248000,"@id":"NdrpCreateProxy"}
 {"/procedure_size":55,"/rva":17080,"/size":55,"/vaddr":6442468024,"@id":"SIMPLE_DICT2::Delete"}
 {"/rva":941392,"/size":0,"/vaddr":6443392336,"@id":"__imp_InitializeSRWLock"}
 {"/rva":942696,"/size":0,"/vaddr":6443393640,"@id":"__imp_NtCreateNamedPipeFile"}

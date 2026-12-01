@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":502600,"/size":40,"@id":"?NdrpGetLHBackwardCompatOption@@YAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":767776,"/size":208,"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257056,"/size":49,"@id":"?RpcpConvertToLongRunning@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835040,"/size":32,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834992,"/size":32,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708316,"/size":116,"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197920,"/size":128,"@id":"UuidToStringA"}

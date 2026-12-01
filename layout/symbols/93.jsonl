@@ -10,7 +10,7 @@
 {"/rva":1066972,"/size":0,"/vaddr":6443517916,"@id":"?gPostSize@@3IA"}
 {"/procedure_size":70,"/rva":375924,"/size":70,"/vaddr":6442826868,"@id":"CLIENT_AUTH_INFO::~CLIENT_AUTH_INFO"}
 {"/rva":157376,"/size":112,"/vaddr":6442608320,"@id":"I_RpcFreeSystemHandleCollection"}
-{"/rva":803360,"/size":176,"/vaddr":6443254304,"@id":"NdrServerInitializeNew"}
+{"/rva":803280,"/size":176,"/vaddr":6443254224,"@id":"NdrServerInitializeNew"}
 {"/rva":193120,"/size":480,"/vaddr":6442644064,"@id":"NdrVaryingArrayUnmarshall"}
 {"/procedure_size":251,"/rva":443468,"/size":251,"/vaddr":6442894412,"@id":"OSF_ASSOCIATION::OSF_ASSOCIATION"}
 {"/rva":941592,"/size":0,"/vaddr":6443392536,"@id":"__imp_CreateThreadpoolWork"}

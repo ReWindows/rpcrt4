@@ -6,7 +6,7 @@
 {"/rva":456444,"/size":84,"/vaddr":6442907388,"@id":"?FindSecurityContext@OSF_SCONNECTION@@QEAAPEAVSSECURITY_CONTEXT@@KKK@Z"}
 {"/rva":474180,"/size":0,"/vaddr":6442925124,"@id":"?IsSecureClient@@YAJPEAX@Z"}
 {"/rva":362812,"/size":0,"/vaddr":6442813756,"@id":"?IssueNotificationMain@CALL@@IEAAXW4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@W4_RPC_ASYNC_EVENT@@@Z"}
-{"/rva":786336,"/size":112,"/vaddr":6443237280,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":786256,"/size":112,"/vaddr":6443237200,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":23304,"/size":0,"/vaddr":6442474248,"@id":"?NdrpUnionMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?PnpNotify@RPC_ADDRESS@@UEAAXXZ"}
 {"/rva":704724,"/size":176,"/vaddr":6443155668,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
