@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":421424,"/size":164,"@id":"?ImpersonateClient@OSF_SCALL@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216716,"/size":127,"@id":"?NMP_ConnectNamedPipe@@YAJPEAUNMP_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123776,"/size":220,"@id":"?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504272,"/size":16,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504240,"/size":16,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":205312,"/size":352,"@id":"I_RpcServerAllocateIpPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":798770,"/size":57,"@id":"MesInqProcEncodingId$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":784368,"/size":144,"@id":"NdrEncapsulatedUnionMarshall"}

@@ -7,7 +7,7 @@
 {"/rva":42896,"/size":464,"/vaddr":6442493840,"@id":"?Dispatch@NDR64_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":278012,"/size":160,"/vaddr":6442728956,"@id":"?ExpandToSize@SIMPLE_DICT@@QEAAII@Z"}
 {"/rva":670816,"/size":144,"/vaddr":6443121760,"@id":"?FreePipeChunk@LRPC_SCALL@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1K@Z"}
-{"/rva":504160,"/size":0,"/vaddr":6442955104,"@id":"?GetCallStatus@MESSAGE_OBJECT@@UEAAJXZ"}
+{"/rva":503872,"/size":0,"/vaddr":6442954816,"@id":"?GetCallStatus@MESSAGE_OBJECT@@UEAAJXZ"}
 {"/rva":215888,"/size":0,"/vaddr":6442666832,"@id":"?Lock@CSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":174840,"/size":0,"/vaddr":6442625784,"@id":"?NdrpSystemHandleMarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@EKPEAE@Z"}
 {"/rva":357472,"/size":0,"/vaddr":6442808416,"@id":"?RemoveReference@REFERENCED_OBJECT@@UEAAXXZ"}

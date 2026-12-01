@@ -15,7 +15,7 @@
 {"/rva":1066848,"/size":0,"/vaddr":6443517792,"@id":"?PacketSizes@@3PAIA"}
 {"/rva":217740,"/size":0,"/vaddr":6442668684,"@id":"?TestAndAddNotification@NotificationSubscriptionInformation@@QEAAXW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAVSCALL@@@Z"}
 {"/rva":276080,"/size":0,"/vaddr":6442727024,"@id":"?UnsubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@PEAK@Z"}
-{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"DecryptMessage"}
+{"/rva":504432,"/size":0,"/vaddr":6442955376,"@id":"DecryptMessage"}
 {"/rva":200576,"/size":84,"/vaddr":6442651520,"@id":"I_RpcSNCHOption"}
 {"/rva":164288,"/size":264,"/vaddr":6442615232,"@id":"NdrConformantStructMarshall"}
 {"/procedure_size":42,"/rva":150240,"/size":42,"/vaddr":6442601184,"@id":"NdrpCommonTypeHeaderSize"}

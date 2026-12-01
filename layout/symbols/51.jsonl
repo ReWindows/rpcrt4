@@ -9,7 +9,7 @@
 {"/rva":52224,"/size":1568,"/vaddr":6442503168,"@id":"?Ndr64ComplexStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":832768,"/size":332,"/vaddr":6443283712,"@id":"?NdrpEmbeddedRepeatPointerUnmarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":747148,"/size":488,"/vaddr":6443198092,"@id":"?RequestBufferSend@LRPC_PIPE_SENDER@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KKH1PEA_KPEAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@@Z"}
-{"/rva":678736,"/size":32,"/vaddr":6443129680,"@id":"?RpcpErrorAddRecord@@YAXKJG@Z"}
+{"/rva":678576,"/size":32,"/vaddr":6443129520,"@id":"?RpcpErrorAddRecord@@YAXKJG@Z"}
 {"/rva":726572,"/size":132,"/vaddr":6443177516,"@id":"?RpcpErrorAddRecord@@YAXKJGK_K0@Z"}
 {"/rva":471248,"/size":0,"/vaddr":6442922192,"@id":"?SetTransportOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/rva":484240,"/size":0,"/vaddr":6442935184,"@id":"?WS_SyncSend@@YAJPEAXIPEAEHHK@Z"}

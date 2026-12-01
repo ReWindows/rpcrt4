@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":822096,"/size":80,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311888,"/size":16,"@id":"?CommitBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263536,"/size":16,"@id":"?CommitDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504480,"/size":16,"@id":"?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504464,"/size":16,"@id":"?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":674000,"/size":28,"@id":"?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697684,"/size":92,"@id":"?KeepConnectionOnAccessDenied@OSF_CCONNECTION@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776848,"/size":112,"@id":"?LrpcRetryEpResolve@@YAXPEAX@Z"}
