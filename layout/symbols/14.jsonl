@@ -19,5 +19,4 @@
 {"/rva":950424,"/size":0,"/vaddr":6443401368,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":950016,"/size":0,"/vaddr":6443400960,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":950872,"/size":0,"/vaddr":6443401816,"@id":"__imp_RtlNumberGenericTableElementsAvl"}
-{"/rva":1058742,"/size":3434,"/vaddr":6443509686,"@id":"_guard_check_icall_$fo_default$"}
 {"/rva":1023416,"/size":0,"/vaddr":6443474360,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLB"}

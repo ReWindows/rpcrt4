@@ -14,4 +14,3 @@
 {"@id":"NdrCorrelationFree","symbol_ids":["NdrCorrelationFree"]}
 {"@id":"RpcServerInqCallAttributesW","symbol_ids":["RpcServerInqCallAttributesW"]}
 {"@id":"RpcServerUseProtseqIfExW","symbol_ids":["RpcServerUseProtseqIfExW"]}
-{"@id":"_guard_check_icall_$fo_default$","symbol_ids":["_guard_check_icall_$fo_default$"]}

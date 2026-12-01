@@ -14,4 +14,3 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":550448,"/size":48,"@id":"NdrCorrelationFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164768,"/size":560,"@id":"RpcServerInqCallAttributesW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724384,"/size":336,"@id":"RpcServerUseProtseqIfExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":1058742,"/size":3434,"@id":"_guard_check_icall_$fo_default$"}
