@@ -1,4 +1,5 @@
 {"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z","symbol_ids":["?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z","SECURITY_CREDENTIALS::AcquireCredentialsForClient"]}
+{"@id":"?EvaluateCurrentStateFromRegistry@@YAHIW4reg_FeatureStage@@PECJ@Z","symbol_ids":["?EvaluateCurrentStateFromRegistry@@YAHIW4reg_FeatureStage@@PECJ@Z"]}
 {"@id":"?InquireBindings@RPC_SERVER@@QEAAJPEAPEAU_RPC_BINDING_VECTOR@@PEAVRPCP_INTERFACE_GROUP@@@Z","symbol_ids":["?InquireBindings@RPC_SERVER@@QEAAJPEAPEAU_RPC_BINDING_VECTOR@@PEAVRPCP_INTERFACE_GROUP@@@Z","RPC_SERVER::InquireBindings"]}
 {"@id":"?LockSharedOnLastReader@SWMRLock@@AEAAXPEAPEAVSWMRWaiter@@PEAV2@1@Z","symbol_ids":["?LockSharedOnLastReader@SWMRLock@@AEAAXPEAPEAVSWMRWaiter@@PEAV2@1@Z","SWMRLock::LockSharedOnLastReader"]}
 {"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z","symbol_ids":["?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"]}

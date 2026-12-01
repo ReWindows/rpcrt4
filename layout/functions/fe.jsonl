@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":380200,"/size":213,"@id":"??0OSF_CCALL@@AEAA@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":154960,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866588,"/size":196,"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":78896,"/size":304,"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411456,"/size":12,"@id":"?NdrpPerformRpcInitialization@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867108,"/size":160,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":513872,"/size":32,"@id":"UuidCreateNil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":517184,"/size":32,"@id":"__imp_load_SspiEncryptAuthIdentity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83880,"/size":213,"@id":"??0OSF_CCALL@@AEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":322960,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867932,"/size":196,"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246784,"/size":304,"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175136,"/size":12,"@id":"?NdrpPerformRpcInitialization@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868452,"/size":160,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511520,"/size":32,"@id":"UuidCreateNil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":514832,"/size":32,"@id":"__imp_load_SspiEncryptAuthIdentity"}
