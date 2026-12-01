@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":386640,"/size":48,"@id":"?Lookup@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAPEAU_FULL_PTR_TO_REFID_ELEMENT@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441872,"/size":223,"@id":"?NMP_SyncSend@@YAJPEAXIPEAEHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":847360,"/size":64,"@id":"?Ndr64SupplementBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831524,"/size":76,"@id":"?NdrOiSaveContextHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU<unnamed-type-NDR_SCONTEXT>@@PEAPEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831556,"/size":76,"@id":"?NdrOiSaveContextHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU<unnamed-type-NDR_SCONTEXT>@@PEAPEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465504,"/size":112,"@id":"?Receive@WS_SAN_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220080,"/size":124,"@id":"?RpcpErrorAddRecord@@YAXKJGK_KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681760,"/size":192,"@id":"RpcMgmtInqIfIds"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":275660,"/size":107,"@id":"?AddToActiveContextHandles@SCALL@@QEAAJPEAVServerContextHandle@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174660,"/size":94,"@id":"?Insert@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAXPEAVHashedSecurityCacheEntry@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449440,"/size":376,"@id":"?NMP_SyncSendRecv@@YAJPEAXIPEAEPEAIPEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843936,"/size":16,"@id":"?Ndr64TopLevelXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843968,"/size":16,"@id":"?Ndr64TopLevelXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61288,"/size":337,"@id":"?Ndr64pFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809952,"/size":416,"@id":"?NdrConformantStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502416,"/size":160,"@id":"?NdrpEmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}

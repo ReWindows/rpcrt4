@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":61104,"/size":177,"@id":"?Ndr64FixedArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132816,"/size":263,"@id":"?Ndr64pLateCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759752,"/size":124,"@id":"?ProcessComplexTSend@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834912,"/size":32,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834944,"/size":32,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779488,"/size":32,"@id":"?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"}

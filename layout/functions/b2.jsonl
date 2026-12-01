@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162640,"/size":28,"@id":"?Ndr64TopLevelUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198360,"/size":91,"@id":"?OsfCreateRpcAddress@@YAPEAVRPC_ADDRESS@@PEAVTRANS_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465132,"/size":78,"@id":"?RemoveReference@SSECURITY_CONTEXT@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833100,"/size":556,"@id":"?cvt_vax_f_to_ieee_single@@YAXQEAEJ0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833132,"/size":556,"@id":"?cvt_vax_f_to_ieee_single@@YAXQEAEJ0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478560,"/size":484,"@id":"I_RpcServerUseProtseqEp2A"}
 {"/cfg_edges":[],"/instructions":[],"/rva":175040,"/size":96,"@id":"I_RpcSetSystemHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795680,"/size":128,"@id":"NdrDcomAsyncClientCall"}

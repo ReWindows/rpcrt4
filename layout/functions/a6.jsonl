@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257112,"/size":325,"@id":"?OsfDeleteLingeringAssociations@OSF_CASSOCIATION@@SAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170160,"/size":64,"@id":"?PrepareSectionForUse@@YAHPEAVLRPC_CACHED_SECTION@@PEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470272,"/size":829,"@id":"?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839700,"/size":120,"@id":"DoFirewallUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839732,"/size":120,"@id":"DoFirewallUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388848,"/size":208,"@id":"I_RpcServerInqLocalConnAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503648,"/size":32,"@id":"RpcInvokeCheckICall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442144,"/size":192,"@id":"RpcServerInqCallAttributesA"}
