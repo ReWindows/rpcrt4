@@ -10,5 +10,6 @@
 {"@id":"?OpenAddressChangeRequestSocket@TransportProtocol@@AEAAHH@Z","symbol_ids":["?OpenAddressChangeRequestSocket@TransportProtocol@@AEAAHH@Z","TransportProtocol::OpenAddressChangeRequestSocket"]}
 {"@id":"?RemoveFromAddressDictionary@LRPC_SASSOCIATION@@QEAAXXZ","symbol_ids":["?RemoveFromAddressDictionary@LRPC_SASSOCIATION@@QEAAXXZ"]}
 {"@id":"?RpcpGetSidAndLogonIdFromCurrentThread@@YAHPEAPEAXPEA_J@Z","symbol_ids":["?RpcpGetSidAndLogonIdFromCurrentThread@@YAHPEAPEAXPEA_J@Z"]}
+{"@id":"?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z","symbol_ids":["?reserve@heap_buffer@details_abi@wil@@QEAA_N_K@Z"]}
 {"@id":"`NdrpCompleteAsyncClientCall'::`1'::filt$0","symbol_ids":["`NdrpCompleteAsyncClientCall'::`1'::filt$0"]}
 {"@id":"wil_StagingConfig_QueryFeatureState","symbol_ids":["wil_StagingConfig_QueryFeatureState"]}

@@ -1,3 +1,4 @@
+{"@id":"??1last_error_context@wil@@QEAA@XZ","symbol_ids":["??1last_error_context@wil@@QEAA@XZ"]}
 {"@id":"?CO_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","symbol_ids":["?CO_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","CO_SyncRecv"]}
 {"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEUString@@HPEAPEAG@Z","symbol_ids":["?ConvertPrivateStringToPublicString@@YAJPEAUtagEEUString@@HPEAPEAG@Z","ConvertPrivateStringToPublicString"]}
 {"@id":"?Dispatch@NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
@@ -10,3 +11,4 @@
 {"@id":"?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z","symbol_ids":["?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z","OSF_SCONNECTION::TransQueryClientProcess"]}
 {"@id":"__imp_load_SspiValidateAuthIdentity","symbol_ids":["__imp_load_SspiValidateAuthIdentity"]}
 {"@id":"`NdrpFreeAsyncMsg'::`1'::filt$0","symbol_ids":["`NdrpFreeAsyncMsg'::`1'::filt$0"]}
+{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}
