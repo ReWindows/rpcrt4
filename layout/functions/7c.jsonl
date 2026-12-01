@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":226680,"/size":339,"@id":"?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIPEAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386516,"/size":117,"@id":"?Init@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203528,"/size":1604,"@id":"?Ndr64pPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747636,"/size":116,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747620,"/size":116,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685792,"/size":96,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469840,"/size":146,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305792,"/size":80,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
