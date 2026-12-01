@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 73 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 72 member(s).
 class OSF_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -135,9 +135,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CalculateSendLength@OSF_CCALL@@AEAAKXZ
     unsigned long CalculateSendLength();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CallCancelled@OSF_CCALL@@AEAAJPEAK@Z
-    long CallCancelled(unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CallFailed@OSF_CCALL@@AEAAXJH@Z
     void CallFailed(long, int);

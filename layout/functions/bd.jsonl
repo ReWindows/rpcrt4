@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":560148,"/size":36,"@id":"??1SecurityCacheEntry@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":174696,"/size":454,"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786456,"/size":88,"@id":"?CleanupSystemHandle@LRPC_BASE_CCALL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":464064,"/size":160,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":69708,"/size":116,"@id":"?FreeWaiterData@SWMRWaiter@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820736,"/size":60,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853856,"/size":252,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452928,"/size":346,"@id":"Ndr64pPointerLayoutBufferSizeCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":581308,"/size":57,"@id":"`Ndr64pValidateMesHandle'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465292,"/size":36,"@id":"??1SecurityCacheEntry@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338860,"/size":450,"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68448,"/size":160,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814528,"/size":60,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847136,"/size":252,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734912,"/size":240,"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82828,"/size":338,"@id":"Ndr64pPointerLayoutBufferSizeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495534,"/size":57,"@id":"`Ndr64pValidateMesHandle'::`1'::filt$0"}

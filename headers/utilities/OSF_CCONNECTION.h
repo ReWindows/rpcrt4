@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 51 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 48 member(s).
 class OSF_CCONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,6 +25,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocateCCall@OSF_CCONNECTION@@QEAAJPEAPEAVOSF_CCALL@@@Z
     long AllocateCCall(OSF_CCALL * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z
+    long CallCancelled(unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ConnectionAborted@OSF_CCONNECTION@@QEAAXJH@Z
     void ConnectionAborted(long, int);
@@ -103,18 +106,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransClose@OSF_CCONNECTION@@QEAAXXZ
     void TransClose();
-    // Category: Method | Source: PE Export
-    // Symbol: ?TransFreeBuffer@OSF_CCONNECTION@@QEAAXPEAX@Z
-    void TransFreeBuffer(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z
     long TransGetBuffer(void * *, unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TransInitComplete@OSF_CCONNECTION@@QEAAXXZ
-    void TransInitComplete();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TransInitialize@OSF_CCONNECTION@@QEAAJPEAG0@Z
-    long TransInitialize(unsigned short *, unsigned short *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransOpen@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAG111PEAXHK@Z
     long TransOpen(OSF_BINDING_HANDLE *, unsigned short *, unsigned short *, unsigned short *, unsigned short *, void *, int, unsigned long);
@@ -148,8 +142,4 @@ public:
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1OSF_CCONNECTION@@UEAA@XZ
     virtual ~OSF_CCONNECTION();
-private:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z
-    void TransQueryServerIpAddress(RPC_CLIENT_IP_ADDRESS *);
 };

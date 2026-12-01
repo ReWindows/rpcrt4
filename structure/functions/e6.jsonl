@@ -5,5 +5,5 @@
 {"@id":"?PrepareForRetry@LRPC_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z","symbol_ids":["?PrepareForRetry@LRPC_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"]}
 {"@id":"?Remove@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@QEAAEAEAVRPC_UUID@@@Z","symbol_ids":["?Remove@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@QEAAEAEAVRPC_UUID@@@Z","GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Remove"]}
 {"@id":"?RpcpSetThreadpoolCallbackInstance@@YAXPEAU_TP_CALLBACK_INSTANCE@@@Z","symbol_ids":["?RpcpSetThreadpoolCallbackInstance@@YAXPEAU_TP_CALLBACK_INSTANCE@@@Z"]}
-{"@id":"?UpdateTargetResource@@YAGPECJG@Z","symbol_ids":["?UpdateTargetResource@@YAGPECJG@Z","UpdateTargetResource"]}
+{"@id":"?UpdateTargetResource@@YAGPECJG@Z","symbol_ids":["?UpdateTargetResource@@YAGPECJG@Z"]}
 {"@id":"CStdStubBuffer_DebugServerRelease","symbol_ids":["CStdStubBuffer_DebugServerRelease"]}

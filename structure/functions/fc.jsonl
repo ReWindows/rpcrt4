@@ -4,7 +4,6 @@
 {"@id":"?Next@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAPEAVHashedSecurityCacheEntry@@E@Z","symbol_ids":["?Next@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAPEAVHashedSecurityCacheEntry@@E@Z"]}
 {"@id":"?OsfMapRpcProtocolSequence@@YAJPEAGPEAPEAVTRANS_INFO@@@Z","symbol_ids":["?OsfMapRpcProtocolSequence@@YAJPEAGPEAPEAVTRANS_INFO@@@Z"]}
 {"@id":"?PrepareConnectionRelocation@NMP_CONNECTION@@UEAAXXZ","symbol_ids":["?PrepareConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"]}
-{"@id":"?RpcToAlpcHandleType@@YAKW4_system_handle_t@@@Z","symbol_ids":["?RpcToAlpcHandleType@@YAKW4_system_handle_t@@@Z","RpcToAlpcHandleType"]}
 {"@id":"?SetAsyncHandle@OSF_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?SetAsyncHandle@OSF_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"]}
 {"@id":"?TCP_QueryClientAddress@@YAJPEAXPEAPEAG@Z","symbol_ids":["?TCP_QueryClientAddress@@YAJPEAXPEAPEAG@Z"]}
 {"@id":"I_RpcPauseExecution","symbol_ids":["I_RpcPauseExecution"]}

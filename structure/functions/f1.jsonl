@@ -5,3 +5,4 @@
 {"@id":"?NdrpConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpConformantStringMarshall"]}
 {"@id":"?PullData@LRPC_PIPE_RECEIVER@@QEAAJKPEAKPEAPEAX0PEAHPEAU_LIST_ENTRY@@@Z","symbol_ids":["?PullData@LRPC_PIPE_RECEIVER@@QEAAJKPEAKPEAPEAX0PEAHPEAU_LIST_ENTRY@@@Z"]}
 {"@id":"I_RpcSystemFunction001$filt$1","symbol_ids":["I_RpcSystemFunction001$filt$1"]}
+{"@id":"NdrStubCall2$fin$2","symbol_ids":["NdrStubCall2$fin$2"]}

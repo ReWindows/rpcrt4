@@ -4,8 +4,8 @@
 {"@id":"?ReadPolicySettings@@YAJXZ","symbol_ids":["?ReadPolicySettings@@YAJXZ","ReadPolicySettings"]}
 {"@id":"?ReleasePartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ","symbol_ids":["?ReleasePartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ","BASE_CONNECTION::ReleasePartialReceiveQuotaIfNecessary"]}
 {"@id":"?RpcpAddEEInfoToChain@@YAXPEAPEAUtagExtendedErrorInfo@@PEAU1@@Z","symbol_ids":["?RpcpAddEEInfoToChain@@YAXPEAPEAUtagExtendedErrorInfo@@PEAU1@@Z"]}
-{"@id":"?TransAbortConnection@OSF_CCONNECTION@@QEAAXXZ","symbol_ids":["?TransAbortConnection@OSF_CCONNECTION@@QEAAXXZ"]}
-{"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z","symbol_ids":["?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"]}
+{"@id":"?TransAbortConnection@OSF_CCONNECTION@@QEAAXXZ","symbol_ids":["?TransAbortConnection@OSF_CCONNECTION@@QEAAXXZ","OSF_CCONNECTION::TransAbortConnection"]}
+{"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z","symbol_ids":["?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z","LRPC_FAST_BINDING_HANDLE::Unbind"]}
 {"@id":"I_RpcTransGetThreadEvent","symbol_ids":["I_RpcTransGetThreadEvent"]}
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
 {"@id":"RpcCancelThreadEx","symbol_ids":["RpcCancelThreadEx"]}

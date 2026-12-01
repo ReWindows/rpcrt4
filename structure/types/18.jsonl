@@ -1,1 +1,2 @@
+{"@id":"LRPC_FAST_CAUSAL_FLOW","confidence":"certain","evidence_symbol":"LRPC_FAST_BINDING_HANDLE::Bind","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_FAST_CAUSAL_FLOW","size":64,"source":"pe-allocation-vftable-dataflow"}
 {"@id":"LRPC_S_OUT_PIPE","confidence":"certain","evidence_symbol":"?InitOutPipeData@LRPC_SCALL@@AEAAJXZ","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_S_OUT_PIPE","size":176,"source":"pe-allocation-vftable-dataflow"}

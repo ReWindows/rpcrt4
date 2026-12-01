@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 26 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 25 member(s).
 class SECURITY_CONTEXT {
 public:
     // Category: Method | Source: PDB Internal
@@ -58,9 +58,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ
     void PacketMissedNotification();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ
-    void RevertToSelf();
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z
     SECURITY_CONTEXT(CLIENT_AUTH_INFO *, unsigned int, int, long *);

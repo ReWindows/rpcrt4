@@ -7,6 +7,6 @@
 {"@id":"?NdrpPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpPointerBufferSize"]}
 {"@id":"?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z","symbol_ids":["?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z"]}
 {"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z","symbol_ids":["?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"]}
-{"@id":"?RpcFreeBuffer@@YAXPEAX@Z","symbol_ids":["?RpcFreeBuffer@@YAXPEAX@Z"]}
+{"@id":"?RpcFreeBuffer@@YAXPEAX@Z","symbol_ids":["?RpcFreeBuffer@@YAXPEAX@Z","RpcFreeBuffer"]}
 {"@id":"NdrOleAllocate","symbol_ids":["NdrOleAllocate"]}
 {"@id":"RpcServerUseProtseqIfW","symbol_ids":["RpcServerUseProtseqIfW"]}

@@ -1,5 +1,5 @@
 {"@id":"?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ","symbol_ids":["?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"]}
-{"@id":"?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z","symbol_ids":["?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z"]}
+{"@id":"?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z","symbol_ids":["?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z","LRPC_CASSOCIATION::DropMsgAttributes"]}
 {"@id":"?FreeSecurityQOSThunk@@YAXPEAU_RPC_SECURITY_QOS_V5_W@@@Z","symbol_ids":["?FreeSecurityQOSThunk@@YAXPEAU_RPC_SECURITY_QOS_V5_W@@@Z"]}
 {"@id":"?HandleCallbackReply@LRPC_CALLBACK@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleCallbackReply@LRPC_CALLBACK@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
 {"@id":"?LrpcMapRpcStatus@@YAJJ@Z","symbol_ids":["?LrpcMapRpcStatus@@YAJJ@Z"]}

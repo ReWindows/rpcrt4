@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 18 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 17 member(s).
 class SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -31,9 +31,6 @@ public:
     // Category: Method | Source: PE Export
     // Symbol: ?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z
     virtual void ReleaseCacheEntry(SecurityCacheEntry *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RemoveFromActiveContextHandles@SCALL@@QEAAPEAVServerContextHandle@@PEAV2@@Z
-    ServerContextHandle * RemoveFromActiveContextHandles(ServerContextHandle *);
     // Category: Method | Source: PE Export
     // Symbol: ?RevertContainerImpersonation@SCALL@@UEAAJXZ
     virtual long RevertContainerImpersonation();

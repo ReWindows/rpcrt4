@@ -3,9 +3,9 @@
 {"@id":"?GarbageCollectionNeeded@@YAHHK@Z","symbol_ids":["?GarbageCollectionNeeded@@YAHHK@Z"]}
 {"@id":"?LongLongToLong@@YAJ_JPEAJ@Z","symbol_ids":["?LongLongToLong@@YAJ_JPEAJ@Z"]}
 {"@id":"?NdrPipePush@@YAXPEADPEAXK@Z","symbol_ids":["?NdrPipePush@@YAXPEADPEAXK@Z"]}
-{"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ","symbol_ids":["?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ","NDR_MINICOMPUTE_QUEUE::NewContext"]}
+{"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ","symbol_ids":["?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"]}
 {"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z","symbol_ids":["?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"]}
-{"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","symbol_ids":["?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"]}
+{"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","symbol_ids":["?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","SECURITY_CREDENTIALS::ReferenceCredentials"]}
 {"@id":"?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z","symbol_ids":["?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z","RPC_INTERFACE::RegisterTypeManager"]}
 {"@id":"NdrUserMarshalBufferSize","symbol_ids":["NdrUserMarshalBufferSize"]}
 {"@id":"RpcGetAuthorizationContextForClient","symbol_ids":["RpcGetAuthorizationContextForClient"]}

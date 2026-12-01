@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 35 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 34 member(s).
 class OSF_SCONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -34,6 +34,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeObject@OSF_SCONNECTION@@UEAAXXZ
     virtual void FreeObject();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ImpersonateClient@OSF_SCONNECTION@@QEAAJXZ
+    long ImpersonateClient();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InqTransportType@OSF_SCONNECTION@@UEAAXPEAI@Z
     virtual void InqTransportType(unsigned int *);
@@ -77,9 +80,6 @@ public:
     // Symbol: ?TransGetBuffer@OSF_SCONNECTION@@QEAAJPEAPEAXI@Z
     long TransGetBuffer(void * *, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?TransImpersonateClient@OSF_SCONNECTION@@QEAAJXZ
-    long TransImpersonateClient();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z
     void TransQueryClientIpAddress(RPC_CLIENT_IP_ADDRESS *);
     // Category: Method | Source: PDB Internal
@@ -91,9 +91,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransSetSendBufferSize@OSF_SCONNECTION@@QEAAJK@Z
     long TransSetSendBufferSize(unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z
-    long TurnOnOffKeepAlives(int, unsigned long, unsigned long);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1OSF_SCONNECTION@@UEAA@XZ
     virtual ~OSF_SCONNECTION();

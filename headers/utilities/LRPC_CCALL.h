@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 29 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 30 member(s).
 class LRPC_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -66,6 +66,9 @@ protected:
     // Symbol: ?ActualCancelCall@LRPC_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z
     virtual void ActualCancelCall(int, LRPC_CASSOCIATION *, LRPC_BASE_BINDING_HANDLE *, LRPC_FAST_CAUSAL_FLOW *);
 private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FreeCallbackData@LRPC_CCALL@@AEAAXXZ
+    void FreeCallbackData();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPresentationContext@LRPC_CCALL@@EEAAHXZ
     virtual int GetPresentationContext();

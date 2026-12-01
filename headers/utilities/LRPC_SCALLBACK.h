@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 6 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 7 member(s).
 class LRPC_SCALLBACK {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,4 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z
     virtual long ReplyWithSmallData(_LRPC_REQUEST_MESSAGE *, _LRPC_RESPONSE_MESSAGE *, int);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1LRPC_SCALLBACK@@QEAA@XZ
+    ~LRPC_SCALLBACK();
 };

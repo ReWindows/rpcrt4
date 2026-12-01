@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 12 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 11 member(s).
 class THREAD {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,9 +13,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CommonConstructor@THREAD@@QEAAXXZ
     void CommonConstructor();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FreeWaiterCache@THREAD@@QEAAXPEAPEAVSWMRWaiter@@@Z
-    void FreeWaiterCache(SWMRWaiter * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?LrpcCancelThread@THREAD@@SAJPEAXJ@Z
     static long LrpcCancelThread(void *, long);

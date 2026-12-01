@@ -1,8 +1,8 @@
 {"@id":"??0SECURITY_CREDENTIALS@@QEAA@XZ","symbol_ids":["??0SECURITY_CREDENTIALS@@QEAA@XZ"]}
-{"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ","symbol_ids":["??1LRPC_BIND_CCALL@@UEAA@XZ"]}
+{"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ","symbol_ids":["??1LRPC_BIND_CCALL@@UEAA@XZ","LRPC_BIND_CCALL::~LRPC_BIND_CCALL"]}
 {"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_SERVER@@QEAAPEAXI@Z"]}
 {"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z","symbol_ids":["?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z","FindServerCredentials"]}
-{"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","LRPC_CCALL::FreeBuffer"]}
 {"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z","symbol_ids":["?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"]}
 {"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z","symbol_ids":["?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z","OSF_SCALL::InquireCallAttributes"]}
 {"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z","symbol_ids":["?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"]}

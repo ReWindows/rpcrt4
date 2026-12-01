@@ -14,8 +14,8 @@ public:
     // Symbol: ?AlpcFreeView@LRPC_ADDRESS@@QEAAXPEAX@Z
     void AlpcFreeView(void *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAU_LRPC_SYSTEM_HANDLE_DATA@@@Z
-    long AlpcSend(_PORT_MESSAGE *, int, void *, void *, uint64_t, _LRPC_SYSTEM_HANDLE_DATA *);
+    // Symbol: ?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAVLRPC_SYSTEM_HANDLE_DATA@@@Z
+    long AlpcSend(_PORT_MESSAGE *, int, void *, void *, uint64_t, LRPC_SYSTEM_HANDLE_DATA *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ
     virtual void CheckCompletionListUsage();

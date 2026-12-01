@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 32 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
 class LRPC_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddRecursiveCall@LRPC_BINDING_HANDLE@@QEAAHPEAVLRPC_CCALL@@@Z
     int AddRecursiveCall(LRPC_CCALL *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AllocateCall@LRPC_BINDING_HANDLE@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z
+    long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_CAUSAL_FLOW *, LRPC_CCALL * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z
     virtual long BindingCopy(BINDING_HANDLE * *, unsigned int);

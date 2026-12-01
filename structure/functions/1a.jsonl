@@ -1,12 +1,13 @@
-{"@id":"?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch"]}
 {"@id":"?GetMachineAccountSidWorker@@YAXPEAVLRPC_CLIENT_IO@@@Z","symbol_ids":["?GetMachineAccountSidWorker@@YAXPEAVLRPC_CLIENT_IO@@@Z"]}
 {"@id":"?GotoNextParam@NDR_PIPE_HELPER32@@UEAA_NXZ","symbol_ids":["?GotoNextParam@NDR_PIPE_HELPER32@@UEAA_NXZ"]}
+{"@id":"?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KPEAVRPCP_ALPC_HANDLE_ATTR@@@Z","symbol_ids":["?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KPEAVRPCP_ALPC_HANDLE_ATTR@@@Z","LRPC_SCALL::HandleRequest"]}
 {"@id":"?IsRpcProtocolSequenceSupported@@YAJPEBG@Z","symbol_ids":["?IsRpcProtocolSequenceSupported@@YAJPEBG@Z"]}
 {"@id":"?MakeSureWeHaveNonPipeArgs@@YAXPEAU_MIDL_STUB_MESSAGE@@K@Z","symbol_ids":["?MakeSureWeHaveNonPipeArgs@@YAXPEAU_MIDL_STUB_MESSAGE@@K@Z"]}
 {"@id":"?MonitorFunctionalProtocolForAddressChange@TransportProtocol@@AEAAHH@Z","symbol_ids":["?MonitorFunctionalProtocolForAddressChange@TransportProtocol@@AEAAHH@Z"]}
 {"@id":"?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
 {"@id":"?NdrpValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z","symbol_ids":["?NdrpValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"]}
-{"@id":"?PrepareMachineAccountSid@@YAJXZ","symbol_ids":["?PrepareMachineAccountSid@@YAJXZ"]}
+{"@id":"?PrepareMachineAccountSid@@YAJXZ","symbol_ids":["?PrepareMachineAccountSid@@YAJXZ","PrepareMachineAccountSid"]}
 {"@id":"?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z","symbol_ids":["?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z"]}
 {"@id":"CStdStubBuffer_IsIIDSupported","symbol_ids":["CStdStubBuffer_IsIIDSupported"]}
 {"@id":"NdrClientInitialize","symbol_ids":["NdrClientInitialize"]}

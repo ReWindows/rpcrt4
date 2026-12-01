@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 71 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 74 member(s).
 class LRPC_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -20,8 +20,8 @@ public:
     // Symbol: ?AsyncSendFailureAndAbort@LRPC_SCALL@@QEAAXJ@Z
     void AsyncSendFailureAndAbort(long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CleanupSystemHandle@LRPC_SCALL@@QEAAXXZ
-    void CleanupSystemHandle();
+    // Symbol: ?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z
+    virtual int CleanupSystemHandles(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z
     long ConvertToPipeCall(uint64_t);
@@ -65,11 +65,14 @@ public:
     // Symbol: ?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ
     virtual RPC_INTERFACE * GetInterface();
     // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetSystemHandle@LRPC_SCALL@@QEAAXAEAPEAXAEAW4_system_handle_t@@AEAK@Z
-    void GetSystemHandle(void * &, int &, unsigned long &);
+    // Symbol: ?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z
+    virtual long GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ
     virtual void * GetTransportSecurityDescriptor();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z
+    void HandleAckOrNackCallback(_LRPC_SHORT_CTRL_MESSAGE *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleCallbackReply@LRPC_SCALL@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z
     void HandleCallbackReply(long, _LRPC_RESPONSE_MESSAGE *, RPCP_ALPC_MESSAGE_ATTRIBUTES *);
@@ -77,8 +80,8 @@ public:
     // Symbol: ?HandlePipeAckOrPull@LRPC_SCALL@@QEAAJPEAPEAU_LRPC_PIPE_ACK@@@Z
     long HandlePipeAckOrPull(_LRPC_PIPE_ACK * *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_K@Z
-    void HandleRequest(_PORT_MESSAGE *, _PORT_MESSAGE *, void *, uint64_t);
+    // Symbol: ?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KPEAVRPCP_ALPC_HANDLE_ATTR@@@Z
+    void HandleRequest(_PORT_MESSAGE *, _PORT_MESSAGE *, void *, uint64_t, RPCP_ALPC_HANDLE_ATTR *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z
     virtual long ImpersonateClient(unsigned long);
@@ -112,6 +115,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSyncCall@LRPC_SCALL@@UEAAHXZ
     virtual int IsSyncCall();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ
+    virtual int IsSystemHandleSet();
     // Category: Method | Source: PDB Internal
     // Symbol: ?KillPipe@LRPC_SCALL@@QEAAXJHH@Z
     void KillPipe(long, int, int);
@@ -163,6 +169,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z
     virtual long SetAsyncHandle(_RPC_ASYNC_STATE *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z
+    virtual long SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TestCancel@LRPC_SCALL@@UEAAIXZ
     virtual unsigned int TestCancel();

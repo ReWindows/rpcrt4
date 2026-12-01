@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 22 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 26 member(s).
 class CALL {
 public:
     // Category: Method | Source: PE Export
@@ -16,6 +16,9 @@ public:
     // Category: Method | Source: PE Export
     // Symbol: ?CancelAsyncCall@CALL@@UEAAJH@Z
     virtual long CancelAsyncCall(int);
+    // Category: Method | Source: PE Export
+    // Symbol: ?CleanupSystemHandles@CALL@@UEAAHK@Z
+    virtual int CleanupSystemHandles(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateAndSetActivityId@CALL@@QEAAXXZ
     void CreateAndSetActivityId();
@@ -28,12 +31,18 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCallStatus@CALL@@UEAAJXZ
     virtual long GetCallStatus();
+    // Category: Accessor | Source: PE Export
+    // Symbol: ?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z
+    virtual long GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *);
     // Category: Method | Source: PE Export
     // Symbol: ?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z
     virtual long InqSecurityContext(void * *);
     // Category: Method | Source: PE Export
     // Symbol: ?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z
     virtual long InqSecurityContextKeyInfo(void *);
+    // Category: Accessor | Source: PE Export
+    // Symbol: ?IsSystemHandleSet@CALL@@UEAAHXZ
+    virtual int IsSystemHandleSet();
     // Category: Method | Source: PE Export
     // Symbol: ?ProcessEvent@CALL@@UEAAXXZ
     virtual void ProcessEvent();
@@ -46,6 +55,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetAsyncHandle@CALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z
     virtual long SetAsyncHandle(_RPC_ASYNC_STATE *);
+    // Category: Accessor | Source: PE Export
+    // Symbol: ?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z
+    virtual long SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *);
     // Category: Method | Source: PE Export
     // Symbol: ?TestCancel@CALL@@UEAAIXZ
     virtual unsigned int TestCancel();

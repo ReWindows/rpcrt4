@@ -2,9 +2,9 @@
 #include "../windissect_forwards.h"
 
 // Reconstructed from rpcrt4.dll by Windissect. 1 member(s).
-class SWMRWaiterQueue {
+class RPCP_ALPC_HANDLE_ATTR {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?Lock@SWMRWaiterQueue@@QEAAPEAVSWMRWaiter@@XZ
-    SWMRWaiter * Lock();
+    // Symbol: ?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ
+    void Cleanup();
 };

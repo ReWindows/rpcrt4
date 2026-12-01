@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":169944,"/size":568,"@id":"?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702988,"/size":276,"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":560224,"/size":28,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":582064,"/size":79,"@id":"DispatchToStubInCNoAvrf$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":901712,"/size":800,"@id":"Ndr64pFreeParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810592,"/size":256,"@id":"NdrConformantVaryingStructBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":575136,"/size":32,"@id":"__imp_load_htons"}
-{"/cfg_edges":[],"/instructions":[],"/rva":584169,"/size":85,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":334968,"/size":501,"@id":"?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689908,"/size":268,"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459168,"/size":28,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416604,"/size":32,"@id":"?RpcpShouldFreeHandle@@YAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494672,"/size":79,"@id":"DispatchToStubInCNoAvrf$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":904048,"/size":1424,"@id":"Ndr64pFreeParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804688,"/size":224,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483952,"/size":32,"@id":"__imp_load_htons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492501,"/size":85,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

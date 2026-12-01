@@ -1,1 +1,1 @@
-{"@id":"LRPC_BASE_RETRY_THUNK","confidence":"certain","evidence_symbol":"?Connect@LRPC_CASSOCIATION@@QEAAJPEAVLRPC_CLIENT_IO@@HKPEAVLPC_NORMALIZED_SID@@PEAX@Z","identity":"constructor","kind":"allocation-size-evidence","name":"LRPC_BASE_RETRY_THUNK","size":88,"source":"pe-allocation-constructor-dataflow"}
+{"@id":"LRPC_BASE_RETRY_THUNK","confidence":"certain","evidence_symbol":"LRPC_CASSOCIATION::Connect","identity":"constructor","kind":"allocation-size-evidence","name":"LRPC_BASE_RETRY_THUNK","size":88,"source":"pe-allocation-constructor-dataflow"}

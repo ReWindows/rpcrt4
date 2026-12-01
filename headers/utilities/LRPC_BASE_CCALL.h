@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 58 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 61 member(s).
 class LRPC_BASE_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -23,8 +23,8 @@ public:
     // Symbol: ?CancelAsyncCall@LRPC_BASE_CCALL@@UEAAJH@Z
     virtual long CancelAsyncCall(int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?CleanupSystemHandle@LRPC_BASE_CCALL@@QEAAXXZ
-    void CleanupSystemHandle();
+    // Symbol: ?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z
+    virtual int CleanupSystemHandles(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreeBuffer(_RPC_MESSAGE *);
@@ -43,6 +43,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ
     virtual long GetCallStatus();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z
+    virtual long GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleAsyncSendFailure@LRPC_BASE_CCALL@@UEAAJJH@Z
     virtual long HandleAsyncSendFailure(long, int);
@@ -64,6 +67,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleReply@LRPC_BASE_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z
     virtual int HandleReply(long, _LRPC_PACKET_HEADER *, RPCP_ALPC_MESSAGE_ATTRIBUTES *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ
+    virtual int IsSystemHandleSet();
     // Category: Method | Source: PDB Internal
     // Symbol: ?IssueNotification@LRPC_BASE_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z
     virtual int IssueNotification(int);
@@ -100,6 +106,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetAsyncHandle@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z
     virtual long SetAsyncHandle(_RPC_ASYNC_STATE *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z
+    virtual long SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *);
     // Category: Method | Source: PE Export
     // Symbol: ?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ
     virtual void UnregisterCallForCancels();

@@ -1,7 +1,8 @@
 {"@id":"?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?Cancel@OSF_CCALL@@UEAAJPEAX@Z","symbol_ids":["?Cancel@OSF_CCALL@@UEAAJPEAX@Z"]}
-{"@id":"?FreeWrapper@@YAXPEAX@Z","symbol_ids":["?FreeWrapper@@YAXPEAX@Z"]}
-{"@id":"?ImpersonateClient@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z","symbol_ids":["?ImpersonateClient@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z","LRPC_SASSOCIATION::ImpersonateClient"]}
+{"@id":"?FreeWrapper@@YAXPEAX@Z","symbol_ids":["?FreeWrapper@@YAXPEAX@Z","FreeWrapper"]}
+{"@id":"?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z","symbol_ids":["?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"]}
+{"@id":"?ImpersonateClient@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z","symbol_ids":["?ImpersonateClient@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"]}
 {"@id":"?LinkToInterfaceIfNecessary@RPC_ADDRESS@@QEAAHPEAVMTMLinkSymmetric@@@Z","symbol_ids":["?LinkToInterfaceIfNecessary@RPC_ADDRESS@@QEAAHPEAVMTMLinkSymmetric@@@Z"]}
 {"@id":"?LrpcDeleteLingeringAssociations@LRPC_CASSOCIATION@@SAXXZ","symbol_ids":["?LrpcDeleteLingeringAssociations@LRPC_CASSOCIATION@@SAXXZ"]}
 {"@id":"?ThreadHandle@THREAD@@QEAAPEAXXZ","symbol_ids":["?ThreadHandle@THREAD@@QEAAPEAXXZ"]}

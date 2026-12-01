@@ -254,6 +254,9 @@ pub struct LRPC_SECTION_CACHE { _opaque: [u8; 0] }
 pub struct LRPC_SERVER_PIPE_SENDER { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct LRPC_SYSTEM_HANDLE_DATA { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct LRPC_S_IN_OUT_PIPE { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -333,9 +336,6 @@ pub struct NDR_MEMSIZE_POINTER_QUEUE_ELEMENT { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NDR_MINICOMPUTE_QUEUE { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct NDR_MINICOMPUTE_QUEUE_ELEMENT { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NDR_MRSHL_POINTER_QUEUE_ELEMENT { _opaque: [u8; 0] }
@@ -443,6 +443,9 @@ pub struct REFERENCED_CLIENT_IO { _opaque: [u8; 0] }
 pub struct REFERENCED_OBJECT { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct RPCP_ALPC_HANDLE_ATTR { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct RPCP_INTERFACE_GROUP { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -510,12 +513,6 @@ pub struct SVR_BINDING_HANDLE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SWMRLock { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct SWMRWaiter { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct SWMRWaiterQueue { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SecurityCacheEntry { _opaque: [u8; 0] }

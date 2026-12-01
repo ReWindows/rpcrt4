@@ -1,4 +1,4 @@
-{"@id":"??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ","symbol_ids":["??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ","??1?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAA@XZ"]}
+{"@id":"??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ","symbol_ids":["??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ","NDRHash<_FULL_PTR_TO_REFID_ELEMENT>::~NDRHash<_FULL_PTR_TO_REFID_ELEMENT>"]}
 {"@id":"?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z","symbol_ids":["?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z"]}
 {"@id":"?IsCurrentUserAdmin@@YAJXZ","symbol_ids":["?IsCurrentUserAdmin@@YAJXZ"]}
 {"@id":"?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z","symbol_ids":["?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z","Ndr64ServerInitializeCommon"]}

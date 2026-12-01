@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 39 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 40 member(s).
 class OSF_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -64,6 +64,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InquireTransportType@OSF_BINDING_HANDLE@@UEAAJPEAI@Z
     virtual long InquireTransportType(unsigned int *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsEndpointResolved@OSF_BINDING_HANDLE@@QEAAHXZ
+    int IsEndpointResolved();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z
     virtual long IsServerLocal(unsigned int *);

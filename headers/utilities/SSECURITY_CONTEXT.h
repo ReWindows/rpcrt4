@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 5 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
 class SSECURITY_CONTEXT {
 public:
     // Category: Method | Source: PDB Internal

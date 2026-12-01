@@ -1,6 +1,6 @@
 {"@id":"??0CellSection@@AEAA@PEAJPEAXPEAVCellHeap@@PEAK@Z","symbol_ids":["??0CellSection@@AEAA@PEAJPEAXPEAVCellHeap@@PEAK@Z","CellSection::CellSection"]}
 {"@id":"??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z","symbol_ids":["??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z"]}
 {"@id":"?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z","symbol_ids":["?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"]}
-{"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ","symbol_ids":["?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ","LRPC_SCALL::PrepareForCallbackIfNecessary"]}
+{"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ","symbol_ids":["?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ"]}
 {"@id":"NdrComplexArrayUnmarshall","symbol_ids":["NdrComplexArrayUnmarshall"]}
 {"@id":"NdrVaryingArrayMemorySize","symbol_ids":["NdrVaryingArrayMemorySize"]}

@@ -1,1 +1,0 @@
-{"@id":"LRPC_FAST_CCALL_AVRF","confidence":"certain","evidence_symbol":"?NegotiateTransferSyntax@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_FAST_CCALL_AVRF","size":640,"source":"pe-allocation-vftable-dataflow"}

@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 29 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 31 member(s).
 class LRPC_FAST_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z
     virtual void AbortAssociation(long, LRPC_BASE_CCALL *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AllocateCall@LRPC_FAST_BINDING_HANDLE@@QEAAJHKPEAU_RPC_CLIENT_INTERFACE@@PEAPEAVLRPC_FAST_BIND_CCALL@@@Z
+    long AllocateCall(int, unsigned long, _RPC_CLIENT_INTERFACE *, LRPC_FAST_BIND_CCALL * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Bind@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z
     virtual long Bind(_RPC_ASYNC_STATE *, void *);
@@ -79,6 +82,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z
     virtual void Unbind(int);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1LRPC_FAST_BINDING_HANDLE@@UEAA@XZ
+    virtual ~LRPC_FAST_BINDING_HANDLE();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AssociationReady@LRPC_FAST_BINDING_HANDLE@@EEAAXXZ

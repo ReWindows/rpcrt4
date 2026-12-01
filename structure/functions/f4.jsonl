@@ -1,4 +1,5 @@
-{"@id":"?BindingFree@OSF_BINDING_HANDLE@@UEAAXXZ","symbol_ids":["?BindingFree@OSF_BINDING_HANDLE@@UEAAXXZ"]}
+{"@id":"?BindingFree@OSF_BINDING_HANDLE@@UEAAXXZ","symbol_ids":["?BindingFree@OSF_BINDING_HANDLE@@UEAAXXZ","OSF_BINDING_HANDLE::BindingFree"]}
+{"@id":"?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z","symbol_ids":["?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"]}
 {"@id":"?InquireInterfaceId@RPC_INTERFACE@@QEAAPEAU_RPC_IF_ID@@XZ","symbol_ids":["?InquireInterfaceId@RPC_INTERFACE@@QEAAPEAU_RPC_IF_ID@@XZ"]}
 {"@id":"?LookupNotifyRoutine@EP_LOOKUP_DATA@@QEAAXXZ","symbol_ids":["?LookupNotifyRoutine@EP_LOOKUP_DATA@@QEAAXXZ","EP_LOOKUP_DATA::LookupNotifyRoutine"]}
 {"@id":"?NMP_CommitDeactivateAddress@@YAXPEAX@Z","symbol_ids":["?NMP_CommitDeactivateAddress@@YAXPEAX@Z"]}

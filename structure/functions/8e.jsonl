@@ -1,4 +1,3 @@
-{"@id":"?AllocateWaiter@SWMRLock@@AEAAPEAVSWMRWaiter@@W4tagSWMRWaiterType@@H@Z","symbol_ids":["?AllocateWaiter@SWMRLock@@AEAAPEAVSWMRWaiter@@W4tagSWMRWaiterType@@H@Z"]}
 {"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","symbol_ids":["?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","Ndr64pCommonTypeHeaderSize"]}
 {"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z","symbol_ids":["?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"]}
 {"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ","symbol_ids":["?RevertToSelf@LRPC_SCALL@@UEAAJXZ","LRPC_SCALL::RevertToSelf"]}
