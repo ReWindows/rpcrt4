@@ -11,6 +11,6 @@
 {"/procedure_size":115,"/rva":87568,"/size":115,"/vaddr":6442538512,"@id":"LRPC_ADDRESS::HandleReply"}
 {"/procedure_size":126,"/rva":398912,"/size":126,"/vaddr":6442849856,"@id":"NMP_SubmitConnect"}
 {"/procedure_size":156,"/rva":11336,"/size":156,"/vaddr":6442462280,"@id":"NdrpAsyncAbortCall"}
-{"/rva":751472,"/size":336,"/vaddr":6443202416,"@id":"RpcErrorAddRecord"}
+{"/rva":751488,"/size":336,"/vaddr":6443202432,"@id":"RpcErrorAddRecord"}
 {"/procedure_size":369,"/rva":413872,"/size":369,"/vaddr":6442864816,"@id":"WS_SubmitAccept"}
 {"/rva":906728,"/size":0,"/vaddr":6443357672,"@id":"__imp_RtlInitializeGenericTableAvl"}

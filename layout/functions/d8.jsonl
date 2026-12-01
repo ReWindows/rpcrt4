@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50480,"/size":2640,"@id":"?Ndr64TopLevelPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208784,"/size":668,"@id":"?Ndr64pRangedCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25312,"/size":100,"@id":"?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854544,"/size":20,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854560,"/size":20,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393120,"/size":44,"@id":"?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292584,"/size":56,"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271136,"/size":16,"@id":"NdrFullPointerXlatFree"}

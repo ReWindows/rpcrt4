@@ -121,7 +121,7 @@ pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_Hashe
 
 /// Method | PDB Internal | ABI __cdecl | ?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z
 pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry_Remove(this: *mut GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry, p0: *mut ::core::ffi::c_void) -> u8 {
-    let address = crate::resolve(0xa9298);
+    let address = crate::resolve(0xa9200);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry, *mut ::core::ffi::c_void) -> u8 = ::core::mem::transmute(address);
     f(this, p0)
@@ -129,7 +129,7 @@ pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_Hashe
 
 /// Method | PDB Internal | ABI __cdecl | ?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ
 pub unsafe fn GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY_SwitchToTree(this: *mut GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY) -> () {
-    let address = crate::resolve(0xc0214);
+    let address = crate::resolve(0xc0224);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY) -> () = ::core::mem::transmute(address);
     f(this)

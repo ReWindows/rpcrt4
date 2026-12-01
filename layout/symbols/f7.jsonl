@@ -2,11 +2,11 @@
 {"/rva":120768,"/size":32,"/vaddr":6442571712,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
 {"/rva":862864,"/size":0,"/vaddr":6443313808,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/rva":306640,"/size":32,"/vaddr":6442757584,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
-{"/rva":737012,"/size":156,"/vaddr":6443187956,"@id":"?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z"}
-{"/rva":737168,"/size":44,"/vaddr":6443188112,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":737028,"/size":156,"/vaddr":6443187972,"@id":"?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z"}
+{"/rva":737184,"/size":44,"/vaddr":6443188128,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1080656,"/size":0,"/vaddr":6443531600,"@id":"?pNdrOleExportForwardTable@@3PEBU_NDR_FWD_ROUTINES@@EB"}
 {"/procedure_size":258,"/rva":76968,"/size":258,"/vaddr":6442527912,"@id":"EP_LOOKUP_DATA::LookupNotifyRoutine"}
-{"/rva":519376,"/size":0,"/vaddr":6442970320,"@id":"I_RpcNsBindingSetEntryNameA"}
+{"/rva":519056,"/size":0,"/vaddr":6442970000,"@id":"I_RpcNsBindingSetEntryNameA"}
 {"/procedure_size":115,"/rva":123696,"/size":115,"/vaddr":6442574640,"@id":"LRPC_SCALL::AbortAsyncCall"}
 {"/rva":435584,"/size":160,"/vaddr":6442886528,"@id":"MesDecodeIncrementalHandleCreate"}
 {"/procedure_size":214,"/rva":448000,"/size":214,"/vaddr":6442898944,"@id":"NdrConformantArrayComputeConformanceSetup"}

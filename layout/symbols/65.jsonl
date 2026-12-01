@@ -10,7 +10,7 @@
 {"/rva":871504,"/size":100,"/vaddr":6443322448,"@id":"I_RpcTransValidateRpcHttpBindOrAlterContext"}
 {"/procedure_size":129,"/rva":385148,"/size":129,"/vaddr":6442836092,"@id":"OSF_CCONNECTION::AddPContext"}
 {"/procedure_size":456,"/rva":382220,"/size":456,"/vaddr":6442833164,"@id":"OSF_CCONNECTION::FreeCCall"}
-{"/rva":756832,"/size":154,"/vaddr":6443207776,"@id":"RpcMgmtEpEltInqDone"}
+{"/rva":756848,"/size":154,"/vaddr":6443207792,"@id":"RpcMgmtEpEltInqDone"}
 {"/procedure_size":148,"/rva":413704,"/size":148,"/vaddr":6442864648,"@id":"UTIL_WriteFile"}
 {"/rva":905960,"/size":0,"/vaddr":6443356904,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":906368,"/size":0,"/vaddr":6443357312,"@id":"__imp_GetSecurityDescriptorLength"}

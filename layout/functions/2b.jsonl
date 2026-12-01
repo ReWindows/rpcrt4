@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":359568,"/size":466,"@id":"?FindIdleConnection@OSF_CASSOCIATION@@QEAAPEAVOSF_CCONNECTION@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54576,"/size":544,"@id":"?Ndr64UnionMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14916,"/size":124,"@id":"?ResolveEndpointWithEpMapper@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784448,"/size":96,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784464,"/size":96,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726352,"/size":52,"@id":"?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495200,"/size":112,"@id":"RpcServerRegisterAuthInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17696,"/size":48,"@id":"RpcpBaseFormatTimeOut"}

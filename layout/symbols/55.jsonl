@@ -1,4 +1,4 @@
-{"/rva":519680,"/size":16,"/vaddr":6442970624,"@id":"??0BucketStats@@QEAA@XZ"}
+{"/rva":519696,"/size":16,"/vaddr":6442970640,"@id":"??0BucketStats@@QEAA@XZ"}
 {"/rva":419152,"/size":56,"/vaddr":6442870096,"@id":"??0OSF_ASSOCIATION_DICT@@QEAA@XZ"}
 {"/rva":917704,"/size":0,"/vaddr":6443368648,"@id":"??_7NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":421840,"/size":108,"/vaddr":6442872784,"@id":"??_GRPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
@@ -12,7 +12,7 @@
 {"/rva":869888,"/size":144,"/vaddr":6443320832,"@id":"?SetSelectiveBindingSubnets@@YAKKPEAKH@Z"}
 {"/rva":413704,"/size":0,"/vaddr":6442864648,"@id":"?UTIL_WriteFile@@YAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":702616,"/size":120,"/vaddr":6443153560,"@id":"?ValidateSChannelFullAuthIdentity@@YAJKPEAU_SEC_WINNT_AUTH_IDENTITY_W@@@Z"}
-{"/rva":519968,"/size":16,"/vaddr":6442970912,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":519984,"/size":16,"/vaddr":6442970928,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":1082172,"/size":0,"/vaddr":6443533116,"@id":"?g_AuditCacheSettingRead@@3HA"}
 {"/procedure_size":197,"/rva":76332,"/size":197,"/vaddr":6442527276,"@id":"EP_LOOKUP_DATA::FreeOldLookupData"}
 {"/rva":435424,"/size":160,"/vaddr":6442886368,"@id":"MesEncodeIncrementalHandleCreate"}

@@ -1,4 +1,4 @@
-{"/rva":519376,"/size":0,"/vaddr":6442970320,"@id":"?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":519056,"/size":0,"/vaddr":6442970000,"@id":"?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1081024,"/size":0,"/vaddr":6443531968,"@id":"?AvailableProviders@@3KA"}
 {"/rva":862608,"/size":144,"/vaddr":6443313552,"@id":"?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/rva":321872,"/size":188,"/vaddr":6442772816,"@id":"?InterfaceExported@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAU_UUID_VECTOR@@PEAEH@Z"}
@@ -13,7 +13,7 @@
 {"/procedure_size":104,"/rva":29028,"/size":104,"/vaddr":6442479972,"@id":"Ndr64pEmbeddedPointerComputeConformanceSetup"}
 {"/procedure_size":32,"/rva":7508,"/size":32,"/vaddr":6442458452,"@id":"NdrAsyncSend"}
 {"/procedure_size":1151,"/rva":246768,"/size":1151,"/vaddr":6442697712,"@id":"NdrUnmarshallHandle"}
-{"/rva":753984,"/size":176,"/vaddr":6443204928,"@id":"RpcBindingInqAuthInfoExA"}
+{"/rva":754000,"/size":176,"/vaddr":6443204944,"@id":"RpcBindingInqAuthInfoExA"}
 {"/rva":1065356,"/size":0,"/vaddr":6443516300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-obsolete-l1-1-0"}
 {"/rva":907712,"/size":0,"/vaddr":6443358656,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":513936,"/size":32,"/vaddr":6442964880,"@id":"__imp_load_getsockname"}

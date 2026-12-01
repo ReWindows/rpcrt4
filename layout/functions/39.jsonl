@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":727520,"/size":128,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":855004,"/size":308,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489600,"/size":416,"@id":"I_RpcServerUseProtseq2A"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801936,"/size":48,"@id":"NdrPartialIgnoreClientMarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753920,"/size":64,"@id":"RpcBindingInqAuthInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801952,"/size":48,"@id":"NdrPartialIgnoreClientMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753936,"/size":64,"@id":"RpcBindingInqAuthInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514064,"/size":32,"@id":"__imp_load_WSARecv"}
