@@ -30,4 +30,4 @@
 {"/rva":953096,"/size":0,"/vaddr":6443404040,"@id":"__imp_InitializeSListHead"}
 {"/procedure_size":146,"/rva":12208,"/size":146,"/vaddr":6442463152,"@id":"`NdrpClientCall2'::`1'::filt$0"}
 {"/rva":954000,"/size":0,"/vaddr":6443404944,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1049752,"/size":0,"/vaddr":6443500696,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1049760,"/size":0,"/vaddr":6443500704,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLB"}

@@ -9,7 +9,7 @@
 {"/rva":852512,"/size":288,"/vaddr":6443303456,"@id":"?WS_ServerAbortListen@@YAXPEAX@Z"}
 {"/procedure_size":209,"/rva":419868,"/size":209,"/vaddr":6442870812,"@id":"InitializeRpcProtocolLrpc"}
 {"/rva":347248,"/size":144,"/vaddr":6442798192,"@id":"NdrConformantArrayBufferSize"}
-{"/rva":1069284,"/size":0,"/vaddr":6443520228,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":1069300,"/size":0,"/vaddr":6443520244,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
 {"/rva":954264,"/size":0,"/vaddr":6443405208,"@id":"__imp_RtlReleaseSRWLockExclusive"}
 {"/rva":478948,"/size":12,"/vaddr":6442929892,"@id":"__imp_load_AuthzFreeResourceManager"}
 {"/rva":477936,"/size":12,"/vaddr":6442928880,"@id":"__imp_load_LookupAccountNameLocalW"}

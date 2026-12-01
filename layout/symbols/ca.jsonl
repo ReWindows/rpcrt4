@@ -12,4 +12,4 @@
 {"/rva":92996,"/size":252,"/vaddr":6442543940,"@id":"RegisterRpcEndpointsA"}
 {"/rva":953160,"/size":0,"/vaddr":6443404104,"@id":"__imp_LoadLibraryExW"}
 {"/rva":954392,"/size":0,"/vaddr":6443405336,"@id":"__imp_NtWaitForSingleObject"}
-{"/rva":1050144,"/size":0,"/vaddr":6443501088,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLB"}
+{"/rva":1050152,"/size":0,"/vaddr":6443501096,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLB"}

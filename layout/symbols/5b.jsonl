@@ -20,4 +20,4 @@
 {"/rva":835408,"/size":96,"/vaddr":6443286352,"@id":"RpcSsSetClientAllocFree"}
 {"/procedure_size":94,"/rva":49740,"/size":94,"/vaddr":6442500684,"@id":"RpcpSystemHandleTypeSpecificWork"}
 {"/procedure_size":137,"/rva":461652,"/size":137,"/vaddr":6442912596,"@id":"SECURITY_CONTEXT::ImpersonateClient"}
-{"/rva":1047284,"/size":0,"/vaddr":6443498228,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
+{"/rva":1047292,"/size":0,"/vaddr":6443498236,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}

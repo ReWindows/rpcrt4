@@ -13,4 +13,4 @@
 {"/procedure_size":119,"/rva":451280,"/size":119,"/vaddr":6442902224,"@id":"IsUserModeSocket"}
 {"/procedure_size":243,"/rva":258592,"/size":243,"/vaddr":6442709536,"@id":"LrpcTowerExplode"}
 {"/procedure_size":93,"/rva":408960,"/size":93,"/vaddr":6442859904,"@id":"THREAD::UnregisterLrpcCallForCancels"}
-{"/rva":1069364,"/size":0,"/vaddr":6443520308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
+{"/rva":1069380,"/size":0,"/vaddr":6443520324,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}

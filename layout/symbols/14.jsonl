@@ -15,7 +15,7 @@
 {"/rva":86624,"/size":32,"/vaddr":6442537568,"@id":"I_RpcServerDisableExceptionFilter"}
 {"/procedure_size":42,"/rva":183600,"/size":42,"/vaddr":6442634544,"@id":"LRPC_ADDRESS::CleanupCachedSections"}
 {"/procedure_size":253,"/rva":210384,"/size":253,"/vaddr":6442661328,"@id":"LRPC_BASE_CCALL::HandleReply"}
-{"/procedure_size":252,"/rva":389284,"/size":252,"/vaddr":6442840228,"@id":"LRPC_CASSOCIATION::AlpcCancelMessage"}
+{"/procedure_size":252,"/rva":389292,"/size":252,"/vaddr":6442840236,"@id":"LRPC_CASSOCIATION::AlpcCancelMessage"}
 {"/procedure_size":115,"/rva":393524,"/size":115,"/vaddr":6442844468,"@id":"LRPC_CASSOCIATION::HandleConnectionClose"}
 {"/procedure_size":217,"/rva":245836,"/size":217,"/vaddr":6442696780,"@id":"LRPC_FAST_BINDING_HANDLE::AllocateCall"}
 {"/rva":5472,"/size":48,"/vaddr":6442456416,"@id":"NdrClientCall2"}
@@ -29,4 +29,4 @@
 {"/rva":954176,"/size":0,"/vaddr":6443405120,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":953744,"/size":0,"/vaddr":6443404688,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":954576,"/size":0,"/vaddr":6443405520,"@id":"__imp_RtlNumberGenericTableElementsAvl"}
-{"/rva":1049800,"/size":0,"/vaddr":6443500744,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1049808,"/size":0,"/vaddr":6443500752,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLB"}

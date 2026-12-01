@@ -19,7 +19,7 @@
 {"/rva":447488,"/size":64,"/vaddr":6442898432,"@id":"NdrpReleaseTypeGenCookie"}
 {"/procedure_size":425,"/rva":427596,"/size":425,"/vaddr":6442878540,"@id":"RpcGetSecurityProviderInfo"}
 {"/rva":980872,"/size":0,"/vaddr":6443431816,"@id":"RpcRegisterEvent"}
-{"/rva":1069564,"/size":0,"/vaddr":6443520508,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1069580,"/size":0,"/vaddr":6443520524,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":1084824,"/size":0,"/vaddr":6443535768,"@id":"g_ulAdditionalProbeSize"}
-{"/rva":1047768,"/size":0,"/vaddr":6443498712,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
-{"/rva":1047984,"/size":0,"/vaddr":6443498928,"@id":"WS2_32_NULL_THUNK_DATA_DLN"}
+{"/rva":1047776,"/size":0,"/vaddr":6443498720,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
+{"/rva":1047992,"/size":0,"/vaddr":6443498936,"@id":"WS2_32_NULL_THUNK_DATA_DLN"}

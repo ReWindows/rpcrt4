@@ -16,5 +16,5 @@
 {"/procedure_size":202,"/rva":393748,"/size":202,"/vaddr":6442844692,"@id":"LRPC_CASSOCIATION::SendCausalFlowListForCleanup"}
 {"/procedure_size":647,"/rva":48708,"/size":647,"/vaddr":6442499652,"@id":"NdrCalculateExpr"}
 {"/rva":799600,"/size":32,"/vaddr":6443250544,"@id":"NdrSimpleTypeMarshall"}
-{"/rva":1069344,"/size":0,"/vaddr":6443520288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-misc-l1-1-0"}
+{"/rva":1069360,"/size":0,"/vaddr":6443520304,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-misc-l1-1-0"}
 {"/procedure_size":85,"/rva":487282,"/size":85,"/vaddr":6442938226,"@id":"`Ndr64pEnquePointerUnmarshall'::`1'::fin$0"}

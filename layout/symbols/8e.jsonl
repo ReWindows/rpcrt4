@@ -9,7 +9,7 @@
 {"/rva":262864,"/size":80,"/vaddr":6442713808,"@id":"NdrFreeBuffer"}
 {"/rva":968080,"/size":0,"/vaddr":6443419024,"@id":"NdrTypeFlags"}
 {"/rva":697472,"/size":48,"/vaddr":6443148416,"@id":"RpcMgmtWaitServerListen"}
-{"/rva":1069404,"/size":0,"/vaddr":6443520348,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":1069420,"/size":0,"/vaddr":6443520364,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":955112,"/size":0,"/vaddr":6443406056,"@id":"__imp_RtlIntegerToUnicodeString"}
 {"/rva":478249,"/size":133,"/vaddr":6442929193,"@id":"__imp_load_ntohs"}
 {"/procedure_size":52,"/rva":488160,"/size":52,"/vaddr":6442939104,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

@@ -10,6 +10,6 @@
 {"/rva":55568,"/size":64,"/vaddr":6442506512,"@id":"NDRCContextBinding"}
 {"/procedure_size":47,"/rva":896432,"/size":47,"/vaddr":6443347376,"@id":"Ndr64pClientUnMarshal$fin$0"}
 {"/rva":428624,"/size":84,"/vaddr":6442879568,"@id":"RpcMgmtSetServerStackSize"}
-{"/rva":1069624,"/size":0,"/vaddr":6443520568,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":1069640,"/size":0,"/vaddr":6443520584,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":1143104,"/size":0,"/vaddr":6443594048,"@id":"__imp_FreeAddrInfoW"}
 {"/rva":955352,"/size":0,"/vaddr":6443406296,"@id":"__imp_RtlClearBits"}

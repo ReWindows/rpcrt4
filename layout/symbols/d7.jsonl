@@ -19,7 +19,7 @@
 {"/rva":16704,"/size":364,"/vaddr":6442467648,"@id":"MesBufferHandleReset"}
 {"/procedure_size":243,"/rva":459440,"/size":243,"/vaddr":6442910384,"@id":"OSF_SCALL::GetAuthorizationContext"}
 {"/rva":80768,"/size":144,"/vaddr":6442531712,"@id":"RpcBindingFromStringBindingA"}
-{"/rva":1069304,"/size":0,"/vaddr":6443520248,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
+{"/rva":1069320,"/size":0,"/vaddr":6443520264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-0"}
 {"/rva":953360,"/size":0,"/vaddr":6443404304,"@id":"__imp_GetNamedPipeClientComputerNameW"}
 {"/rva":953512,"/size":0,"/vaddr":6443404456,"@id":"__imp_SwitchToThread"}
 {"/rva":478598,"/size":12,"/vaddr":6442929542,"@id":"__imp_load_WSAEnumProtocolsW"}

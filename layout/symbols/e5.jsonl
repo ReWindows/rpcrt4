@@ -12,7 +12,7 @@
 {"/rva":1086380,"/size":0,"/vaddr":6443537324,"@id":"?gfUnsecureInterfaceRegistered@@3HA"}
 {"/rva":83712,"/size":336,"/vaddr":6442534656,"@id":"NdrNonConformantStringUnmarshall"}
 {"/procedure_size":108,"/rva":68624,"/size":108,"/vaddr":6442519568,"@id":"SwapTokenOnThread"}
-{"/rva":1069144,"/size":0,"/vaddr":6443520088,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
+{"/rva":1069160,"/size":0,"/vaddr":6443520104,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
 {"/rva":953552,"/size":0,"/vaddr":6443404496,"@id":"__imp_RegCreateKeyExA"}
 {"/rva":954248,"/size":0,"/vaddr":6443405192,"@id":"__imp_SbSelectProcedure"}
 {"/rva":955264,"/size":0,"/vaddr":6443406208,"@id":"__imp_TpAllocAlpcCompletionEx"}

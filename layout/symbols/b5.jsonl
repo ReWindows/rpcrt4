@@ -11,7 +11,7 @@
 {"/rva":745776,"/size":431,"/vaddr":6443196720,"@id":"RpcErrorSaveErrorInfo"}
 {"/rva":835296,"/size":16,"/vaddr":6443286240,"@id":"RpcSsFree"}
 {"/procedure_size":70,"/rva":419728,"/size":70,"/vaddr":6442870672,"@id":"RpcpApplyIFEOConfigurations"}
-{"/rva":1069264,"/size":0,"/vaddr":6443520208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":1069280,"/size":0,"/vaddr":6443520224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":954976,"/size":0,"/vaddr":6443405920,"@id":"__imp_NtAlpcDeleteSectionView"}
 {"/rva":955464,"/size":0,"/vaddr":6443406408,"@id":"__imp_RtlUnicodeStringToAnsiString"}
 {"/rva":955104,"/size":0,"/vaddr":6443406048,"@id":"__imp___chkstk"}

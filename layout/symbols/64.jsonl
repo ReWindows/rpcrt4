@@ -18,7 +18,7 @@
 {"/rva":430800,"/size":0,"/vaddr":6442881744,"@id":"?SendReceive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":755920,"/size":256,"/vaddr":6443206864,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
 {"/rva":863260,"/size":164,"/vaddr":6443314204,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
-{"/rva":1058160,"/size":0,"/vaddr":6443509104,"@id":"I_RpcNsBindingSetEntryName"}
+{"/rva":1058176,"/size":0,"/vaddr":6443509120,"@id":"I_RpcNsBindingSetEntryName"}
 {"/procedure_size":106,"/rva":55328,"/size":106,"/vaddr":6442506272,"@id":"Ndr64SystemHandleFree"}
 {"/rva":333344,"/size":2048,"/vaddr":6442784288,"@id":"NdrComplexStructBufferSize"}
 {"/rva":955496,"/size":0,"/vaddr":6443406440,"@id":"__imp_RtlFreeAnsiString"}

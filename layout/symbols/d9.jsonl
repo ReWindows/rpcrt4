@@ -18,4 +18,4 @@
 {"/rva":430048,"/size":36,"/vaddr":6442880992,"@id":"RpcNetworkIsProtseqValidW"}
 {"/rva":955592,"/size":0,"/vaddr":6443406536,"@id":"__imp_memcmp"}
 {"/rva":477960,"/size":0,"/vaddr":6442928904,"@id":"__tailMerge_SspiCli_dll"}
-{"/rva":1048024,"/size":0,"/vaddr":6443498968,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1048032,"/size":0,"/vaddr":6443498976,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}

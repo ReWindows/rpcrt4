@@ -15,7 +15,7 @@
 {"/procedure_size":159,"/rva":70156,"/size":159,"/vaddr":6442521100,"@id":"InitializeAsyncLrpc"}
 {"/rva":414368,"/size":52,"/vaddr":6442865312,"@id":"InitializeDLL"}
 {"/procedure_size":337,"/rva":220560,"/size":337,"/vaddr":6442671504,"@id":"LRPC_BINDING_HANDLE::CopyBindingHandleWithFailurePath"}
-{"/procedure_size":108,"/rva":389672,"/size":108,"/vaddr":6442840616,"@id":"LRPC_CASSOCIATION::AbortAssociation"}
+{"/procedure_size":108,"/rva":389680,"/size":108,"/vaddr":6442840624,"@id":"LRPC_CASSOCIATION::AbortAssociation"}
 {"/procedure_size":110,"/rva":64556,"/size":110,"/vaddr":6442515500,"@id":"Ndr64pCommonStringSize"}
 {"/procedure_size":317,"/rva":125112,"/size":317,"/vaddr":6442576056,"@id":"OSF_CCALL::ProcessRequestOrResponse"}
 {"/rva":431712,"/size":0,"/vaddr":6442882656,"@id":"RevertSecurityContext"}

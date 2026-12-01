@@ -17,4 +17,4 @@
 {"/rva":347392,"/size":256,"/vaddr":6442798336,"@id":"NdrConformantArrayMarshall"}
 {"/rva":810608,"/size":80,"/vaddr":6443261552,"@id":"NdrProxySendReceive"}
 {"/rva":953800,"/size":0,"/vaddr":6443404744,"@id":"__imp_GetTickCount64"}
-{"/rva":1049824,"/size":0,"/vaddr":6443500768,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
+{"/rva":1049832,"/size":0,"/vaddr":6443500776,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

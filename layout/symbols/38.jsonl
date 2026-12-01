@@ -19,4 +19,4 @@
 {"/rva":94192,"/size":80,"/vaddr":6442545136,"@id":"RpcIfInqId"}
 {"/procedure_size":199,"/rva":80148,"/size":199,"/vaddr":6442531092,"@id":"RpcpCreateAndSaveAuthzContextFromToken"}
 {"/procedure_size":203,"/rva":408756,"/size":203,"/vaddr":6442859700,"@id":"THREAD::THREAD"}
-{"/rva":1049952,"/size":0,"/vaddr":6443500896,"@id":"WS2_32_NULL_THUNK_DATA_DLB"}
+{"/rva":1049960,"/size":0,"/vaddr":6443500904,"@id":"WS2_32_NULL_THUNK_DATA_DLB"}

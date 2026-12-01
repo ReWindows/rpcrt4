@@ -26,4 +26,4 @@
 {"/rva":953312,"/size":0,"/vaddr":6443404256,"@id":"__imp_DisconnectNamedPipe"}
 {"/rva":1143352,"/size":0,"/vaddr":6443594296,"@id":"__imp_WaitRemotePipe"}
 {"/procedure_size":55,"/rva":488303,"/size":55,"/vaddr":6442939247,"@id":"`EP_LOOKUP_DATA::LookupNextChunk'::`1'::filt$0"}
-{"/rva":1047640,"/size":0,"/vaddr":6443498584,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLN"}
+{"/rva":1047648,"/size":0,"/vaddr":6443498592,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLN"}

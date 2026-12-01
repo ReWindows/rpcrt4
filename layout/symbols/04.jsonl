@@ -24,4 +24,4 @@
 {"/rva":954336,"/size":0,"/vaddr":6443405280,"@id":"__imp_NtOpenDirectoryObject"}
 {"/rva":954256,"/size":0,"/vaddr":6443405200,"@id":"__imp_RtlReleaseSRWLockShared"}
 {"/rva":479032,"/size":12,"/vaddr":6442929976,"@id":"__imp_load_AuthziInitializeAuditEvent"}
-{"/rva":1048200,"/size":0,"/vaddr":6443499144,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1048208,"/size":0,"/vaddr":6443499152,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLN"}

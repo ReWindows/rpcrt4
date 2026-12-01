@@ -22,6 +22,6 @@
 {"/procedure_size":125,"/rva":467248,"/size":125,"/vaddr":6442918192,"@id":"OSF_BINDING_HANDLE::RemoveRecursiveCall"}
 {"/rva":82704,"/size":144,"/vaddr":6442533648,"@id":"RpcServerInterfaceGroupCreateW"}
 {"/procedure_size":52,"/rva":855501,"/size":52,"/vaddr":6443306445,"@id":"UnpickleEEInfo$filt$0"}
-{"/rva":1047348,"/size":0,"/vaddr":6443498292,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_0_dll"}
+{"/rva":1047356,"/size":0,"/vaddr":6443498300,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_0_dll"}
 {"/rva":953528,"/size":0,"/vaddr":6443404472,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":1143368,"/size":0,"/vaddr":6443594312,"@id":"__imp_RemoteWinRTActivation"}

@@ -17,7 +17,7 @@
 {"/rva":745744,"/size":32,"/vaddr":6443196688,"@id":"RpcErrorResetEnumeration"}
 {"/rva":447936,"/size":48,"/vaddr":6442898880,"@id":"RpcServerUseProtseqEpExW"}
 {"/rva":139584,"/size":60,"/vaddr":6442590528,"@id":"UuidFromStringW"}
-{"/rva":1069464,"/size":0,"/vaddr":6443520408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":1069480,"/size":0,"/vaddr":6443520424,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":1083352,"/size":0,"/vaddr":6443534296,"@id":"__hmod__SspiCli_dll"}
 {"/rva":954880,"/size":0,"/vaddr":6443405824,"@id":"__imp_NtCreateSection"}
 {"/rva":486736,"/size":16,"/vaddr":6442937680,"@id":"_guard_dispatch_icall_nop"}

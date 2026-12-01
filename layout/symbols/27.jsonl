@@ -14,6 +14,6 @@
 {"/rva":76560,"/size":160,"/vaddr":6442527504,"@id":"RpcServerUseProtseqW"}
 {"/rva":77344,"/size":380,"/vaddr":6442528288,"@id":"RpcpGenerateEpmGroupRegistrationId"}
 {"/procedure_size":697,"/rva":102252,"/size":697,"/vaddr":6442553196,"@id":"SECURITY_CONTEXT::AcceptFirstTime"}
-{"/rva":1047316,"/size":0,"/vaddr":6443498260,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rpc_ssl_l1_1_0_dll"}
+{"/rva":1047324,"/size":0,"/vaddr":6443498268,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rpc_ssl_l1_1_0_dll"}
 {"/rva":954152,"/size":0,"/vaddr":6443405096,"@id":"__imp_InitializeAcl"}
 {"/rva":953576,"/size":0,"/vaddr":6443404520,"@id":"__imp_RegCloseKey"}

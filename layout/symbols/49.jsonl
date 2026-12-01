@@ -12,7 +12,7 @@
 {"/procedure_size":547,"/rva":204832,"/size":547,"/vaddr":6442655776,"@id":"LRPC_BASE_CCALL::DoSendReceive"}
 {"/rva":812800,"/size":928,"/vaddr":6443263744,"@id":"NdrMesProcEncodeDecode"}
 {"/rva":6944,"/size":92,"/vaddr":6442457888,"@id":"RpcAsyncCompleteCall"}
-{"/rva":1069444,"/size":0,"/vaddr":6443520388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
+{"/rva":1069460,"/size":0,"/vaddr":6443520404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-1-0"}
 {"/rva":955648,"/size":0,"/vaddr":6443406592,"@id":"__guard_fids_table"}
 {"/rva":954144,"/size":0,"/vaddr":6443405088,"@id":"__imp_AddAccessAllowedAce"}
 {"/rva":1143192,"/size":0,"/vaddr":6443594136,"@id":"__imp_ConvertStringSidToSidW"}
