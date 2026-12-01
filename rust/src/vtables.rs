@@ -13,10 +13,10 @@ pub static VTABLES: &[VTableInfo] = &[
     VTableInfo { name: "const OSF_CASSOCIATION::`vftable'", rva: 0xE0090, first_slot: 0, slot_count: 6, confidence: "likely" },
     VTableInfo { name: "const OSF_CCONNECTION::`vftable'", rva: 0xE00C0, first_slot: 6, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const OSF_CCALL::`vftable'", rva: 0xE00E8, first_slot: 11, slot_count: 36, confidence: "likely" },
-    VTableInfo { name: "const OSF_SCONNECTION::`vftable'", rva: 0xE0208, first_slot: 47, slot_count: 10, confidence: "likely" },
-    VTableInfo { name: "const OSF_SCALL::`vftable'", rva: 0xE0258, first_slot: 57, slot_count: 63, confidence: "likely" },
-    VTableInfo { name: "const SVR_BINDING_HANDLE::`vftable'", rva: 0xE0450, first_slot: 120, slot_count: 45, confidence: "likely" },
-    VTableInfo { name: "const OSF_BINDING_HANDLE::`vftable'", rva: 0xE05B8, first_slot: 165, slot_count: 46, confidence: "likely" },
+    VTableInfo { name: "const SVR_BINDING_HANDLE::`vftable'", rva: 0xE0208, first_slot: 47, slot_count: 45, confidence: "likely" },
+    VTableInfo { name: "const OSF_BINDING_HANDLE::`vftable'", rva: 0xE0370, first_slot: 92, slot_count: 46, confidence: "likely" },
+    VTableInfo { name: "const OSF_SCONNECTION::`vftable'", rva: 0xE04E0, first_slot: 138, slot_count: 10, confidence: "likely" },
+    VTableInfo { name: "const OSF_SCALL::`vftable'", rva: 0xE0530, first_slot: 148, slot_count: 63, confidence: "likely" },
     VTableInfo { name: "const LRPC_SCAUSAL_FLOW::`vftable'", rva: 0xE0728, first_slot: 211, slot_count: 5, confidence: "likely" },
     VTableInfo { name: "const LRPC_SASSOCIATION::`vftable'", rva: 0xE0750, first_slot: 216, slot_count: 6, confidence: "likely" },
     VTableInfo { name: "const LRPC_SCALL::`vftable'", rva: 0xE0780, first_slot: 222, slot_count: 63, confidence: "likely" },
@@ -88,1230 +88,1230 @@ pub static VTABLES: &[VTableInfo] = &[
 ];
 
 pub static VTABLE_SLOTS: &[VTableSlot] = &[
-    VTableSlot { table_rva: 0xE0090, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0090, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE0090, slot: 1, byte_offset: 8, target_rva: 0x9AE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0090, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0090, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0090, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0090, slot: 5, byte_offset: 40, target_rva: 0xACA10, target_id: Some("?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CASSOCIATION::ToStringBinding(unsigned short * *, class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00C0, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00C0, slot: 1, byte_offset: 8, target_rva: 0xB460, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00C0, slot: 2, byte_offset: 16, target_rva: 0xAA280, target_id: Some("?ProcessSendComplete@OSF_CCONNECTION@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl OSF_CCONNECTION::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00C0, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00C0, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 1, byte_offset: 8, target_rva: 0xBA20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 2, byte_offset: 16, target_rva: 0xAA1A0, target_id: Some("?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 3, byte_offset: 24, target_rva: 0xA8780, target_id: Some("?FreeObject@OSF_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 5, byte_offset: 40, target_rva: 0xC570, target_id: Some("?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 6, byte_offset: 48, target_rva: 0xAB170, target_id: Some("?Send@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 7, byte_offset: 56, target_rva: 0xAA570, target_id: Some("?Receive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 8, byte_offset: 64, target_rva: 0xA6BF0, target_id: Some("?AsyncSend@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 9, byte_offset: 72, target_rva: 0xA6A90, target_id: Some("?AsyncReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 10, byte_offset: 80, target_rva: 0xAC340, target_id: Some("?SetAsyncHandle@OSF_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 12, byte_offset: 96, target_rva: 0x69380, target_id: Some("?GetCallStatus@CALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 13, byte_offset: 104, target_rva: 0x69400, target_id: Some("?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 14, byte_offset: 112, target_rva: 0xD340, target_id: Some("?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 15, byte_offset: 120, target_rva: 0x9F80, target_id: Some("?FreeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 16, byte_offset: 128, target_rva: 0xA87A0, target_id: Some("?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 17, byte_offset: 136, target_rva: 0xAA460, target_id: Some("?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 21, byte_offset: 168, target_rva: 0xA72A0, target_id: Some("?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 23, byte_offset: 184, target_rva: 0x692F0, target_id: Some("?Cancel@OSF_CCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 24, byte_offset: 192, target_rva: 0x69750, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 26, byte_offset: 208, target_rva: 0xA9150, target_id: Some("?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("private: virtual int __cdecl OSF_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 27, byte_offset: 216, target_rva: 0xA8FA0, target_id: Some("?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z"), target_name: Some("private: virtual long __cdecl OSF_CCALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 28, byte_offset: 224, target_rva: 0xA8FD0, target_id: Some("?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"), target_name: Some("private: virtual long __cdecl OSF_CCALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 29, byte_offset: 232, target_rva: 0xAC7D0, target_id: Some("?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 30, byte_offset: 240, target_rva: 0x693A0, target_id: Some("?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 31, byte_offset: 248, target_rva: 0x693F0, target_id: Some("?IsSystemHandleSet@CALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 32, byte_offset: 256, target_rva: 0x69310, target_id: Some("?CleanupSystemHandles@CALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 33, byte_offset: 264, target_rva: 0x69330, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 34, byte_offset: 272, target_rva: 0x69350, target_id: Some("?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl OSF_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE00E8, slot: 35, byte_offset: 280, target_rva: 0x69650, target_id: Some("?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 1, byte_offset: 8, target_rva: 0x110F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 3, byte_offset: 24, target_rva: 0x60070, target_id: Some("?FreeObject@OSF_SCONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_SCONNECTION::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 5, byte_offset: 40, target_rva: 0x5FF80, target_id: Some("?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"), target_name: Some("public: virtual long __cdecl OSF_SCONNECTION::TransSend(void *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 6, byte_offset: 48, target_rva: 0x6BF90, target_id: Some("?TransAsyncSend@OSF_SCONNECTION@@UEAAJPEAXI0@Z"), target_name: Some("public: virtual long __cdecl OSF_SCONNECTION::TransAsyncSend(void *, unsigned int, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 7, byte_offset: 56, target_rva: 0x15790, target_id: Some("?TransAsyncReceive@OSF_SCONNECTION@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_SCONNECTION::TransAsyncReceive(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 8, byte_offset: 64, target_rva: 0x619D0, target_id: Some("?TransFreeBuffer@OSF_SCONNECTION@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl OSF_SCONNECTION::TransFreeBuffer(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0208, slot: 9, byte_offset: 72, target_rva: 0x694F0, target_id: Some("?InqTransportType@OSF_SCONNECTION@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl OSF_SCONNECTION::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 1, byte_offset: 8, target_rva: 0x120F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 2, byte_offset: 16, target_rva: 0x6BCD0, target_id: Some("?ProcessSendComplete@OSF_SCALL@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 3, byte_offset: 24, target_rva: 0x61F60, target_id: Some("?FreeObject@OSF_SCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 4, byte_offset: 32, target_rva: 0x15AB0, target_id: Some("?RemoveReference@OSF_SCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_SCALL::RemoveReference(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 5, byte_offset: 40, target_rva: 0xAEE20, target_id: Some("?SendReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 6, byte_offset: 48, target_rva: 0x13730, target_id: Some("?Send@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 7, byte_offset: 56, target_rva: 0xAEC50, target_id: Some("?Receive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 8, byte_offset: 64, target_rva: 0x6EB90, target_id: Some("?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 9, byte_offset: 72, target_rva: 0xAD9F0, target_id: Some("?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 10, byte_offset: 80, target_rva: 0x6E9C0, target_id: Some("?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 11, byte_offset: 88, target_rva: 0xAD760, target_id: Some("?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AbortAsyncCall(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 12, byte_offset: 96, target_rva: 0x69380, target_id: Some("?GetCallStatus@CALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 13, byte_offset: 104, target_rva: 0xA2610, target_id: Some("?NegotiateTransferSyntax@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 14, byte_offset: 112, target_rva: 0x138D0, target_id: Some("?GetBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 15, byte_offset: 120, target_rva: 0x62E90, target_id: Some("?FreeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 16, byte_offset: 128, target_rva: 0xAE360, target_id: Some("?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 17, byte_offset: 136, target_rva: 0xAEB90, target_id: Some("?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 19, byte_offset: 152, target_rva: 0xA1ED0, target_id: Some("?IsSyncCall@OSF_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl OSF_SCALL::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 21, byte_offset: 168, target_rva: 0x69020, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 23, byte_offset: 184, target_rva: 0x69470, target_id: Some("?Cancel@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 24, byte_offset: 192, target_rva: 0x69590, target_id: Some("?TestCancel@OSF_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl OSF_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 26, byte_offset: 208, target_rva: 0xB1470, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 27, byte_offset: 216, target_rva: 0x694D0, target_id: Some("?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 28, byte_offset: 224, target_rva: 0x6EAA0, target_id: Some("?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 29, byte_offset: 232, target_rva: 0xAC7D0, target_id: Some("?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 30, byte_offset: 240, target_rva: 0x693A0, target_id: Some("?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 31, byte_offset: 248, target_rva: 0x693F0, target_id: Some("?IsSystemHandleSet@CALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 32, byte_offset: 256, target_rva: 0x69310, target_id: Some("?CleanupSystemHandles@CALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 33, byte_offset: 264, target_rva: 0x69330, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 34, byte_offset: 272, target_rva: 0x69500, target_id: Some("?InquireProcNum@OSF_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl OSF_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 35, byte_offset: 280, target_rva: 0x69170, target_id: Some("?InquireIfUuid@OSF_SCALL@@UEAAXPEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InquireIfUuid(struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 36, byte_offset: 288, target_rva: 0x690D0, target_id: Some("?GetInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"), target_name: Some("public: virtual class RPC_INTERFACE * __cdecl OSF_SCALL::GetInterface(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 37, byte_offset: 296, target_rva: 0x69490, target_id: Some("?GetAssociationID@OSF_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl OSF_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 38, byte_offset: 304, target_rva: 0x6E940, target_id: Some("?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 39, byte_offset: 312, target_rva: 0x6D920, target_id: Some("?InquireAuthClient@OSF_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 40, byte_offset: 320, target_rva: 0x604E0, target_id: Some("?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InquireCallAttributes(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 41, byte_offset: 328, target_rva: 0x5D6C0, target_id: Some("?ImpersonateClient@OSF_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ImpersonateClient(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 42, byte_offset: 336, target_rva: 0x13650, target_id: Some("?RevertToSelf@OSF_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_SCALL::RevertToSelf(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 43, byte_offset: 344, target_rva: 0x695F0, target_id: Some("?ImpersonateClientContainer@SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 44, byte_offset: 352, target_rva: 0x69610, target_id: Some("?RevertContainerImpersonation@SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 45, byte_offset: 360, target_rva: 0x6E070, target_id: Some("?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 46, byte_offset: 368, target_rva: 0x6DFC0, target_id: Some("?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 47, byte_offset: 376, target_rva: 0xAE840, target_id: Some("?IsClientLocal@OSF_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 48, byte_offset: 384, target_rva: 0x69520, target_id: Some("?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 49, byte_offset: 392, target_rva: 0x7D60, target_id: Some("?ConvertToServerBinding@OSF_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ConvertToServerBinding(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 50, byte_offset: 400, target_rva: 0x6E8B0, target_id: Some("?InqTransportType@OSF_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 51, byte_offset: 408, target_rva: 0xAE7F0, target_id: Some("?InqClientTransportIdentity@OSF_SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 52, byte_offset: 416, target_rva: 0x690B0, target_id: Some("?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"), target_name: Some("public: virtual class RPC_INTERFACE * __cdecl OSF_SCALL::GetCurrentInterface(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 53, byte_offset: 424, target_rva: 0x7A40, target_id: Some("?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::FindOrCreateCacheEntry(class RPC_INTERFACE *, class SecurityCacheEntry * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 54, byte_offset: 432, target_rva: 0x69540, target_id: Some("?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseCacheEntry(class SecurityCacheEntry *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 55, byte_offset: 440, target_rva: 0xAE2C0, target_id: Some("?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 56, byte_offset: 448, target_rva: 0x69210, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 57, byte_offset: 456, target_rva: 0xAE390, target_id: Some("?GetAuthorizationContext@OSF_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetAuthorizationContext(int, struct AUTHZ_RESOURCE_MANAGER_HANDLE__*, union _LARGE_INTEGER *, struct _LUID, unsigned long, void *, struct AUTHZ_CLIENT_CONTEXT_HANDLE__* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 58, byte_offset: 464, target_rva: 0xAF2F0, target_id: Some("?TurnOnOffKeepAlives@OSF_SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 59, byte_offset: 472, target_rva: 0xAF2B0, target_id: Some("?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 60, byte_offset: 480, target_rva: 0xAE970, target_id: Some("?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 61, byte_offset: 488, target_rva: 0x694B0, target_id: Some("?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl OSF_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0258, slot: 62, byte_offset: 496, target_rva: 0xAF2D0, target_id: Some("?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::TransFreeBuffer(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 1, byte_offset: 8, target_rva: 0x121D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 5, byte_offset: 40, target_rva: 0xC1380, target_id: Some("?SendReceive@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 6, byte_offset: 48, target_rva: 0x69700, target_id: Some("?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 7, byte_offset: 56, target_rva: 0x696F0, target_id: Some("?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 8, byte_offset: 64, target_rva: 0x692E0, target_id: Some("?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 9, byte_offset: 72, target_rva: 0x692D0, target_id: Some("?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 10, byte_offset: 80, target_rva: 0x69430, target_id: Some("?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 12, byte_offset: 96, target_rva: 0x69390, target_id: Some("?GetCallStatus@MESSAGE_OBJECT@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 13, byte_offset: 104, target_rva: 0xC12D0, target_id: Some("?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 14, byte_offset: 112, target_rva: 0xC11B0, target_id: Some("?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 15, byte_offset: 120, target_rva: 0xC1160, target_id: Some("?FreeBuffer@SVR_BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl SVR_BINDING_HANDLE::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 16, byte_offset: 128, target_rva: 0x69320, target_id: Some("?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl MESSAGE_OBJECT::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 17, byte_offset: 136, target_rva: 0x69420, target_id: Some("?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 18, byte_offset: 144, target_rva: 0xC1060, target_id: Some("?BindingCopy@SVR_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 20, byte_offset: 160, target_rva: 0x63C60, target_id: Some("?BindingFree@SVR_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl SVR_BINDING_HANDLE::BindingFree(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 21, byte_offset: 168, target_rva: 0x69B60, target_id: Some("?PrepareBindingHandle@SVR_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::PrepareBindingHandle(class TRANS_INFO *, class DCE_BINDING *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 22, byte_offset: 176, target_rva: 0x81C0, target_id: Some("?ToStringBinding@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 23, byte_offset: 184, target_rva: 0xC1320, target_id: Some("?ResolveBinding@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::ResolveBinding(struct _RPC_CLIENT_INTERFACE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 24, byte_offset: 192, target_rva: 0x656B0, target_id: Some("?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::InquireDynamicEndpoint(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 25, byte_offset: 200, target_rva: 0xC1110, target_id: Some("?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::BindingReset(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 26, byte_offset: 208, target_rva: 0x693B0, target_id: Some("?InquireAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"), target_name: Some("public: virtual struct CLIENT_AUTH_INFO * __cdecl BINDING_HANDLE::InquireAuthInformation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 27, byte_offset: 216, target_rva: 0xB5F00, target_id: Some("?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::SetAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, class SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 28, byte_offset: 224, target_rva: 0x696B0, target_id: Some("?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"), target_name: Some("public: virtual unsigned long __cdecl BINDING_HANDLE::MapAuthenticationLevel(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 29, byte_offset: 232, target_rva: 0x69730, target_id: Some("?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"), target_name: Some("public: virtual int __cdecl BINDING_HANDLE::SetTransportAuthentication(unsigned long, unsigned long, long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 30, byte_offset: 240, target_rva: 0x69670, target_id: Some("?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ConstructSPN(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 31, byte_offset: 248, target_rva: 0xC1210, target_id: Some("?InquireTransportType@SVR_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::InquireTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 32, byte_offset: 256, target_rva: 0xB5D50, target_id: Some("?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ReAcquireCredentialsIfNecessary(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 33, byte_offset: 264, target_rva: 0x5BAC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 34, byte_offset: 272, target_rva: 0xECD0, target_id: Some("?InqTransportOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqTransportOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 35, byte_offset: 280, target_rva: 0x69720, target_id: Some("?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::SetPrivateOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 36, byte_offset: 288, target_rva: 0x69690, target_id: Some("?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqPrivateOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 37, byte_offset: 296, target_rva: 0x69630, target_id: Some("?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Bind(struct _RPC_ASYNC_STATE *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 38, byte_offset: 304, target_rva: 0x69760, target_id: Some("?Unbind@BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BINDING_HANDLE::Unbind(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 39, byte_offset: 312, target_rva: 0x696C0, target_id: Some("?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF(struct _RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 40, byte_offset: 320, target_rva: 0x69B40, target_id: Some("?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl SVR_BINDING_HANDLE::GetProtSeq(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 41, byte_offset: 328, target_rva: 0x69B30, target_id: Some("?GetNetworkAddress@SVR_BINDING_HANDLE@@UEAAQEAGXZ"), target_name: Some("public: virtual unsigned short * const __cdecl SVR_BINDING_HANDLE::GetNetworkAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 42, byte_offset: 336, target_rva: 0x69B20, target_id: Some("?GetEndpointUnsafe@SVR_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl SVR_BINDING_HANDLE::GetEndpointUnsafe(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 43, byte_offset: 344, target_rva: 0x69B10, target_id: Some("?GetBindingOptions@SVR_BINDING_HANDLE@@UEAAQEAGXZ"), target_name: Some("public: virtual unsigned short * const __cdecl SVR_BINDING_HANDLE::GetBindingOptions(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0450, slot: 44, byte_offset: 352, target_rva: 0x69B50, target_id: Some("?IsServerLocal@BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::IsServerLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 1, byte_offset: 8, target_rva: 0x125C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 5, byte_offset: 40, target_rva: 0x69710, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 6, byte_offset: 48, target_rva: 0x69700, target_id: Some("?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 7, byte_offset: 56, target_rva: 0x696F0, target_id: Some("?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 8, byte_offset: 64, target_rva: 0x692E0, target_id: Some("?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 9, byte_offset: 72, target_rva: 0x692D0, target_id: Some("?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 10, byte_offset: 80, target_rva: 0x69430, target_id: Some("?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 12, byte_offset: 96, target_rva: 0x69390, target_id: Some("?GetCallStatus@MESSAGE_OBJECT@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 13, byte_offset: 104, target_rva: 0xD650, target_id: Some("?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 14, byte_offset: 112, target_rva: 0x69370, target_id: Some("?GetBuffer@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 15, byte_offset: 120, target_rva: 0x69070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 16, byte_offset: 128, target_rva: 0x69320, target_id: Some("?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl MESSAGE_OBJECT::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 17, byte_offset: 136, target_rva: 0x69420, target_id: Some("?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 18, byte_offset: 144, target_rva: 0xA6DB0, target_id: Some("?BindingCopy@OSF_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 20, byte_offset: 160, target_rva: 0x60780, target_id: Some("?BindingFree@OSF_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_BINDING_HANDLE::BindingFree(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 21, byte_offset: 168, target_rva: 0xD710, target_id: Some("?PrepareBindingHandle@OSF_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::PrepareBindingHandle(class TRANS_INFO *, class DCE_BINDING *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 22, byte_offset: 176, target_rva: 0x8170, target_id: Some("?ToStringBinding@OSF_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 23, byte_offset: 184, target_rva: 0xAAC40, target_id: Some("?ResolveBinding@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::ResolveBinding(struct _RPC_CLIENT_INTERFACE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 24, byte_offset: 192, target_rva: 0x696A0, target_id: Some("?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InquireDynamicEndpoint(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 25, byte_offset: 200, target_rva: 0xA6F90, target_id: Some("?BindingReset@OSF_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::BindingReset(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 26, byte_offset: 208, target_rva: 0x693B0, target_id: Some("?InquireAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"), target_name: Some("public: virtual struct CLIENT_AUTH_INFO * __cdecl BINDING_HANDLE::InquireAuthInformation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 27, byte_offset: 216, target_rva: 0xB5F00, target_id: Some("?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::SetAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, class SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 28, byte_offset: 224, target_rva: 0xA9230, target_id: Some("?MapAuthenticationLevel@OSF_BINDING_HANDLE@@UEAAKK@Z"), target_name: Some("public: virtual unsigned long __cdecl OSF_BINDING_HANDLE::MapAuthenticationLevel(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 29, byte_offset: 232, target_rva: 0x69730, target_id: Some("?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"), target_name: Some("public: virtual int __cdecl BINDING_HANDLE::SetTransportAuthentication(unsigned long, unsigned long, long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 30, byte_offset: 240, target_rva: 0xA79E0, target_id: Some("?ConstructSPN@OSF_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::ConstructSPN(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 31, byte_offset: 248, target_rva: 0x693C0, target_id: Some("?InquireTransportType@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::InquireTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 32, byte_offset: 256, target_rva: 0xB5D50, target_id: Some("?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ReAcquireCredentialsIfNecessary(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 33, byte_offset: 264, target_rva: 0xAC7F0, target_id: Some("?SetTransportOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 34, byte_offset: 272, target_rva: 0xECB0, target_id: Some("?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::InqTransportOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 35, byte_offset: 280, target_rva: 0xAC680, target_id: Some("?SetPrivateOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::SetPrivateOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 36, byte_offset: 288, target_rva: 0x69690, target_id: Some("?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqPrivateOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 37, byte_offset: 296, target_rva: 0x69630, target_id: Some("?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Bind(struct _RPC_ASYNC_STATE *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 38, byte_offset: 304, target_rva: 0xEE90, target_id: Some("?Unbind@OSF_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_BINDING_HANDLE::Unbind(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 39, byte_offset: 312, target_rva: 0xA9250, target_id: Some("?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF(struct _RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 40, byte_offset: 320, target_rva: 0xA8F60, target_id: Some("?GetProtSeq@OSF_BINDING_HANDLE@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl OSF_BINDING_HANDLE::GetProtSeq(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 41, byte_offset: 328, target_rva: 0x62C30, target_id: Some("?GetNetworkAddress@OSF_BINDING_HANDLE@@UEAAQEAGXZ"), target_name: Some("public: virtual unsigned short * const __cdecl OSF_BINDING_HANDLE::GetNetworkAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 42, byte_offset: 336, target_rva: 0xA8F30, target_id: Some("?GetEndpointUnsafe@OSF_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl OSF_BINDING_HANDLE::GetEndpointUnsafe(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 43, byte_offset: 344, target_rva: 0xA87E0, target_id: Some("?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ"), target_name: Some("public: virtual unsigned short * const __cdecl OSF_BINDING_HANDLE::GetBindingOptions(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 44, byte_offset: 352, target_rva: 0xA90F0, target_id: Some("?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::IsServerLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE05B8, slot: 45, byte_offset: 360, target_rva: 0xA6500, target_id: Some("?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_BINDING_HANDLE::AddReference(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0728, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0728, slot: 1, byte_offset: 8, target_rva: 0x15980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0728, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0728, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0728, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0750, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0750, slot: 1, byte_offset: 8, target_rva: 0x16FE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0750, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0750, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0750, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0750, slot: 5, byte_offset: 40, target_rva: 0xA11A0, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SASSOCIATION@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SASSOCIATION::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 1, byte_offset: 8, target_rva: 0x17930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 3, byte_offset: 24, target_rva: 0x54CA0, target_id: Some("?FreeObject@LRPC_SCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 5, byte_offset: 40, target_rva: 0xBB230, target_id: Some("?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 6, byte_offset: 48, target_rva: 0xA3490, target_id: Some("?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 7, byte_offset: 56, target_rva: 0xA2E10, target_id: Some("?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 8, byte_offset: 64, target_rva: 0x23FD0, target_id: Some("?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 9, byte_offset: 72, target_rva: 0xA0920, target_id: Some("?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 10, byte_offset: 80, target_rva: 0x25090, target_id: Some("?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 11, byte_offset: 88, target_rva: 0x51910, target_id: Some("?AbortAsyncCall@LRPC_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AbortAsyncCall(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 12, byte_offset: 96, target_rva: 0x690A0, target_id: Some("?GetCallStatus@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 13, byte_offset: 104, target_rva: 0xA2610, target_id: Some("?NegotiateTransferSyntax@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 14, byte_offset: 112, target_rva: 0x52010, target_id: Some("?GetBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 15, byte_offset: 120, target_rva: 0x69070, target_id: Some("?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 16, byte_offset: 128, target_rva: 0xA1020, target_id: Some("?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 17, byte_offset: 136, target_rva: 0xA2BC0, target_id: Some("?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 19, byte_offset: 152, target_rva: 0xA1ED0, target_id: Some("?IsSyncCall@LRPC_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 21, byte_offset: 168, target_rva: 0x69020, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 24, byte_offset: 192, target_rva: 0x69240, target_id: Some("?TestCancel@LRPC_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl LRPC_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 26, byte_offset: 208, target_rva: 0xB1470, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 29, byte_offset: 232, target_rva: 0x5A570, target_id: Some("?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 30, byte_offset: 240, target_rva: 0x5A530, target_id: Some("?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 31, byte_offset: 248, target_rva: 0xA1EF0, target_id: Some("?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 32, byte_offset: 256, target_rva: 0x22EC0, target_id: Some("?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 33, byte_offset: 264, target_rva: 0x75EA0, target_id: Some("?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 34, byte_offset: 272, target_rva: 0x69190, target_id: Some("?InquireProcNum@LRPC_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl LRPC_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 35, byte_offset: 280, target_rva: 0x69170, target_id: Some("?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InquireIfUuid(struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 36, byte_offset: 288, target_rva: 0x690D0, target_id: Some("?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"), target_name: Some("public: virtual class RPC_INTERFACE * __cdecl LRPC_SCALL::GetInterface(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 37, byte_offset: 296, target_rva: 0x69080, target_id: Some("?GetAssociationID@LRPC_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 38, byte_offset: 304, target_rva: 0x58050, target_id: Some("?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 39, byte_offset: 312, target_rva: 0x4D990, target_id: Some("?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 40, byte_offset: 320, target_rva: 0x555E0, target_id: Some("?InquireCallAttributes@LRPC_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::InquireCallAttributes(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 41, byte_offset: 328, target_rva: 0x55360, target_id: Some("?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ImpersonateClient(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 42, byte_offset: 336, target_rva: 0x55220, target_id: Some("?RevertToSelf@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::RevertToSelf(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 43, byte_offset: 344, target_rva: 0xA1CA0, target_id: Some("?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 44, byte_offset: 352, target_rva: 0xA3320, target_id: Some("?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 45, byte_offset: 360, target_rva: 0x58B80, target_id: Some("?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 46, byte_offset: 368, target_rva: 0xF100, target_id: Some("?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 47, byte_offset: 376, target_rva: 0x691D0, target_id: Some("?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 48, byte_offset: 384, target_rva: 0x691B0, target_id: Some("?IsClientDisconnected@LRPC_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0090, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0090, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0090, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0090, slot: 5, byte_offset: 40, target_rva: 0xAC9E0, target_id: Some("?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CASSOCIATION::ToStringBinding(unsigned short * *, class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00C0, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00C0, slot: 1, byte_offset: 8, target_rva: 0xB6B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00C0, slot: 2, byte_offset: 16, target_rva: 0xAA250, target_id: Some("?ProcessSendComplete@OSF_CCONNECTION@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl OSF_CCONNECTION::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00C0, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00C0, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 1, byte_offset: 8, target_rva: 0xBC70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 2, byte_offset: 16, target_rva: 0xAA170, target_id: Some("?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 3, byte_offset: 24, target_rva: 0xA86F0, target_id: Some("?FreeObject@OSF_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 5, byte_offset: 40, target_rva: 0xC7C0, target_id: Some("?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 6, byte_offset: 48, target_rva: 0xAB140, target_id: Some("?Send@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 7, byte_offset: 56, target_rva: 0xAA540, target_id: Some("?Receive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 8, byte_offset: 64, target_rva: 0xA6B60, target_id: Some("?AsyncSend@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 9, byte_offset: 72, target_rva: 0xA6A00, target_id: Some("?AsyncReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 10, byte_offset: 80, target_rva: 0xAC310, target_id: Some("?SetAsyncHandle@OSF_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 12, byte_offset: 96, target_rva: 0x69C40, target_id: Some("?GetCallStatus@CALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 13, byte_offset: 104, target_rva: 0x69CC0, target_id: Some("?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 14, byte_offset: 112, target_rva: 0xD6F0, target_id: Some("?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 15, byte_offset: 120, target_rva: 0xA1D0, target_id: Some("?FreeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 16, byte_offset: 128, target_rva: 0xA8710, target_id: Some("?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 17, byte_offset: 136, target_rva: 0xAA430, target_id: Some("?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 21, byte_offset: 168, target_rva: 0xA7210, target_id: Some("?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 23, byte_offset: 184, target_rva: 0x69BB0, target_id: Some("?Cancel@OSF_CCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 24, byte_offset: 192, target_rva: 0x6A010, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 26, byte_offset: 208, target_rva: 0xA90F0, target_id: Some("?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("private: virtual int __cdecl OSF_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 27, byte_offset: 216, target_rva: 0xA8F40, target_id: Some("?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z"), target_name: Some("private: virtual long __cdecl OSF_CCALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 28, byte_offset: 224, target_rva: 0xA8F70, target_id: Some("?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"), target_name: Some("private: virtual long __cdecl OSF_CCALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 29, byte_offset: 232, target_rva: 0xAC7A0, target_id: Some("?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 30, byte_offset: 240, target_rva: 0x69C60, target_id: Some("?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 31, byte_offset: 248, target_rva: 0x69CB0, target_id: Some("?IsSystemHandleSet@CALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 32, byte_offset: 256, target_rva: 0x69BD0, target_id: Some("?CleanupSystemHandles@CALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 33, byte_offset: 264, target_rva: 0x69BF0, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 34, byte_offset: 272, target_rva: 0x69C10, target_id: Some("?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl OSF_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE00E8, slot: 35, byte_offset: 280, target_rva: 0x69F10, target_id: Some("?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 1, byte_offset: 8, target_rva: 0x110E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 5, byte_offset: 40, target_rva: 0xC13A0, target_id: Some("?SendReceive@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 6, byte_offset: 48, target_rva: 0x69FC0, target_id: Some("?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 7, byte_offset: 56, target_rva: 0x69FB0, target_id: Some("?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 8, byte_offset: 64, target_rva: 0x69BA0, target_id: Some("?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 9, byte_offset: 72, target_rva: 0x69B90, target_id: Some("?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 10, byte_offset: 80, target_rva: 0x69CF0, target_id: Some("?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 12, byte_offset: 96, target_rva: 0x69C50, target_id: Some("?GetCallStatus@MESSAGE_OBJECT@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 13, byte_offset: 104, target_rva: 0xC12F0, target_id: Some("?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 14, byte_offset: 112, target_rva: 0xC11D0, target_id: Some("?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 15, byte_offset: 120, target_rva: 0xC1180, target_id: Some("?FreeBuffer@SVR_BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl SVR_BINDING_HANDLE::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 16, byte_offset: 128, target_rva: 0x69BE0, target_id: Some("?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl MESSAGE_OBJECT::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 17, byte_offset: 136, target_rva: 0x69CE0, target_id: Some("?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 18, byte_offset: 144, target_rva: 0xC1080, target_id: Some("?BindingCopy@SVR_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 20, byte_offset: 160, target_rva: 0x64520, target_id: Some("?BindingFree@SVR_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl SVR_BINDING_HANDLE::BindingFree(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 21, byte_offset: 168, target_rva: 0x6A420, target_id: Some("?PrepareBindingHandle@SVR_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::PrepareBindingHandle(class TRANS_INFO *, class DCE_BINDING *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 22, byte_offset: 176, target_rva: 0x81C0, target_id: Some("?ToStringBinding@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 23, byte_offset: 184, target_rva: 0xC1340, target_id: Some("?ResolveBinding@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::ResolveBinding(struct _RPC_CLIENT_INTERFACE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 24, byte_offset: 192, target_rva: 0x65F70, target_id: Some("?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::InquireDynamicEndpoint(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 25, byte_offset: 200, target_rva: 0xC1130, target_id: Some("?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::BindingReset(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 26, byte_offset: 208, target_rva: 0x69C70, target_id: Some("?InquireAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"), target_name: Some("public: virtual struct CLIENT_AUTH_INFO * __cdecl BINDING_HANDLE::InquireAuthInformation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 27, byte_offset: 216, target_rva: 0xB5F20, target_id: Some("?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::SetAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, class SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 28, byte_offset: 224, target_rva: 0x69F70, target_id: Some("?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"), target_name: Some("public: virtual unsigned long __cdecl BINDING_HANDLE::MapAuthenticationLevel(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 29, byte_offset: 232, target_rva: 0x69FF0, target_id: Some("?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"), target_name: Some("public: virtual int __cdecl BINDING_HANDLE::SetTransportAuthentication(unsigned long, unsigned long, long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 30, byte_offset: 240, target_rva: 0x69F30, target_id: Some("?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ConstructSPN(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 31, byte_offset: 248, target_rva: 0xC1230, target_id: Some("?InquireTransportType@SVR_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl SVR_BINDING_HANDLE::InquireTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 32, byte_offset: 256, target_rva: 0xB5D70, target_id: Some("?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ReAcquireCredentialsIfNecessary(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 33, byte_offset: 264, target_rva: 0x5C380, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 34, byte_offset: 272, target_rva: 0xF080, target_id: Some("?InqTransportOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqTransportOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 35, byte_offset: 280, target_rva: 0x69FE0, target_id: Some("?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::SetPrivateOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 36, byte_offset: 288, target_rva: 0x69F50, target_id: Some("?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqPrivateOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 37, byte_offset: 296, target_rva: 0x69EF0, target_id: Some("?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Bind(struct _RPC_ASYNC_STATE *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 38, byte_offset: 304, target_rva: 0x6A020, target_id: Some("?Unbind@BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BINDING_HANDLE::Unbind(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 39, byte_offset: 312, target_rva: 0x69F80, target_id: Some("?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF(struct _RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 40, byte_offset: 320, target_rva: 0x6A400, target_id: Some("?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl SVR_BINDING_HANDLE::GetProtSeq(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 41, byte_offset: 328, target_rva: 0x6A3F0, target_id: Some("?GetNetworkAddress@SVR_BINDING_HANDLE@@UEAAQEAGXZ"), target_name: Some("public: virtual unsigned short * const __cdecl SVR_BINDING_HANDLE::GetNetworkAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 42, byte_offset: 336, target_rva: 0x6A3E0, target_id: Some("?GetEndpointUnsafe@SVR_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl SVR_BINDING_HANDLE::GetEndpointUnsafe(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 43, byte_offset: 344, target_rva: 0x6A3D0, target_id: Some("?GetBindingOptions@SVR_BINDING_HANDLE@@UEAAQEAGXZ"), target_name: Some("public: virtual unsigned short * const __cdecl SVR_BINDING_HANDLE::GetBindingOptions(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0208, slot: 44, byte_offset: 352, target_rva: 0x6A410, target_id: Some("?IsServerLocal@BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::IsServerLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 1, byte_offset: 8, target_rva: 0x11350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 5, byte_offset: 40, target_rva: 0x69FD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 6, byte_offset: 48, target_rva: 0x69FC0, target_id: Some("?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 7, byte_offset: 56, target_rva: 0x69FB0, target_id: Some("?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 8, byte_offset: 64, target_rva: 0x69BA0, target_id: Some("?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 9, byte_offset: 72, target_rva: 0x69B90, target_id: Some("?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 10, byte_offset: 80, target_rva: 0x69CF0, target_id: Some("?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 12, byte_offset: 96, target_rva: 0x69C50, target_id: Some("?GetCallStatus@MESSAGE_OBJECT@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 13, byte_offset: 104, target_rva: 0xDA00, target_id: Some("?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 14, byte_offset: 112, target_rva: 0x69C30, target_id: Some("?GetBuffer@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 15, byte_offset: 120, target_rva: 0x69930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 16, byte_offset: 128, target_rva: 0x69BE0, target_id: Some("?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl MESSAGE_OBJECT::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 17, byte_offset: 136, target_rva: 0x69CE0, target_id: Some("?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 18, byte_offset: 144, target_rva: 0xA6D20, target_id: Some("?BindingCopy@OSF_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 20, byte_offset: 160, target_rva: 0x61040, target_id: Some("?BindingFree@OSF_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_BINDING_HANDLE::BindingFree(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 21, byte_offset: 168, target_rva: 0xDAC0, target_id: Some("?PrepareBindingHandle@OSF_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::PrepareBindingHandle(class TRANS_INFO *, class DCE_BINDING *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 22, byte_offset: 176, target_rva: 0x8170, target_id: Some("?ToStringBinding@OSF_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 23, byte_offset: 184, target_rva: 0xAAC10, target_id: Some("?ResolveBinding@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::ResolveBinding(struct _RPC_CLIENT_INTERFACE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 24, byte_offset: 192, target_rva: 0x69F60, target_id: Some("?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InquireDynamicEndpoint(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 25, byte_offset: 200, target_rva: 0xA6F00, target_id: Some("?BindingReset@OSF_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::BindingReset(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 26, byte_offset: 208, target_rva: 0x69C70, target_id: Some("?InquireAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"), target_name: Some("public: virtual struct CLIENT_AUTH_INFO * __cdecl BINDING_HANDLE::InquireAuthInformation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 27, byte_offset: 216, target_rva: 0xB5F20, target_id: Some("?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::SetAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, class SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 28, byte_offset: 224, target_rva: 0xA91D0, target_id: Some("?MapAuthenticationLevel@OSF_BINDING_HANDLE@@UEAAKK@Z"), target_name: Some("public: virtual unsigned long __cdecl OSF_BINDING_HANDLE::MapAuthenticationLevel(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 29, byte_offset: 232, target_rva: 0x69FF0, target_id: Some("?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"), target_name: Some("public: virtual int __cdecl BINDING_HANDLE::SetTransportAuthentication(unsigned long, unsigned long, long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 30, byte_offset: 240, target_rva: 0xA7950, target_id: Some("?ConstructSPN@OSF_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::ConstructSPN(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 31, byte_offset: 248, target_rva: 0x69C80, target_id: Some("?InquireTransportType@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::InquireTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 32, byte_offset: 256, target_rva: 0xB5D70, target_id: Some("?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ReAcquireCredentialsIfNecessary(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 33, byte_offset: 264, target_rva: 0xAC7C0, target_id: Some("?SetTransportOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 34, byte_offset: 272, target_rva: 0xF060, target_id: Some("?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::InqTransportOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 35, byte_offset: 280, target_rva: 0xAC650, target_id: Some("?SetPrivateOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::SetPrivateOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 36, byte_offset: 288, target_rva: 0x69F50, target_id: Some("?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqPrivateOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 37, byte_offset: 296, target_rva: 0x69EF0, target_id: Some("?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Bind(struct _RPC_ASYNC_STATE *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 38, byte_offset: 304, target_rva: 0xF0E0, target_id: Some("?Unbind@OSF_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_BINDING_HANDLE::Unbind(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 39, byte_offset: 312, target_rva: 0xA91F0, target_id: Some("?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF(struct _RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 40, byte_offset: 320, target_rva: 0xA8F00, target_id: Some("?GetProtSeq@OSF_BINDING_HANDLE@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl OSF_BINDING_HANDLE::GetProtSeq(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 41, byte_offset: 328, target_rva: 0x634F0, target_id: Some("?GetNetworkAddress@OSF_BINDING_HANDLE@@UEAAQEAGXZ"), target_name: Some("public: virtual unsigned short * const __cdecl OSF_BINDING_HANDLE::GetNetworkAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 42, byte_offset: 336, target_rva: 0xA8ED0, target_id: Some("?GetEndpointUnsafe@OSF_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl OSF_BINDING_HANDLE::GetEndpointUnsafe(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 43, byte_offset: 344, target_rva: 0xA8750, target_id: Some("?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ"), target_name: Some("public: virtual unsigned short * const __cdecl OSF_BINDING_HANDLE::GetBindingOptions(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 44, byte_offset: 352, target_rva: 0xA9090, target_id: Some("?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl OSF_BINDING_HANDLE::IsServerLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0370, slot: 45, byte_offset: 360, target_rva: 0xA6470, target_id: Some("?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_BINDING_HANDLE::AddReference(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 1, byte_offset: 8, target_rva: 0x11840, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 3, byte_offset: 24, target_rva: 0x60930, target_id: Some("?FreeObject@OSF_SCONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_SCONNECTION::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 5, byte_offset: 40, target_rva: 0x60840, target_id: Some("?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"), target_name: Some("public: virtual long __cdecl OSF_SCONNECTION::TransSend(void *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 6, byte_offset: 48, target_rva: 0x6C850, target_id: Some("?TransAsyncSend@OSF_SCONNECTION@@UEAAJPEAXI0@Z"), target_name: Some("public: virtual long __cdecl OSF_SCONNECTION::TransAsyncSend(void *, unsigned int, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 7, byte_offset: 56, target_rva: 0x16030, target_id: Some("?TransAsyncReceive@OSF_SCONNECTION@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_SCONNECTION::TransAsyncReceive(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 8, byte_offset: 64, target_rva: 0x62290, target_id: Some("?TransFreeBuffer@OSF_SCONNECTION@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl OSF_SCONNECTION::TransFreeBuffer(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE04E0, slot: 9, byte_offset: 72, target_rva: 0x69DB0, target_id: Some("?InqTransportType@OSF_SCONNECTION@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl OSF_SCONNECTION::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 1, byte_offset: 8, target_rva: 0x12840, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 2, byte_offset: 16, target_rva: 0x6C590, target_id: Some("?ProcessSendComplete@OSF_SCALL@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 3, byte_offset: 24, target_rva: 0x62820, target_id: Some("?FreeObject@OSF_SCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 4, byte_offset: 32, target_rva: 0x16350, target_id: Some("?RemoveReference@OSF_SCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_SCALL::RemoveReference(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 5, byte_offset: 40, target_rva: 0xAEE40, target_id: Some("?SendReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 6, byte_offset: 48, target_rva: 0x13980, target_id: Some("?Send@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 7, byte_offset: 56, target_rva: 0xAEC70, target_id: Some("?Receive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 8, byte_offset: 64, target_rva: 0x6F450, target_id: Some("?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 9, byte_offset: 72, target_rva: 0xAD9E0, target_id: Some("?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 10, byte_offset: 80, target_rva: 0x6F280, target_id: Some("?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 11, byte_offset: 88, target_rva: 0xAD750, target_id: Some("?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AbortAsyncCall(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 12, byte_offset: 96, target_rva: 0x69C40, target_id: Some("?GetCallStatus@CALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 13, byte_offset: 104, target_rva: 0xA2580, target_id: Some("?NegotiateTransferSyntax@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 14, byte_offset: 112, target_rva: 0x13B20, target_id: Some("?GetBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 15, byte_offset: 120, target_rva: 0x63750, target_id: Some("?FreeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 16, byte_offset: 128, target_rva: 0xAE350, target_id: Some("?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 17, byte_offset: 136, target_rva: 0xAEBB0, target_id: Some("?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 19, byte_offset: 152, target_rva: 0xA1E40, target_id: Some("?IsSyncCall@OSF_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl OSF_SCALL::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 21, byte_offset: 168, target_rva: 0x698E0, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 23, byte_offset: 184, target_rva: 0x69D30, target_id: Some("?Cancel@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 24, byte_offset: 192, target_rva: 0x69E50, target_id: Some("?TestCancel@OSF_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl OSF_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 26, byte_offset: 208, target_rva: 0xB1490, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 27, byte_offset: 216, target_rva: 0x69D90, target_id: Some("?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 28, byte_offset: 224, target_rva: 0x6F360, target_id: Some("?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 29, byte_offset: 232, target_rva: 0xAC7A0, target_id: Some("?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 30, byte_offset: 240, target_rva: 0x69C60, target_id: Some("?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 31, byte_offset: 248, target_rva: 0x69CB0, target_id: Some("?IsSystemHandleSet@CALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 32, byte_offset: 256, target_rva: 0x69BD0, target_id: Some("?CleanupSystemHandles@CALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 33, byte_offset: 264, target_rva: 0x69BF0, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 34, byte_offset: 272, target_rva: 0x69DC0, target_id: Some("?InquireProcNum@OSF_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl OSF_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 35, byte_offset: 280, target_rva: 0x69A30, target_id: Some("?InquireIfUuid@OSF_SCALL@@UEAAXPEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InquireIfUuid(struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 36, byte_offset: 288, target_rva: 0x69990, target_id: Some("?GetInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"), target_name: Some("public: virtual class RPC_INTERFACE * __cdecl OSF_SCALL::GetInterface(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 37, byte_offset: 296, target_rva: 0x69D50, target_id: Some("?GetAssociationID@OSF_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl OSF_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 38, byte_offset: 304, target_rva: 0x6F200, target_id: Some("?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 39, byte_offset: 312, target_rva: 0x6E1E0, target_id: Some("?InquireAuthClient@OSF_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 40, byte_offset: 320, target_rva: 0x60DA0, target_id: Some("?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InquireCallAttributes(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 41, byte_offset: 328, target_rva: 0x5DF80, target_id: Some("?ImpersonateClient@OSF_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ImpersonateClient(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 42, byte_offset: 336, target_rva: 0x138A0, target_id: Some("?RevertToSelf@OSF_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_SCALL::RevertToSelf(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 43, byte_offset: 344, target_rva: 0x69EB0, target_id: Some("?ImpersonateClientContainer@SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 44, byte_offset: 352, target_rva: 0x69ED0, target_id: Some("?RevertContainerImpersonation@SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 45, byte_offset: 360, target_rva: 0x6E930, target_id: Some("?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 46, byte_offset: 368, target_rva: 0x6E880, target_id: Some("?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 47, byte_offset: 376, target_rva: 0xAE860, target_id: Some("?IsClientLocal@OSF_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 48, byte_offset: 384, target_rva: 0x69DE0, target_id: Some("?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 49, byte_offset: 392, target_rva: 0x7D60, target_id: Some("?ConvertToServerBinding@OSF_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ConvertToServerBinding(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 50, byte_offset: 400, target_rva: 0x6F170, target_id: Some("?InqTransportType@OSF_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 51, byte_offset: 408, target_rva: 0xAE810, target_id: Some("?InqClientTransportIdentity@OSF_SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 52, byte_offset: 416, target_rva: 0x69970, target_id: Some("?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"), target_name: Some("public: virtual class RPC_INTERFACE * __cdecl OSF_SCALL::GetCurrentInterface(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 53, byte_offset: 424, target_rva: 0x7A40, target_id: Some("?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::FindOrCreateCacheEntry(class RPC_INTERFACE *, class SecurityCacheEntry * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 54, byte_offset: 432, target_rva: 0x69E00, target_id: Some("?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseCacheEntry(class SecurityCacheEntry *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 55, byte_offset: 440, target_rva: 0xAE2B0, target_id: Some("?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 56, byte_offset: 448, target_rva: 0x69AD0, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 57, byte_offset: 456, target_rva: 0xAE380, target_id: Some("?GetAuthorizationContext@OSF_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetAuthorizationContext(int, struct AUTHZ_RESOURCE_MANAGER_HANDLE__*, union _LARGE_INTEGER *, struct _LUID, unsigned long, void *, struct AUTHZ_CLIENT_CONTEXT_HANDLE__* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 58, byte_offset: 464, target_rva: 0xAF310, target_id: Some("?TurnOnOffKeepAlives@OSF_SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 59, byte_offset: 472, target_rva: 0xAF2D0, target_id: Some("?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 60, byte_offset: 480, target_rva: 0xAE990, target_id: Some("?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 61, byte_offset: 488, target_rva: 0x69D70, target_id: Some("?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl OSF_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0530, slot: 62, byte_offset: 496, target_rva: 0xAF2F0, target_id: Some("?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::TransFreeBuffer(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0728, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0728, slot: 1, byte_offset: 8, target_rva: 0x16220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0728, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0728, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0728, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0750, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0750, slot: 1, byte_offset: 8, target_rva: 0x17880, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0750, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0750, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0750, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0750, slot: 5, byte_offset: 40, target_rva: 0xA1110, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SASSOCIATION@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SASSOCIATION::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 1, byte_offset: 8, target_rva: 0x181D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 3, byte_offset: 24, target_rva: 0x55560, target_id: Some("?FreeObject@LRPC_SCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 5, byte_offset: 40, target_rva: 0xBB250, target_id: Some("?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 6, byte_offset: 48, target_rva: 0xA3400, target_id: Some("?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 7, byte_offset: 56, target_rva: 0xA2D80, target_id: Some("?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 8, byte_offset: 64, target_rva: 0x24870, target_id: Some("?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 9, byte_offset: 72, target_rva: 0xA0890, target_id: Some("?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 10, byte_offset: 80, target_rva: 0x25930, target_id: Some("?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 11, byte_offset: 88, target_rva: 0x521D0, target_id: Some("?AbortAsyncCall@LRPC_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AbortAsyncCall(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 12, byte_offset: 96, target_rva: 0x69960, target_id: Some("?GetCallStatus@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 13, byte_offset: 104, target_rva: 0xA2580, target_id: Some("?NegotiateTransferSyntax@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 14, byte_offset: 112, target_rva: 0x528D0, target_id: Some("?GetBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 15, byte_offset: 120, target_rva: 0x69930, target_id: Some("?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 16, byte_offset: 128, target_rva: 0xA0F90, target_id: Some("?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 17, byte_offset: 136, target_rva: 0xA2B30, target_id: Some("?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 19, byte_offset: 152, target_rva: 0xA1E40, target_id: Some("?IsSyncCall@LRPC_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 21, byte_offset: 168, target_rva: 0x698E0, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 24, byte_offset: 192, target_rva: 0x69B00, target_id: Some("?TestCancel@LRPC_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl LRPC_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 26, byte_offset: 208, target_rva: 0xB1490, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 29, byte_offset: 232, target_rva: 0x5AE30, target_id: Some("?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 30, byte_offset: 240, target_rva: 0x5ADF0, target_id: Some("?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 31, byte_offset: 248, target_rva: 0xA1E60, target_id: Some("?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 32, byte_offset: 256, target_rva: 0x23760, target_id: Some("?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 33, byte_offset: 264, target_rva: 0x76770, target_id: Some("?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 34, byte_offset: 272, target_rva: 0x69A50, target_id: Some("?InquireProcNum@LRPC_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl LRPC_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 35, byte_offset: 280, target_rva: 0x69A30, target_id: Some("?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InquireIfUuid(struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 36, byte_offset: 288, target_rva: 0x69990, target_id: Some("?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"), target_name: Some("public: virtual class RPC_INTERFACE * __cdecl LRPC_SCALL::GetInterface(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 37, byte_offset: 296, target_rva: 0x69940, target_id: Some("?GetAssociationID@LRPC_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 38, byte_offset: 304, target_rva: 0x58910, target_id: Some("?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 39, byte_offset: 312, target_rva: 0x4E250, target_id: Some("?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 40, byte_offset: 320, target_rva: 0x55EA0, target_id: Some("?InquireCallAttributes@LRPC_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::InquireCallAttributes(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 41, byte_offset: 328, target_rva: 0x55C20, target_id: Some("?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ImpersonateClient(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 42, byte_offset: 336, target_rva: 0x55AE0, target_id: Some("?RevertToSelf@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::RevertToSelf(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 43, byte_offset: 344, target_rva: 0xA1C10, target_id: Some("?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 44, byte_offset: 352, target_rva: 0xA3290, target_id: Some("?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 45, byte_offset: 360, target_rva: 0x59440, target_id: Some("?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 46, byte_offset: 368, target_rva: 0xF350, target_id: Some("?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 47, byte_offset: 376, target_rva: 0x69A90, target_id: Some("?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 48, byte_offset: 384, target_rva: 0x69A70, target_id: Some("?IsClientDisconnected@LRPC_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE0780, slot: 49, byte_offset: 392, target_rva: 0x5100, target_id: Some("?ConvertToServerBinding@LRPC_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ConvertToServerBinding(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 50, byte_offset: 400, target_rva: 0x69160, target_id: Some("?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 51, byte_offset: 408, target_rva: 0x69130, target_id: Some("?InqClientTransportIdentity@SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 52, byte_offset: 416, target_rva: 0x690B0, target_id: Some("?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"), target_name: Some("public: virtual class RPC_INTERFACE * __cdecl LRPC_SCALL::GetCurrentInterface(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 53, byte_offset: 424, target_rva: 0x541E0, target_id: Some("?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::FindOrCreateCacheEntry(class RPC_INTERFACE *, class SecurityCacheEntry * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 54, byte_offset: 432, target_rva: 0x57B90, target_id: Some("?ReleaseCacheEntry@LRPC_SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::ReleaseCacheEntry(class SecurityCacheEntry *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 55, byte_offset: 440, target_rva: 0x69050, target_id: Some("?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 56, byte_offset: 448, target_rva: 0x69210, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 57, byte_offset: 456, target_rva: 0x55120, target_id: Some("?GetAuthorizationContext@LRPC_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetAuthorizationContext(int, struct AUTHZ_RESOURCE_MANAGER_HANDLE__*, union _LARGE_INTEGER *, struct _LUID, unsigned long, void *, struct AUTHZ_CLIENT_CONTEXT_HANDLE__* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 58, byte_offset: 464, target_rva: 0x69260, target_id: Some("?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 59, byte_offset: 472, target_rva: 0x69620, target_id: Some("?SetTransportOption@SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 60, byte_offset: 480, target_rva: 0xA26E0, target_id: Some("?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 61, byte_offset: 488, target_rva: 0x69110, target_id: Some("?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0780, slot: 62, byte_offset: 496, target_rva: 0x53350, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SCALL::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0978, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0978, slot: 1, byte_offset: 8, target_rva: 0x17DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0978, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0978, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0978, slot: 4, byte_offset: 32, target_rva: 0x1D150, target_id: Some("?RemoveReference@LRPC_CASSOCIATION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_CASSOCIATION::RemoveReference(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0978, slot: 5, byte_offset: 40, target_rva: 0xB76E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0978, slot: 6, byte_offset: 48, target_rva: 0xB7AB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0978, slot: 7, byte_offset: 56, target_rva: 0xB7B30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AB0, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AB0, slot: 1, byte_offset: 8, target_rva: 0x5AFD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AB0, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AB0, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AB0, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AB0, slot: 5, byte_offset: 40, target_rva: 0xC2FB0, target_id: Some("?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CAUSAL_FLOW::SetFlowOutOfSync(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AB0, slot: 6, byte_offset: 48, target_rva: 0x68640, target_id: Some("?SendNextCalls@LRPC_FAST_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CAUSAL_FLOW::SendNextCalls(class LRPC_BASE_CCALL *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 1, byte_offset: 8, target_rva: 0x1C050, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 3, byte_offset: 24, target_rva: 0x51A90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 5, byte_offset: 40, target_rva: 0x69710, target_id: Some("?SendReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 6, byte_offset: 48, target_rva: 0xBEF30, target_id: Some("?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 7, byte_offset: 56, target_rva: 0xBED40, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 8, byte_offset: 64, target_rva: 0x698D0, target_id: Some("?AsyncSend@LRPC_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BIND_CCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 9, byte_offset: 72, target_rva: 0x698C0, target_id: Some("?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 10, byte_offset: 80, target_rva: 0xFC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 12, byte_offset: 96, target_rva: 0x5E570, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 13, byte_offset: 104, target_rva: 0x699A0, target_id: Some("?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 14, byte_offset: 112, target_rva: 0x69370, target_id: Some("?GetBuffer@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 15, byte_offset: 120, target_rva: 0x69070, target_id: Some("?FreeBuffer@LRPC_FAST_BIND_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 16, byte_offset: 128, target_rva: 0xBD510, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 17, byte_offset: 136, target_rva: 0xBEB20, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 21, byte_offset: 168, target_rva: 0x65FB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 24, byte_offset: 192, target_rva: 0x69750, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 25, byte_offset: 200, target_rva: 0xBD4F0, target_id: Some("?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 26, byte_offset: 208, target_rva: 0x626F0, target_id: Some("?IssueNotification@LRPC_FAST_BIND_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_FAST_BIND_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 29, byte_offset: 232, target_rva: 0x5A510, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 30, byte_offset: 240, target_rva: 0x5A550, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 31, byte_offset: 248, target_rva: 0xB7A90, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 32, byte_offset: 256, target_rva: 0x22EA0, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 33, byte_offset: 264, target_rva: 0x69330, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 34, byte_offset: 272, target_rva: 0x69280, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 35, byte_offset: 280, target_rva: 0x698E0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 36, byte_offset: 288, target_rva: 0x69790, target_id: Some("?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 37, byte_offset: 296, target_rva: 0xBCA10, target_id: Some("?AbortCall@LRPC_FAST_BIND_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 38, byte_offset: 304, target_rva: 0x55C60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 39, byte_offset: 312, target_rva: 0x6A7C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 40, byte_offset: 320, target_rva: 0x69970, target_id: Some("?HandleAsyncSendFailure@LRPC_BASE_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 41, byte_offset: 328, target_rva: 0x697A0, target_id: Some("?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 42, byte_offset: 336, target_rva: 0xBCBE0, target_id: Some("?ActualCancelCall@LRPC_FAST_BIND_CCALL@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 43, byte_offset: 344, target_rva: 0x69990, target_id: Some("?HandleSendReceiveFailure@LRPC_BASE_CCALL@@MEAAJJ@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleSendReceiveFailure(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 44, byte_offset: 352, target_rva: 0x69980, target_id: Some("?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 45, byte_offset: 360, target_rva: 0x69920, target_id: Some("?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 46, byte_offset: 368, target_rva: 0x69820, target_id: Some("?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 47, byte_offset: 376, target_rva: 0x699F0, target_id: Some("?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::PrepareCallForCaching(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 48, byte_offset: 384, target_rva: 0x5D690, target_id: Some("?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_BIND_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 49, byte_offset: 392, target_rva: 0x55A40, target_id: Some("?Bind@LRPC_FAST_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::Bind(int, unsigned long, int, class LRPC_BINDING *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 50, byte_offset: 400, target_rva: 0x62690, target_id: Some("?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0AE8, slot: 51, byte_offset: 408, target_rva: 0x69910, target_id: Some("?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::CopyLargeDataIfNecessary(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 1, byte_offset: 8, target_rva: 0x1CC10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 3, byte_offset: 24, target_rva: 0x51BD0, target_id: Some("?FreeObject@LRPC_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 5, byte_offset: 40, target_rva: 0x1EEB0, target_id: Some("?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 6, byte_offset: 48, target_rva: 0xBEF30, target_id: Some("?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 7, byte_offset: 56, target_rva: 0xBED40, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 8, byte_offset: 64, target_rva: 0x514E0, target_id: Some("?AsyncSend@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 9, byte_offset: 72, target_rva: 0x45580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 10, byte_offset: 80, target_rva: 0xFC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 12, byte_offset: 96, target_rva: 0x5E570, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 13, byte_offset: 104, target_rva: 0x699B0, target_id: Some("?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 14, byte_offset: 112, target_rva: 0x52470, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 15, byte_offset: 120, target_rva: 0x227C0, target_id: Some("?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 16, byte_offset: 128, target_rva: 0xBD510, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 17, byte_offset: 136, target_rva: 0xBEB20, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 21, byte_offset: 168, target_rva: 0x65FB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 24, byte_offset: 192, target_rva: 0x69750, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 26, byte_offset: 208, target_rva: 0x5BFA0, target_id: Some("?IssueNotification@LRPC_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 29, byte_offset: 232, target_rva: 0x5A510, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 30, byte_offset: 240, target_rva: 0x5A550, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 31, byte_offset: 248, target_rva: 0xB7A90, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 32, byte_offset: 256, target_rva: 0x22EA0, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 33, byte_offset: 264, target_rva: 0x76360, target_id: Some("?GenerateCorrelationID@LRPC_CCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 34, byte_offset: 272, target_rva: 0x69280, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 35, byte_offset: 280, target_rva: 0x698E0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 36, byte_offset: 288, target_rva: 0x56C70, target_id: Some("?IsCallbackDataPresent@LRPC_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 37, byte_offset: 296, target_rva: 0x65E00, target_id: Some("?AbortCall@LRPC_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 38, byte_offset: 304, target_rva: 0x55BF0, target_id: Some("?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_CCALL::HandleReply(long, struct _LRPC_PACKET_HEADER *, class RPCP_ALPC_MESSAGE_ATTRIBUTES *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 39, byte_offset: 312, target_rva: 0x6A7A0, target_id: Some("?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::HandleCancelMessage(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 40, byte_offset: 320, target_rva: 0x68EE0, target_id: Some("?HandleAsyncSendFailure@LRPC_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 41, byte_offset: 328, target_rva: 0x61140, target_id: Some("?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 42, byte_offset: 336, target_rva: 0x66CF0, target_id: Some("?ActualCancelCall@LRPC_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("protected: virtual void __cdecl LRPC_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 43, byte_offset: 344, target_rva: 0x61050, target_id: Some("?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_CCALL::HandleSendReceiveFailure(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 44, byte_offset: 352, target_rva: 0x62960, target_id: Some("?HandleReinitSecurityAttributes@LRPC_CCALL@@EEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 45, byte_offset: 360, target_rva: 0x69930, target_id: Some("?GetPresentationContext@LRPC_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 46, byte_offset: 368, target_rva: 0xBA670, target_id: Some("?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 47, byte_offset: 376, target_rva: 0x54830, target_id: Some("?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_CCALL::PrepareCallForCaching(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 48, byte_offset: 384, target_rva: 0x546D0, target_id: Some("?NotifyPreStateChange@LRPC_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 49, byte_offset: 392, target_rva: 0x55A90, target_id: Some("?Bind@LRPC_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BIND_CCALL::Bind(int, unsigned long, int, class LRPC_BINDING *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 50, byte_offset: 400, target_rva: 0x51400, target_id: Some("?CallBound@LRPC_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0C88, slot: 51, byte_offset: 408, target_rva: 0x62330, target_id: Some("?CopyLargeDataIfNecessary@LRPC_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::CopyLargeDataIfNecessary(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 1, byte_offset: 8, target_rva: 0x54750, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 3, byte_offset: 24, target_rva: 0x51A90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 5, byte_offset: 40, target_rva: 0x1EB50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 6, byte_offset: 48, target_rva: 0xBEF30, target_id: Some("?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 7, byte_offset: 56, target_rva: 0xBED40, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 8, byte_offset: 64, target_rva: 0x51480, target_id: Some("?AsyncSend@LRPC_FAST_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 9, byte_offset: 72, target_rva: 0x45580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 10, byte_offset: 80, target_rva: 0xFC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 12, byte_offset: 96, target_rva: 0x5E570, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 13, byte_offset: 104, target_rva: 0x699A0, target_id: Some("?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 14, byte_offset: 112, target_rva: 0x52470, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 15, byte_offset: 120, target_rva: 0x23640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 16, byte_offset: 128, target_rva: 0xBD510, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 17, byte_offset: 136, target_rva: 0xBEB20, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 21, byte_offset: 168, target_rva: 0x65FB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 24, byte_offset: 192, target_rva: 0x69750, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 26, byte_offset: 208, target_rva: 0x5BF30, target_id: Some("?IssueNotification@LRPC_BASE_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 29, byte_offset: 232, target_rva: 0x5A510, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 30, byte_offset: 240, target_rva: 0x5A550, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 31, byte_offset: 248, target_rva: 0xB7A90, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 32, byte_offset: 256, target_rva: 0x22EA0, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 33, byte_offset: 264, target_rva: 0x763F0, target_id: Some("?GenerateCorrelationID@LRPC_FAST_CCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 34, byte_offset: 272, target_rva: 0x69280, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 35, byte_offset: 280, target_rva: 0x698E0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 36, byte_offset: 288, target_rva: 0x69790, target_id: Some("?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 37, byte_offset: 296, target_rva: 0xBCA70, target_id: Some("?AbortCall@LRPC_FAST_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 38, byte_offset: 304, target_rva: 0x55D50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 39, byte_offset: 312, target_rva: 0x6A7C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 40, byte_offset: 320, target_rva: 0xBD770, target_id: Some("?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 41, byte_offset: 328, target_rva: 0x697A0, target_id: Some("?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 42, byte_offset: 336, target_rva: 0xBCCF0, target_id: Some("?ActualCancelCall@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 50, byte_offset: 400, target_rva: 0x69A20, target_id: Some("?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 51, byte_offset: 408, target_rva: 0x699F0, target_id: Some("?InqClientTransportIdentity@SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 52, byte_offset: 416, target_rva: 0x69970, target_id: Some("?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"), target_name: Some("public: virtual class RPC_INTERFACE * __cdecl LRPC_SCALL::GetCurrentInterface(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 53, byte_offset: 424, target_rva: 0x54AA0, target_id: Some("?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::FindOrCreateCacheEntry(class RPC_INTERFACE *, class SecurityCacheEntry * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 54, byte_offset: 432, target_rva: 0x58450, target_id: Some("?ReleaseCacheEntry@LRPC_SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::ReleaseCacheEntry(class SecurityCacheEntry *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 55, byte_offset: 440, target_rva: 0x69910, target_id: Some("?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 56, byte_offset: 448, target_rva: 0x69AD0, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 57, byte_offset: 456, target_rva: 0x559E0, target_id: Some("?GetAuthorizationContext@LRPC_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetAuthorizationContext(int, struct AUTHZ_RESOURCE_MANAGER_HANDLE__*, union _LARGE_INTEGER *, struct _LUID, unsigned long, void *, struct AUTHZ_CLIENT_CONTEXT_HANDLE__* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 58, byte_offset: 464, target_rva: 0x69B20, target_id: Some("?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 59, byte_offset: 472, target_rva: 0x69EE0, target_id: Some("?SetTransportOption@SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 60, byte_offset: 480, target_rva: 0xA2650, target_id: Some("?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 61, byte_offset: 488, target_rva: 0x699D0, target_id: Some("?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0780, slot: 62, byte_offset: 496, target_rva: 0x53C10, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SCALL::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0978, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0978, slot: 1, byte_offset: 8, target_rva: 0x18690, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0978, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0978, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0978, slot: 4, byte_offset: 32, target_rva: 0x1D9F0, target_id: Some("?RemoveReference@LRPC_CASSOCIATION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_CASSOCIATION::RemoveReference(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0978, slot: 5, byte_offset: 40, target_rva: 0xB7700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0978, slot: 6, byte_offset: 48, target_rva: 0xB7AD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0978, slot: 7, byte_offset: 56, target_rva: 0xB7B50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AB0, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AB0, slot: 1, byte_offset: 8, target_rva: 0x5B890, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AB0, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AB0, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AB0, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AB0, slot: 5, byte_offset: 40, target_rva: 0xC2FD0, target_id: Some("?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CAUSAL_FLOW::SetFlowOutOfSync(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AB0, slot: 6, byte_offset: 48, target_rva: 0x68F00, target_id: Some("?SendNextCalls@LRPC_FAST_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CAUSAL_FLOW::SendNextCalls(class LRPC_BASE_CCALL *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 1, byte_offset: 8, target_rva: 0x1C8F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 3, byte_offset: 24, target_rva: 0x52350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 5, byte_offset: 40, target_rva: 0x69FD0, target_id: Some("?SendReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 6, byte_offset: 48, target_rva: 0xBEF50, target_id: Some("?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 7, byte_offset: 56, target_rva: 0xBED60, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 8, byte_offset: 64, target_rva: 0x6A190, target_id: Some("?AsyncSend@LRPC_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BIND_CCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 9, byte_offset: 72, target_rva: 0x6A180, target_id: Some("?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 10, byte_offset: 80, target_rva: 0xFE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 12, byte_offset: 96, target_rva: 0x5EE30, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 13, byte_offset: 104, target_rva: 0x6A260, target_id: Some("?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 14, byte_offset: 112, target_rva: 0x69C30, target_id: Some("?GetBuffer@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 15, byte_offset: 120, target_rva: 0x69930, target_id: Some("?FreeBuffer@LRPC_FAST_BIND_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 16, byte_offset: 128, target_rva: 0xBD530, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 17, byte_offset: 136, target_rva: 0xBEB40, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 21, byte_offset: 168, target_rva: 0x66870, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 24, byte_offset: 192, target_rva: 0x6A010, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 25, byte_offset: 200, target_rva: 0xBD510, target_id: Some("?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 26, byte_offset: 208, target_rva: 0x62FB0, target_id: Some("?IssueNotification@LRPC_FAST_BIND_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_FAST_BIND_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 29, byte_offset: 232, target_rva: 0x5ADD0, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 30, byte_offset: 240, target_rva: 0x5AE10, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 31, byte_offset: 248, target_rva: 0xB7AB0, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 32, byte_offset: 256, target_rva: 0x23740, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 33, byte_offset: 264, target_rva: 0x69BF0, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 34, byte_offset: 272, target_rva: 0x69B40, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 35, byte_offset: 280, target_rva: 0x6A1A0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 36, byte_offset: 288, target_rva: 0x6A050, target_id: Some("?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 37, byte_offset: 296, target_rva: 0xBCA30, target_id: Some("?AbortCall@LRPC_FAST_BIND_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 38, byte_offset: 304, target_rva: 0x56520, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 39, byte_offset: 312, target_rva: 0x6B080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 40, byte_offset: 320, target_rva: 0x6A230, target_id: Some("?HandleAsyncSendFailure@LRPC_BASE_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 41, byte_offset: 328, target_rva: 0x6A060, target_id: Some("?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 42, byte_offset: 336, target_rva: 0xBCC00, target_id: Some("?ActualCancelCall@LRPC_FAST_BIND_CCALL@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 43, byte_offset: 344, target_rva: 0x6A250, target_id: Some("?HandleSendReceiveFailure@LRPC_BASE_CCALL@@MEAAJJ@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleSendReceiveFailure(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 44, byte_offset: 352, target_rva: 0x6A240, target_id: Some("?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 45, byte_offset: 360, target_rva: 0x6A1E0, target_id: Some("?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 46, byte_offset: 368, target_rva: 0x6A0E0, target_id: Some("?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 47, byte_offset: 376, target_rva: 0x6A2B0, target_id: Some("?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::PrepareCallForCaching(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 48, byte_offset: 384, target_rva: 0x5DF50, target_id: Some("?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_BIND_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 49, byte_offset: 392, target_rva: 0x56300, target_id: Some("?Bind@LRPC_FAST_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::Bind(int, unsigned long, int, class LRPC_BINDING *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 50, byte_offset: 400, target_rva: 0x62F50, target_id: Some("?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0AE8, slot: 51, byte_offset: 408, target_rva: 0x6A1D0, target_id: Some("?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::CopyLargeDataIfNecessary(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 1, byte_offset: 8, target_rva: 0x1D4B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 3, byte_offset: 24, target_rva: 0x52490, target_id: Some("?FreeObject@LRPC_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 5, byte_offset: 40, target_rva: 0x1F750, target_id: Some("?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 6, byte_offset: 48, target_rva: 0xBEF50, target_id: Some("?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 7, byte_offset: 56, target_rva: 0xBED60, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 8, byte_offset: 64, target_rva: 0x51DA0, target_id: Some("?AsyncSend@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 9, byte_offset: 72, target_rva: 0x45E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 10, byte_offset: 80, target_rva: 0xFE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 12, byte_offset: 96, target_rva: 0x5EE30, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 13, byte_offset: 104, target_rva: 0x6A270, target_id: Some("?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 14, byte_offset: 112, target_rva: 0x52D30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 15, byte_offset: 120, target_rva: 0x23060, target_id: Some("?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 16, byte_offset: 128, target_rva: 0xBD530, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 17, byte_offset: 136, target_rva: 0xBEB40, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 21, byte_offset: 168, target_rva: 0x66870, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 24, byte_offset: 192, target_rva: 0x6A010, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 26, byte_offset: 208, target_rva: 0x5C860, target_id: Some("?IssueNotification@LRPC_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 29, byte_offset: 232, target_rva: 0x5ADD0, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 30, byte_offset: 240, target_rva: 0x5AE10, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 31, byte_offset: 248, target_rva: 0xB7AB0, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 32, byte_offset: 256, target_rva: 0x23740, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 33, byte_offset: 264, target_rva: 0x76C30, target_id: Some("?GenerateCorrelationID@LRPC_CCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 34, byte_offset: 272, target_rva: 0x69B40, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 35, byte_offset: 280, target_rva: 0x6A1A0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 36, byte_offset: 288, target_rva: 0x57530, target_id: Some("?IsCallbackDataPresent@LRPC_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 37, byte_offset: 296, target_rva: 0x666C0, target_id: Some("?AbortCall@LRPC_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 38, byte_offset: 304, target_rva: 0x564B0, target_id: Some("?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_CCALL::HandleReply(long, struct _LRPC_PACKET_HEADER *, class RPCP_ALPC_MESSAGE_ATTRIBUTES *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 39, byte_offset: 312, target_rva: 0x6B060, target_id: Some("?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::HandleCancelMessage(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 40, byte_offset: 320, target_rva: 0x697A0, target_id: Some("?HandleAsyncSendFailure@LRPC_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 41, byte_offset: 328, target_rva: 0x61A00, target_id: Some("?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 42, byte_offset: 336, target_rva: 0x675B0, target_id: Some("?ActualCancelCall@LRPC_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("protected: virtual void __cdecl LRPC_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 43, byte_offset: 344, target_rva: 0x61910, target_id: Some("?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_CCALL::HandleSendReceiveFailure(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 44, byte_offset: 352, target_rva: 0x63220, target_id: Some("?HandleReinitSecurityAttributes@LRPC_CCALL@@EEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 45, byte_offset: 360, target_rva: 0x6A1F0, target_id: Some("?GetPresentationContext@LRPC_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 46, byte_offset: 368, target_rva: 0xBA690, target_id: Some("?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 47, byte_offset: 376, target_rva: 0x550F0, target_id: Some("?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_CCALL::PrepareCallForCaching(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 48, byte_offset: 384, target_rva: 0x54F90, target_id: Some("?NotifyPreStateChange@LRPC_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 49, byte_offset: 392, target_rva: 0x56350, target_id: Some("?Bind@LRPC_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BIND_CCALL::Bind(int, unsigned long, int, class LRPC_BINDING *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 50, byte_offset: 400, target_rva: 0x51CC0, target_id: Some("?CallBound@LRPC_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0C88, slot: 51, byte_offset: 408, target_rva: 0x62BF0, target_id: Some("?CopyLargeDataIfNecessary@LRPC_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::CopyLargeDataIfNecessary(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 1, byte_offset: 8, target_rva: 0x55010, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 3, byte_offset: 24, target_rva: 0x52350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 5, byte_offset: 40, target_rva: 0x1F3F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 6, byte_offset: 48, target_rva: 0xBEF50, target_id: Some("?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 7, byte_offset: 56, target_rva: 0xBED60, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 8, byte_offset: 64, target_rva: 0x51D40, target_id: Some("?AsyncSend@LRPC_FAST_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 9, byte_offset: 72, target_rva: 0x45E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 10, byte_offset: 80, target_rva: 0xFE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 12, byte_offset: 96, target_rva: 0x5EE30, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 13, byte_offset: 104, target_rva: 0x6A260, target_id: Some("?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 14, byte_offset: 112, target_rva: 0x52D30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 15, byte_offset: 120, target_rva: 0x23EE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 16, byte_offset: 128, target_rva: 0xBD530, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 17, byte_offset: 136, target_rva: 0xBEB40, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 21, byte_offset: 168, target_rva: 0x66870, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 24, byte_offset: 192, target_rva: 0x6A010, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 26, byte_offset: 208, target_rva: 0x5C7F0, target_id: Some("?IssueNotification@LRPC_BASE_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 29, byte_offset: 232, target_rva: 0x5ADD0, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 30, byte_offset: 240, target_rva: 0x5AE10, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 31, byte_offset: 248, target_rva: 0xB7AB0, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 32, byte_offset: 256, target_rva: 0x23740, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 33, byte_offset: 264, target_rva: 0x76CC0, target_id: Some("?GenerateCorrelationID@LRPC_FAST_CCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 34, byte_offset: 272, target_rva: 0x69B40, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 35, byte_offset: 280, target_rva: 0x6A1A0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 36, byte_offset: 288, target_rva: 0x6A050, target_id: Some("?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 37, byte_offset: 296, target_rva: 0xBCA90, target_id: Some("?AbortCall@LRPC_FAST_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 38, byte_offset: 304, target_rva: 0x56610, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 39, byte_offset: 312, target_rva: 0x6B080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 40, byte_offset: 320, target_rva: 0xBD790, target_id: Some("?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 41, byte_offset: 328, target_rva: 0x6A060, target_id: Some("?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 42, byte_offset: 336, target_rva: 0xBCD10, target_id: Some("?ActualCancelCall@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE0E28, slot: 43, byte_offset: 344, target_rva: 0x4100, target_id: Some("?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_FAST_CCALL::HandleSendReceiveFailure(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 44, byte_offset: 352, target_rva: 0x69980, target_id: Some("?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 45, byte_offset: 360, target_rva: 0x69950, target_id: Some("?GetPresentationContext@LRPC_FAST_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_FAST_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 46, byte_offset: 368, target_rva: 0x69820, target_id: Some("?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 47, byte_offset: 376, target_rva: 0x58080, target_id: Some("?PrepareCallForCaching@LRPC_FAST_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_FAST_CCALL::PrepareCallForCaching(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 48, byte_offset: 384, target_rva: 0x69900, target_id: Some("?CallBound@LRPC_FAST_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0E28, slot: 49, byte_offset: 392, target_rva: 0x699E0, target_id: Some("?NotifyPreStateChange@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 1, byte_offset: 8, target_rva: 0x25840, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 3, byte_offset: 24, target_rva: 0x5B4B0, target_id: Some("?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 5, byte_offset: 40, target_rva: 0x69710, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 6, byte_offset: 48, target_rva: 0x69700, target_id: Some("?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 7, byte_offset: 56, target_rva: 0x696F0, target_id: Some("?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 8, byte_offset: 64, target_rva: 0x692E0, target_id: Some("?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 9, byte_offset: 72, target_rva: 0x692D0, target_id: Some("?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 10, byte_offset: 80, target_rva: 0x69430, target_id: Some("?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 44, byte_offset: 352, target_rva: 0x6A240, target_id: Some("?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 45, byte_offset: 360, target_rva: 0x6A210, target_id: Some("?GetPresentationContext@LRPC_FAST_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_FAST_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 46, byte_offset: 368, target_rva: 0x6A0E0, target_id: Some("?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 47, byte_offset: 376, target_rva: 0x58940, target_id: Some("?PrepareCallForCaching@LRPC_FAST_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_FAST_CCALL::PrepareCallForCaching(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 48, byte_offset: 384, target_rva: 0x6A1C0, target_id: Some("?CallBound@LRPC_FAST_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0E28, slot: 49, byte_offset: 392, target_rva: 0x6A2A0, target_id: Some("?NotifyPreStateChange@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 1, byte_offset: 8, target_rva: 0x260E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 3, byte_offset: 24, target_rva: 0x5BD70, target_id: Some("?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 5, byte_offset: 40, target_rva: 0x69FD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 6, byte_offset: 48, target_rva: 0x69FC0, target_id: Some("?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 7, byte_offset: 56, target_rva: 0x69FB0, target_id: Some("?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 8, byte_offset: 64, target_rva: 0x69BA0, target_id: Some("?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 9, byte_offset: 72, target_rva: 0x69B90, target_id: Some("?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 10, byte_offset: 80, target_rva: 0x69CF0, target_id: Some("?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xE0FB8, slot: 12, byte_offset: 96, target_rva: 0x9290, target_id: Some("?GetCallStatus@LRPC_FAST_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 13, byte_offset: 104, target_rva: 0x232F0, target_id: Some("?NegotiateTransferSyntax@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 14, byte_offset: 112, target_rva: 0x69370, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 15, byte_offset: 120, target_rva: 0x69070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 16, byte_offset: 128, target_rva: 0x69320, target_id: Some("?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl MESSAGE_OBJECT::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 17, byte_offset: 136, target_rva: 0x69420, target_id: Some("?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 18, byte_offset: 144, target_rva: 0x5CAE0, target_id: Some("?BindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 20, byte_offset: 160, target_rva: 0x57A90, target_id: Some("?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::BindingFree(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 21, byte_offset: 168, target_rva: 0x69D80, target_id: Some("?PrepareBindingHandle@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::PrepareBindingHandle(class TRANS_INFO *, class DCE_BINDING *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 22, byte_offset: 176, target_rva: 0x69DB0, target_id: Some("?ToStringBinding@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 23, byte_offset: 184, target_rva: 0x62510, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 24, byte_offset: 192, target_rva: 0x696A0, target_id: Some("?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InquireDynamicEndpoint(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 25, byte_offset: 200, target_rva: 0xC1E00, target_id: Some("?BindingReset@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::BindingReset(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 26, byte_offset: 208, target_rva: 0x693B0, target_id: Some("?InquireAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"), target_name: Some("public: virtual struct CLIENT_AUTH_INFO * __cdecl BINDING_HANDLE::InquireAuthInformation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 27, byte_offset: 216, target_rva: 0x5D5C0, target_id: Some("?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::SetAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, class SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 28, byte_offset: 224, target_rva: 0x696B0, target_id: Some("?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"), target_name: Some("public: virtual unsigned long __cdecl BINDING_HANDLE::MapAuthenticationLevel(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 29, byte_offset: 232, target_rva: 0x69730, target_id: Some("?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"), target_name: Some("public: virtual int __cdecl BINDING_HANDLE::SetTransportAuthentication(unsigned long, unsigned long, long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 30, byte_offset: 240, target_rva: 0x69670, target_id: Some("?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ConstructSPN(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 31, byte_offset: 248, target_rva: 0x69D20, target_id: Some("?InquireTransportType@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::InquireTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 32, byte_offset: 256, target_rva: 0xB5D50, target_id: Some("?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ReAcquireCredentialsIfNecessary(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 33, byte_offset: 264, target_rva: 0x5B9C0, target_id: Some("?SetTransportOption@LRPC_FAST_BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 34, byte_offset: 272, target_rva: 0xC20C0, target_id: Some("?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::InqTransportOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 13, byte_offset: 104, target_rva: 0x23B90, target_id: Some("?NegotiateTransferSyntax@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 14, byte_offset: 112, target_rva: 0x69C30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 15, byte_offset: 120, target_rva: 0x69930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 16, byte_offset: 128, target_rva: 0x69BE0, target_id: Some("?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl MESSAGE_OBJECT::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 17, byte_offset: 136, target_rva: 0x69CE0, target_id: Some("?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 18, byte_offset: 144, target_rva: 0x5D3A0, target_id: Some("?BindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 20, byte_offset: 160, target_rva: 0x58350, target_id: Some("?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::BindingFree(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 21, byte_offset: 168, target_rva: 0x6A640, target_id: Some("?PrepareBindingHandle@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::PrepareBindingHandle(class TRANS_INFO *, class DCE_BINDING *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 22, byte_offset: 176, target_rva: 0x6A670, target_id: Some("?ToStringBinding@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 23, byte_offset: 184, target_rva: 0x62DD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 24, byte_offset: 192, target_rva: 0x69F60, target_id: Some("?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InquireDynamicEndpoint(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 25, byte_offset: 200, target_rva: 0xC1E20, target_id: Some("?BindingReset@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::BindingReset(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 26, byte_offset: 208, target_rva: 0x69C70, target_id: Some("?InquireAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"), target_name: Some("public: virtual struct CLIENT_AUTH_INFO * __cdecl BINDING_HANDLE::InquireAuthInformation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 27, byte_offset: 216, target_rva: 0x5DE80, target_id: Some("?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::SetAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, class SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 28, byte_offset: 224, target_rva: 0x69F70, target_id: Some("?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"), target_name: Some("public: virtual unsigned long __cdecl BINDING_HANDLE::MapAuthenticationLevel(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 29, byte_offset: 232, target_rva: 0x69FF0, target_id: Some("?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"), target_name: Some("public: virtual int __cdecl BINDING_HANDLE::SetTransportAuthentication(unsigned long, unsigned long, long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 30, byte_offset: 240, target_rva: 0x69F30, target_id: Some("?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ConstructSPN(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 31, byte_offset: 248, target_rva: 0x6A5E0, target_id: Some("?InquireTransportType@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::InquireTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 32, byte_offset: 256, target_rva: 0xB5D70, target_id: Some("?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ReAcquireCredentialsIfNecessary(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 33, byte_offset: 264, target_rva: 0x5C280, target_id: Some("?SetTransportOption@LRPC_FAST_BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 34, byte_offset: 272, target_rva: 0xC20E0, target_id: Some("?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::InqTransportOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE0FB8, slot: 35, byte_offset: 280, target_rva: 0x3E30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 36, byte_offset: 288, target_rva: 0x69690, target_id: Some("?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqPrivateOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 37, byte_offset: 296, target_rva: 0x1C180, target_id: Some("?Bind@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::Bind(struct _RPC_ASYNC_STATE *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 38, byte_offset: 304, target_rva: 0x69760, target_id: Some("?Unbind@BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BINDING_HANDLE::Unbind(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 39, byte_offset: 312, target_rva: 0x696C0, target_id: Some("?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF(struct _RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 40, byte_offset: 320, target_rva: 0x69D10, target_id: Some("?GetProtSeq@LRPC_BASE_BINDING_HANDLE@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_BASE_BINDING_HANDLE::GetProtSeq(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 41, byte_offset: 328, target_rva: 0x69B30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 42, byte_offset: 336, target_rva: 0x69CF0, target_id: Some("?GetEndpointUnsafe@LRPC_FAST_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl LRPC_FAST_BINDING_HANDLE::GetEndpointUnsafe(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 43, byte_offset: 344, target_rva: 0x69B10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 44, byte_offset: 352, target_rva: 0x69D60, target_id: Some("?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::IsServerLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 45, byte_offset: 360, target_rva: 0x1C7B0, target_id: Some("?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::Unbind(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 46, byte_offset: 368, target_rva: 0x5FF40, target_id: Some("?FreeEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::FreeEndpoint(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 47, byte_offset: 376, target_rva: 0x69CB0, target_id: Some("?GetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl LRPC_FAST_BINDING_HANDLE::GetEndpoint(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 48, byte_offset: 384, target_rva: 0x69D90, target_id: Some("?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::SetEndpoint(unsigned short *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 49, byte_offset: 392, target_rva: 0x69C80, target_id: Some("?GetDefaultIdentityTracking@LRPC_FAST_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"), target_name: Some("public: virtual enum tagLrpcIdentityTracking __cdecl LRPC_FAST_BINDING_HANDLE::GetDefaultIdentityTracking(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 50, byte_offset: 400, target_rva: 0x69C60, target_id: Some("?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_FAST_BINDING_HANDLE::GetDefaultEffectiveOnly(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 51, byte_offset: 408, target_rva: 0x17DB0, target_id: Some("?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::CopyBindingHandleWithFailurePath(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 52, byte_offset: 416, target_rva: 0xC2220, target_id: Some("?RollbackBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::RollbackBindingCopy(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 53, byte_offset: 424, target_rva: 0x69BF0, target_id: Some("?CommitBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::CommitBindingCopy(class LRPC_BASE_BINDING_HANDLE *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 54, byte_offset: 432, target_rva: 0x69C20, target_id: Some("?CopyBindingHandleWithoutFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::CopyBindingHandleWithoutFailurePath(class LRPC_BASE_BINDING_HANDLE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 55, byte_offset: 440, target_rva: 0x5D980, target_id: Some("?GetErrorAndErrorClass@LRPC_FAST_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual class LRPC_ERROR_CLASS __cdecl LRPC_FAST_BINDING_HANDLE::GetErrorAndErrorClass(long *, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 56, byte_offset: 448, target_rva: 0x5D2C0, target_id: Some("?PrepareForRetry@LRPC_FAST_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::PrepareForRetry(long, class LRPC_BIND_CCALL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 57, byte_offset: 456, target_rva: 0x5EB30, target_id: Some("?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::AbortAssociation(long, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 58, byte_offset: 464, target_rva: 0x69D50, target_id: Some("?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_FAST_BINDING_HANDLE::IsFastBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 59, byte_offset: 472, target_rva: 0x5A910, target_id: Some("?CallStateChangeNotify@LRPC_FAST_BINDING_HANDLE@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::CallStateChangeNotify(enum tagLrpcCallStates, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE0FB8, slot: 60, byte_offset: 480, target_rva: 0x69B90, target_id: Some("?AssociationReady@LRPC_FAST_BINDING_HANDLE@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::AssociationReady(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 1, byte_offset: 8, target_rva: 0x27890, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 3, byte_offset: 24, target_rva: 0x5B4B0, target_id: Some("?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 5, byte_offset: 40, target_rva: 0x69710, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 6, byte_offset: 48, target_rva: 0x69700, target_id: Some("?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 7, byte_offset: 56, target_rva: 0x696F0, target_id: Some("?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 8, byte_offset: 64, target_rva: 0x692E0, target_id: Some("?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 9, byte_offset: 72, target_rva: 0x692D0, target_id: Some("?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 10, byte_offset: 80, target_rva: 0x69430, target_id: Some("?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 12, byte_offset: 96, target_rva: 0x69C40, target_id: Some("?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 13, byte_offset: 104, target_rva: 0x1F050, target_id: Some("?NegotiateTransferSyntax@LRPC_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 14, byte_offset: 112, target_rva: 0x69370, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 15, byte_offset: 120, target_rva: 0x69070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 16, byte_offset: 128, target_rva: 0x69320, target_id: Some("?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl MESSAGE_OBJECT::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 17, byte_offset: 136, target_rva: 0x69420, target_id: Some("?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 18, byte_offset: 144, target_rva: 0x248F0, target_id: Some("?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 20, byte_offset: 160, target_rva: 0x57A90, target_id: Some("?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::BindingFree(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 21, byte_offset: 168, target_rva: 0x28EA0, target_id: Some("?PrepareBindingHandle@LRPC_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::PrepareBindingHandle(class TRANS_INFO *, class DCE_BINDING *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 36, byte_offset: 288, target_rva: 0x69F50, target_id: Some("?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqPrivateOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 37, byte_offset: 296, target_rva: 0x1CA20, target_id: Some("?Bind@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::Bind(struct _RPC_ASYNC_STATE *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 38, byte_offset: 304, target_rva: 0x6A020, target_id: Some("?Unbind@BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BINDING_HANDLE::Unbind(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 39, byte_offset: 312, target_rva: 0x69F80, target_id: Some("?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF(struct _RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 40, byte_offset: 320, target_rva: 0x6A5D0, target_id: Some("?GetProtSeq@LRPC_BASE_BINDING_HANDLE@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_BASE_BINDING_HANDLE::GetProtSeq(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 41, byte_offset: 328, target_rva: 0x6A3F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 42, byte_offset: 336, target_rva: 0x6A5B0, target_id: Some("?GetEndpointUnsafe@LRPC_FAST_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl LRPC_FAST_BINDING_HANDLE::GetEndpointUnsafe(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 43, byte_offset: 344, target_rva: 0x6A3D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 44, byte_offset: 352, target_rva: 0x6A620, target_id: Some("?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::IsServerLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 45, byte_offset: 360, target_rva: 0x1D050, target_id: Some("?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::Unbind(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 46, byte_offset: 368, target_rva: 0x60800, target_id: Some("?FreeEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::FreeEndpoint(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 47, byte_offset: 376, target_rva: 0x6A570, target_id: Some("?GetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl LRPC_FAST_BINDING_HANDLE::GetEndpoint(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 48, byte_offset: 384, target_rva: 0x6A650, target_id: Some("?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::SetEndpoint(unsigned short *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 49, byte_offset: 392, target_rva: 0x6A540, target_id: Some("?GetDefaultIdentityTracking@LRPC_FAST_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"), target_name: Some("public: virtual enum tagLrpcIdentityTracking __cdecl LRPC_FAST_BINDING_HANDLE::GetDefaultIdentityTracking(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 50, byte_offset: 400, target_rva: 0x6A520, target_id: Some("?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_FAST_BINDING_HANDLE::GetDefaultEffectiveOnly(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 51, byte_offset: 408, target_rva: 0x18650, target_id: Some("?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::CopyBindingHandleWithFailurePath(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 52, byte_offset: 416, target_rva: 0xC2240, target_id: Some("?RollbackBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::RollbackBindingCopy(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 53, byte_offset: 424, target_rva: 0x6A4B0, target_id: Some("?CommitBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::CommitBindingCopy(class LRPC_BASE_BINDING_HANDLE *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 54, byte_offset: 432, target_rva: 0x6A4E0, target_id: Some("?CopyBindingHandleWithoutFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::CopyBindingHandleWithoutFailurePath(class LRPC_BASE_BINDING_HANDLE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 55, byte_offset: 440, target_rva: 0x5E240, target_id: Some("?GetErrorAndErrorClass@LRPC_FAST_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual class LRPC_ERROR_CLASS __cdecl LRPC_FAST_BINDING_HANDLE::GetErrorAndErrorClass(long *, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 56, byte_offset: 448, target_rva: 0x5DB80, target_id: Some("?PrepareForRetry@LRPC_FAST_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BINDING_HANDLE::PrepareForRetry(long, class LRPC_BIND_CCALL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 57, byte_offset: 456, target_rva: 0x5F3F0, target_id: Some("?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::AbortAssociation(long, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 58, byte_offset: 464, target_rva: 0x6A610, target_id: Some("?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_FAST_BINDING_HANDLE::IsFastBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 59, byte_offset: 472, target_rva: 0x5B1D0, target_id: Some("?CallStateChangeNotify@LRPC_FAST_BINDING_HANDLE@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::CallStateChangeNotify(enum tagLrpcCallStates, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE0FB8, slot: 60, byte_offset: 480, target_rva: 0x6A450, target_id: Some("?AssociationReady@LRPC_FAST_BINDING_HANDLE@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_FAST_BINDING_HANDLE::AssociationReady(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 1, byte_offset: 8, target_rva: 0x28130, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 3, byte_offset: 24, target_rva: 0x5BD70, target_id: Some("?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 5, byte_offset: 40, target_rva: 0x69FD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 6, byte_offset: 48, target_rva: 0x69FC0, target_id: Some("?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 7, byte_offset: 56, target_rva: 0x69FB0, target_id: Some("?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 8, byte_offset: 64, target_rva: 0x69BA0, target_id: Some("?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 9, byte_offset: 72, target_rva: 0x69B90, target_id: Some("?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 10, byte_offset: 80, target_rva: 0x69CF0, target_id: Some("?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 12, byte_offset: 96, target_rva: 0x6A500, target_id: Some("?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 13, byte_offset: 104, target_rva: 0x1F8F0, target_id: Some("?NegotiateTransferSyntax@LRPC_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 14, byte_offset: 112, target_rva: 0x69C30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 15, byte_offset: 120, target_rva: 0x69930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 16, byte_offset: 128, target_rva: 0x69BE0, target_id: Some("?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl MESSAGE_OBJECT::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 17, byte_offset: 136, target_rva: 0x69CE0, target_id: Some("?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 18, byte_offset: 144, target_rva: 0x25190, target_id: Some("?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 20, byte_offset: 160, target_rva: 0x58350, target_id: Some("?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::BindingFree(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 21, byte_offset: 168, target_rva: 0x29740, target_id: Some("?PrepareBindingHandle@LRPC_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::PrepareBindingHandle(class TRANS_INFO *, class DCE_BINDING *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE11A0, slot: 22, byte_offset: 176, target_rva: 0x69E0, target_id: Some("?ToStringBinding@LRPC_BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 23, byte_offset: 184, target_rva: 0x62510, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 24, byte_offset: 192, target_rva: 0x696A0, target_id: Some("?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InquireDynamicEndpoint(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 25, byte_offset: 200, target_rva: 0xC1E40, target_id: Some("?BindingReset@LRPC_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::BindingReset(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 26, byte_offset: 208, target_rva: 0x63390, target_id: Some("?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"), target_name: Some("public: virtual struct CLIENT_AUTH_INFO * __cdecl LRPC_BINDING_HANDLE::InquireAuthInformation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 27, byte_offset: 216, target_rva: 0x276A0, target_id: Some("?SetAuthInformation@LRPC_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::SetAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, class SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 28, byte_offset: 224, target_rva: 0x696B0, target_id: Some("?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"), target_name: Some("public: virtual unsigned long __cdecl BINDING_HANDLE::MapAuthenticationLevel(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 29, byte_offset: 232, target_rva: 0x69730, target_id: Some("?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"), target_name: Some("public: virtual int __cdecl BINDING_HANDLE::SetTransportAuthentication(unsigned long, unsigned long, long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 30, byte_offset: 240, target_rva: 0x69670, target_id: Some("?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ConstructSPN(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 31, byte_offset: 248, target_rva: 0x69D20, target_id: Some("?InquireTransportType@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::InquireTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 32, byte_offset: 256, target_rva: 0xB5D50, target_id: Some("?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ReAcquireCredentialsIfNecessary(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 33, byte_offset: 264, target_rva: 0x5BA00, target_id: Some("?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 34, byte_offset: 272, target_rva: 0xC20C0, target_id: Some("?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::InqTransportOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 23, byte_offset: 184, target_rva: 0x62DD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 24, byte_offset: 192, target_rva: 0x69F60, target_id: Some("?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InquireDynamicEndpoint(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 25, byte_offset: 200, target_rva: 0xC1E60, target_id: Some("?BindingReset@LRPC_BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::BindingReset(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 26, byte_offset: 208, target_rva: 0x63C50, target_id: Some("?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"), target_name: Some("public: virtual struct CLIENT_AUTH_INFO * __cdecl LRPC_BINDING_HANDLE::InquireAuthInformation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 27, byte_offset: 216, target_rva: 0x27F40, target_id: Some("?SetAuthInformation@LRPC_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::SetAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, class SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 28, byte_offset: 224, target_rva: 0x69F70, target_id: Some("?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"), target_name: Some("public: virtual unsigned long __cdecl BINDING_HANDLE::MapAuthenticationLevel(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 29, byte_offset: 232, target_rva: 0x69FF0, target_id: Some("?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"), target_name: Some("public: virtual int __cdecl BINDING_HANDLE::SetTransportAuthentication(unsigned long, unsigned long, long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 30, byte_offset: 240, target_rva: 0x69F30, target_id: Some("?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ConstructSPN(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 31, byte_offset: 248, target_rva: 0x6A5E0, target_id: Some("?InquireTransportType@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::InquireTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 32, byte_offset: 256, target_rva: 0xB5D70, target_id: Some("?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::ReAcquireCredentialsIfNecessary(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 33, byte_offset: 264, target_rva: 0x5C2C0, target_id: Some("?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 34, byte_offset: 272, target_rva: 0xC20E0, target_id: Some("?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::InqTransportOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE11A0, slot: 35, byte_offset: 280, target_rva: 0x3E30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 36, byte_offset: 288, target_rva: 0x69690, target_id: Some("?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqPrivateOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 37, byte_offset: 296, target_rva: 0x69630, target_id: Some("?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Bind(struct _RPC_ASYNC_STATE *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 38, byte_offset: 304, target_rva: 0x69760, target_id: Some("?Unbind@BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BINDING_HANDLE::Unbind(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 39, byte_offset: 312, target_rva: 0x696C0, target_id: Some("?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF(struct _RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 40, byte_offset: 320, target_rva: 0x69D10, target_id: Some("?GetProtSeq@LRPC_BASE_BINDING_HANDLE@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_BASE_BINDING_HANDLE::GetProtSeq(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 41, byte_offset: 328, target_rva: 0x69B30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 42, byte_offset: 336, target_rva: 0x69CD0, target_id: Some("?GetEndpointUnsafe@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl LRPC_BINDING_HANDLE::GetEndpointUnsafe(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 43, byte_offset: 344, target_rva: 0x69B10, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 44, byte_offset: 352, target_rva: 0x69D60, target_id: Some("?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::IsServerLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 45, byte_offset: 360, target_rva: 0x1CE40, target_id: Some("?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::Unbind(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 46, byte_offset: 368, target_rva: 0x624D0, target_id: Some("?FreeEndpoint@LRPC_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::FreeEndpoint(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 47, byte_offset: 376, target_rva: 0x69C90, target_id: Some("?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl LRPC_BINDING_HANDLE::GetEndpoint(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 48, byte_offset: 384, target_rva: 0x627F0, target_id: Some("?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::SetEndpoint(unsigned short *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 49, byte_offset: 392, target_rva: 0x69C70, target_id: Some("?GetDefaultIdentityTracking@LRPC_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"), target_name: Some("public: virtual enum tagLrpcIdentityTracking __cdecl LRPC_BINDING_HANDLE::GetDefaultIdentityTracking(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 50, byte_offset: 400, target_rva: 0x69C50, target_id: Some("?GetDefaultEffectiveOnly@LRPC_BINDING_HANDLE@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BINDING_HANDLE::GetDefaultEffectiveOnly(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 51, byte_offset: 408, target_rva: 0x19120, target_id: Some("?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::CopyBindingHandleWithFailurePath(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 52, byte_offset: 416, target_rva: 0xC2200, target_id: Some("?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::RollbackBindingCopy(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 53, byte_offset: 424, target_rva: 0x69BD0, target_id: Some("?CommitBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::CommitBindingCopy(class LRPC_BASE_BINDING_HANDLE *, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 54, byte_offset: 432, target_rva: 0x69C10, target_id: Some("?CopyBindingHandleWithoutFailurePath@LRPC_BASE_BINDING_HANDLE@@UEAAXPEAV1@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::CopyBindingHandleWithoutFailurePath(class LRPC_BASE_BINDING_HANDLE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 55, byte_offset: 440, target_rva: 0x5D9D0, target_id: Some("?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual class LRPC_ERROR_CLASS __cdecl LRPC_BINDING_HANDLE::GetErrorAndErrorClass(long *, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 56, byte_offset: 448, target_rva: 0x5D300, target_id: Some("?PrepareForRetry@LRPC_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::PrepareForRetry(long, class LRPC_BIND_CCALL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 57, byte_offset: 456, target_rva: 0x5EB90, target_id: Some("?AbortAssociation@LRPC_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::AbortAssociation(long, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 58, byte_offset: 464, target_rva: 0x69D40, target_id: Some("?IsFastBindingHandle@LRPC_BINDING_HANDLE@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BINDING_HANDLE::IsFastBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 59, byte_offset: 472, target_rva: 0x69BC0, target_id: Some("?CallStateChangeNotify@LRPC_BINDING_HANDLE@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::CallStateChangeNotify(enum tagLrpcCallStates, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 60, byte_offset: 480, target_rva: 0x5EDC0, target_id: Some("?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_BINDING_HANDLE::AssociationReady(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE11A0, slot: 61, byte_offset: 488, target_rva: 0xC1F40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE13A0, slot: 0, byte_offset: 0, target_rva: 0x55530, target_id: Some("?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"), target_name: Some("public: virtual class NDR_POINTER_QUEUE_ELEMENT * __cdecl OICF_POINTER_QUEUE_STATE::Allocate(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE13A0, slot: 1, byte_offset: 8, target_rva: 0x69EC0, target_id: Some("?Free@OICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"), target_name: Some("public: virtual void __cdecl OICF_POINTER_QUEUE_STATE::Free(class NDR_POINTER_QUEUE_ELEMENT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 1, byte_offset: 8, target_rva: 0x4AEF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 5, byte_offset: 40, target_rva: 0x60D30, target_id: Some("?ServerSetupAddress@LRPC_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::ServerSetupAddress(unsigned short *, unsigned short * *, unsigned int, void *, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 6, byte_offset: 48, target_rva: 0xA3600, target_id: Some("?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::ServerStopAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 7, byte_offset: 56, target_rva: 0x691F0, target_id: Some("?PnpNotify@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::PnpNotify(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 8, byte_offset: 64, target_rva: 0x69040, target_id: Some("?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::EncourageCallCleanup(class RPC_INTERFACE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 9, byte_offset: 72, target_rva: 0x65420, target_id: Some("?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::CompleteListen(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 36, byte_offset: 288, target_rva: 0x69F50, target_id: Some("?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::InqPrivateOption(unsigned long, uint64_t *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 37, byte_offset: 296, target_rva: 0x69EF0, target_id: Some("?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::Bind(struct _RPC_ASYNC_STATE *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 38, byte_offset: 304, target_rva: 0x6A020, target_id: Some("?Unbind@BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BINDING_HANDLE::Unbind(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 39, byte_offset: 312, target_rva: 0x69F80, target_id: Some("?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"), target_name: Some("public: virtual long __cdecl BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF(struct _RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 40, byte_offset: 320, target_rva: 0x6A5D0, target_id: Some("?GetProtSeq@LRPC_BASE_BINDING_HANDLE@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_BASE_BINDING_HANDLE::GetProtSeq(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 41, byte_offset: 328, target_rva: 0x6A3F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 42, byte_offset: 336, target_rva: 0x6A590, target_id: Some("?GetEndpointUnsafe@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl LRPC_BINDING_HANDLE::GetEndpointUnsafe(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 43, byte_offset: 344, target_rva: 0x6A3D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 44, byte_offset: 352, target_rva: 0x6A620, target_id: Some("?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_BINDING_HANDLE::IsServerLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 45, byte_offset: 360, target_rva: 0x1D6E0, target_id: Some("?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::Unbind(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 46, byte_offset: 368, target_rva: 0x62D90, target_id: Some("?FreeEndpoint@LRPC_BINDING_HANDLE@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::FreeEndpoint(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 47, byte_offset: 376, target_rva: 0x6A550, target_id: Some("?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"), target_name: Some("public: virtual unsigned short * __cdecl LRPC_BINDING_HANDLE::GetEndpoint(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 48, byte_offset: 384, target_rva: 0x630B0, target_id: Some("?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::SetEndpoint(unsigned short *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 49, byte_offset: 392, target_rva: 0x6A530, target_id: Some("?GetDefaultIdentityTracking@LRPC_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"), target_name: Some("public: virtual enum tagLrpcIdentityTracking __cdecl LRPC_BINDING_HANDLE::GetDefaultIdentityTracking(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 50, byte_offset: 400, target_rva: 0x6A510, target_id: Some("?GetDefaultEffectiveOnly@LRPC_BINDING_HANDLE@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BINDING_HANDLE::GetDefaultEffectiveOnly(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 51, byte_offset: 408, target_rva: 0x199C0, target_id: Some("?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::CopyBindingHandleWithFailurePath(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 52, byte_offset: 416, target_rva: 0xC2220, target_id: Some("?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::RollbackBindingCopy(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 53, byte_offset: 424, target_rva: 0x6A490, target_id: Some("?CommitBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::CommitBindingCopy(class LRPC_BASE_BINDING_HANDLE *, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 54, byte_offset: 432, target_rva: 0x6A4D0, target_id: Some("?CopyBindingHandleWithoutFailurePath@LRPC_BASE_BINDING_HANDLE@@UEAAXPEAV1@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_BINDING_HANDLE::CopyBindingHandleWithoutFailurePath(class LRPC_BASE_BINDING_HANDLE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 55, byte_offset: 440, target_rva: 0x5E290, target_id: Some("?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual class LRPC_ERROR_CLASS __cdecl LRPC_BINDING_HANDLE::GetErrorAndErrorClass(long *, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 56, byte_offset: 448, target_rva: 0x5DBC0, target_id: Some("?PrepareForRetry@LRPC_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BINDING_HANDLE::PrepareForRetry(long, class LRPC_BIND_CCALL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 57, byte_offset: 456, target_rva: 0x5F450, target_id: Some("?AbortAssociation@LRPC_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::AbortAssociation(long, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 58, byte_offset: 464, target_rva: 0x6A600, target_id: Some("?IsFastBindingHandle@LRPC_BINDING_HANDLE@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BINDING_HANDLE::IsFastBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 59, byte_offset: 472, target_rva: 0x6A480, target_id: Some("?CallStateChangeNotify@LRPC_BINDING_HANDLE@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_BASE_CCALL@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BINDING_HANDLE::CallStateChangeNotify(enum tagLrpcCallStates, class LRPC_BASE_CCALL *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 60, byte_offset: 480, target_rva: 0x5F680, target_id: Some("?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_BINDING_HANDLE::AssociationReady(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE11A0, slot: 61, byte_offset: 488, target_rva: 0xC1F60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE13A0, slot: 0, byte_offset: 0, target_rva: 0x55DF0, target_id: Some("?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"), target_name: Some("public: virtual class NDR_POINTER_QUEUE_ELEMENT * __cdecl OICF_POINTER_QUEUE_STATE::Allocate(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE13A0, slot: 1, byte_offset: 8, target_rva: 0x6A780, target_id: Some("?Free@OICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"), target_name: Some("public: virtual void __cdecl OICF_POINTER_QUEUE_STATE::Free(class NDR_POINTER_QUEUE_ELEMENT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 1, byte_offset: 8, target_rva: 0x4B7B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 5, byte_offset: 40, target_rva: 0x615F0, target_id: Some("?ServerSetupAddress@LRPC_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::ServerSetupAddress(unsigned short *, unsigned short * *, unsigned int, void *, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 6, byte_offset: 48, target_rva: 0xA3570, target_id: Some("?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::ServerStopAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 7, byte_offset: 56, target_rva: 0x69AB0, target_id: Some("?PnpNotify@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::PnpNotify(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 8, byte_offset: 64, target_rva: 0x69900, target_id: Some("?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::EncourageCallCleanup(class RPC_INTERFACE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 9, byte_offset: 72, target_rva: 0x65CE0, target_id: Some("?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::CompleteListen(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE1438, slot: 10, byte_offset: 80, target_rva: 0x4E20, target_id: Some("?CompleteListenAbort@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::CompleteListenAbort(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 11, byte_offset: 88, target_rva: 0x4C8A0, target_id: Some("?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::ServerStartingToListen(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 12, byte_offset: 96, target_rva: 0x69220, target_id: Some("?ServerStoppedListening@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::ServerStoppedListening(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 13, byte_offset: 104, target_rva: 0x69600, target_id: Some("?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl RPC_ADDRESS::InqNumberOfActiveCalls(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 14, byte_offset: 112, target_rva: 0x69270, target_id: Some("?WaitForCalls@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::WaitForCalls(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 15, byte_offset: 120, target_rva: 0x67800, target_id: Some("?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::DestroyContextHandlesForInterface(struct _RPC_SERVER_INTERFACE *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 16, byte_offset: 128, target_rva: 0x64410, target_id: Some("?CleanupIdleSContexts@LRPC_ADDRESS@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::CleanupIdleSContexts(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 17, byte_offset: 136, target_rva: 0x690F0, target_id: Some("?GetNetworkAddressVector@LRPC_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ"), target_name: Some("public: virtual struct NETWORK_ADDRESS_VECTOR * __cdecl LRPC_ADDRESS::GetNetworkAddressVector(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 18, byte_offset: 144, target_rva: 0xA0CB0, target_id: Some("?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::CleanupSparsePipes(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 19, byte_offset: 152, target_rva: 0x62920, target_id: Some("?CleanupCachedSections@LRPC_ADDRESS@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::CleanupCachedSections(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 20, byte_offset: 160, target_rva: 0x61C70, target_id: Some("?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::CheckCompletionListUsage(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 21, byte_offset: 168, target_rva: 0x68900, target_id: Some("?PrepareDeactivateAddress@LRPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::PrepareDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 11, byte_offset: 88, target_rva: 0x4D160, target_id: Some("?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::ServerStartingToListen(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 12, byte_offset: 96, target_rva: 0x69AE0, target_id: Some("?ServerStoppedListening@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::ServerStoppedListening(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 13, byte_offset: 104, target_rva: 0x69EC0, target_id: Some("?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl RPC_ADDRESS::InqNumberOfActiveCalls(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 14, byte_offset: 112, target_rva: 0x69B30, target_id: Some("?WaitForCalls@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::WaitForCalls(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 15, byte_offset: 120, target_rva: 0x680C0, target_id: Some("?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::DestroyContextHandlesForInterface(struct _RPC_SERVER_INTERFACE *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 16, byte_offset: 128, target_rva: 0x64CD0, target_id: Some("?CleanupIdleSContexts@LRPC_ADDRESS@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::CleanupIdleSContexts(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 17, byte_offset: 136, target_rva: 0x699B0, target_id: Some("?GetNetworkAddressVector@LRPC_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ"), target_name: Some("public: virtual struct NETWORK_ADDRESS_VECTOR * __cdecl LRPC_ADDRESS::GetNetworkAddressVector(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 18, byte_offset: 144, target_rva: 0xA0C20, target_id: Some("?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::CleanupSparsePipes(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 19, byte_offset: 152, target_rva: 0x631E0, target_id: Some("?CleanupCachedSections@LRPC_ADDRESS@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::CleanupCachedSections(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 20, byte_offset: 160, target_rva: 0x62530, target_id: Some("?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::CheckCompletionListUsage(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 21, byte_offset: 168, target_rva: 0x691C0, target_id: Some("?PrepareDeactivateAddress@LRPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::PrepareDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE1438, slot: 22, byte_offset: 176, target_rva: 0x4C30, target_id: Some("?CommitDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::CommitDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 23, byte_offset: 184, target_rva: 0xA3350, target_id: Some("?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::RevertDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1438, slot: 24, byte_offset: 192, target_rva: 0xA1150, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_ADDRESS::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1500, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1500, slot: 1, byte_offset: 8, target_rva: 0x4C680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1500, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1500, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1500, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 1, byte_offset: 8, target_rva: 0x70910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 5, byte_offset: 40, target_rva: 0x685C0, target_id: Some("?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::ServerSetupAddress(unsigned short *, unsigned short * *, unsigned int, void *, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 6, byte_offset: 48, target_rva: 0xAF260, target_id: Some("?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::ServerStopAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 7, byte_offset: 56, target_rva: 0x71B40, target_id: Some("?PnpNotify@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::PnpNotify(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 8, byte_offset: 64, target_rva: 0x69040, target_id: Some("?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::EncourageCallCleanup(class RPC_INTERFACE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 9, byte_offset: 72, target_rva: 0x68440, target_id: Some("?CompleteListen@OSF_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::CompleteListen(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 10, byte_offset: 80, target_rva: 0xADFE0, target_id: Some("?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::CompleteListenAbort(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 11, byte_offset: 88, target_rva: 0x69550, target_id: Some("?ServerStartingToListen@OSF_ADDRESS@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::ServerStartingToListen(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 12, byte_offset: 96, target_rva: 0x69570, target_id: Some("?ServerStoppedListening@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::ServerStoppedListening(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 13, byte_offset: 104, target_rva: 0x69600, target_id: Some("?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl RPC_ADDRESS::InqNumberOfActiveCalls(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 14, byte_offset: 112, target_rva: 0x69270, target_id: Some("?WaitForCalls@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::WaitForCalls(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 15, byte_offset: 120, target_rva: 0xAE030, target_id: Some("?DestroyContextHandlesForInterface@OSF_ADDRESS@@UEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::DestroyContextHandlesForInterface(struct _RPC_SERVER_INTERFACE *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 16, byte_offset: 128, target_rva: 0x695D0, target_id: Some("?CleanupIdleSContexts@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::CleanupIdleSContexts(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 17, byte_offset: 136, target_rva: 0x67920, target_id: Some("?GetNetworkAddressVector@OSF_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ"), target_name: Some("public: virtual struct NETWORK_ADDRESS_VECTOR * __cdecl OSF_ADDRESS::GetNetworkAddressVector(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 18, byte_offset: 144, target_rva: 0x695E0, target_id: Some("?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::CleanupSparsePipes(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 19, byte_offset: 152, target_rva: 0x695C0, target_id: Some("?CleanupCachedSections@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::CleanupCachedSections(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 20, byte_offset: 160, target_rva: 0x695B0, target_id: Some("?CheckCompletionListUsage@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::CheckCompletionListUsage(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 21, byte_offset: 168, target_rva: 0xAEAC0, target_id: Some("?PrepareDeactivateAddress@OSF_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::PrepareDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 22, byte_offset: 176, target_rva: 0xADF70, target_id: Some("?CommitDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::CommitDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 23, byte_offset: 184, target_rva: 0xAED50, target_id: Some("?RevertDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::RevertDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1528, slot: 24, byte_offset: 192, target_rva: 0x64690, target_id: Some("?TransSecondarySize@OSF_ADDRESS@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl OSF_ADDRESS::TransSecondarySize(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 23, byte_offset: 184, target_rva: 0xA32C0, target_id: Some("?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::RevertDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1438, slot: 24, byte_offset: 192, target_rva: 0xA10C0, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_ADDRESS::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1500, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1500, slot: 1, byte_offset: 8, target_rva: 0x4CF40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1500, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1500, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1500, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 1, byte_offset: 8, target_rva: 0x711D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 5, byte_offset: 40, target_rva: 0x68E80, target_id: Some("?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::ServerSetupAddress(unsigned short *, unsigned short * *, unsigned int, void *, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 6, byte_offset: 48, target_rva: 0xAF280, target_id: Some("?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::ServerStopAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 7, byte_offset: 56, target_rva: 0x72400, target_id: Some("?PnpNotify@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::PnpNotify(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 8, byte_offset: 64, target_rva: 0x69900, target_id: Some("?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::EncourageCallCleanup(class RPC_INTERFACE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 9, byte_offset: 72, target_rva: 0x68D00, target_id: Some("?CompleteListen@OSF_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::CompleteListen(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 10, byte_offset: 80, target_rva: 0xADFD0, target_id: Some("?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::CompleteListenAbort(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 11, byte_offset: 88, target_rva: 0x69E10, target_id: Some("?ServerStartingToListen@OSF_ADDRESS@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::ServerStartingToListen(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 12, byte_offset: 96, target_rva: 0x69E30, target_id: Some("?ServerStoppedListening@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::ServerStoppedListening(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 13, byte_offset: 104, target_rva: 0x69EC0, target_id: Some("?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl RPC_ADDRESS::InqNumberOfActiveCalls(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 14, byte_offset: 112, target_rva: 0x69B30, target_id: Some("?WaitForCalls@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::WaitForCalls(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 15, byte_offset: 120, target_rva: 0xAE020, target_id: Some("?DestroyContextHandlesForInterface@OSF_ADDRESS@@UEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::DestroyContextHandlesForInterface(struct _RPC_SERVER_INTERFACE *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 16, byte_offset: 128, target_rva: 0x69E90, target_id: Some("?CleanupIdleSContexts@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::CleanupIdleSContexts(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 17, byte_offset: 136, target_rva: 0x681E0, target_id: Some("?GetNetworkAddressVector@OSF_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ"), target_name: Some("public: virtual struct NETWORK_ADDRESS_VECTOR * __cdecl OSF_ADDRESS::GetNetworkAddressVector(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 18, byte_offset: 144, target_rva: 0x69EA0, target_id: Some("?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::CleanupSparsePipes(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 19, byte_offset: 152, target_rva: 0x69E80, target_id: Some("?CleanupCachedSections@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::CleanupCachedSections(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 20, byte_offset: 160, target_rva: 0x69E70, target_id: Some("?CheckCompletionListUsage@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::CheckCompletionListUsage(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 21, byte_offset: 168, target_rva: 0xAEAE0, target_id: Some("?PrepareDeactivateAddress@OSF_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::PrepareDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 22, byte_offset: 176, target_rva: 0xADF60, target_id: Some("?CommitDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::CommitDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 23, byte_offset: 184, target_rva: 0xAED70, target_id: Some("?RevertDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_ADDRESS::RevertDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1528, slot: 24, byte_offset: 192, target_rva: 0x64F50, target_id: Some("?TransSecondarySize@OSF_ADDRESS@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl OSF_ADDRESS::TransSecondarySize(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE1528, slot: 25, byte_offset: 200, target_rva: 0x7B30, target_id: Some("?TransSecondary@OSF_ADDRESS@@UEAAJPEAEI@Z"), target_name: Some("public: virtual long __cdecl OSF_ADDRESS::TransSecondary(unsigned char *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE15F8, slot: 0, byte_offset: 0, target_rva: 0x69F80, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1600, slot: 0, byte_offset: 0, target_rva: 0x584F0, target_id: Some("?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1608, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1608, slot: 1, byte_offset: 8, target_rva: 0x65DB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1608, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1608, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1608, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1608, slot: 5, byte_offset: 40, target_rva: 0xC2F50, target_id: Some("?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl LRPC_CAUSAL_FLOW::SetFlowOutOfSync(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1608, slot: 6, byte_offset: 48, target_rva: 0x165D0, target_id: Some("?SendNextCalls@LRPC_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z"), target_name: Some("public: virtual long __cdecl LRPC_CAUSAL_FLOW::SendNextCalls(class LRPC_BASE_CCALL *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1658, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1658, slot: 1, byte_offset: 8, target_rva: 0x5FC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1658, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1658, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1658, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1680, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1680, slot: 1, byte_offset: 8, target_rva: 0x63CB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1680, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1680, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1680, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 1, byte_offset: 8, target_rva: 0x9FE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 3, byte_offset: 24, target_rva: 0x54CA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 5, byte_offset: 40, target_rva: 0xBB230, target_id: Some("?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 6, byte_offset: 48, target_rva: 0xA3490, target_id: Some("?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 7, byte_offset: 56, target_rva: 0xA2E10, target_id: Some("?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 8, byte_offset: 64, target_rva: 0x23FD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 9, byte_offset: 72, target_rva: 0xA0920, target_id: Some("?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 10, byte_offset: 80, target_rva: 0x25090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 11, byte_offset: 88, target_rva: 0x51910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 12, byte_offset: 96, target_rva: 0x690A0, target_id: Some("?GetCallStatus@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 13, byte_offset: 104, target_rva: 0xA2610, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 14, byte_offset: 112, target_rva: 0xA10F0, target_id: Some("?GetBuffer@LRPC_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 15, byte_offset: 120, target_rva: 0x69070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 16, byte_offset: 128, target_rva: 0xA1020, target_id: Some("?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 17, byte_offset: 136, target_rva: 0xA2BC0, target_id: Some("?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 19, byte_offset: 152, target_rva: 0xA1ED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 21, byte_offset: 168, target_rva: 0x69020, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 24, byte_offset: 192, target_rva: 0x69240, target_id: Some("?TestCancel@LRPC_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl LRPC_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 26, byte_offset: 208, target_rva: 0xB1470, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 29, byte_offset: 232, target_rva: 0x5A570, target_id: Some("?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 30, byte_offset: 240, target_rva: 0x5A530, target_id: Some("?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 31, byte_offset: 248, target_rva: 0xA1EF0, target_id: Some("?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 32, byte_offset: 256, target_rva: 0x22EC0, target_id: Some("?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 33, byte_offset: 264, target_rva: 0x75EA0, target_id: Some("?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 34, byte_offset: 272, target_rva: 0x69190, target_id: Some("?InquireProcNum@LRPC_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl LRPC_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 35, byte_offset: 280, target_rva: 0x69170, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 36, byte_offset: 288, target_rva: 0x690D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 37, byte_offset: 296, target_rva: 0x69080, target_id: Some("?GetAssociationID@LRPC_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 38, byte_offset: 304, target_rva: 0x58050, target_id: Some("?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 39, byte_offset: 312, target_rva: 0x4D990, target_id: Some("?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 40, byte_offset: 320, target_rva: 0x555E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 41, byte_offset: 328, target_rva: 0xA1B40, target_id: Some("?ImpersonateClient@LRPC_SCALL_AVRF@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL_AVRF::ImpersonateClient(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 42, byte_offset: 336, target_rva: 0x55220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 43, byte_offset: 344, target_rva: 0xA1CA0, target_id: Some("?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 44, byte_offset: 352, target_rva: 0xA3320, target_id: Some("?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 45, byte_offset: 360, target_rva: 0x58B80, target_id: Some("?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 46, byte_offset: 368, target_rva: 0xF100, target_id: Some("?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 47, byte_offset: 376, target_rva: 0x691D0, target_id: Some("?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 48, byte_offset: 384, target_rva: 0x691B0, target_id: Some("?IsClientDisconnected@LRPC_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE15F8, slot: 0, byte_offset: 0, target_rva: 0x6A840, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1600, slot: 0, byte_offset: 0, target_rva: 0x58DB0, target_id: Some("?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1608, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1608, slot: 1, byte_offset: 8, target_rva: 0x66670, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1608, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1608, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1608, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1608, slot: 5, byte_offset: 40, target_rva: 0xC2F70, target_id: Some("?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"), target_name: Some("public: virtual void __cdecl LRPC_CAUSAL_FLOW::SetFlowOutOfSync(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1608, slot: 6, byte_offset: 48, target_rva: 0x16E70, target_id: Some("?SendNextCalls@LRPC_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z"), target_name: Some("public: virtual long __cdecl LRPC_CAUSAL_FLOW::SendNextCalls(class LRPC_BASE_CCALL *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1658, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1658, slot: 1, byte_offset: 8, target_rva: 0x604F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1658, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1658, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1658, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1680, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1680, slot: 1, byte_offset: 8, target_rva: 0x64570, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1680, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1680, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1680, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 1, byte_offset: 8, target_rva: 0x9FDF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 3, byte_offset: 24, target_rva: 0x55560, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 5, byte_offset: 40, target_rva: 0xBB250, target_id: Some("?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 6, byte_offset: 48, target_rva: 0xA3400, target_id: Some("?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 7, byte_offset: 56, target_rva: 0xA2D80, target_id: Some("?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 8, byte_offset: 64, target_rva: 0x24870, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 9, byte_offset: 72, target_rva: 0xA0890, target_id: Some("?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 10, byte_offset: 80, target_rva: 0x25930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 11, byte_offset: 88, target_rva: 0x521D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 12, byte_offset: 96, target_rva: 0x69960, target_id: Some("?GetCallStatus@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 13, byte_offset: 104, target_rva: 0xA2580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 14, byte_offset: 112, target_rva: 0xA1060, target_id: Some("?GetBuffer@LRPC_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 15, byte_offset: 120, target_rva: 0x69930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 16, byte_offset: 128, target_rva: 0xA0F90, target_id: Some("?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 17, byte_offset: 136, target_rva: 0xA2B30, target_id: Some("?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 19, byte_offset: 152, target_rva: 0xA1E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 21, byte_offset: 168, target_rva: 0x698E0, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 24, byte_offset: 192, target_rva: 0x69B00, target_id: Some("?TestCancel@LRPC_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl LRPC_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 26, byte_offset: 208, target_rva: 0xB1490, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 29, byte_offset: 232, target_rva: 0x5AE30, target_id: Some("?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 30, byte_offset: 240, target_rva: 0x5ADF0, target_id: Some("?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 31, byte_offset: 248, target_rva: 0xA1E60, target_id: Some("?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 32, byte_offset: 256, target_rva: 0x23760, target_id: Some("?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 33, byte_offset: 264, target_rva: 0x76770, target_id: Some("?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 34, byte_offset: 272, target_rva: 0x69A50, target_id: Some("?InquireProcNum@LRPC_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl LRPC_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 35, byte_offset: 280, target_rva: 0x69A30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 36, byte_offset: 288, target_rva: 0x69990, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 37, byte_offset: 296, target_rva: 0x69940, target_id: Some("?GetAssociationID@LRPC_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 38, byte_offset: 304, target_rva: 0x58910, target_id: Some("?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 39, byte_offset: 312, target_rva: 0x4E250, target_id: Some("?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 40, byte_offset: 320, target_rva: 0x55EA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 41, byte_offset: 328, target_rva: 0xA1AB0, target_id: Some("?ImpersonateClient@LRPC_SCALL_AVRF@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL_AVRF::ImpersonateClient(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 42, byte_offset: 336, target_rva: 0x55AE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 43, byte_offset: 344, target_rva: 0xA1C10, target_id: Some("?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 44, byte_offset: 352, target_rva: 0xA3290, target_id: Some("?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 45, byte_offset: 360, target_rva: 0x59440, target_id: Some("?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 46, byte_offset: 368, target_rva: 0xF350, target_id: Some("?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 47, byte_offset: 376, target_rva: 0x69A90, target_id: Some("?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 48, byte_offset: 384, target_rva: 0x69A70, target_id: Some("?IsClientDisconnected@LRPC_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE18E8, slot: 49, byte_offset: 392, target_rva: 0x5100, target_id: Some("?ConvertToServerBinding@LRPC_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ConvertToServerBinding(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 50, byte_offset: 400, target_rva: 0x69160, target_id: Some("?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 51, byte_offset: 408, target_rva: 0x69130, target_id: Some("?InqClientTransportIdentity@SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 52, byte_offset: 416, target_rva: 0x690B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 53, byte_offset: 424, target_rva: 0x541E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 54, byte_offset: 432, target_rva: 0x57B90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 55, byte_offset: 440, target_rva: 0x69050, target_id: Some("?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 56, byte_offset: 448, target_rva: 0x69210, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 57, byte_offset: 456, target_rva: 0x55120, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 58, byte_offset: 464, target_rva: 0x69260, target_id: Some("?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 59, byte_offset: 472, target_rva: 0x69620, target_id: Some("?SetTransportOption@SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 60, byte_offset: 480, target_rva: 0xA26E0, target_id: Some("?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 61, byte_offset: 488, target_rva: 0x69110, target_id: Some("?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE18E8, slot: 62, byte_offset: 496, target_rva: 0xA11B0, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL_AVRF@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SCALL_AVRF::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1AE0, slot: 0, byte_offset: 0, target_rva: 0xB8350, target_id: Some("?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_PIPE_RECEIVER::KillPipe(long, int, int *, struct _LIST_ENTRY *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1AE0, slot: 1, byte_offset: 8, target_rva: 0x697D0, target_id: Some("?IsClientReceiver@LRPC_PIPE_RECEIVER@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_PIPE_RECEIVER::IsClientReceiver(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1AF0, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1AF0, slot: 1, byte_offset: 8, target_rva: 0x9FE40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1AF0, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1AF0, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1AF0, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1AF0, slot: 5, byte_offset: 40, target_rva: 0xA11A0, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SASSOCIATION@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SASSOCIATION::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 1, byte_offset: 8, target_rva: 0x9FE00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 5, byte_offset: 40, target_rva: 0x60D30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 6, byte_offset: 48, target_rva: 0xA3600, target_id: Some("?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::ServerStopAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 7, byte_offset: 56, target_rva: 0x691F0, target_id: Some("?PnpNotify@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::PnpNotify(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 8, byte_offset: 64, target_rva: 0x69040, target_id: Some("?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::EncourageCallCleanup(class RPC_INTERFACE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 9, byte_offset: 72, target_rva: 0x65420, target_id: Some("?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::CompleteListen(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 50, byte_offset: 400, target_rva: 0x69A20, target_id: Some("?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 51, byte_offset: 408, target_rva: 0x699F0, target_id: Some("?InqClientTransportIdentity@SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 52, byte_offset: 416, target_rva: 0x69970, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 53, byte_offset: 424, target_rva: 0x54AA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 54, byte_offset: 432, target_rva: 0x58450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 55, byte_offset: 440, target_rva: 0x69910, target_id: Some("?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 56, byte_offset: 448, target_rva: 0x69AD0, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 57, byte_offset: 456, target_rva: 0x559E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 58, byte_offset: 464, target_rva: 0x69B20, target_id: Some("?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 59, byte_offset: 472, target_rva: 0x69EE0, target_id: Some("?SetTransportOption@SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 60, byte_offset: 480, target_rva: 0xA2650, target_id: Some("?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 61, byte_offset: 488, target_rva: 0x699D0, target_id: Some("?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE18E8, slot: 62, byte_offset: 496, target_rva: 0xA1120, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL_AVRF@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SCALL_AVRF::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1AE0, slot: 0, byte_offset: 0, target_rva: 0xB8370, target_id: Some("?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_PIPE_RECEIVER::KillPipe(long, int, int *, struct _LIST_ENTRY *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1AE0, slot: 1, byte_offset: 8, target_rva: 0x6A090, target_id: Some("?IsClientReceiver@LRPC_PIPE_RECEIVER@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_PIPE_RECEIVER::IsClientReceiver(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1AF0, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1AF0, slot: 1, byte_offset: 8, target_rva: 0x9FDB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1AF0, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1AF0, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1AF0, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1AF0, slot: 5, byte_offset: 40, target_rva: 0xA1110, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SASSOCIATION@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SASSOCIATION::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 1, byte_offset: 8, target_rva: 0x9FD70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 5, byte_offset: 40, target_rva: 0x615F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 6, byte_offset: 48, target_rva: 0xA3570, target_id: Some("?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::ServerStopAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 7, byte_offset: 56, target_rva: 0x69AB0, target_id: Some("?PnpNotify@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::PnpNotify(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 8, byte_offset: 64, target_rva: 0x69900, target_id: Some("?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::EncourageCallCleanup(class RPC_INTERFACE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 9, byte_offset: 72, target_rva: 0x65CE0, target_id: Some("?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::CompleteListen(void)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE1B20, slot: 10, byte_offset: 80, target_rva: 0x4E20, target_id: Some("?CompleteListenAbort@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::CompleteListenAbort(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 11, byte_offset: 88, target_rva: 0x4C8A0, target_id: Some("?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::ServerStartingToListen(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 12, byte_offset: 96, target_rva: 0x69220, target_id: Some("?ServerStoppedListening@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::ServerStoppedListening(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 13, byte_offset: 104, target_rva: 0x69600, target_id: Some("?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl RPC_ADDRESS::InqNumberOfActiveCalls(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 14, byte_offset: 112, target_rva: 0x69270, target_id: Some("?WaitForCalls@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::WaitForCalls(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 15, byte_offset: 120, target_rva: 0x67800, target_id: Some("?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::DestroyContextHandlesForInterface(struct _RPC_SERVER_INTERFACE *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 16, byte_offset: 128, target_rva: 0x64410, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 17, byte_offset: 136, target_rva: 0x690F0, target_id: Some("?GetNetworkAddressVector@LRPC_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ"), target_name: Some("public: virtual struct NETWORK_ADDRESS_VECTOR * __cdecl LRPC_ADDRESS::GetNetworkAddressVector(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 18, byte_offset: 144, target_rva: 0xA0CB0, target_id: Some("?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::CleanupSparsePipes(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 19, byte_offset: 152, target_rva: 0x62920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 20, byte_offset: 160, target_rva: 0x61C70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 21, byte_offset: 168, target_rva: 0x68900, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 11, byte_offset: 88, target_rva: 0x4D160, target_id: Some("?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"), target_name: Some("public: virtual long __cdecl LRPC_ADDRESS::ServerStartingToListen(unsigned int, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 12, byte_offset: 96, target_rva: 0x69AE0, target_id: Some("?ServerStoppedListening@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::ServerStoppedListening(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 13, byte_offset: 104, target_rva: 0x69EC0, target_id: Some("?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl RPC_ADDRESS::InqNumberOfActiveCalls(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 14, byte_offset: 112, target_rva: 0x69B30, target_id: Some("?WaitForCalls@RPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl RPC_ADDRESS::WaitForCalls(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 15, byte_offset: 120, target_rva: 0x680C0, target_id: Some("?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::DestroyContextHandlesForInterface(struct _RPC_SERVER_INTERFACE *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 16, byte_offset: 128, target_rva: 0x64CD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 17, byte_offset: 136, target_rva: 0x699B0, target_id: Some("?GetNetworkAddressVector@LRPC_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ"), target_name: Some("public: virtual struct NETWORK_ADDRESS_VECTOR * __cdecl LRPC_ADDRESS::GetNetworkAddressVector(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 18, byte_offset: 144, target_rva: 0xA0C20, target_id: Some("?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"), target_name: Some("private: virtual void __cdecl LRPC_ADDRESS::CleanupSparsePipes(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 19, byte_offset: 152, target_rva: 0x631E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 20, byte_offset: 160, target_rva: 0x62530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 21, byte_offset: 168, target_rva: 0x691C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xE1B20, slot: 22, byte_offset: 176, target_rva: 0x4C30, target_id: Some("?CommitDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::CommitDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 23, byte_offset: 184, target_rva: 0xA3350, target_id: Some("?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::RevertDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1B20, slot: 24, byte_offset: 192, target_rva: 0xA1160, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS_AVRF@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_ADDRESS_AVRF::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 1, byte_offset: 8, target_rva: 0xA60E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 2, byte_offset: 16, target_rva: 0xAA1A0, target_id: Some("?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 3, byte_offset: 24, target_rva: 0xA8780, target_id: Some("?FreeObject@OSF_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 5, byte_offset: 40, target_rva: 0xAC250, target_id: Some("?SendReceive@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL_AVRF::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 6, byte_offset: 48, target_rva: 0xAB190, target_id: Some("?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL_AVRF::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 7, byte_offset: 56, target_rva: 0xAA570, target_id: Some("?Receive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 8, byte_offset: 64, target_rva: 0xA6C10, target_id: Some("?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL_AVRF::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 9, byte_offset: 72, target_rva: 0xA6A90, target_id: Some("?AsyncReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 10, byte_offset: 80, target_rva: 0xAC340, target_id: Some("?SetAsyncHandle@OSF_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 12, byte_offset: 96, target_rva: 0x69380, target_id: Some("?GetCallStatus@CALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 13, byte_offset: 104, target_rva: 0x69400, target_id: Some("?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 14, byte_offset: 112, target_rva: 0xA8810, target_id: Some("?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 15, byte_offset: 120, target_rva: 0x9F80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 16, byte_offset: 128, target_rva: 0xA87A0, target_id: Some("?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 17, byte_offset: 136, target_rva: 0xAA460, target_id: Some("?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 21, byte_offset: 168, target_rva: 0xA72A0, target_id: Some("?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 23, byte_offset: 184, target_rva: 0x692F0, target_id: Some("?Cancel@OSF_CCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 24, byte_offset: 192, target_rva: 0x69750, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 26, byte_offset: 208, target_rva: 0xA9150, target_id: Some("?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("private: virtual int __cdecl OSF_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 27, byte_offset: 216, target_rva: 0xA8FA0, target_id: Some("?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z"), target_name: Some("private: virtual long __cdecl OSF_CCALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 28, byte_offset: 224, target_rva: 0xA8FD0, target_id: Some("?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"), target_name: Some("private: virtual long __cdecl OSF_CCALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 29, byte_offset: 232, target_rva: 0xAC7D0, target_id: Some("?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 30, byte_offset: 240, target_rva: 0x693A0, target_id: Some("?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 31, byte_offset: 248, target_rva: 0x693F0, target_id: Some("?IsSystemHandleSet@CALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 32, byte_offset: 256, target_rva: 0x69310, target_id: Some("?CleanupSystemHandles@CALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 33, byte_offset: 264, target_rva: 0x69330, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 34, byte_offset: 272, target_rva: 0x69350, target_id: Some("?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl OSF_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1BE8, slot: 35, byte_offset: 280, target_rva: 0x69650, target_id: Some("?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 1, byte_offset: 8, target_rva: 0xAD720, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 2, byte_offset: 16, target_rva: 0x6BCD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 3, byte_offset: 24, target_rva: 0x61F60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 4, byte_offset: 32, target_rva: 0x15AB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 5, byte_offset: 40, target_rva: 0xAEE20, target_id: Some("?SendReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 6, byte_offset: 48, target_rva: 0x13730, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 7, byte_offset: 56, target_rva: 0xAEC50, target_id: Some("?Receive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 8, byte_offset: 64, target_rva: 0x6EB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 9, byte_offset: 72, target_rva: 0xAD9F0, target_id: Some("?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 10, byte_offset: 80, target_rva: 0x6E9C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 11, byte_offset: 88, target_rva: 0xAD760, target_id: Some("?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AbortAsyncCall(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 12, byte_offset: 96, target_rva: 0x69380, target_id: Some("?GetCallStatus@CALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 13, byte_offset: 104, target_rva: 0xA2610, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 14, byte_offset: 112, target_rva: 0xAE510, target_id: Some("?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 15, byte_offset: 120, target_rva: 0x62E90, target_id: Some("?FreeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 16, byte_offset: 128, target_rva: 0xAE360, target_id: Some("?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 17, byte_offset: 136, target_rva: 0xAEB90, target_id: Some("?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 19, byte_offset: 152, target_rva: 0xA1ED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 21, byte_offset: 168, target_rva: 0x69020, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 23, byte_offset: 184, target_rva: 0x69470, target_id: Some("?Cancel@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 24, byte_offset: 192, target_rva: 0x69590, target_id: Some("?TestCancel@OSF_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl OSF_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 26, byte_offset: 208, target_rva: 0xB1470, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 27, byte_offset: 216, target_rva: 0x694D0, target_id: Some("?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 28, byte_offset: 224, target_rva: 0x6EAA0, target_id: Some("?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 29, byte_offset: 232, target_rva: 0xAC7D0, target_id: Some("?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 30, byte_offset: 240, target_rva: 0x693A0, target_id: Some("?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 31, byte_offset: 248, target_rva: 0x693F0, target_id: Some("?IsSystemHandleSet@CALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 32, byte_offset: 256, target_rva: 0x69310, target_id: Some("?CleanupSystemHandles@CALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 33, byte_offset: 264, target_rva: 0x69330, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 34, byte_offset: 272, target_rva: 0x69500, target_id: Some("?InquireProcNum@OSF_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl OSF_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 35, byte_offset: 280, target_rva: 0x69170, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 36, byte_offset: 288, target_rva: 0x690D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 37, byte_offset: 296, target_rva: 0x69490, target_id: Some("?GetAssociationID@OSF_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl OSF_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 38, byte_offset: 304, target_rva: 0x6E940, target_id: Some("?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 39, byte_offset: 312, target_rva: 0x6D920, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 40, byte_offset: 320, target_rva: 0x604E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 41, byte_offset: 328, target_rva: 0x5D6C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 42, byte_offset: 336, target_rva: 0x13650, target_id: Some("?RevertToSelf@OSF_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_SCALL::RevertToSelf(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 43, byte_offset: 344, target_rva: 0x695F0, target_id: Some("?ImpersonateClientContainer@SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 44, byte_offset: 352, target_rva: 0x69610, target_id: Some("?RevertContainerImpersonation@SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 45, byte_offset: 360, target_rva: 0x6E070, target_id: Some("?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 46, byte_offset: 368, target_rva: 0x6DFC0, target_id: Some("?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 47, byte_offset: 376, target_rva: 0xAE840, target_id: Some("?IsClientLocal@OSF_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 48, byte_offset: 384, target_rva: 0x69520, target_id: Some("?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 23, byte_offset: 184, target_rva: 0xA32C0, target_id: Some("?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_ADDRESS::RevertDeactivateAddress(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1B20, slot: 24, byte_offset: 192, target_rva: 0xA10D0, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS_AVRF@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_ADDRESS_AVRF::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 1, byte_offset: 8, target_rva: 0xA6050, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 2, byte_offset: 16, target_rva: 0xAA170, target_id: Some("?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 3, byte_offset: 24, target_rva: 0xA86F0, target_id: Some("?FreeObject@OSF_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 5, byte_offset: 40, target_rva: 0xAC220, target_id: Some("?SendReceive@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL_AVRF::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 6, byte_offset: 48, target_rva: 0xAB160, target_id: Some("?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL_AVRF::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 7, byte_offset: 56, target_rva: 0xAA540, target_id: Some("?Receive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 8, byte_offset: 64, target_rva: 0xA6B80, target_id: Some("?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL_AVRF::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 9, byte_offset: 72, target_rva: 0xA6A00, target_id: Some("?AsyncReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 10, byte_offset: 80, target_rva: 0xAC310, target_id: Some("?SetAsyncHandle@OSF_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 12, byte_offset: 96, target_rva: 0x69C40, target_id: Some("?GetCallStatus@CALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 13, byte_offset: 104, target_rva: 0x69CC0, target_id: Some("?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 14, byte_offset: 112, target_rva: 0xA8780, target_id: Some("?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 15, byte_offset: 120, target_rva: 0xA1D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 16, byte_offset: 128, target_rva: 0xA8710, target_id: Some("?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 17, byte_offset: 136, target_rva: 0xAA430, target_id: Some("?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 21, byte_offset: 168, target_rva: 0xA7210, target_id: Some("?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 23, byte_offset: 184, target_rva: 0x69BB0, target_id: Some("?Cancel@OSF_CCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_CCALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 24, byte_offset: 192, target_rva: 0x6A010, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 26, byte_offset: 208, target_rva: 0xA90F0, target_id: Some("?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("private: virtual int __cdecl OSF_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 27, byte_offset: 216, target_rva: 0xA8F40, target_id: Some("?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z"), target_name: Some("private: virtual long __cdecl OSF_CCALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 28, byte_offset: 224, target_rva: 0xA8F70, target_id: Some("?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"), target_name: Some("private: virtual long __cdecl OSF_CCALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 29, byte_offset: 232, target_rva: 0xAC7A0, target_id: Some("?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 30, byte_offset: 240, target_rva: 0x69C60, target_id: Some("?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 31, byte_offset: 248, target_rva: 0x69CB0, target_id: Some("?IsSystemHandleSet@CALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 32, byte_offset: 256, target_rva: 0x69BD0, target_id: Some("?CleanupSystemHandles@CALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 33, byte_offset: 264, target_rva: 0x69BF0, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 34, byte_offset: 272, target_rva: 0x69C10, target_id: Some("?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl OSF_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1BE8, slot: 35, byte_offset: 280, target_rva: 0x69F10, target_id: Some("?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 1, byte_offset: 8, target_rva: 0xAD710, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 2, byte_offset: 16, target_rva: 0x6C590, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 3, byte_offset: 24, target_rva: 0x62820, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 4, byte_offset: 32, target_rva: 0x16350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 5, byte_offset: 40, target_rva: 0xAEE40, target_id: Some("?SendReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 6, byte_offset: 48, target_rva: 0x13980, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 7, byte_offset: 56, target_rva: 0xAEC70, target_id: Some("?Receive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 8, byte_offset: 64, target_rva: 0x6F450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 9, byte_offset: 72, target_rva: 0xAD9E0, target_id: Some("?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 10, byte_offset: 80, target_rva: 0x6F280, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 11, byte_offset: 88, target_rva: 0xAD750, target_id: Some("?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::AbortAsyncCall(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 12, byte_offset: 96, target_rva: 0x69C40, target_id: Some("?GetCallStatus@CALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl CALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 13, byte_offset: 104, target_rva: 0xA2580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 14, byte_offset: 112, target_rva: 0xAE500, target_id: Some("?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 15, byte_offset: 120, target_rva: 0x63750, target_id: Some("?FreeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 16, byte_offset: 128, target_rva: 0xAE350, target_id: Some("?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 17, byte_offset: 136, target_rva: 0xAEBB0, target_id: Some("?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 19, byte_offset: 152, target_rva: 0xA1E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 21, byte_offset: 168, target_rva: 0x698E0, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 23, byte_offset: 184, target_rva: 0x69D30, target_id: Some("?Cancel@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 24, byte_offset: 192, target_rva: 0x69E50, target_id: Some("?TestCancel@OSF_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl OSF_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 26, byte_offset: 208, target_rva: 0xB1490, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 27, byte_offset: 216, target_rva: 0x69D90, target_id: Some("?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 28, byte_offset: 224, target_rva: 0x6F360, target_id: Some("?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 29, byte_offset: 232, target_rva: 0xAC7A0, target_id: Some("?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 30, byte_offset: 240, target_rva: 0x69C60, target_id: Some("?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 31, byte_offset: 248, target_rva: 0x69CB0, target_id: Some("?IsSystemHandleSet@CALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl CALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 32, byte_offset: 256, target_rva: 0x69BD0, target_id: Some("?CleanupSystemHandles@CALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 33, byte_offset: 264, target_rva: 0x69BF0, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 34, byte_offset: 272, target_rva: 0x69DC0, target_id: Some("?InquireProcNum@OSF_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl OSF_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 35, byte_offset: 280, target_rva: 0x69A30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 36, byte_offset: 288, target_rva: 0x69990, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 37, byte_offset: 296, target_rva: 0x69D50, target_id: Some("?GetAssociationID@OSF_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl OSF_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 38, byte_offset: 304, target_rva: 0x6F200, target_id: Some("?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 39, byte_offset: 312, target_rva: 0x6E1E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 40, byte_offset: 320, target_rva: 0x60DA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 41, byte_offset: 328, target_rva: 0x5DF80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 42, byte_offset: 336, target_rva: 0x138A0, target_id: Some("?RevertToSelf@OSF_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl OSF_SCALL::RevertToSelf(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 43, byte_offset: 344, target_rva: 0x69EB0, target_id: Some("?ImpersonateClientContainer@SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 44, byte_offset: 352, target_rva: 0x69ED0, target_id: Some("?RevertContainerImpersonation@SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 45, byte_offset: 360, target_rva: 0x6E930, target_id: Some("?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 46, byte_offset: 368, target_rva: 0x6E880, target_id: Some("?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 47, byte_offset: 376, target_rva: 0xAE860, target_id: Some("?IsClientLocal@OSF_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 48, byte_offset: 384, target_rva: 0x69DE0, target_id: Some("?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xE1D08, slot: 49, byte_offset: 392, target_rva: 0x7D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 50, byte_offset: 400, target_rva: 0x6E8B0, target_id: Some("?InqTransportType@OSF_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 51, byte_offset: 408, target_rva: 0xAE7F0, target_id: Some("?InqClientTransportIdentity@OSF_SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 52, byte_offset: 416, target_rva: 0x690B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 50, byte_offset: 400, target_rva: 0x6F170, target_id: Some("?InqTransportType@OSF_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 51, byte_offset: 408, target_rva: 0xAE810, target_id: Some("?InqClientTransportIdentity@OSF_SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 52, byte_offset: 416, target_rva: 0x69970, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xE1D08, slot: 53, byte_offset: 424, target_rva: 0x7A40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 54, byte_offset: 432, target_rva: 0x69540, target_id: Some("?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseCacheEntry(class SecurityCacheEntry *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 55, byte_offset: 440, target_rva: 0xAE2C0, target_id: Some("?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 56, byte_offset: 448, target_rva: 0x69210, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 57, byte_offset: 456, target_rva: 0xAE390, target_id: Some("?GetAuthorizationContext@OSF_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetAuthorizationContext(int, struct AUTHZ_RESOURCE_MANAGER_HANDLE__*, union _LARGE_INTEGER *, struct _LUID, unsigned long, void *, struct AUTHZ_CLIENT_CONTEXT_HANDLE__* *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 58, byte_offset: 464, target_rva: 0xAF2F0, target_id: Some("?TurnOnOffKeepAlives@OSF_SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 59, byte_offset: 472, target_rva: 0xAF2B0, target_id: Some("?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 60, byte_offset: 480, target_rva: 0xAE970, target_id: Some("?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 61, byte_offset: 488, target_rva: 0x694B0, target_id: Some("?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl OSF_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1D08, slot: 62, byte_offset: 496, target_rva: 0xAF2D0, target_id: Some("?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::TransFreeBuffer(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F00, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F00, slot: 1, byte_offset: 8, target_rva: 0xB73A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F00, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F00, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F00, slot: 4, byte_offset: 32, target_rva: 0x1D150, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F28, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F28, slot: 1, byte_offset: 8, target_rva: 0xB7F00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F28, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F28, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F28, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 1, byte_offset: 8, target_rva: 0xC1D80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 3, byte_offset: 24, target_rva: 0x51A90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 5, byte_offset: 40, target_rva: 0xBF0E0, target_id: Some("?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL_AVRF::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 6, byte_offset: 48, target_rva: 0xBF020, target_id: Some("?Send@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL_AVRF::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 7, byte_offset: 56, target_rva: 0xBED40, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 8, byte_offset: 64, target_rva: 0xBD320, target_id: Some("?AsyncSend@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL_AVRF::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 9, byte_offset: 72, target_rva: 0x698C0, target_id: Some("?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 10, byte_offset: 80, target_rva: 0xFC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 12, byte_offset: 96, target_rva: 0x5E570, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 13, byte_offset: 104, target_rva: 0x699A0, target_id: Some("?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 14, byte_offset: 112, target_rva: 0x69370, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 15, byte_offset: 120, target_rva: 0x69070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 16, byte_offset: 128, target_rva: 0xBD510, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 17, byte_offset: 136, target_rva: 0xBEB20, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 21, byte_offset: 168, target_rva: 0x65FB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 24, byte_offset: 192, target_rva: 0x69750, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 25, byte_offset: 200, target_rva: 0xBD4F0, target_id: Some("?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 26, byte_offset: 208, target_rva: 0x626F0, target_id: Some("?IssueNotification@LRPC_FAST_BIND_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_FAST_BIND_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 29, byte_offset: 232, target_rva: 0x5A510, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 30, byte_offset: 240, target_rva: 0x5A550, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 31, byte_offset: 248, target_rva: 0xB7A90, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 32, byte_offset: 256, target_rva: 0x22EA0, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 33, byte_offset: 264, target_rva: 0x69330, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 34, byte_offset: 272, target_rva: 0x69280, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 35, byte_offset: 280, target_rva: 0x698E0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 36, byte_offset: 288, target_rva: 0x69790, target_id: Some("?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 37, byte_offset: 296, target_rva: 0xBCA10, target_id: Some("?AbortCall@LRPC_FAST_BIND_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 38, byte_offset: 304, target_rva: 0x55C60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 39, byte_offset: 312, target_rva: 0x6A7C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 40, byte_offset: 320, target_rva: 0x69970, target_id: Some("?HandleAsyncSendFailure@LRPC_BASE_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 41, byte_offset: 328, target_rva: 0x697A0, target_id: Some("?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 42, byte_offset: 336, target_rva: 0xBCBE0, target_id: Some("?ActualCancelCall@LRPC_FAST_BIND_CCALL@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 43, byte_offset: 344, target_rva: 0x69990, target_id: Some("?HandleSendReceiveFailure@LRPC_BASE_CCALL@@MEAAJJ@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleSendReceiveFailure(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 44, byte_offset: 352, target_rva: 0x69980, target_id: Some("?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 45, byte_offset: 360, target_rva: 0x69920, target_id: Some("?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 46, byte_offset: 368, target_rva: 0x69820, target_id: Some("?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 47, byte_offset: 376, target_rva: 0x699F0, target_id: Some("?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::PrepareCallForCaching(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 48, byte_offset: 384, target_rva: 0x5D690, target_id: Some("?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_BIND_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 49, byte_offset: 392, target_rva: 0x55A40, target_id: Some("?Bind@LRPC_FAST_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::Bind(int, unsigned long, int, class LRPC_BINDING *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 50, byte_offset: 400, target_rva: 0x62690, target_id: Some("?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE1F50, slot: 51, byte_offset: 408, target_rva: 0x69910, target_id: Some("?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::CopyLargeDataIfNecessary(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE20F0, slot: 0, byte_offset: 0, target_rva: 0xD16E0, target_id: Some("?Allocate@NONOICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"), target_name: Some("public: virtual class NDR_POINTER_QUEUE_ELEMENT * __cdecl NONOICF_POINTER_QUEUE_STATE::Allocate(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xE20F0, slot: 1, byte_offset: 8, target_rva: 0x69EA0, target_id: Some("?Free@NONOICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"), target_name: Some("public: virtual void __cdecl NONOICF_POINTER_QUEUE_STATE::Free(class NDR_POINTER_QUEUE_ELEMENT *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 0, byte_offset: 0, target_rva: 0x69F80, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 1, byte_offset: 8, target_rva: 0xD5890, target_id: Some("?PrepareConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl NMP_CONNECTION::PrepareConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 2, byte_offset: 16, target_rva: 0xD54B0, target_id: Some("?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl NMP_CONNECTION::CompleteConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 3, byte_offset: 24, target_rva: 0x5EA60, target_id: Some("?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("public: virtual long __cdecl NMP_CONNECTION::Receive(void *, void *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 4, byte_offset: 32, target_rva: 0x6D780, target_id: Some("?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("public: virtual long __cdecl NMP_CONNECTION::Send(void *, void const *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 5, byte_offset: 40, target_rva: 0x5F030, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 6, byte_offset: 48, target_rva: 0xF5C0, target_id: Some("?Abort@NMP_CONNECTION@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl NMP_CONNECTION::Abort(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 7, byte_offset: 56, target_rva: 0x6A020, target_id: Some("?TurnOnKeepAlivesTemp@BASE_CONNECTION@@UEAAJPEAXHKK@Z"), target_name: Some("public: virtual long __cdecl BASE_CONNECTION::TurnOnKeepAlivesTemp(void *, int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAA90, slot: 8, byte_offset: 64, target_rva: 0x6A010, target_id: Some("?RestoreKeepAlivesIfNecessary@BASE_CONNECTION@@UEAAJPEAXH@Z"), target_name: Some("public: virtual long __cdecl BASE_CONNECTION::RestoreKeepAlivesIfNecessary(void *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAAD8, slot: 0, byte_offset: 0, target_rva: 0x26180, target_id: Some("?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl NDR_MINICOMPUTE_QUEUE::Allocate(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAAD8, slot: 1, byte_offset: 8, target_rva: 0x69EF0, target_id: Some("?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl NDR_MINICOMPUTE_QUEUE::Free(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAAE8, slot: 0, byte_offset: 0, target_rva: 0x42370, target_id: Some("?Dispatch@NDR_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAAF0, slot: 0, byte_offset: 0, target_rva: 0x58170, target_id: Some("?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAAF8, slot: 0, byte_offset: 0, target_rva: 0x69F80, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 0, byte_offset: 0, target_rva: 0x69F80, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 1, byte_offset: 8, target_rva: 0x69FE0, target_id: Some("?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::PrepareConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 2, byte_offset: 16, target_rva: 0x69F70, target_id: Some("?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::CompleteConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 3, byte_offset: 24, target_rva: 0x6E090, target_id: Some("?Receive@WS_SAN_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("private: virtual long __cdecl WS_SAN_CONNECTION::Receive(void *, void *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 4, byte_offset: 32, target_rva: 0x6E120, target_id: Some("?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("private: virtual long __cdecl WS_SAN_CONNECTION::Send(void *, void const *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 5, byte_offset: 40, target_rva: 0x5F030, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 6, byte_offset: 48, target_rva: 0x6E330, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 7, byte_offset: 56, target_rva: 0xD3800, target_id: Some("?TurnOnKeepAlivesTemp@WS_CONNECTION@@UEAAJPEAXHKK@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::TurnOnKeepAlivesTemp(void *, int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB00, slot: 8, byte_offset: 64, target_rva: 0xD3000, target_id: Some("?RestoreKeepAlivesIfNecessary@WS_CONNECTION@@UEAAJPEAXH@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::RestoreKeepAlivesIfNecessary(void *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB48, slot: 0, byte_offset: 0, target_rva: 0x60750, target_id: Some("?Dispatch@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PFNFREE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB48, slot: 1, byte_offset: 8, target_rva: 0xC3EB0, target_id: Some("?Print@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl NDR_PFNFREE_POINTER_QUEUE_ELEMENT::Print(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB58, slot: 0, byte_offset: 0, target_rva: 0x4EED0, target_id: Some("?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_FREE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB60, slot: 0, byte_offset: 0, target_rva: 0x50370, target_id: Some("?Dispatch@NDR64_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB68, slot: 0, byte_offset: 0, target_rva: 0x4F920, target_id: Some("?Dispatch@NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 1, byte_offset: 8, target_rva: 0x9FE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: Some("?FreeObject@LRPC_SCALL_BROKEN_FLOW@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_SCALL_BROKEN_FLOW::FreeObject(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 5, byte_offset: 40, target_rva: 0xBB230, target_id: Some("?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 6, byte_offset: 48, target_rva: 0xA3490, target_id: Some("?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 7, byte_offset: 56, target_rva: 0xA2E10, target_id: Some("?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 8, byte_offset: 64, target_rva: 0x23FD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 9, byte_offset: 72, target_rva: 0xA0920, target_id: Some("?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 10, byte_offset: 80, target_rva: 0x25090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 11, byte_offset: 88, target_rva: 0x51910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 12, byte_offset: 96, target_rva: 0x690A0, target_id: Some("?GetCallStatus@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 13, byte_offset: 104, target_rva: 0xA2610, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 14, byte_offset: 112, target_rva: 0x52010, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 15, byte_offset: 120, target_rva: 0x69070, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 16, byte_offset: 128, target_rva: 0xA1020, target_id: Some("?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 17, byte_offset: 136, target_rva: 0xA2BC0, target_id: Some("?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 19, byte_offset: 152, target_rva: 0xA1ED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 21, byte_offset: 168, target_rva: 0x69020, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 24, byte_offset: 192, target_rva: 0x69240, target_id: Some("?TestCancel@LRPC_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl LRPC_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 26, byte_offset: 208, target_rva: 0xB1470, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 29, byte_offset: 232, target_rva: 0x5A570, target_id: Some("?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 30, byte_offset: 240, target_rva: 0x5A530, target_id: Some("?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 31, byte_offset: 248, target_rva: 0xA1EF0, target_id: Some("?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 32, byte_offset: 256, target_rva: 0x22EC0, target_id: Some("?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 33, byte_offset: 264, target_rva: 0x75EA0, target_id: Some("?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 34, byte_offset: 272, target_rva: 0x69190, target_id: Some("?InquireProcNum@LRPC_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl LRPC_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 35, byte_offset: 280, target_rva: 0x69170, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 36, byte_offset: 288, target_rva: 0x690D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 37, byte_offset: 296, target_rva: 0x69080, target_id: Some("?GetAssociationID@LRPC_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 38, byte_offset: 304, target_rva: 0x58050, target_id: Some("?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 39, byte_offset: 312, target_rva: 0x4D990, target_id: Some("?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 40, byte_offset: 320, target_rva: 0x555E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 41, byte_offset: 328, target_rva: 0x55360, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 42, byte_offset: 336, target_rva: 0x55220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 43, byte_offset: 344, target_rva: 0xA1CA0, target_id: Some("?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 44, byte_offset: 352, target_rva: 0xA3320, target_id: Some("?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 45, byte_offset: 360, target_rva: 0x58B80, target_id: Some("?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 46, byte_offset: 368, target_rva: 0xF100, target_id: Some("?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 47, byte_offset: 376, target_rva: 0x691D0, target_id: Some("?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 48, byte_offset: 384, target_rva: 0x691B0, target_id: Some("?IsClientDisconnected@LRPC_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 54, byte_offset: 432, target_rva: 0x69E00, target_id: Some("?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseCacheEntry(class SecurityCacheEntry *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 55, byte_offset: 440, target_rva: 0xAE2B0, target_id: Some("?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 56, byte_offset: 448, target_rva: 0x69AD0, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 57, byte_offset: 456, target_rva: 0xAE380, target_id: Some("?GetAuthorizationContext@OSF_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::GetAuthorizationContext(int, struct AUTHZ_RESOURCE_MANAGER_HANDLE__*, union _LARGE_INTEGER *, struct _LUID, unsigned long, void *, struct AUTHZ_CLIENT_CONTEXT_HANDLE__* *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 58, byte_offset: 464, target_rva: 0xAF310, target_id: Some("?TurnOnOffKeepAlives@OSF_SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl OSF_SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 59, byte_offset: 472, target_rva: 0xAF2D0, target_id: Some("?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 60, byte_offset: 480, target_rva: 0xAE990, target_id: Some("?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 61, byte_offset: 488, target_rva: 0x69D70, target_id: Some("?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl OSF_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1D08, slot: 62, byte_offset: 496, target_rva: 0xAF2F0, target_id: Some("?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl OSF_SCALL::TransFreeBuffer(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F00, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F00, slot: 1, byte_offset: 8, target_rva: 0xB73C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F00, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F00, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F00, slot: 4, byte_offset: 32, target_rva: 0x1D9F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F28, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F28, slot: 1, byte_offset: 8, target_rva: 0xB7F20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F28, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F28, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F28, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 1, byte_offset: 8, target_rva: 0xC1DA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 3, byte_offset: 24, target_rva: 0x52350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 5, byte_offset: 40, target_rva: 0xBF100, target_id: Some("?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL_AVRF::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 6, byte_offset: 48, target_rva: 0xBF040, target_id: Some("?Send@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL_AVRF::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 7, byte_offset: 56, target_rva: 0xBED60, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 8, byte_offset: 64, target_rva: 0xBD340, target_id: Some("?AsyncSend@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL_AVRF::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 9, byte_offset: 72, target_rva: 0x6A180, target_id: Some("?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 10, byte_offset: 80, target_rva: 0xFE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 12, byte_offset: 96, target_rva: 0x5EE30, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 13, byte_offset: 104, target_rva: 0x6A260, target_id: Some("?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 14, byte_offset: 112, target_rva: 0x69C30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 15, byte_offset: 120, target_rva: 0x69930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 16, byte_offset: 128, target_rva: 0xBD530, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 17, byte_offset: 136, target_rva: 0xBEB40, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 21, byte_offset: 168, target_rva: 0x66870, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 24, byte_offset: 192, target_rva: 0x6A010, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 25, byte_offset: 200, target_rva: 0xBD510, target_id: Some("?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 26, byte_offset: 208, target_rva: 0x62FB0, target_id: Some("?IssueNotification@LRPC_FAST_BIND_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_FAST_BIND_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 29, byte_offset: 232, target_rva: 0x5ADD0, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 30, byte_offset: 240, target_rva: 0x5AE10, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 31, byte_offset: 248, target_rva: 0xB7AB0, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 32, byte_offset: 256, target_rva: 0x23740, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 33, byte_offset: 264, target_rva: 0x69BF0, target_id: Some("?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 34, byte_offset: 272, target_rva: 0x69B40, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 35, byte_offset: 280, target_rva: 0x6A1A0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 36, byte_offset: 288, target_rva: 0x6A050, target_id: Some("?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 37, byte_offset: 296, target_rva: 0xBCA30, target_id: Some("?AbortCall@LRPC_FAST_BIND_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 38, byte_offset: 304, target_rva: 0x56520, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 39, byte_offset: 312, target_rva: 0x6B080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 40, byte_offset: 320, target_rva: 0x6A230, target_id: Some("?HandleAsyncSendFailure@LRPC_BASE_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 41, byte_offset: 328, target_rva: 0x6A060, target_id: Some("?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 42, byte_offset: 336, target_rva: 0xBCC00, target_id: Some("?ActualCancelCall@LRPC_FAST_BIND_CCALL@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_BIND_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 43, byte_offset: 344, target_rva: 0x6A250, target_id: Some("?HandleSendReceiveFailure@LRPC_BASE_CCALL@@MEAAJJ@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleSendReceiveFailure(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 44, byte_offset: 352, target_rva: 0x6A240, target_id: Some("?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 45, byte_offset: 360, target_rva: 0x6A1E0, target_id: Some("?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 46, byte_offset: 368, target_rva: 0x6A0E0, target_id: Some("?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 47, byte_offset: 376, target_rva: 0x6A2B0, target_id: Some("?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::PrepareCallForCaching(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 48, byte_offset: 384, target_rva: 0x5DF50, target_id: Some("?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_BIND_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 49, byte_offset: 392, target_rva: 0x56300, target_id: Some("?Bind@LRPC_FAST_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::Bind(int, unsigned long, int, class LRPC_BINDING *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 50, byte_offset: 400, target_rva: 0x62F50, target_id: Some("?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE1F50, slot: 51, byte_offset: 408, target_rva: 0x6A1D0, target_id: Some("?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_FAST_BIND_CCALL::CopyLargeDataIfNecessary(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE20F0, slot: 0, byte_offset: 0, target_rva: 0xD1700, target_id: Some("?Allocate@NONOICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"), target_name: Some("public: virtual class NDR_POINTER_QUEUE_ELEMENT * __cdecl NONOICF_POINTER_QUEUE_STATE::Allocate(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xE20F0, slot: 1, byte_offset: 8, target_rva: 0x6A760, target_id: Some("?Free@NONOICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"), target_name: Some("public: virtual void __cdecl NONOICF_POINTER_QUEUE_STATE::Free(class NDR_POINTER_QUEUE_ELEMENT *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 0, byte_offset: 0, target_rva: 0x6A840, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 1, byte_offset: 8, target_rva: 0xD58B0, target_id: Some("?PrepareConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl NMP_CONNECTION::PrepareConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 2, byte_offset: 16, target_rva: 0xD54D0, target_id: Some("?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl NMP_CONNECTION::CompleteConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 3, byte_offset: 24, target_rva: 0x5F320, target_id: Some("?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("public: virtual long __cdecl NMP_CONNECTION::Receive(void *, void *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 4, byte_offset: 32, target_rva: 0x6E040, target_id: Some("?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("public: virtual long __cdecl NMP_CONNECTION::Send(void *, void const *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 5, byte_offset: 40, target_rva: 0x5F8F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 6, byte_offset: 48, target_rva: 0xF810, target_id: Some("?Abort@NMP_CONNECTION@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl NMP_CONNECTION::Abort(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 7, byte_offset: 56, target_rva: 0x6A8E0, target_id: Some("?TurnOnKeepAlivesTemp@BASE_CONNECTION@@UEAAJPEAXHKK@Z"), target_name: Some("public: virtual long __cdecl BASE_CONNECTION::TurnOnKeepAlivesTemp(void *, int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAA90, slot: 8, byte_offset: 64, target_rva: 0x6A8D0, target_id: Some("?RestoreKeepAlivesIfNecessary@BASE_CONNECTION@@UEAAJPEAXH@Z"), target_name: Some("public: virtual long __cdecl BASE_CONNECTION::RestoreKeepAlivesIfNecessary(void *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAAD8, slot: 0, byte_offset: 0, target_rva: 0x26A20, target_id: Some("?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl NDR_MINICOMPUTE_QUEUE::Allocate(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAAD8, slot: 1, byte_offset: 8, target_rva: 0x6A7B0, target_id: Some("?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"), target_name: Some("public: virtual void __cdecl NDR_MINICOMPUTE_QUEUE::Free(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAAE8, slot: 0, byte_offset: 0, target_rva: 0x42C30, target_id: Some("?Dispatch@NDR_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAAF0, slot: 0, byte_offset: 0, target_rva: 0x58A30, target_id: Some("?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAAF8, slot: 0, byte_offset: 0, target_rva: 0x6A840, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 0, byte_offset: 0, target_rva: 0x6A840, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 1, byte_offset: 8, target_rva: 0x6A8A0, target_id: Some("?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::PrepareConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 2, byte_offset: 16, target_rva: 0x6A830, target_id: Some("?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::CompleteConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 3, byte_offset: 24, target_rva: 0x6E950, target_id: Some("?Receive@WS_SAN_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("private: virtual long __cdecl WS_SAN_CONNECTION::Receive(void *, void *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 4, byte_offset: 32, target_rva: 0x6E9E0, target_id: Some("?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("private: virtual long __cdecl WS_SAN_CONNECTION::Send(void *, void const *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 5, byte_offset: 40, target_rva: 0x5F8F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 6, byte_offset: 48, target_rva: 0x6EBF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 7, byte_offset: 56, target_rva: 0xD3820, target_id: Some("?TurnOnKeepAlivesTemp@WS_CONNECTION@@UEAAJPEAXHKK@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::TurnOnKeepAlivesTemp(void *, int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB00, slot: 8, byte_offset: 64, target_rva: 0xD3020, target_id: Some("?RestoreKeepAlivesIfNecessary@WS_CONNECTION@@UEAAJPEAXH@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::RestoreKeepAlivesIfNecessary(void *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB48, slot: 0, byte_offset: 0, target_rva: 0x61010, target_id: Some("?Dispatch@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PFNFREE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB48, slot: 1, byte_offset: 8, target_rva: 0xC3ED0, target_id: Some("?Print@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl NDR_PFNFREE_POINTER_QUEUE_ELEMENT::Print(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB58, slot: 0, byte_offset: 0, target_rva: 0x4F790, target_id: Some("?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_FREE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB60, slot: 0, byte_offset: 0, target_rva: 0x50C30, target_id: Some("?Dispatch@NDR64_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB68, slot: 0, byte_offset: 0, target_rva: 0x501E0, target_id: Some("?Dispatch@NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 1, byte_offset: 8, target_rva: 0x9FDF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: Some("?FreeObject@LRPC_SCALL_BROKEN_FLOW@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_SCALL_BROKEN_FLOW::FreeObject(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 5, byte_offset: 40, target_rva: 0xBB250, target_id: Some("?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 6, byte_offset: 48, target_rva: 0xA3400, target_id: Some("?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 7, byte_offset: 56, target_rva: 0xA2D80, target_id: Some("?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 8, byte_offset: 64, target_rva: 0x24870, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 9, byte_offset: 72, target_rva: 0xA0890, target_id: Some("?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 10, byte_offset: 80, target_rva: 0x25930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 11, byte_offset: 88, target_rva: 0x521D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 12, byte_offset: 96, target_rva: 0x69960, target_id: Some("?GetCallStatus@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 13, byte_offset: 104, target_rva: 0xA2580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 14, byte_offset: 112, target_rva: 0x528D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 15, byte_offset: 120, target_rva: 0x69930, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 16, byte_offset: 128, target_rva: 0xA0F90, target_id: Some("?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 17, byte_offset: 136, target_rva: 0xA2B30, target_id: Some("?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 19, byte_offset: 152, target_rva: 0xA1E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 21, byte_offset: 168, target_rva: 0x698E0, target_id: Some("?CancelAsyncCall@CALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl CALL::CancelAsyncCall(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 24, byte_offset: 192, target_rva: 0x69B00, target_id: Some("?TestCancel@LRPC_SCALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl LRPC_SCALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 26, byte_offset: 208, target_rva: 0xB1490, target_id: Some("?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl SCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 29, byte_offset: 232, target_rva: 0x5AE30, target_id: Some("?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 30, byte_offset: 240, target_rva: 0x5ADF0, target_id: Some("?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 31, byte_offset: 248, target_rva: 0xA1E60, target_id: Some("?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 32, byte_offset: 256, target_rva: 0x23760, target_id: Some("?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_SCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 33, byte_offset: 264, target_rva: 0x76770, target_id: Some("?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 34, byte_offset: 272, target_rva: 0x69A50, target_id: Some("?InquireProcNum@LRPC_SCALL@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl LRPC_SCALL::InquireProcNum(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 35, byte_offset: 280, target_rva: 0x69A30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 36, byte_offset: 288, target_rva: 0x69990, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 37, byte_offset: 296, target_rva: 0x69940, target_id: Some("?GetAssociationID@LRPC_SCALL@@UEAAKXZ"), target_name: Some("public: virtual unsigned long __cdecl LRPC_SCALL::GetAssociationID(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 38, byte_offset: 304, target_rva: 0x58910, target_id: Some("?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InquireObjectUuid(class RPC_UUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 39, byte_offset: 312, target_rva: 0x4E250, target_id: Some("?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 40, byte_offset: 320, target_rva: 0x55EA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 41, byte_offset: 328, target_rva: 0x55C20, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 42, byte_offset: 336, target_rva: 0x55AE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 43, byte_offset: 344, target_rva: 0xA1C10, target_id: Some("?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ImpersonateClientContainer(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 44, byte_offset: 352, target_rva: 0xA3290, target_id: Some("?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::RevertContainerImpersonation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 45, byte_offset: 360, target_rva: 0x59440, target_id: Some("?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::GetAssociationContextCollection(class ContextCollection * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 46, byte_offset: 368, target_rva: 0xF350, target_id: Some("?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ToStringBinding(unsigned short * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 47, byte_offset: 376, target_rva: 0x69A90, target_id: Some("?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::IsClientLocal(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 48, byte_offset: 384, target_rva: 0x69A70, target_id: Some("?IsClientDisconnected@LRPC_SCALL@@UEAAXPEAH@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::IsClientDisconnected(int *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xEAB70, slot: 49, byte_offset: 392, target_rva: 0x5100, target_id: Some("?ConvertToServerBinding@LRPC_SCALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALL::ConvertToServerBinding(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 50, byte_offset: 400, target_rva: 0x69160, target_id: Some("?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 51, byte_offset: 408, target_rva: 0x69130, target_id: Some("?InqClientTransportIdentity@SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 52, byte_offset: 416, target_rva: 0x690B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 53, byte_offset: 424, target_rva: 0x541E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 54, byte_offset: 432, target_rva: 0x57B90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 55, byte_offset: 440, target_rva: 0x69050, target_id: Some("?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 56, byte_offset: 448, target_rva: 0x69210, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 57, byte_offset: 456, target_rva: 0x55120, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 58, byte_offset: 464, target_rva: 0x69260, target_id: Some("?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 59, byte_offset: 472, target_rva: 0x69620, target_id: Some("?SetTransportOption@SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 60, byte_offset: 480, target_rva: 0xA26E0, target_id: Some("?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 61, byte_offset: 488, target_rva: 0x69110, target_id: Some("?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAB70, slot: 62, byte_offset: 496, target_rva: 0x53350, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SCALL::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD68, slot: 0, byte_offset: 0, target_rva: 0xB8550, target_id: Some("?KillPipe@LRPC_SERVER_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SERVER_PIPE_SENDER::KillPipe(long, int, int *, class LRPC_SEND_PIPE_BUFFER_DESCRIPTOR * *, struct _LIST_ENTRY *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD68, slot: 1, byte_offset: 8, target_rva: 0xB8070, target_id: Some("?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"), target_name: Some("private: virtual int __cdecl LRPC_SERVER_PIPE_SENDER::CanSendThisBuffer(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD68, slot: 2, byte_offset: 16, target_rva: 0xB8880, target_id: Some("?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_SERVER_PIPE_SENDER::PreinitRequestAlpcHeaders(struct _LRPC_REQUEST_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD68, slot: 3, byte_offset: 24, target_rva: 0xB80A0, target_id: Some("?HandlePipeAckBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAJPEAU_LRPC_PIPE_ACK@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_SERVER_PIPE_SENDER::HandlePipeAckBuffer(struct _LRPC_PIPE_ACK *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD68, slot: 4, byte_offset: 32, target_rva: 0xB7FD0, target_id: Some("?AllocateSentPipeChunkInfo@LRPC_SERVER_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"), target_name: Some("private: virtual class LRPC_SENT_PIPE_BUFFER_INFO * __cdecl LRPC_SERVER_PIPE_SENDER::AllocateSentPipeChunkInfo(uint64_t, unsigned long, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD68, slot: 5, byte_offset: 40, target_rva: 0x697F0, target_id: Some("?IsClientSender@LRPC_SERVER_PIPE_SENDER@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_SERVER_PIPE_SENDER::IsClientSender(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 1, byte_offset: 8, target_rva: 0xB7420, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 3, byte_offset: 24, target_rva: 0x51A90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 5, byte_offset: 40, target_rva: 0xBF120, target_id: Some("?SendReceive@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL_AVRF::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 6, byte_offset: 48, target_rva: 0xBF020, target_id: Some("?Send@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL_AVRF::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 7, byte_offset: 56, target_rva: 0xBED40, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 8, byte_offset: 64, target_rva: 0xBD360, target_id: Some("?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL_AVRF::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 9, byte_offset: 72, target_rva: 0x45580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 10, byte_offset: 80, target_rva: 0xFC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 12, byte_offset: 96, target_rva: 0x5E570, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 13, byte_offset: 104, target_rva: 0x699A0, target_id: Some("?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 14, byte_offset: 112, target_rva: 0xBD710, target_id: Some("?GetBuffer@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 15, byte_offset: 120, target_rva: 0x23640, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 16, byte_offset: 128, target_rva: 0xBD510, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 17, byte_offset: 136, target_rva: 0xBEB20, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 21, byte_offset: 168, target_rva: 0x65FB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 24, byte_offset: 192, target_rva: 0x69750, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 26, byte_offset: 208, target_rva: 0x5BF30, target_id: Some("?IssueNotification@LRPC_BASE_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 29, byte_offset: 232, target_rva: 0x5A510, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 30, byte_offset: 240, target_rva: 0x5A550, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 31, byte_offset: 248, target_rva: 0xB7A90, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 32, byte_offset: 256, target_rva: 0x22EA0, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 33, byte_offset: 264, target_rva: 0x763F0, target_id: Some("?GenerateCorrelationID@LRPC_FAST_CCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 34, byte_offset: 272, target_rva: 0x69280, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 35, byte_offset: 280, target_rva: 0x698E0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 36, byte_offset: 288, target_rva: 0x69790, target_id: Some("?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 37, byte_offset: 296, target_rva: 0xBCA70, target_id: Some("?AbortCall@LRPC_FAST_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 38, byte_offset: 304, target_rva: 0x55D50, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 39, byte_offset: 312, target_rva: 0x6A7C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 40, byte_offset: 320, target_rva: 0xBD770, target_id: Some("?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 41, byte_offset: 328, target_rva: 0x697A0, target_id: Some("?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 42, byte_offset: 336, target_rva: 0xBCCF0, target_id: Some("?ActualCancelCall@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 50, byte_offset: 400, target_rva: 0x69A20, target_id: Some("?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::InqTransportType(unsigned int *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 51, byte_offset: 408, target_rva: 0x699F0, target_id: Some("?InqClientTransportIdentity@SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 52, byte_offset: 416, target_rva: 0x69970, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 53, byte_offset: 424, target_rva: 0x54AA0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 54, byte_offset: 432, target_rva: 0x58450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 55, byte_offset: 440, target_rva: 0x69910, target_id: Some("?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual long __cdecl SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 56, byte_offset: 448, target_rva: 0x69AD0, target_id: Some("?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"), target_name: Some("public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 57, byte_offset: 456, target_rva: 0x559E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 58, byte_offset: 464, target_rva: 0x69B20, target_id: Some("?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"), target_name: Some("public: virtual long __cdecl SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 59, byte_offset: 472, target_rva: 0x69EE0, target_id: Some("?SetTransportOption@SCALL@@UEAAXK_K@Z"), target_name: Some("public: virtual void __cdecl SCALL::SetTransportOption(unsigned long, uint64_t)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 60, byte_offset: 480, target_rva: 0xA2650, target_id: Some("?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_SCALL::PerformDelayedDispatch(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 61, byte_offset: 488, target_rva: 0x699D0, target_id: Some("?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_SCALL::GetTransportSecurityDescriptor(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAB70, slot: 62, byte_offset: 496, target_rva: 0x53C10, target_id: Some("?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_SCALL::GetRpcpStrictAlpcToRpcStatus(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD68, slot: 0, byte_offset: 0, target_rva: 0xB8570, target_id: Some("?KillPipe@LRPC_SERVER_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_SERVER_PIPE_SENDER::KillPipe(long, int, int *, class LRPC_SEND_PIPE_BUFFER_DESCRIPTOR * *, struct _LIST_ENTRY *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD68, slot: 1, byte_offset: 8, target_rva: 0xB8090, target_id: Some("?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"), target_name: Some("private: virtual int __cdecl LRPC_SERVER_PIPE_SENDER::CanSendThisBuffer(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD68, slot: 2, byte_offset: 16, target_rva: 0xB88A0, target_id: Some("?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_SERVER_PIPE_SENDER::PreinitRequestAlpcHeaders(struct _LRPC_REQUEST_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD68, slot: 3, byte_offset: 24, target_rva: 0xB80C0, target_id: Some("?HandlePipeAckBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAJPEAU_LRPC_PIPE_ACK@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_SERVER_PIPE_SENDER::HandlePipeAckBuffer(struct _LRPC_PIPE_ACK *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD68, slot: 4, byte_offset: 32, target_rva: 0xB7FF0, target_id: Some("?AllocateSentPipeChunkInfo@LRPC_SERVER_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"), target_name: Some("private: virtual class LRPC_SENT_PIPE_BUFFER_INFO * __cdecl LRPC_SERVER_PIPE_SENDER::AllocateSentPipeChunkInfo(uint64_t, unsigned long, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD68, slot: 5, byte_offset: 40, target_rva: 0x6A0B0, target_id: Some("?IsClientSender@LRPC_SERVER_PIPE_SENDER@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_SERVER_PIPE_SENDER::IsClientSender(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 1, byte_offset: 8, target_rva: 0xB7440, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 3, byte_offset: 24, target_rva: 0x52350, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 5, byte_offset: 40, target_rva: 0xBF140, target_id: Some("?SendReceive@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL_AVRF::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 6, byte_offset: 48, target_rva: 0xBF040, target_id: Some("?Send@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL_AVRF::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 7, byte_offset: 56, target_rva: 0xBED60, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 8, byte_offset: 64, target_rva: 0xBD380, target_id: Some("?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL_AVRF::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 9, byte_offset: 72, target_rva: 0x45E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 10, byte_offset: 80, target_rva: 0xFE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 12, byte_offset: 96, target_rva: 0x5EE30, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 13, byte_offset: 104, target_rva: 0x6A260, target_id: Some("?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 14, byte_offset: 112, target_rva: 0xBD730, target_id: Some("?GetBuffer@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 15, byte_offset: 120, target_rva: 0x23EE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 16, byte_offset: 128, target_rva: 0xBD530, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 17, byte_offset: 136, target_rva: 0xBEB40, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 21, byte_offset: 168, target_rva: 0x66870, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 24, byte_offset: 192, target_rva: 0x6A010, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 26, byte_offset: 208, target_rva: 0x5C7F0, target_id: Some("?IssueNotification@LRPC_BASE_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 29, byte_offset: 232, target_rva: 0x5ADD0, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 30, byte_offset: 240, target_rva: 0x5AE10, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 31, byte_offset: 248, target_rva: 0xB7AB0, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 32, byte_offset: 256, target_rva: 0x23740, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 33, byte_offset: 264, target_rva: 0x76CC0, target_id: Some("?GenerateCorrelationID@LRPC_FAST_CCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 34, byte_offset: 272, target_rva: 0x69B40, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 35, byte_offset: 280, target_rva: 0x6A1A0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 36, byte_offset: 288, target_rva: 0x6A050, target_id: Some("?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"), target_name: Some("protected: virtual int __cdecl LRPC_BASE_CCALL::IsCallbackDataPresent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 37, byte_offset: 296, target_rva: 0xBCA90, target_id: Some("?AbortCall@LRPC_FAST_CCALL@@UEAAXJ@Z"), target_name: Some("public: virtual void __cdecl LRPC_FAST_CCALL::AbortCall(long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 38, byte_offset: 304, target_rva: 0x56610, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 39, byte_offset: 312, target_rva: 0x6B080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 40, byte_offset: 320, target_rva: 0xBD790, target_id: Some("?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 41, byte_offset: 328, target_rva: 0x6A060, target_id: Some("?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::UnregisterCallForCancels(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 42, byte_offset: 336, target_rva: 0xBCD10, target_id: Some("?ActualCancelCall@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xEAD98, slot: 43, byte_offset: 344, target_rva: 0x4100, target_id: Some("?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"), target_name: Some("private: virtual long __cdecl LRPC_FAST_CCALL::HandleSendReceiveFailure(long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 44, byte_offset: 352, target_rva: 0x69980, target_id: Some("?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 45, byte_offset: 360, target_rva: 0x69950, target_id: Some("?GetPresentationContext@LRPC_FAST_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_FAST_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 46, byte_offset: 368, target_rva: 0x69820, target_id: Some("?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 47, byte_offset: 376, target_rva: 0x58080, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 48, byte_offset: 384, target_rva: 0x69900, target_id: Some("?CallBound@LRPC_FAST_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAD98, slot: 49, byte_offset: 392, target_rva: 0x699E0, target_id: Some("?NotifyPreStateChange@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 1, byte_offset: 8, target_rva: 0xB73E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 3, byte_offset: 24, target_rva: 0x51BD0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 5, byte_offset: 40, target_rva: 0xBF080, target_id: Some("?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL_AVRF::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 6, byte_offset: 48, target_rva: 0xBF020, target_id: Some("?Send@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL_AVRF::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 7, byte_offset: 56, target_rva: 0xBED40, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 8, byte_offset: 64, target_rva: 0xBD2C0, target_id: Some("?AsyncSend@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL_AVRF::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 9, byte_offset: 72, target_rva: 0x45580, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 10, byte_offset: 80, target_rva: 0xFC30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 11, byte_offset: 88, target_rva: 0x692C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 12, byte_offset: 96, target_rva: 0x5E570, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 13, byte_offset: 104, target_rva: 0x699B0, target_id: Some("?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 14, byte_offset: 112, target_rva: 0xBD710, target_id: Some("?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 15, byte_offset: 120, target_rva: 0x227C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 16, byte_offset: 128, target_rva: 0xBD510, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 17, byte_offset: 136, target_rva: 0xBEB20, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 18, byte_offset: 144, target_rva: 0x69640, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 19, byte_offset: 152, target_rva: 0x693E0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 20, byte_offset: 160, target_rva: 0x696D0, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 21, byte_offset: 168, target_rva: 0x65FB0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 22, byte_offset: 176, target_rva: 0x696E0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 23, byte_offset: 184, target_rva: 0x69660, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 24, byte_offset: 192, target_rva: 0x69750, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 25, byte_offset: 200, target_rva: 0x69680, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 26, byte_offset: 208, target_rva: 0x5BFA0, target_id: Some("?IssueNotification@LRPC_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 27, byte_offset: 216, target_rva: 0x69140, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 28, byte_offset: 224, target_rva: 0x69150, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 29, byte_offset: 232, target_rva: 0x5A510, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 30, byte_offset: 240, target_rva: 0x5A550, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 31, byte_offset: 248, target_rva: 0xB7A90, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 32, byte_offset: 256, target_rva: 0x22EA0, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 33, byte_offset: 264, target_rva: 0x76360, target_id: Some("?GenerateCorrelationID@LRPC_CCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 34, byte_offset: 272, target_rva: 0x69280, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 35, byte_offset: 280, target_rva: 0x698E0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 36, byte_offset: 288, target_rva: 0x56C70, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 37, byte_offset: 296, target_rva: 0x65E00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 38, byte_offset: 304, target_rva: 0x55BF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 39, byte_offset: 312, target_rva: 0x6A7A0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 40, byte_offset: 320, target_rva: 0x68EE0, target_id: Some("?HandleAsyncSendFailure@LRPC_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 41, byte_offset: 328, target_rva: 0x61140, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 42, byte_offset: 336, target_rva: 0x66CF0, target_id: Some("?ActualCancelCall@LRPC_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("protected: virtual void __cdecl LRPC_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 43, byte_offset: 344, target_rva: 0x61050, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 44, byte_offset: 352, target_rva: 0x62960, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 45, byte_offset: 360, target_rva: 0x69930, target_id: Some("?GetPresentationContext@LRPC_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 46, byte_offset: 368, target_rva: 0xBA670, target_id: Some("?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 47, byte_offset: 376, target_rva: 0x54830, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 48, byte_offset: 384, target_rva: 0x546D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 49, byte_offset: 392, target_rva: 0x55A90, target_id: Some("?Bind@LRPC_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BIND_CCALL::Bind(int, unsigned long, int, class LRPC_BINDING *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 50, byte_offset: 400, target_rva: 0x51400, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEAF28, slot: 51, byte_offset: 408, target_rva: 0x62330, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0C8, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0C8, slot: 1, byte_offset: 8, target_rva: 0xB7ED0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0C8, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0C8, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0C8, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0F0, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0F8, slot: 0, byte_offset: 0, target_rva: 0xBAB50, target_id: Some("?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALLBACK::IsLargeBufferInGetBuffer(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0F8, slot: 1, byte_offset: 8, target_rva: 0xBB090, target_id: Some("?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALLBACK::ReplyWithLargeData(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0F8, slot: 2, byte_offset: 16, target_rva: 0xBB170, target_id: Some("?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALLBACK::ReplyWithSmallData(struct _LRPC_REQUEST_MESSAGE *, struct _LRPC_RESPONSE_MESSAGE *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0F8, slot: 3, byte_offset: 24, target_rva: 0x69850, target_id: Some("?PreDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CALLBACK::PreDispatch(union _LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0F8, slot: 4, byte_offset: 32, target_rva: 0x69840, target_id: Some("?PostDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CALLBACK::PostDispatch(union _LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB0F8, slot: 5, byte_offset: 40, target_rva: 0xB9FB0, target_id: Some("?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALLBACK::DealWithLargeResponse(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB128, slot: 0, byte_offset: 0, target_rva: 0x69830, target_id: Some("?IsLargeBufferInGetBuffer@LRPC_CCALLBACK@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_CCALLBACK::IsLargeBufferInGetBuffer(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB128, slot: 1, byte_offset: 8, target_rva: 0xBAFA0, target_id: Some("?ReplyWithLargeData@LRPC_CCALLBACK@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALLBACK::ReplyWithLargeData(unsigned int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB128, slot: 2, byte_offset: 16, target_rva: 0xBB0B0, target_id: Some("?ReplyWithSmallData@LRPC_CCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALLBACK::ReplyWithSmallData(struct _LRPC_REQUEST_MESSAGE *, struct _LRPC_RESPONSE_MESSAGE *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB128, slot: 3, byte_offset: 24, target_rva: 0x69860, target_id: Some("?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALLBACK::PreDispatch(union _LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB128, slot: 4, byte_offset: 32, target_rva: 0xBAC10, target_id: Some("?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALLBACK::PostDispatch(union _LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB128, slot: 5, byte_offset: 40, target_rva: 0xB9E70, target_id: Some("?DealWithLargeResponse@LRPC_CCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALLBACK::DealWithLargeResponse(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB158, slot: 0, byte_offset: 0, target_rva: 0xB8350, target_id: Some("?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_PIPE_RECEIVER::KillPipe(long, int, int *, struct _LIST_ENTRY *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB158, slot: 1, byte_offset: 8, target_rva: 0x697C0, target_id: Some("?IsClientReceiver@LRPC_CLIENT_PIPE_RECEIVER@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_CLIENT_PIPE_RECEIVER::IsClientReceiver(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB168, slot: 0, byte_offset: 0, target_rva: 0xB83D0, target_id: Some("?KillPipe@LRPC_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_PIPE_SENDER::KillPipe(long, int, int *, class LRPC_SEND_PIPE_BUFFER_DESCRIPTOR * *, struct _LIST_ENTRY *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB168, slot: 1, byte_offset: 8, target_rva: 0xB8040, target_id: Some("?CanSendThisBuffer@LRPC_PIPE_SENDER@@MEAAHK@Z"), target_name: Some("protected: virtual int __cdecl LRPC_PIPE_SENDER::CanSendThisBuffer(unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB168, slot: 2, byte_offset: 16, target_rva: 0x69800, target_id: Some("?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_PIPE_SENDER::PreinitRequestAlpcHeaders(struct _LRPC_REQUEST_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB168, slot: 3, byte_offset: 24, target_rva: 0x697B0, target_id: Some("?HandlePipeAckBuffer@LRPC_PIPE_SENDER@@EEAAJPEAU_LRPC_PIPE_ACK@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_PIPE_SENDER::HandlePipeAckBuffer(struct _LRPC_PIPE_ACK *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB168, slot: 4, byte_offset: 32, target_rva: 0xB7F30, target_id: Some("?AllocateSentPipeChunkInfo@LRPC_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"), target_name: Some("private: virtual class LRPC_SENT_PIPE_BUFFER_INFO * __cdecl LRPC_PIPE_SENDER::AllocateSentPipeChunkInfo(uint64_t, unsigned long, void *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB168, slot: 5, byte_offset: 40, target_rva: 0x697E0, target_id: Some("?IsClientSender@LRPC_PIPE_SENDER@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_PIPE_SENDER::IsClientSender(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB198, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB198, slot: 1, byte_offset: 8, target_rva: 0xBC9E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB198, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB198, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB198, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB1C0, slot: 0, byte_offset: 0, target_rva: 0x69030, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB1C0, slot: 1, byte_offset: 8, target_rva: 0xC1DC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB1C0, slot: 2, byte_offset: 16, target_rva: 0x69200, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB1C0, slot: 3, byte_offset: 24, target_rva: 0x5DB90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB1C0, slot: 4, byte_offset: 32, target_rva: 0x18550, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB1C0, slot: 5, byte_offset: 40, target_rva: 0xC26E0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB1C0, slot: 6, byte_offset: 48, target_rva: 0x69DC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB1C0, slot: 7, byte_offset: 56, target_rva: 0xC28B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB200, slot: 0, byte_offset: 0, target_rva: 0x76620, target_id: Some("?Dispatch@NDR_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_FREE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB208, slot: 0, byte_offset: 0, target_rva: 0xC4C40, target_id: Some("?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB210, slot: 0, byte_offset: 0, target_rva: 0x768D0, target_id: Some("?Dispatch@NDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB218, slot: 0, byte_offset: 0, target_rva: 0xC5EA0, target_id: Some("?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB220, slot: 0, byte_offset: 0, target_rva: 0xC58C0, target_id: Some("?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB228, slot: 0, byte_offset: 0, target_rva: 0xC99C0, target_id: Some("?Dispatch@NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_MEMSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB230, slot: 0, byte_offset: 0, target_rva: 0xC9C30, target_id: Some("?Dispatch@NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB238, slot: 0, byte_offset: 0, target_rva: 0xCB240, target_id: Some("?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_CONVERT_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 0, byte_offset: 0, target_rva: 0x69E60, target_id: Some("?GetPipeDesc@NDR_PIPE_HELPER32@@UEAAPEAU_NDR_PIPE_DESC@@XZ"), target_name: Some("public: virtual struct _NDR_PIPE_DESC * __cdecl NDR_PIPE_HELPER32::GetPipeDesc(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 1, byte_offset: 8, target_rva: 0xCEC00, target_id: Some("?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::InitParamEnum(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 2, byte_offset: 16, target_rva: 0xCEBD0, target_id: Some("?GotoNextParam@NDR_PIPE_HELPER32@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::GotoNextParam(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 3, byte_offset: 24, target_rva: 0xCEB70, target_id: Some("?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl NDR_PIPE_HELPER32::GetParamPipeFlags(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 4, byte_offset: 32, target_rva: 0x69E30, target_id: Some("?GetParamTypeFormat@NDR_PIPE_HELPER32@@UEAAPEBEXZ"), target_name: Some("public: virtual unsigned char const * __cdecl NDR_PIPE_HELPER32::GetParamTypeFormat(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 5, byte_offset: 40, target_rva: 0x69E10, target_id: Some("?GetParamArgument@NDR_PIPE_HELPER32@@UEAAPEADXZ"), target_name: Some("public: virtual char * __cdecl NDR_PIPE_HELPER32::GetParamArgument(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 6, byte_offset: 48, target_rva: 0xCEC20, target_id: Some("?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::InitPipeStateWithType(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 7, byte_offset: 56, target_rva: 0xCED30, target_id: Some("?MarshallType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::MarshallType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 8, byte_offset: 64, target_rva: 0xD1010, target_id: Some("?UnmarshallType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::UnmarshallType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 9, byte_offset: 72, target_rva: 0xCEA10, target_id: Some("?BufferSizeType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::BufferSizeType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 10, byte_offset: 80, target_rva: 0xCEAC0, target_id: Some("?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::ConvertType(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 11, byte_offset: 88, target_rva: 0xCE9D0, target_id: Some("?BufferSizeChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::BufferSizeChunkCounter(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 12, byte_offset: 96, target_rva: 0xD0F70, target_id: Some("?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::UnmarshallChunkCounter(struct _NDR_PIPE_MESSAGE *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 13, byte_offset: 104, target_rva: 0xCECE0, target_id: Some("?MarshallChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::MarshallChunkCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 14, byte_offset: 112, target_rva: 0x69E00, target_id: Some("?BufferSizeChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::BufferSizeChunkTailCounter(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 15, byte_offset: 120, target_rva: 0x69E80, target_id: Some("?MarshallChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::MarshallChunkTailCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 16, byte_offset: 128, target_rva: 0x69E90, target_id: Some("?VerifyChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::VerifyChunkTailCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB240, slot: 17, byte_offset: 136, target_rva: 0x69E70, target_id: Some("?HasChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::HasChunkTailCounter(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 0, byte_offset: 0, target_rva: 0x69F80, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 1, byte_offset: 8, target_rva: 0x69FE0, target_id: Some("?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::PrepareConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 2, byte_offset: 16, target_rva: 0x69F70, target_id: Some("?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::CompleteConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 3, byte_offset: 24, target_rva: 0xD2FE0, target_id: Some("?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("private: virtual long __cdecl WS_SAN_CLIENT_CONNECTION::Receive(void *, void *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 4, byte_offset: 32, target_rva: 0xD3100, target_id: Some("?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("private: virtual long __cdecl WS_SAN_CLIENT_CONNECTION::Send(void *, void const *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 5, byte_offset: 40, target_rva: 0x5F030, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 6, byte_offset: 48, target_rva: 0x6E330, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 7, byte_offset: 56, target_rva: 0xD3800, target_id: Some("?TurnOnKeepAlivesTemp@WS_CONNECTION@@UEAAJPEAXHKK@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::TurnOnKeepAlivesTemp(void *, int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB2D0, slot: 8, byte_offset: 64, target_rva: 0xD3000, target_id: Some("?RestoreKeepAlivesIfNecessary@WS_CONNECTION@@UEAAJPEAXH@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::RestoreKeepAlivesIfNecessary(void *, int)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 0, byte_offset: 0, target_rva: 0x69F80, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 1, byte_offset: 8, target_rva: 0x69FE0, target_id: Some("?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::PrepareConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 2, byte_offset: 16, target_rva: 0x69F70, target_id: Some("?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::CompleteConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 3, byte_offset: 24, target_rva: 0xD2FB0, target_id: Some("?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::Receive(void *, void *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 4, byte_offset: 32, target_rva: 0x6D780, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 5, byte_offset: 40, target_rva: 0x5F030, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 6, byte_offset: 48, target_rva: 0x6E330, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 7, byte_offset: 56, target_rva: 0xD3800, target_id: Some("?TurnOnKeepAlivesTemp@WS_CONNECTION@@UEAAJPEAXHKK@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::TurnOnKeepAlivesTemp(void *, int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 8, byte_offset: 64, target_rva: 0xD3000, target_id: Some("?RestoreKeepAlivesIfNecessary@WS_CONNECTION@@UEAAJPEAXH@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::RestoreKeepAlivesIfNecessary(void *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 44, byte_offset: 352, target_rva: 0x6A240, target_id: Some("?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleReinitSecurityAttributes(class RPCP_ALPC_SECURITY_ATTR *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 45, byte_offset: 360, target_rva: 0x6A210, target_id: Some("?GetPresentationContext@LRPC_FAST_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_FAST_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 46, byte_offset: 368, target_rva: 0x6A0E0, target_id: Some("?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("protected: virtual long __cdecl LRPC_BASE_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 47, byte_offset: 376, target_rva: 0x58940, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 48, byte_offset: 384, target_rva: 0x6A1C0, target_id: Some("?CallBound@LRPC_FAST_CCALL@@UEAAJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_FAST_CCALL::CallBound(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAD98, slot: 49, byte_offset: 392, target_rva: 0x6A2A0, target_id: Some("?NotifyPreStateChange@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_FAST_CCALL::NotifyPreStateChange(enum tagLrpcCallStates)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 1, byte_offset: 8, target_rva: 0xB7400, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 3, byte_offset: 24, target_rva: 0x52490, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 5, byte_offset: 40, target_rva: 0xBF0A0, target_id: Some("?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL_AVRF::SendReceive(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 6, byte_offset: 48, target_rva: 0xBF040, target_id: Some("?Send@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL_AVRF::Send(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 7, byte_offset: 56, target_rva: 0xBED60, target_id: Some("?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::Receive(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 8, byte_offset: 64, target_rva: 0xBD2E0, target_id: Some("?AsyncSend@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL_AVRF::AsyncSend(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 9, byte_offset: 72, target_rva: 0x45E40, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 10, byte_offset: 80, target_rva: 0xFE80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 11, byte_offset: 88, target_rva: 0x69B80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 12, byte_offset: 96, target_rva: 0x5EE30, target_id: Some("?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetCallStatus(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 13, byte_offset: 104, target_rva: 0x6A270, target_id: Some("?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 14, byte_offset: 112, target_rva: 0xBD730, target_id: Some("?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL_AVRF::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 15, byte_offset: 120, target_rva: 0x23060, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 16, byte_offset: 128, target_rva: 0xBD530, target_id: Some("?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::FreePipeBuffer(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 17, byte_offset: 136, target_rva: 0xBEB40, target_id: Some("?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 18, byte_offset: 144, target_rva: 0x69F00, target_id: Some("?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"), target_name: Some("public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 19, byte_offset: 152, target_rva: 0x69CA0, target_id: Some("?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl MESSAGE_OBJECT::IsSyncCall(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 20, byte_offset: 160, target_rva: 0x69F90, target_id: Some("?ProcessEvent@CALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl CALL::ProcessEvent(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 21, byte_offset: 168, target_rva: 0x66870, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 22, byte_offset: 176, target_rva: 0x69FA0, target_id: Some("?ProcessResponse@CALL@@UEAAXH@Z"), target_name: Some("public: virtual void __cdecl CALL::ProcessResponse(int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 23, byte_offset: 184, target_rva: 0x69F20, target_id: Some("?Cancel@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::Cancel(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 24, byte_offset: 192, target_rva: 0x6A010, target_id: Some("?TestCancel@CALL@@UEAAIXZ"), target_name: Some("public: virtual unsigned int __cdecl CALL::TestCancel(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 25, byte_offset: 200, target_rva: 0x69F40, target_id: Some("?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"), target_name: Some("public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 26, byte_offset: 208, target_rva: 0x5C860, target_id: Some("?IssueNotification@LRPC_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"), target_name: Some("public: virtual int __cdecl LRPC_CCALL::IssueNotification(enum _RPC_ASYNC_EVENT)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 27, byte_offset: 216, target_rva: 0x69A00, target_id: Some("?InqSecurityContext@CALL@@UEAAJPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContext(void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 28, byte_offset: 224, target_rva: 0x69A10, target_id: Some("?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"), target_name: Some("public: virtual long __cdecl CALL::InqSecurityContextKeyInfo(void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 29, byte_offset: 232, target_rva: 0x5ADD0, target_id: Some("?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 30, byte_offset: 240, target_rva: 0x5AE10, target_id: Some("?GetSystemHandle@LRPC_BASE_CCALL@@UEAAJKEKPEAPEAX@Z"), target_name: Some("public: virtual long __cdecl LRPC_BASE_CCALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 31, byte_offset: 248, target_rva: 0xB7AB0, target_id: Some("?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::IsSystemHandleSet(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 32, byte_offset: 256, target_rva: 0x23740, target_id: Some("?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"), target_name: Some("public: virtual int __cdecl LRPC_BASE_CCALL::CleanupSystemHandles(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 33, byte_offset: 264, target_rva: 0x76C30, target_id: Some("?GenerateCorrelationID@LRPC_CCALL@@UEAAXAEAU_GUID@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALL::GenerateCorrelationID(struct _GUID &)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 34, byte_offset: 272, target_rva: 0x69B40, target_id: Some("?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"), target_name: Some("public: virtual void * __cdecl LRPC_BASE_CCALL::GetBindingHandle(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 35, byte_offset: 280, target_rva: 0x6A1A0, target_id: Some("?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl LRPC_BASE_CCALL::BindingHandleIsDestroyed(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 36, byte_offset: 288, target_rva: 0x57530, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 37, byte_offset: 296, target_rva: 0x666C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 38, byte_offset: 304, target_rva: 0x564B0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 39, byte_offset: 312, target_rva: 0x6B060, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 40, byte_offset: 320, target_rva: 0x697A0, target_id: Some("?HandleAsyncSendFailure@LRPC_CCALL@@UEAAJJH@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALL::HandleAsyncSendFailure(long, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 41, byte_offset: 328, target_rva: 0x61A00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 42, byte_offset: 336, target_rva: 0x675B0, target_id: Some("?ActualCancelCall@LRPC_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"), target_name: Some("protected: virtual void __cdecl LRPC_CCALL::ActualCancelCall(enum tagLrpcCallStates, class LRPC_CASSOCIATION *, class LRPC_BASE_BINDING_HANDLE *, class LRPC_FAST_CAUSAL_FLOW *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 43, byte_offset: 344, target_rva: 0x61910, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 44, byte_offset: 352, target_rva: 0x63220, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 45, byte_offset: 360, target_rva: 0x6A1F0, target_id: Some("?GetPresentationContext@LRPC_CCALL@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_CCALL::GetPresentationContext(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 46, byte_offset: 368, target_rva: 0xBA690, target_id: Some("?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_CCALL::HandleCallbackSequence(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 47, byte_offset: 376, target_rva: 0x550F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 48, byte_offset: 384, target_rva: 0x54F90, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 49, byte_offset: 392, target_rva: 0x56350, target_id: Some("?Bind@LRPC_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_BIND_CCALL::Bind(int, unsigned long, int, class LRPC_BINDING *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 50, byte_offset: 400, target_rva: 0x51CC0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEAF28, slot: 51, byte_offset: 408, target_rva: 0x62BF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0C8, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0C8, slot: 1, byte_offset: 8, target_rva: 0xB7EF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0C8, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0C8, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0C8, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0F0, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0F8, slot: 0, byte_offset: 0, target_rva: 0xBAB70, target_id: Some("?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_SCALLBACK::IsLargeBufferInGetBuffer(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0F8, slot: 1, byte_offset: 8, target_rva: 0xBB0B0, target_id: Some("?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALLBACK::ReplyWithLargeData(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0F8, slot: 2, byte_offset: 16, target_rva: 0xBB190, target_id: Some("?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALLBACK::ReplyWithSmallData(struct _LRPC_REQUEST_MESSAGE *, struct _LRPC_RESPONSE_MESSAGE *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0F8, slot: 3, byte_offset: 24, target_rva: 0x6A110, target_id: Some("?PreDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CALLBACK::PreDispatch(union _LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0F8, slot: 4, byte_offset: 32, target_rva: 0x6A100, target_id: Some("?PostDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CALLBACK::PostDispatch(union _LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB0F8, slot: 5, byte_offset: 40, target_rva: 0xB9FD0, target_id: Some("?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_SCALLBACK::DealWithLargeResponse(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB128, slot: 0, byte_offset: 0, target_rva: 0x6A0F0, target_id: Some("?IsLargeBufferInGetBuffer@LRPC_CCALLBACK@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_CCALLBACK::IsLargeBufferInGetBuffer(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB128, slot: 1, byte_offset: 8, target_rva: 0xBAFC0, target_id: Some("?ReplyWithLargeData@LRPC_CCALLBACK@@UEAAJI@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALLBACK::ReplyWithLargeData(unsigned int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB128, slot: 2, byte_offset: 16, target_rva: 0xBB0D0, target_id: Some("?ReplyWithSmallData@LRPC_CCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALLBACK::ReplyWithSmallData(struct _LRPC_REQUEST_MESSAGE *, struct _LRPC_RESPONSE_MESSAGE *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB128, slot: 3, byte_offset: 24, target_rva: 0x6A120, target_id: Some("?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALLBACK::PreDispatch(union _LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB128, slot: 4, byte_offset: 32, target_rva: 0xBAC30, target_id: Some("?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_CCALLBACK::PostDispatch(union _LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB128, slot: 5, byte_offset: 40, target_rva: 0xB9E90, target_id: Some("?DealWithLargeResponse@LRPC_CCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"), target_name: Some("public: virtual long __cdecl LRPC_CCALLBACK::DealWithLargeResponse(struct _RPC_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB158, slot: 0, byte_offset: 0, target_rva: 0xB8370, target_id: Some("?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_PIPE_RECEIVER::KillPipe(long, int, int *, struct _LIST_ENTRY *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB158, slot: 1, byte_offset: 8, target_rva: 0x6A080, target_id: Some("?IsClientReceiver@LRPC_CLIENT_PIPE_RECEIVER@@UEAAHXZ"), target_name: Some("public: virtual int __cdecl LRPC_CLIENT_PIPE_RECEIVER::IsClientReceiver(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB168, slot: 0, byte_offset: 0, target_rva: 0xB83F0, target_id: Some("?KillPipe@LRPC_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"), target_name: Some("public: virtual void __cdecl LRPC_PIPE_SENDER::KillPipe(long, int, int *, class LRPC_SEND_PIPE_BUFFER_DESCRIPTOR * *, struct _LIST_ENTRY *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB168, slot: 1, byte_offset: 8, target_rva: 0xB8060, target_id: Some("?CanSendThisBuffer@LRPC_PIPE_SENDER@@MEAAHK@Z"), target_name: Some("protected: virtual int __cdecl LRPC_PIPE_SENDER::CanSendThisBuffer(unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB168, slot: 2, byte_offset: 16, target_rva: 0x6A0C0, target_id: Some("?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"), target_name: Some("private: virtual void __cdecl LRPC_PIPE_SENDER::PreinitRequestAlpcHeaders(struct _LRPC_REQUEST_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB168, slot: 3, byte_offset: 24, target_rva: 0x6A070, target_id: Some("?HandlePipeAckBuffer@LRPC_PIPE_SENDER@@EEAAJPEAU_LRPC_PIPE_ACK@@@Z"), target_name: Some("private: virtual long __cdecl LRPC_PIPE_SENDER::HandlePipeAckBuffer(struct _LRPC_PIPE_ACK *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB168, slot: 4, byte_offset: 32, target_rva: 0xB7F50, target_id: Some("?AllocateSentPipeChunkInfo@LRPC_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"), target_name: Some("private: virtual class LRPC_SENT_PIPE_BUFFER_INFO * __cdecl LRPC_PIPE_SENDER::AllocateSentPipeChunkInfo(uint64_t, unsigned long, void *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB168, slot: 5, byte_offset: 40, target_rva: 0x6A0A0, target_id: Some("?IsClientSender@LRPC_PIPE_SENDER@@EEAAHXZ"), target_name: Some("private: virtual int __cdecl LRPC_PIPE_SENDER::IsClientSender(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB198, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB198, slot: 1, byte_offset: 8, target_rva: 0xBCA00, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB198, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB198, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB198, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB1C0, slot: 0, byte_offset: 0, target_rva: 0x698F0, target_id: Some("?DoNothing@GENERIC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB1C0, slot: 1, byte_offset: 8, target_rva: 0xC1DE0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB1C0, slot: 2, byte_offset: 16, target_rva: 0x69AC0, target_id: Some("?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"), target_name: Some("public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB1C0, slot: 3, byte_offset: 24, target_rva: 0x5E450, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB1C0, slot: 4, byte_offset: 32, target_rva: 0x18DF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB1C0, slot: 5, byte_offset: 40, target_rva: 0xC2700, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB1C0, slot: 6, byte_offset: 48, target_rva: 0x6A680, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB1C0, slot: 7, byte_offset: 56, target_rva: 0xC28D0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB200, slot: 0, byte_offset: 0, target_rva: 0x76EF0, target_id: Some("?Dispatch@NDR_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_FREE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB208, slot: 0, byte_offset: 0, target_rva: 0xC4C60, target_id: Some("?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB210, slot: 0, byte_offset: 0, target_rva: 0x771A0, target_id: Some("?Dispatch@NDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB218, slot: 0, byte_offset: 0, target_rva: 0xC5EC0, target_id: Some("?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB220, slot: 0, byte_offset: 0, target_rva: 0xC58E0, target_id: Some("?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB228, slot: 0, byte_offset: 0, target_rva: 0xC99E0, target_id: Some("?Dispatch@NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_MEMSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB230, slot: 0, byte_offset: 0, target_rva: 0xC9C50, target_id: Some("?Dispatch@NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB238, slot: 0, byte_offset: 0, target_rva: 0xCB260, target_id: Some("?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_CONVERT_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 0, byte_offset: 0, target_rva: 0x6A720, target_id: Some("?GetPipeDesc@NDR_PIPE_HELPER32@@UEAAPEAU_NDR_PIPE_DESC@@XZ"), target_name: Some("public: virtual struct _NDR_PIPE_DESC * __cdecl NDR_PIPE_HELPER32::GetPipeDesc(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 1, byte_offset: 8, target_rva: 0xCEC20, target_id: Some("?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::InitParamEnum(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 2, byte_offset: 16, target_rva: 0xCEBF0, target_id: Some("?GotoNextParam@NDR_PIPE_HELPER32@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::GotoNextParam(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 3, byte_offset: 24, target_rva: 0xCEB90, target_id: Some("?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl NDR_PIPE_HELPER32::GetParamPipeFlags(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 4, byte_offset: 32, target_rva: 0x6A6F0, target_id: Some("?GetParamTypeFormat@NDR_PIPE_HELPER32@@UEAAPEBEXZ"), target_name: Some("public: virtual unsigned char const * __cdecl NDR_PIPE_HELPER32::GetParamTypeFormat(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 5, byte_offset: 40, target_rva: 0x6A6D0, target_id: Some("?GetParamArgument@NDR_PIPE_HELPER32@@UEAAPEADXZ"), target_name: Some("public: virtual char * __cdecl NDR_PIPE_HELPER32::GetParamArgument(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 6, byte_offset: 48, target_rva: 0xCEC40, target_id: Some("?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::InitPipeStateWithType(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 7, byte_offset: 56, target_rva: 0xCED50, target_id: Some("?MarshallType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::MarshallType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 8, byte_offset: 64, target_rva: 0xD1030, target_id: Some("?UnmarshallType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::UnmarshallType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 9, byte_offset: 72, target_rva: 0xCEA30, target_id: Some("?BufferSizeType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::BufferSizeType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 10, byte_offset: 80, target_rva: 0xCEAE0, target_id: Some("?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::ConvertType(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 11, byte_offset: 88, target_rva: 0xCE9F0, target_id: Some("?BufferSizeChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::BufferSizeChunkCounter(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 12, byte_offset: 96, target_rva: 0xD0F90, target_id: Some("?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::UnmarshallChunkCounter(struct _NDR_PIPE_MESSAGE *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 13, byte_offset: 104, target_rva: 0xCED00, target_id: Some("?MarshallChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::MarshallChunkCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 14, byte_offset: 112, target_rva: 0x6A6C0, target_id: Some("?BufferSizeChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::BufferSizeChunkTailCounter(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 15, byte_offset: 120, target_rva: 0x6A740, target_id: Some("?MarshallChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER32::MarshallChunkTailCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 16, byte_offset: 128, target_rva: 0x6A750, target_id: Some("?VerifyChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::VerifyChunkTailCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB240, slot: 17, byte_offset: 136, target_rva: 0x6A730, target_id: Some("?HasChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER32::HasChunkTailCounter(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 0, byte_offset: 0, target_rva: 0x6A840, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 1, byte_offset: 8, target_rva: 0x6A8A0, target_id: Some("?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::PrepareConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 2, byte_offset: 16, target_rva: 0x6A830, target_id: Some("?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::CompleteConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 3, byte_offset: 24, target_rva: 0xD3000, target_id: Some("?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("private: virtual long __cdecl WS_SAN_CLIENT_CONNECTION::Receive(void *, void *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 4, byte_offset: 32, target_rva: 0xD3120, target_id: Some("?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("private: virtual long __cdecl WS_SAN_CLIENT_CONNECTION::Send(void *, void const *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 5, byte_offset: 40, target_rva: 0x5F8F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 6, byte_offset: 48, target_rva: 0x6EBF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 7, byte_offset: 56, target_rva: 0xD3820, target_id: Some("?TurnOnKeepAlivesTemp@WS_CONNECTION@@UEAAJPEAXHKK@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::TurnOnKeepAlivesTemp(void *, int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB2D0, slot: 8, byte_offset: 64, target_rva: 0xD3020, target_id: Some("?RestoreKeepAlivesIfNecessary@WS_CONNECTION@@UEAAJPEAXH@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::RestoreKeepAlivesIfNecessary(void *, int)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 0, byte_offset: 0, target_rva: 0x6A840, target_id: Some("?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_ASYNC_OBJECT::DoNothing(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 1, byte_offset: 8, target_rva: 0x6A8A0, target_id: Some("?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::PrepareConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 2, byte_offset: 16, target_rva: 0x6A830, target_id: Some("?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"), target_name: Some("public: virtual void __cdecl BASE_CONNECTION::CompleteConnectionRelocation(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 3, byte_offset: 24, target_rva: 0xD2FD0, target_id: Some("?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::Receive(void *, void *, unsigned long, unsigned long *, struct _OVERLAPPED *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 4, byte_offset: 32, target_rva: 0x6E040, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 5, byte_offset: 40, target_rva: 0x5F8F0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 6, byte_offset: 48, target_rva: 0x6EBF0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 7, byte_offset: 56, target_rva: 0xD3820, target_id: Some("?TurnOnKeepAlivesTemp@WS_CONNECTION@@UEAAJPEAXHKK@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::TurnOnKeepAlivesTemp(void *, int, unsigned long, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 8, byte_offset: 64, target_rva: 0xD3020, target_id: Some("?RestoreKeepAlivesIfNecessary@WS_CONNECTION@@UEAAJPEAXH@Z"), target_name: Some("public: virtual long __cdecl WS_CONNECTION::RestoreKeepAlivesIfNecessary(void *, int)"), ambiguous: false, this_adjustment: None },
     VTableSlot { table_rva: 0xEB318, slot: 9, byte_offset: 72, target_rva: 0xDE250, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xEB318, slot: 10, byte_offset: 80, target_rva: 0xDDF30, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xEB318, slot: 11, byte_offset: 88, target_rva: 0xDD090, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xEB318, slot: 12, byte_offset: 96, target_rva: 0xD9D60, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
     VTableSlot { table_rva: 0xEB318, slot: 13, byte_offset: 104, target_rva: 0xDE480, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB318, slot: 14, byte_offset: 112, target_rva: 0x571C0, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3A0, slot: 0, byte_offset: 0, target_rva: 0xD6D70, target_id: Some("?Dispatch@NDR64_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3A8, slot: 0, byte_offset: 0, target_rva: 0xD6D30, target_id: Some("?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 0, byte_offset: 0, target_rva: 0x69E60, target_id: Some("?GetPipeDesc@NDR_PIPE_HELPER64@@UEAAPEAU_NDR_PIPE_DESC@@XZ"), target_name: Some("public: virtual struct _NDR_PIPE_DESC * __cdecl NDR_PIPE_HELPER64::GetPipeDesc(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 1, byte_offset: 8, target_rva: 0xCEC00, target_id: Some("?InitParamEnum@NDR_PIPE_HELPER64@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::InitParamEnum(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 2, byte_offset: 16, target_rva: 0xD7300, target_id: Some("?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::GotoNextParam(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 3, byte_offset: 24, target_rva: 0xD72A0, target_id: Some("?GetParamPipeFlags@NDR_PIPE_HELPER64@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl NDR_PIPE_HELPER64::GetParamPipeFlags(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 4, byte_offset: 32, target_rva: 0x6A0B0, target_id: Some("?GetParamTypeFormat@NDR_PIPE_HELPER64@@UEAAPEBEXZ"), target_name: Some("public: virtual unsigned char const * __cdecl NDR_PIPE_HELPER64::GetParamTypeFormat(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 5, byte_offset: 40, target_rva: 0x6A090, target_id: Some("?GetParamArgument@NDR_PIPE_HELPER64@@UEAAPEADXZ"), target_name: Some("public: virtual char * __cdecl NDR_PIPE_HELPER64::GetParamArgument(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 6, byte_offset: 48, target_rva: 0xD7330, target_id: Some("?InitPipeStateWithType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::InitPipeStateWithType(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 7, byte_offset: 56, target_rva: 0xD7450, target_id: Some("?MarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::MarshallType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 8, byte_offset: 64, target_rva: 0xD7600, target_id: Some("?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::UnmarshallType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 9, byte_offset: 72, target_rva: 0xD7200, target_id: Some("?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::BufferSizeType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 10, byte_offset: 80, target_rva: 0x6A080, target_id: Some("?ConvertType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::ConvertType(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 11, byte_offset: 88, target_rva: 0xD71A0, target_id: Some("?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::BufferSizeChunkCounter(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 12, byte_offset: 96, target_rva: 0xD75A0, target_id: Some("?UnmarshallChunkCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::UnmarshallChunkCounter(struct _NDR_PIPE_MESSAGE *, unsigned long *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 13, byte_offset: 104, target_rva: 0xD73B0, target_id: Some("?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::MarshallChunkCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 14, byte_offset: 112, target_rva: 0xD71E0, target_id: Some("?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::BufferSizeChunkTailCounter(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 15, byte_offset: 120, target_rva: 0xD7400, target_id: Some("?MarshallChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::MarshallChunkTailCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 16, byte_offset: 128, target_rva: 0xD7680, target_id: Some("?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::VerifyChunkTailCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB3B0, slot: 17, byte_offset: 136, target_rva: 0x6A0D0, target_id: Some("?HasChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::HasChunkTailCounter(void)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB440, slot: 0, byte_offset: 0, target_rva: 0xD7720, target_id: Some("?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB448, slot: 0, byte_offset: 0, target_rva: 0xD7920, target_id: Some("?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
-    VTableSlot { table_rva: 0xEB450, slot: 0, byte_offset: 0, target_rva: 0xD7A30, target_id: Some("?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB318, slot: 14, byte_offset: 112, target_rva: 0x57A80, target_id: None, target_name: None, ambiguous: true, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3A0, slot: 0, byte_offset: 0, target_rva: 0xD6D90, target_id: Some("?Dispatch@NDR64_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3A8, slot: 0, byte_offset: 0, target_rva: 0xD6D50, target_id: Some("?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 0, byte_offset: 0, target_rva: 0x6A720, target_id: Some("?GetPipeDesc@NDR_PIPE_HELPER64@@UEAAPEAU_NDR_PIPE_DESC@@XZ"), target_name: Some("public: virtual struct _NDR_PIPE_DESC * __cdecl NDR_PIPE_HELPER64::GetPipeDesc(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 1, byte_offset: 8, target_rva: 0xCEC20, target_id: Some("?InitParamEnum@NDR_PIPE_HELPER64@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::InitParamEnum(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 2, byte_offset: 16, target_rva: 0xD7320, target_id: Some("?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::GotoNextParam(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 3, byte_offset: 24, target_rva: 0xD72C0, target_id: Some("?GetParamPipeFlags@NDR_PIPE_HELPER64@@UEAAGXZ"), target_name: Some("public: virtual unsigned short __cdecl NDR_PIPE_HELPER64::GetParamPipeFlags(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 4, byte_offset: 32, target_rva: 0x6A970, target_id: Some("?GetParamTypeFormat@NDR_PIPE_HELPER64@@UEAAPEBEXZ"), target_name: Some("public: virtual unsigned char const * __cdecl NDR_PIPE_HELPER64::GetParamTypeFormat(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 5, byte_offset: 40, target_rva: 0x6A950, target_id: Some("?GetParamArgument@NDR_PIPE_HELPER64@@UEAAPEADXZ"), target_name: Some("public: virtual char * __cdecl NDR_PIPE_HELPER64::GetParamArgument(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 6, byte_offset: 48, target_rva: 0xD7350, target_id: Some("?InitPipeStateWithType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::InitPipeStateWithType(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 7, byte_offset: 56, target_rva: 0xD7470, target_id: Some("?MarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::MarshallType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 8, byte_offset: 64, target_rva: 0xD7620, target_id: Some("?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::UnmarshallType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 9, byte_offset: 72, target_rva: 0xD7220, target_id: Some("?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::BufferSizeType(struct _NDR_PIPE_MESSAGE *, unsigned char *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 10, byte_offset: 80, target_rva: 0x6A940, target_id: Some("?ConvertType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::ConvertType(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 11, byte_offset: 88, target_rva: 0xD71C0, target_id: Some("?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::BufferSizeChunkCounter(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 12, byte_offset: 96, target_rva: 0xD75C0, target_id: Some("?UnmarshallChunkCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::UnmarshallChunkCounter(struct _NDR_PIPE_MESSAGE *, unsigned long *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 13, byte_offset: 104, target_rva: 0xD73D0, target_id: Some("?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::MarshallChunkCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 14, byte_offset: 112, target_rva: 0xD7200, target_id: Some("?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::BufferSizeChunkTailCounter(struct _NDR_PIPE_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 15, byte_offset: 120, target_rva: 0xD7420, target_id: Some("?MarshallChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual void __cdecl NDR_PIPE_HELPER64::MarshallChunkTailCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 16, byte_offset: 128, target_rva: 0xD76A0, target_id: Some("?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::VerifyChunkTailCounter(struct _NDR_PIPE_MESSAGE *, unsigned long)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB3B0, slot: 17, byte_offset: 136, target_rva: 0x6A990, target_id: Some("?HasChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NXZ"), target_name: Some("public: virtual bool __cdecl NDR_PIPE_HELPER64::HasChunkTailCounter(void)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB440, slot: 0, byte_offset: 0, target_rva: 0xD7740, target_id: Some("?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB448, slot: 0, byte_offset: 0, target_rva: 0xD7940, target_id: Some("?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
+    VTableSlot { table_rva: 0xEB450, slot: 0, byte_offset: 0, target_rva: 0xD7A50, target_id: Some("?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"), target_name: Some("public: virtual void __cdecl NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch(struct _MIDL_STUB_MESSAGE *)"), ambiguous: false, this_adjustment: None },
 ];
 
 /// Reads a raw function pointer from an object's primary vftable.
@@ -1806,834 +1806,6 @@ pub unsafe fn OSF_CCALL_vslot_35_BindingHandleIsDestroyed(this: *mut c_void) -> 
     let target = unsafe { raw_object_slot(this.cast(), 35) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
-}
-
-/// Slot 0: public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_0_DoNothing(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 1: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_1_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 2: public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_2_ProcessSendComplete(this: *mut c_void, p0: i32, p1: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, i32, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 3: public: virtual void __cdecl OSF_SCONNECTION::FreeObject(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_3_FreeObject(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 5: public: virtual long __cdecl OSF_SCONNECTION::TransSend(void *, unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_5_TransSend(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 6: public: virtual long __cdecl OSF_SCONNECTION::TransAsyncSend(void *, unsigned int, void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_6_TransAsyncSend(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 7: public: virtual long __cdecl OSF_SCONNECTION::TransAsyncReceive(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_7_TransAsyncReceive(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 8: public: virtual void __cdecl OSF_SCONNECTION::TransFreeBuffer(void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_8_TransFreeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 9: public: virtual void __cdecl OSF_SCONNECTION::InqTransportType(unsigned int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCONNECTION_vslot_9_InqTransportType(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 0: public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_0_DoNothing(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 1: multiple names share this proven ABI signature
-/// Identity ambiguity: true; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_1_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 2: public: virtual void __cdecl OSF_SCALL::ProcessSendComplete(long, unsigned char *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_2_ProcessSendComplete(this: *mut c_void, p0: i32, p1: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, i32, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 3: public: virtual void __cdecl OSF_SCALL::FreeObject(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_3_FreeObject(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 4: public: virtual void __cdecl OSF_SCALL::RemoveReference(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_4_RemoveReference(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 5: public: virtual long __cdecl OSF_SCALL::SendReceive(struct _RPC_MESSAGE *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_5_SendReceive(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 6: public: virtual long __cdecl OSF_SCALL::Send(struct _RPC_MESSAGE *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_6_Send(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 7: public: virtual long __cdecl OSF_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_7_Receive(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 8: public: virtual long __cdecl OSF_SCALL::AsyncSend(struct _RPC_MESSAGE *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_8_AsyncSend(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 9: public: virtual long __cdecl OSF_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_9_AsyncReceive(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 10: public: virtual long __cdecl OSF_SCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_10_SetAsyncHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 11: public: virtual long __cdecl OSF_SCALL::AbortAsyncCall(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_11_AbortAsyncCall(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 12: public: virtual long __cdecl CALL::GetCallStatus(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_12_GetCallStatus(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 13: public: virtual long __cdecl OSF_SCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_13_NegotiateTransferSyntax(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 14: public: virtual long __cdecl OSF_SCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_14_GetBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 14) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 15: public: virtual void __cdecl OSF_SCALL::FreeBuffer(struct _RPC_MESSAGE *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_15_FreeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 15) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 16: public: virtual void __cdecl OSF_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_16_FreePipeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 17: public: virtual long __cdecl OSF_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_17_ReallocPipeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 17) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 18: public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_18_BindingCopy(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 18) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 19: public: virtual int __cdecl OSF_SCALL::IsSyncCall(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_19_IsSyncCall(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 19) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 20: public: virtual void __cdecl CALL::ProcessEvent(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_20_ProcessEvent(this: *mut c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 20) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 21: public: virtual long __cdecl CALL::CancelAsyncCall(int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_21_CancelAsyncCall(this: *mut c_void, p0: i32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 21) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, i32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 22: public: virtual void __cdecl CALL::ProcessResponse(int)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_22_ProcessResponse(this: *mut c_void, p0: i32) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 22) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, i32) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 23: public: virtual long __cdecl OSF_SCALL::Cancel(void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_23_Cancel(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 23) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 24: public: virtual unsigned int __cdecl OSF_SCALL::TestCancel(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_24_TestCancel(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 24) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 25: public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_25_FreeAPCInfo(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 25) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 27: public: virtual long __cdecl OSF_SCALL::InqSecurityContext(void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_27_InqSecurityContext(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 27) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 28: public: virtual long __cdecl OSF_SCALL::InqSecurityContextKeyInfo(void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_28_InqSecurityContextKeyInfo(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 28) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 29: public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_29_SetSystemHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u8, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 29) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u8, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3) }
-}
-
-/// Slot 30: public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_30_GetSystemHandle(this: *mut c_void, p0: u32, p1: u8, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 30) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32, u8, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3) }
-}
-
-/// Slot 31: public: virtual int __cdecl CALL::IsSystemHandleSet(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_31_IsSystemHandleSet(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 31) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 32: public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_32_CleanupSystemHandles(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 32) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 33: public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_33_GenerateCorrelationID(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 33) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 34: public: virtual unsigned short __cdecl OSF_SCALL::InquireProcNum(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_34_InquireProcNum(this: *mut c_void) -> u16 {
-    let target = unsafe { raw_object_slot(this.cast(), 34) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u16 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 35: public: virtual void __cdecl OSF_SCALL::InquireIfUuid(struct _GUID *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_35_InquireIfUuid(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 35) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 36: public: virtual class RPC_INTERFACE * __cdecl OSF_SCALL::GetInterface(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_36_GetInterface(this: *mut c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 36) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 37: public: virtual unsigned long __cdecl OSF_SCALL::GetAssociationID(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_37_GetAssociationID(this: *mut c_void) -> u32 {
-    let target = unsafe { raw_object_slot(this.cast(), 37) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 38: public: virtual void __cdecl OSF_SCALL::InquireObjectUuid(class RPC_UUID *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_38_InquireObjectUuid(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 38) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 39: public: virtual long __cdecl OSF_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_39_InquireAuthClient(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 39) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2, p3, p4, p5) }
-}
-
-/// Slot 40: public: virtual long __cdecl OSF_SCALL::InquireCallAttributes(void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_40_InquireCallAttributes(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 40) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 41: public: virtual long __cdecl OSF_SCALL::ImpersonateClient(unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_41_ImpersonateClient(this: *mut c_void, p0: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 41) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 42: public: virtual long __cdecl OSF_SCALL::RevertToSelf(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_42_RevertToSelf(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 42) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 43: public: virtual long __cdecl SCALL::ImpersonateClientContainer(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_43_ImpersonateClientContainer(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 43) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 44: public: virtual long __cdecl SCALL::RevertContainerImpersonation(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_44_RevertContainerImpersonation(this: *mut c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 44) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 45: public: virtual long __cdecl OSF_SCALL::GetAssociationContextCollection(class ContextCollection * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_45_GetAssociationContextCollection(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 45) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 46: public: virtual long __cdecl OSF_SCALL::ToStringBinding(unsigned short * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_46_ToStringBinding(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 46) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 47: public: virtual long __cdecl OSF_SCALL::IsClientLocal(unsigned int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_47_IsClientLocal(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 47) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 48: public: virtual void __cdecl OSF_SCALL::IsClientDisconnected(int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_48_IsClientDisconnected(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 48) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 49: public: virtual long __cdecl OSF_SCALL::ConvertToServerBinding(void * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_49_ConvertToServerBinding(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 49) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 50: public: virtual void __cdecl OSF_SCALL::InqTransportType(unsigned int *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_50_InqTransportType(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 50) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 51: public: virtual long __cdecl OSF_SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_51_InqClientTransportIdentity(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 51) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 52: public: virtual class RPC_INTERFACE * __cdecl OSF_SCALL::GetCurrentInterface(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_52_GetCurrentInterface(this: *mut c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 52) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 53: public: virtual long __cdecl OSF_SCALL::FindOrCreateCacheEntry(class RPC_INTERFACE *, class SecurityCacheEntry * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_53_FindOrCreateCacheEntry(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 53) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 54: public: virtual void __cdecl SCALL::ReleaseCacheEntry(class SecurityCacheEntry *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_54_ReleaseCacheEntry(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 54) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 55: public: virtual long __cdecl OSF_SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_55_FindOrCreateAuditCacheEntry(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 55) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1) }
-}
-
-/// Slot 56: public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_56_ReleaseAuditCacheEntry(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 56) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 58: public: virtual long __cdecl OSF_SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_58_TurnOnOffKeepAlives(this: *mut c_void, p0: i32, p1: u32, p2: u32) -> i32 {
-    let target = unsafe { raw_object_slot(this.cast(), 58) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, i32, u32, u32) -> i32 = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0, p1, p2) }
-}
-
-/// Slot 60: public: virtual void __cdecl OSF_SCALL::PerformDelayedDispatch(long)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_60_PerformDelayedDispatch(this: *mut c_void, p0: i32) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 60) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, i32) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
-}
-
-/// Slot 61: public: virtual void * __cdecl OSF_SCALL::GetTransportSecurityDescriptor(void)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_61_GetTransportSecurityDescriptor(this: *mut c_void) -> *mut ::core::ffi::c_void {
-    let target = unsafe { raw_object_slot(this.cast(), 61) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
-    unsafe { function(this) }
-}
-
-/// Slot 62: public: virtual void __cdecl OSF_SCALL::TransFreeBuffer(void *)
-/// Identity ambiguity: false; ABI-equivalent candidates: true.
-///
-/// # Safety
-/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
-#[inline]
-pub unsafe fn OSF_SCALL_vslot_62_TransFreeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
-    let target = unsafe { raw_object_slot(this.cast(), 62) }.expect("null object or vftable slot");
-    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
-    unsafe { function(this, p0) }
 }
 
 /// Slot 0: public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)
@@ -3582,6 +2754,834 @@ pub unsafe fn OSF_BINDING_HANDLE_vslot_45_AddReference(this: *mut c_void) -> () 
     let target = unsafe { raw_object_slot(this.cast(), 45) }.expect("null object or vftable slot");
     let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
     unsafe { function(this) }
+}
+
+/// Slot 0: public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_0_DoNothing(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 1: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_1_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 2: public: virtual void __cdecl REFERENCED_OBJECT::ProcessSendComplete(long, unsigned char *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_2_ProcessSendComplete(this: *mut c_void, p0: i32, p1: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, i32, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 3: public: virtual void __cdecl OSF_SCONNECTION::FreeObject(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_3_FreeObject(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 5: public: virtual long __cdecl OSF_SCONNECTION::TransSend(void *, unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_5_TransSend(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 6: public: virtual long __cdecl OSF_SCONNECTION::TransAsyncSend(void *, unsigned int, void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_6_TransAsyncSend(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32, p2: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 7: public: virtual long __cdecl OSF_SCONNECTION::TransAsyncReceive(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_7_TransAsyncReceive(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 8: public: virtual void __cdecl OSF_SCONNECTION::TransFreeBuffer(void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_8_TransFreeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 9: public: virtual void __cdecl OSF_SCONNECTION::InqTransportType(unsigned int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCONNECTION_vslot_9_InqTransportType(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 0: public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_0_DoNothing(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 0) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 1: multiple names share this proven ABI signature
+/// Identity ambiguity: true; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_1_abi_equivalent(this: *mut c_void, p0: u32) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 1) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 2: public: virtual void __cdecl OSF_SCALL::ProcessSendComplete(long, unsigned char *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_2_ProcessSendComplete(this: *mut c_void, p0: i32, p1: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 2) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, i32, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 3: public: virtual void __cdecl OSF_SCALL::FreeObject(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_3_FreeObject(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 3) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 4: public: virtual void __cdecl OSF_SCALL::RemoveReference(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_4_RemoveReference(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 4) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 5: public: virtual long __cdecl OSF_SCALL::SendReceive(struct _RPC_MESSAGE *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_5_SendReceive(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 5) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 6: public: virtual long __cdecl OSF_SCALL::Send(struct _RPC_MESSAGE *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_6_Send(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 6) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 7: public: virtual long __cdecl OSF_SCALL::Receive(struct _RPC_MESSAGE *, unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_7_Receive(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 7) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 8: public: virtual long __cdecl OSF_SCALL::AsyncSend(struct _RPC_MESSAGE *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_8_AsyncSend(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 8) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 9: public: virtual long __cdecl OSF_SCALL::AsyncReceive(struct _RPC_MESSAGE *, unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_9_AsyncReceive(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 9) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 10: public: virtual long __cdecl OSF_SCALL::SetAsyncHandle(struct _RPC_ASYNC_STATE *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_10_SetAsyncHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 10) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 11: public: virtual long __cdecl OSF_SCALL::AbortAsyncCall(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_11_AbortAsyncCall(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 11) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 12: public: virtual long __cdecl CALL::GetCallStatus(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_12_GetCallStatus(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 12) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 13: public: virtual long __cdecl OSF_SCALL::NegotiateTransferSyntax(struct _RPC_MESSAGE *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_13_NegotiateTransferSyntax(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 13) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 14: public: virtual long __cdecl OSF_SCALL::GetBuffer(struct _RPC_MESSAGE *, struct _GUID *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_14_GetBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 14) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 15: public: virtual void __cdecl OSF_SCALL::FreeBuffer(struct _RPC_MESSAGE *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_15_FreeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 15) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 16: public: virtual void __cdecl OSF_SCALL::FreePipeBuffer(struct _RPC_MESSAGE *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_16_FreePipeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 16) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 17: public: virtual long __cdecl OSF_SCALL::ReallocPipeBuffer(struct _RPC_MESSAGE *, unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_17_ReallocPipeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 17) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 18: public: virtual long __cdecl MESSAGE_OBJECT::BindingCopy(class BINDING_HANDLE * *, unsigned int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_18_BindingCopy(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 18) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 19: public: virtual int __cdecl OSF_SCALL::IsSyncCall(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_19_IsSyncCall(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 19) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 20: public: virtual void __cdecl CALL::ProcessEvent(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_20_ProcessEvent(this: *mut c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 20) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 21: public: virtual long __cdecl CALL::CancelAsyncCall(int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_21_CancelAsyncCall(this: *mut c_void, p0: i32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 21) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, i32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 22: public: virtual void __cdecl CALL::ProcessResponse(int)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_22_ProcessResponse(this: *mut c_void, p0: i32) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 22) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, i32) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 23: public: virtual long __cdecl OSF_SCALL::Cancel(void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_23_Cancel(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 23) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 24: public: virtual unsigned int __cdecl OSF_SCALL::TestCancel(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_24_TestCancel(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 24) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 25: public: virtual void __cdecl CALL::FreeAPCInfo(struct RPC_APC_INFO *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_25_FreeAPCInfo(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 25) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 27: public: virtual long __cdecl OSF_SCALL::InqSecurityContext(void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_27_InqSecurityContext(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 27) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 28: public: virtual long __cdecl OSF_SCALL::InqSecurityContextKeyInfo(void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_28_InqSecurityContextKeyInfo(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 28) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 29: public: virtual long __cdecl CALL::SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_29_SetSystemHandle(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: u8, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 29) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, u8, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3) }
+}
+
+/// Slot 30: public: virtual long __cdecl CALL::GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_30_GetSystemHandle(this: *mut c_void, p0: u32, p1: u8, p2: u32, p3: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 30) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32, u8, u32, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3) }
+}
+
+/// Slot 31: public: virtual int __cdecl CALL::IsSystemHandleSet(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_31_IsSystemHandleSet(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 31) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 32: public: virtual int __cdecl CALL::CleanupSystemHandles(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_32_CleanupSystemHandles(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 32) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 33: public: virtual void __cdecl CALL::GenerateCorrelationID(struct _GUID &)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_33_GenerateCorrelationID(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 33) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 34: public: virtual unsigned short __cdecl OSF_SCALL::InquireProcNum(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_34_InquireProcNum(this: *mut c_void) -> u16 {
+    let target = unsafe { raw_object_slot(this.cast(), 34) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u16 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 35: public: virtual void __cdecl OSF_SCALL::InquireIfUuid(struct _GUID *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_35_InquireIfUuid(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 35) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 36: public: virtual class RPC_INTERFACE * __cdecl OSF_SCALL::GetInterface(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_36_GetInterface(this: *mut c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 36) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 37: public: virtual unsigned long __cdecl OSF_SCALL::GetAssociationID(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_37_GetAssociationID(this: *mut c_void) -> u32 {
+    let target = unsafe { raw_object_slot(this.cast(), 37) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> u32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 38: public: virtual void __cdecl OSF_SCALL::InquireObjectUuid(class RPC_UUID *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_38_InquireObjectUuid(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 38) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 39: public: virtual long __cdecl OSF_SCALL::InquireAuthClient(void * *, unsigned short * *, unsigned long *, unsigned long *, unsigned long *, unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_39_InquireAuthClient(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void, p2: *mut ::core::ffi::c_void, p3: *mut ::core::ffi::c_void, p4: *mut ::core::ffi::c_void, p5: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 39) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2, p3, p4, p5) }
+}
+
+/// Slot 40: public: virtual long __cdecl OSF_SCALL::InquireCallAttributes(void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_40_InquireCallAttributes(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 40) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 41: public: virtual long __cdecl OSF_SCALL::ImpersonateClient(unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_41_ImpersonateClient(this: *mut c_void, p0: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 41) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 42: public: virtual long __cdecl OSF_SCALL::RevertToSelf(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_42_RevertToSelf(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 42) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 43: public: virtual long __cdecl SCALL::ImpersonateClientContainer(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_43_ImpersonateClientContainer(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 43) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 44: public: virtual long __cdecl SCALL::RevertContainerImpersonation(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_44_RevertContainerImpersonation(this: *mut c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 44) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 45: public: virtual long __cdecl OSF_SCALL::GetAssociationContextCollection(class ContextCollection * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_45_GetAssociationContextCollection(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 45) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 46: public: virtual long __cdecl OSF_SCALL::ToStringBinding(unsigned short * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_46_ToStringBinding(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 46) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 47: public: virtual long __cdecl OSF_SCALL::IsClientLocal(unsigned int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_47_IsClientLocal(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 47) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 48: public: virtual void __cdecl OSF_SCALL::IsClientDisconnected(int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_48_IsClientDisconnected(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 48) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 49: public: virtual long __cdecl OSF_SCALL::ConvertToServerBinding(void * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_49_ConvertToServerBinding(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 49) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 50: public: virtual void __cdecl OSF_SCALL::InqTransportType(unsigned int *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_50_InqTransportType(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 50) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 51: public: virtual long __cdecl OSF_SCALL::InqClientTransportIdentity(class RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_51_InqClientTransportIdentity(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 51) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 52: public: virtual class RPC_INTERFACE * __cdecl OSF_SCALL::GetCurrentInterface(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_52_GetCurrentInterface(this: *mut c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 52) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 53: public: virtual long __cdecl OSF_SCALL::FindOrCreateCacheEntry(class RPC_INTERFACE *, class SecurityCacheEntry * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_53_FindOrCreateCacheEntry(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 53) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 54: public: virtual void __cdecl SCALL::ReleaseCacheEntry(class SecurityCacheEntry *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_54_ReleaseCacheEntry(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 54) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 55: public: virtual long __cdecl OSF_SCALL::FindOrCreateAuditCacheEntry(class RPC_INTERFACE *, class AuditCacheEntry * *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_55_FindOrCreateAuditCacheEntry(this: *mut c_void, p0: *mut ::core::ffi::c_void, p1: *mut ::core::ffi::c_void) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 55) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void, *mut ::core::ffi::c_void) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1) }
+}
+
+/// Slot 56: public: virtual void __cdecl SCALL::ReleaseAuditCacheEntry(class AuditCacheEntry *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_56_ReleaseAuditCacheEntry(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 56) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 58: public: virtual long __cdecl OSF_SCALL::TurnOnOffKeepAlives(int, unsigned long, unsigned long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_58_TurnOnOffKeepAlives(this: *mut c_void, p0: i32, p1: u32, p2: u32) -> i32 {
+    let target = unsafe { raw_object_slot(this.cast(), 58) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, i32, u32, u32) -> i32 = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0, p1, p2) }
+}
+
+/// Slot 60: public: virtual void __cdecl OSF_SCALL::PerformDelayedDispatch(long)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_60_PerformDelayedDispatch(this: *mut c_void, p0: i32) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 60) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, i32) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
+}
+
+/// Slot 61: public: virtual void * __cdecl OSF_SCALL::GetTransportSecurityDescriptor(void)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_61_GetTransportSecurityDescriptor(this: *mut c_void) -> *mut ::core::ffi::c_void {
+    let target = unsafe { raw_object_slot(this.cast(), 61) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void) -> *mut ::core::ffi::c_void = unsafe { core::mem::transmute(target) };
+    unsafe { function(this) }
+}
+
+/// Slot 62: public: virtual void __cdecl OSF_SCALL::TransFreeBuffer(void *)
+/// Identity ambiguity: false; ABI-equivalent candidates: true.
+///
+/// # Safety
+/// `this` must be a live instance using the expected vftable and all arguments must satisfy the private ABI.
+#[inline]
+pub unsafe fn OSF_SCALL_vslot_62_TransFreeBuffer(this: *mut c_void, p0: *mut ::core::ffi::c_void) -> () {
+    let target = unsafe { raw_object_slot(this.cast(), 62) }.expect("null object or vftable slot");
+    let function: unsafe extern "C" fn(*mut c_void, *mut ::core::ffi::c_void) -> () = unsafe { core::mem::transmute(target) };
+    unsafe { function(this, p0) }
 }
 
 /// Slot 0: public: virtual void __cdecl GENERIC_OBJECT::DoNothing(void)
