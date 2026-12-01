@@ -6,7 +6,6 @@
 {"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ","symbol_ids":["?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"]}
 {"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z","symbol_ids":["?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z","LrpcPrepareMachineAccountSid"]}
 {"@id":"?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z","symbol_ids":["?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"]}
-{"@id":"?NdrStubCall2Heap@@YAJPEAX0PEAU_RPC_MESSAGE@@PEAK@Z","symbol_ids":["?NdrStubCall2Heap@@YAJPEAX0PEAU_RPC_MESSAGE@@PEAK@Z"]}
 {"@id":"?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpFreeOlePointer"]}
 {"@id":"?ProcessCausalFlowGapSingle@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOW_ELEMENT@@HPEAVLRPC_SCAUSAL_FLOW@@@Z","symbol_ids":["?ProcessCausalFlowGapSingle@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOW_ELEMENT@@HPEAVLRPC_SCAUSAL_FLOW@@@Z"]}
 {"@id":"?SupportedPContext@OSF_CCONNECTION@@QEAAHPEAHH0@Z","symbol_ids":["?SupportedPContext@OSF_CCONNECTION@@QEAAHPEAHH0@Z"]}

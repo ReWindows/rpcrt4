@@ -13,5 +13,4 @@
 {"@id":"NdrGetSimpleTypeMemorySize","symbol_ids":["NdrGetSimpleTypeMemorySize"]}
 {"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0","symbol_ids":["`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"]}
 {"@id":"`Ndr64StubWorker'::`1'::fin$3","symbol_ids":["`Ndr64StubWorker'::`1'::fin$3"]}
-{"@id":"`NdrStubCall2Heap'::`1'::fin$3","symbol_ids":["`NdrStubCall2Heap'::`1'::fin$3"]}
 {"@id":"memcmp","symbol_ids":["memcmp"]}

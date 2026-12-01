@@ -13,4 +13,3 @@
 {"@id":"NdrAsyncServerCall","symbol_ids":["NdrAsyncServerCall"]}
 {"@id":"NdrConvert","symbol_ids":["NdrConvert"]}
 {"@id":"NdrMesTypeAlignSize2","symbol_ids":["NdrMesTypeAlignSize2"]}
-{"@id":"`NdrStubCall2Heap'::`1'::filt$0","symbol_ids":["`NdrStubCall2Heap'::`1'::filt$0"]}
