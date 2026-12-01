@@ -6,13 +6,13 @@
 {"/rva":410912,"/size":0,"/vaddr":6442861856,"@id":"?SafeAllocFreeProc@@YAXPEAX@Z"}
 {"/rva":667384,"/size":112,"/vaddr":6443118328,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
 {"/rva":201032,"/size":32,"/vaddr":6442651976,"@id":"?UnregisterForCancels@THREAD@@QEAAXXZ"}
-{"/rva":994624,"/size":0,"/vaddr":6443445568,"@id":"HV_GUID_LOOPBACK"}
+{"/rva":994640,"/size":0,"/vaddr":6443445584,"@id":"HV_GUID_LOOPBACK"}
 {"/procedure_size":851,"/rva":350576,"/size":851,"/vaddr":6442801520,"@id":"NMP_ServerListen"}
 {"/procedure_size":185,"/rva":35904,"/size":185,"/vaddr":6442486848,"@id":"Ndr64RangeUnmarshall"}
 {"/procedure_size":900,"/rva":311868,"/size":900,"/vaddr":6442762812,"@id":"OSF_CCALL::FastSendReceive"}
 {"/rva":325328,"/size":160,"/vaddr":6442776272,"@id":"RpcServerUseProtseqW"}
 {"/rva":346540,"/size":444,"/vaddr":6442797484,"@id":"RpcpGenerateEpmGroupRegistrationId"}
 {"/procedure_size":532,"/rva":446392,"/size":532,"/vaddr":6442897336,"@id":"SECURITY_CONTEXT::AcceptFirstTime"}
-{"/rva":1063008,"/size":0,"/vaddr":6443513952,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rpc_ssl_l1_1_0_dll"}
-{"/rva":970848,"/size":0,"/vaddr":6443421792,"@id":"__imp_InitializeAcl"}
-{"/rva":970208,"/size":0,"/vaddr":6443421152,"@id":"__imp_RegCloseKey"}
+{"/rva":1063024,"/size":0,"/vaddr":6443513968,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rpc_ssl_l1_1_0_dll"}
+{"/rva":970864,"/size":0,"/vaddr":6443421808,"@id":"__imp_InitializeAcl"}
+{"/rva":970224,"/size":0,"/vaddr":6443421168,"@id":"__imp_RegCloseKey"}

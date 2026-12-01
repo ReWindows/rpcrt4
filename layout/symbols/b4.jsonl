@@ -17,5 +17,5 @@
 {"/procedure_size":452,"/rva":318372,"/size":452,"/vaddr":6442769316,"@id":"NotificationSubscriptionInformation::TestAndAddNotification"}
 {"/rva":394160,"/size":88,"/vaddr":6442845104,"@id":"RpcErrorStartEnumeration"}
 {"/rva":416448,"/size":80,"/vaddr":6442867392,"@id":"RpcMgmtSetCancelTimeout"}
-{"/rva":1085348,"/size":0,"/vaddr":6443536292,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
+{"/rva":1085364,"/size":0,"/vaddr":6443536308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
 {"/rva":1159304,"/size":0,"/vaddr":6443610248,"@id":"__imp_SspiGetComputerNameForSPN"}

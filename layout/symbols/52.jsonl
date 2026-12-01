@@ -10,8 +10,8 @@
 {"/rva":439884,"/size":0,"/vaddr":6442890828,"@id":"?UpdateStatsIfNecessary@BCache2Stats@@QEAAXXZ"}
 {"/rva":465148,"/size":0,"/vaddr":6442916092,"@id":"IsGetLocalVmAliasNamePresent"}
 {"/procedure_size":708,"/rva":344176,"/size":708,"/vaddr":6442795120,"@id":"RPCP_INTERFACE_GROUP::RPCP_INTERFACE_GROUP"}
-{"/rva":992144,"/size":0,"/vaddr":6443443088,"@id":"SE_AUDITID_ETW_RPC_INBOUND_CALL"}
+{"/rva":992160,"/size":0,"/vaddr":6443443104,"@id":"SE_AUDITID_ETW_RPC_INBOUND_CALL"}
 {"/procedure_size":176,"/rva":458968,"/size":176,"/vaddr":6442909912,"@id":"TransportProtocol::OpenAddressChangeRequestSocket"}
-{"/rva":1084968,"/size":0,"/vaddr":6443535912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
-{"/rva":970400,"/size":0,"/vaddr":6443421344,"@id":"__imp_SetEvent"}
+{"/rva":1084984,"/size":0,"/vaddr":6443535928,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":970416,"/size":0,"/vaddr":6443421360,"@id":"__imp_SetEvent"}
 {"/procedure_size":57,"/rva":503808,"/size":57,"/vaddr":6442954752,"@id":"`NdrpValidateMesHandle'::`1'::filt$0"}

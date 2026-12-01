@@ -1,5 +1,5 @@
 {"/rva":752120,"/size":100,"/vaddr":6443203064,"@id":"??0LRPC_CCALL_AVRF@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
-{"/rva":984536,"/size":0,"/vaddr":6443435480,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotif@"}
+{"/rva":984552,"/size":0,"/vaddr":6443435496,"@id":"??_C@_0CH@DLHFNNLE@RtlSubscribeWnfStateChangeNotif@"}
 {"/rva":211952,"/size":0,"/vaddr":6442662896,"@id":"?DispatchToStubWorker@RPC_INTERFACE@@AEAAJPEAU_RPC_MESSAGE@@IHPEAJ@Z"}
 {"/rva":715644,"/size":128,"/vaddr":6443166588,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
 {"/rva":437264,"/size":16,"/vaddr":6442888208,"@id":"?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"}
@@ -17,7 +17,7 @@
 {"/procedure_size":69,"/rva":10272,"/size":69,"/vaddr":6442461216,"@id":"NdrLastAsyncReceive"}
 {"/rva":742624,"/size":112,"/vaddr":6443193568,"@id":"RpcMgmtEpEltInqNextW"}
 {"/rva":413968,"/size":120,"/vaddr":6442864912,"@id":"RpcSsContextLockExclusive"}
-{"/rva":998944,"/size":0,"/vaddr":6443449888,"@id":"RpcUnregisterEvent"}
+{"/rva":998960,"/size":0,"/vaddr":6443449904,"@id":"RpcUnregisterEvent"}
 {"/procedure_size":22,"/rva":669252,"/size":22,"/vaddr":6443120196,"@id":"RpcpReportFatalError$filt$0"}
-{"/rva":971920,"/size":0,"/vaddr":6443422864,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
-{"/rva":986968,"/size":0,"/vaddr":6443437912,"@id":"__real@3fe0000000000000"}
+{"/rva":971936,"/size":0,"/vaddr":6443422880,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
+{"/rva":986984,"/size":0,"/vaddr":6443437928,"@id":"__real@3fe0000000000000"}

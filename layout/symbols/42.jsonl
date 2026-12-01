@@ -1,5 +1,5 @@
 {"/rva":469444,"/size":60,"/vaddr":6442920388,"@id":"??0SubscriptionList@details_abi@wil@@QEAA@XZ"}
-{"/rva":984192,"/size":0,"/vaddr":6443435136,"@id":"??_C@_03KGBNGMMC@wil@"}
+{"/rva":984208,"/size":0,"/vaddr":6443435152,"@id":"??_C@_03KGBNGMMC@wil@"}
 {"/rva":403328,"/size":176,"/vaddr":6442854272,"@id":"?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"}
 {"/rva":942560,"/size":0,"/vaddr":6443393504,"@id":"?Ndr64FreeRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
 {"/rva":148560,"/size":0,"/vaddr":6442599504,"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"}
@@ -11,6 +11,6 @@
 {"/procedure_size":900,"/rva":66432,"/size":900,"/vaddr":6442517376,"@id":"Ndr64pMemoryIncrement"}
 {"/procedure_size":167,"/rva":284796,"/size":167,"/vaddr":6442735740,"@id":"NdrSend"}
 {"/procedure_size":31,"/rva":283256,"/size":31,"/vaddr":6442734200,"@id":"RpcpSetEEInfoUnsafe"}
-{"/rva":971216,"/size":0,"/vaddr":6443422160,"@id":"__imp_NtAlpcConnectPort"}
-{"/rva":971696,"/size":0,"/vaddr":6443422640,"@id":"__imp_NtAlpcDeletePortSection"}
-{"/rva":971424,"/size":0,"/vaddr":6443422368,"@id":"__imp_RtlAllocateHeap"}
+{"/rva":971232,"/size":0,"/vaddr":6443422176,"@id":"__imp_NtAlpcConnectPort"}
+{"/rva":971712,"/size":0,"/vaddr":6443422656,"@id":"__imp_NtAlpcDeletePortSection"}
+{"/rva":971440,"/size":0,"/vaddr":6443422384,"@id":"__imp_RtlAllocateHeap"}

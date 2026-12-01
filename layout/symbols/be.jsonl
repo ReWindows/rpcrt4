@@ -1,5 +1,5 @@
 {"/rva":209644,"/size":100,"/vaddr":6442660588,"@id":"??1SCALL@@UEAA@XZ"}
-{"/rva":981776,"/size":0,"/vaddr":6443432720,"@id":"??_C@_0CB@FAGACENF@I_RpcExtInitializeExtensionPoin@"}
+{"/rva":981792,"/size":0,"/vaddr":6443432736,"@id":"??_C@_0CB@FAGACENF@I_RpcExtInitializeExtensionPoin@"}
 {"/rva":862320,"/size":224,"/vaddr":6443313264,"@id":"?Abort@WS_CONNECTION@@UEAAJXZ"}
 {"/rva":413248,"/size":96,"/vaddr":6442864192,"@id":"?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"}
 {"/rva":427212,"/size":0,"/vaddr":6442878156,"@id":"?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z"}
@@ -15,5 +15,5 @@
 {"/rva":371952,"/size":0,"/vaddr":6442822896,"@id":"I_RpcExceptionFilter"}
 {"/rva":428544,"/size":32,"/vaddr":6442879488,"@id":"RpcSmDestroyClientContext"}
 {"/rva":395532,"/size":504,"/vaddr":6442846476,"@id":"_InitializeDLL"}
-{"/rva":970640,"/size":0,"/vaddr":6443421584,"@id":"__imp_TrySubmitThreadpoolCallback"}
-{"/rva":970160,"/size":0,"/vaddr":6443421104,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":970656,"/size":0,"/vaddr":6443421600,"@id":"__imp_TrySubmitThreadpoolCallback"}
+{"/rva":970176,"/size":0,"/vaddr":6443421120,"@id":"api-ms-win-core-profile-l1-1-0_NULL_THUNK_DATA"}

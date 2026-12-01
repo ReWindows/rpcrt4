@@ -1,5 +1,5 @@
-{"/rva":982888,"/size":0,"/vaddr":6443433832,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension@"}
-{"/rva":981608,"/size":0,"/vaddr":6443432552,"@id":"??_C@_1BK@NHINDGCD@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_?$AAi?$AAp?$AA_?$AAu?$AAd?$AAp@"}
+{"/rva":982904,"/size":0,"/vaddr":6443433848,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension@"}
+{"/rva":981624,"/size":0,"/vaddr":6443432568,"@id":"??_C@_1BK@NHINDGCD@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_?$AAi?$AAp?$AA_?$AAu?$AAd?$AAp@"}
 {"/rva":241732,"/size":0,"/vaddr":6442692676,"@id":"?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z"}
 {"/rva":755104,"/size":48,"/vaddr":6443206048,"@id":"?CanSendThisBuffer@LRPC_PIPE_SENDER@@MEAAHK@Z"}
 {"/rva":301120,"/size":1424,"/vaddr":6442752064,"@id":"?ConvertFromString@RPC_UUID@@QEAAHPEAG@Z"}
@@ -20,10 +20,10 @@
 {"/procedure_size":171,"/rva":148560,"/size":171,"/vaddr":6442599504,"@id":"NdrpCheckMIDLRobust"}
 {"/procedure_size":936,"/rva":122224,"/size":936,"/vaddr":6442573168,"@id":"NdrpValidateCorrelatedValue"}
 {"/procedure_size":943,"/rva":314752,"/size":943,"/vaddr":6442765696,"@id":"OSF_CCONNECTION::SendBindPacket"}
-{"/rva":999912,"/size":0,"/vaddr":6443450856,"@id":"RPC_EVENTLOG_NDR_MCCP_FAILURE"}
+{"/rva":999928,"/size":0,"/vaddr":6443450872,"@id":"RPC_EVENTLOG_NDR_MCCP_FAILURE"}
 {"/rva":298544,"/size":112,"/vaddr":6442749488,"@id":"RpcBindingBind"}
-{"/rva":970536,"/size":0,"/vaddr":6443421480,"@id":"__imp_CreateThreadpoolTimer"}
-{"/rva":969536,"/size":0,"/vaddr":6443420480,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":970552,"/size":0,"/vaddr":6443421496,"@id":"__imp_CreateThreadpoolTimer"}
+{"/rva":969552,"/size":0,"/vaddr":6443420496,"@id":"__imp_DelayLoadFailureHook"}
 {"/procedure_size":70,"/rva":692886,"/size":70,"/vaddr":6443143830,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1"}
 {"/rva":495512,"/size":356,"/vaddr":6442946456,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
-{"/rva":969696,"/size":0,"/vaddr":6443420640,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":969712,"/size":0,"/vaddr":6443420656,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

@@ -13,5 +13,5 @@
 {"/procedure_size":225,"/rva":18304,"/size":225,"/vaddr":6442469248,"@id":"LRPC_SASSOCIATION::ProcessCausalFlowGapBatch"}
 {"/rva":144128,"/size":88,"/vaddr":6442595072,"@id":"RpcServerUnregisterIf"}
 {"/rva":1159784,"/size":0,"/vaddr":6443610728,"@id":"__imp_ValidatePrincipalName"}
-{"/rva":971560,"/size":0,"/vaddr":6443422504,"@id":"__imp__wcsicmp"}
+{"/rva":971576,"/size":0,"/vaddr":6443422520,"@id":"__imp__wcsicmp"}
 {"/rva":495044,"/size":232,"/vaddr":6442945988,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

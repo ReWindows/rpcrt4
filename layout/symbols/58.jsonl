@@ -1,5 +1,5 @@
-{"/rva":980880,"/size":0,"/vaddr":6443431824,"@id":"??_C@_1BM@CIMLCBOE@?$AAR?$AAP?$AAC?$AA?5?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
-{"/rva":998456,"/size":0,"/vaddr":6443449400,"@id":"??_C@_1CK@IDKAMBHH@?$AAF?$AAo?$AAu?$AAr?$AA?9?$AAl?$AAe?$AAg?$AAg?$AAe?$AAd?$AA?5?$AAp?$AAa?$AAc@"}
+{"/rva":980896,"/size":0,"/vaddr":6443431840,"@id":"??_C@_1BM@CIMLCBOE@?$AAR?$AAP?$AAC?$AA?5?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
+{"/rva":998472,"/size":0,"/vaddr":6443449416,"@id":"??_C@_1CK@IDKAMBHH@?$AAF?$AAo?$AAu?$AAr?$AA?9?$AAl?$AAe?$AAg?$AAg?$AAe?$AAd?$AA?5?$AAp?$AAa?$AAc@"}
 {"/rva":437088,"/size":32,"/vaddr":6442888032,"@id":"?Allocate@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
 {"/rva":460112,"/size":0,"/vaddr":6442911056,"@id":"?HVSOCKET_GetLocalNetworkAddress@@YAJPEAPEAG@Z"}
 {"/rva":26272,"/size":0,"/vaddr":6442477216,"@id":"?Ndr64ConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -9,9 +9,9 @@
 {"/rva":678100,"/size":172,"/vaddr":6443129044,"@id":"McTemplateU0zd_EtwEventWriteTransfer"}
 {"/procedure_size":84,"/rva":821571,"/size":84,"/vaddr":6443272515,"@id":"NdrMesProcEncodeDecode2$fin$0"}
 {"/procedure_size":94,"/rva":482900,"/size":94,"/vaddr":6442933844,"@id":"StringVPrintfWorkerW"}
-{"/rva":1063136,"/size":0,"/vaddr":6443514080,"@id":"__DELAY_IMPORT_DESCRIPTOR_IPHLPAPI_DLL"}
-{"/rva":969752,"/size":0,"/vaddr":6443420696,"@id":"__imp_CancelIoEx"}
-{"/rva":969976,"/size":0,"/vaddr":6443420920,"@id":"__imp_ConnectNamedPipe"}
-{"/rva":971776,"/size":0,"/vaddr":6443422720,"@id":"__imp_RtlAcquireSRWLockExclusive"}
+{"/rva":1063152,"/size":0,"/vaddr":6443514096,"@id":"__DELAY_IMPORT_DESCRIPTOR_IPHLPAPI_DLL"}
+{"/rva":969768,"/size":0,"/vaddr":6443420712,"@id":"__imp_CancelIoEx"}
+{"/rva":969992,"/size":0,"/vaddr":6443420936,"@id":"__imp_ConnectNamedPipe"}
+{"/rva":971792,"/size":0,"/vaddr":6443422736,"@id":"__imp_RtlAcquireSRWLockExclusive"}
 {"/procedure_size":29,"/rva":846907,"/size":29,"/vaddr":6443297851,"@id":"`NdrAsyncPipeAlloc'::`1'::filt$0"}
 {"/procedure_size":57,"/rva":847046,"/size":57,"/vaddr":6443297990,"@id":"`NdrAsyncPipePull'::`1'::filt$0"}

@@ -3,7 +3,7 @@
 {"/rva":15328,"/size":80,"/vaddr":6442466272,"@id":"?Bind@LRPC_FAST_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"}
 {"/rva":345236,"/size":0,"/vaddr":6442796180,"@id":"?CreateInterfaceGroup@RPC_SERVER@@QEAAJPEAURPC_INTERFACE_TEMPLATEW@@KPEAURPC_ENDPOINT_TEMPLATEW@@KKP6AXPEAX2K@Z2PEAPEAX@Z"}
 {"/rva":191088,"/size":116,"/vaddr":6442642032,"@id":"?FreeAllCausalFlows@LRPC_SASSOCIATION@@AEAAXXZ"}
-{"/rva":985776,"/size":0,"/vaddr":6443436720,"@id":"?HexDigits@@3QBGB"}
+{"/rva":985792,"/size":0,"/vaddr":6443436736,"@id":"?HexDigits@@3QBGB"}
 {"/rva":426376,"/size":0,"/vaddr":6442877320,"@id":"?IncrementCount@OSF_CASSOCIATION@@QEAAXXZ"}
 {"/rva":437968,"/size":16,"/vaddr":6442888912,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":199776,"/size":116,"/vaddr":6442650720,"@id":"?NMP_Initialize@@YAJPEAXPEAG1H@Z"}
@@ -24,6 +24,6 @@
 {"/rva":738368,"/size":240,"/vaddr":6443189312,"@id":"RpcBindingSetAuthInfoExA"}
 {"/rva":844304,"/size":80,"/vaddr":6443295248,"@id":"RpcSmAllocate"}
 {"/rva":1159448,"/size":0,"/vaddr":6443610392,"@id":"__imp_WSAIoctl"}
-{"/rva":971472,"/size":0,"/vaddr":6443422416,"@id":"__imp_wcsrchr"}
-{"/rva":986992,"/size":0,"/vaddr":6443437936,"@id":"__real@40af400000000000"}
+{"/rva":971488,"/size":0,"/vaddr":6443422432,"@id":"__imp_wcsrchr"}
+{"/rva":987008,"/size":0,"/vaddr":6443437952,"@id":"__real@40af400000000000"}
 {"/rva":465580,"/size":0,"/vaddr":6442916524,"@id":"__tailMerge_ext_ms_win_rpc_ssl_l1_1_0_dll"}

@@ -1,5 +1,5 @@
 {"/rva":928488,"/size":0,"/vaddr":6443379432,"@id":"??_7?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
-{"/rva":984488,"/size":0,"/vaddr":6443435432,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
+{"/rva":984504,"/size":0,"/vaddr":6443435448,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
 {"/rva":470864,"/size":0,"/vaddr":6442921808,"@id":"??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":437552,"/size":0,"/vaddr":6442888496,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1104088,"/size":0,"/vaddr":6443555032,"@id":"?DefaultSecurityDLLRead@@3HA"}
