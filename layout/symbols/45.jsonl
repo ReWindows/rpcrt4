@@ -3,7 +3,7 @@
 {"/rva":404068,"/size":0,"/vaddr":6442855012,"@id":"?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z"}
 {"/rva":191776,"/size":0,"/vaddr":6442642720,"@id":"?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"}
 {"/rva":486944,"/size":0,"/vaddr":6442937888,"@id":"?Free@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
-{"/rva":783808,"/size":100,"/vaddr":6443234752,"@id":"?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"}
+{"/rva":783840,"/size":100,"/vaddr":6443234784,"@id":"?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"}
 {"/rva":76944,"/size":32,"/vaddr":6442527888,"@id":"?LrpcCAssociationConnectIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
 {"/rva":86240,"/size":48,"/vaddr":6442537184,"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":409916,"/size":0,"/vaddr":6442860860,"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"}

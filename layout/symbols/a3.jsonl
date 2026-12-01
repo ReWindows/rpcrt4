@@ -1,5 +1,5 @@
-{"/rva":761888,"/size":48,"/vaddr":6443212832,"@id":"??_GLRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
-{"/rva":493424,"/size":0,"/vaddr":6442944368,"@id":"?HasChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NXZ"}
+{"/rva":761920,"/size":48,"/vaddr":6443212864,"@id":"??_GLRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
+{"/rva":493408,"/size":0,"/vaddr":6442944352,"@id":"?HasChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/rva":97856,"/size":0,"/vaddr":6442548800,"@id":"?NMP_SubmitConnect@@YAXPEAUBASE_ADDRESS@@@Z"}
 {"/rva":946384,"/size":0,"/vaddr":6443397328,"@id":"?Ndr64EmbeddedSizeRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
 {"/rva":840128,"/size":304,"/vaddr":6443291072,"@id":"?NdrPipePull@@YAXPEADPEAXKPEAK@Z"}
@@ -7,11 +7,11 @@
 {"/rva":233848,"/size":0,"/vaddr":6442684792,"@id":"?SendReply@LRPC_SCALL@@QEAAXXZ"}
 {"/rva":306932,"/size":0,"/vaddr":6442757876,"@id":"?SubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@@Z"}
 {"/rva":678784,"/size":0,"/vaddr":6443129728,"@id":"?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z"}
-{"/rva":492832,"/size":0,"/vaddr":6442943776,"@id":"?TurnOnKeepAlivesTemp@BASE_CONNECTION@@UEAAJPEAXHKK@Z"}
-{"/rva":788828,"/size":148,"/vaddr":6443239772,"@id":"?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z"}
+{"/rva":492720,"/size":0,"/vaddr":6442943664,"@id":"?TurnOnKeepAlivesTemp@BASE_CONNECTION@@UEAAJPEAXHKK@Z"}
+{"/rva":788860,"/size":148,"/vaddr":6443239804,"@id":"?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z"}
 {"/rva":91988,"/size":0,"/vaddr":6442542932,"@id":"?WS_ServerListenCommon@@YAJPEAUWS_ADDRESS@@H@Z"}
 {"/procedure_size":210,"/rva":328888,"/size":210,"/vaddr":6442779832,"@id":"CLIENT_AUTH_INFO::CLIENT_AUTH_INFO"}
-{"/rva":811328,"/size":96,"/vaddr":6443262272,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/rva":811360,"/size":96,"/vaddr":6443262304,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/rva":1091344,"/size":0,"/vaddr":6443542288,"@id":"DispatchToStubInC"}
 {"/procedure_size":871,"/rva":314096,"/size":871,"/vaddr":6442765040,"@id":"LRPC_FAST_BINDING_HANDLE::Bind"}
 {"/procedure_size":249,"/rva":131992,"/size":249,"/vaddr":6442582936,"@id":"Ndr64UserMarshallMarshallInternal"}

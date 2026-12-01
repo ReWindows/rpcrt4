@@ -15,8 +15,8 @@
 {"/procedure_size":238,"/rva":94496,"/size":238,"/vaddr":6442545440,"@id":"CO_SyncRecv"}
 {"/procedure_size":52,"/rva":497096,"/size":52,"/vaddr":6442948040,"@id":"I_RpcSystemFunction001$filt$0"}
 {"/procedure_size":1136,"/rva":180176,"/size":1136,"/vaddr":6442631120,"@id":"Ndr64CalculateExpr"}
-{"/rva":835616,"/size":32,"/vaddr":6443286560,"@id":"NdrRpcSmSetClientToOsf"}
+{"/rva":835648,"/size":32,"/vaddr":6443286592,"@id":"NdrRpcSmSetClientToOsf"}
 {"/rva":426144,"/size":368,"/vaddr":6442877088,"@id":"OsfTowerConstruct"}
 {"/procedure_size":60,"/rva":422240,"/size":60,"/vaddr":6442873184,"@id":"SVR_BINDING_HANDLE::ToStringBinding"}
-{"/rva":865280,"/size":32,"/vaddr":6443316224,"@id":"SafeAllocaFreeToHeap"}
+{"/rva":865296,"/size":32,"/vaddr":6443316240,"@id":"SafeAllocaFreeToHeap"}
 {"/procedure_size":152,"/rva":434064,"/size":152,"/vaddr":6442885008,"@id":"TransportProtocol::ResubmitQueriesIfNecessary"}

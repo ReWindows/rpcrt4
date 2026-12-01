@@ -14,7 +14,7 @@
 {"/procedure_size":241,"/rva":229536,"/size":241,"/vaddr":6442680480,"@id":"LRPC_SCALL::GetAuthorizationContext"}
 {"/procedure_size":376,"/rva":75952,"/size":376,"/vaddr":6442526896,"@id":"NMP_SyncSendRecv"}
 {"/procedure_size":183,"/rva":400160,"/size":183,"/vaddr":6442851104,"@id":"OSF_CCALL::GetBufferWithoutCleanup"}
-{"/rva":705040,"/size":112,"/vaddr":6443155984,"@id":"RpcCertGeneratePrincipalNameW"}
+{"/rva":705024,"/size":112,"/vaddr":6443155968,"@id":"RpcCertGeneratePrincipalNameW"}
 {"/procedure_size":28,"/rva":333504,"/size":28,"/vaddr":6442784448,"@id":"SIMPLE_DICT2::~SIMPLE_DICT2"}
 {"/rva":1151576,"/size":0,"/vaddr":6443602520,"@id":"__imp_FreeCertificate"}
 {"/rva":967248,"/size":0,"/vaddr":6443418192,"@id":"__imp_RtlGetLastNtStatus"}

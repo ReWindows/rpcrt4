@@ -1,4 +1,4 @@
-{"/rva":767388,"/size":80,"/vaddr":6443218332,"@id":"??0LRPC_CCALLBACK@@QEAA@PEAJPEAVLRPC_CCALL@@@Z"}
+{"/rva":767420,"/size":80,"/vaddr":6443218364,"@id":"??0LRPC_CCALLBACK@@QEAA@PEAJPEAVLRPC_CCALL@@@Z"}
 {"/rva":976248,"/size":0,"/vaddr":6443427192,"@id":"??_C@_1BM@CCGGFJHC@?$AAi?$AAm?$AAp?$AAe?$AAr?$AAs?$AAo?$AAn?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":488160,"/size":56,"/vaddr":6442939104,"@id":"??_GLRPC_C_IN_OUT_PIPE@@QEAAPEAXI@Z"}
 {"/rva":943248,"/size":0,"/vaddr":6443394192,"@id":"?ConvertRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEBEE@ZB"}
@@ -7,7 +7,7 @@
 {"/rva":492736,"/size":16,"/vaddr":6442943680,"@id":"?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ"}
 {"/rva":28240,"/size":0,"/vaddr":6442479184,"@id":"?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":490640,"/size":184,"/vaddr":6442941584,"@id":"?Ndr64pCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/rva":866832,"/size":172,"/vaddr":6443317776,"@id":"?PutOnFrontOfQueue@QUEUE@@QEAAHPEAXI@Z"}
+{"/rva":866848,"/size":172,"/vaddr":6443317792,"@id":"?PutOnFrontOfQueue@QUEUE@@QEAAHPEAXI@Z"}
 {"/rva":109520,"/size":0,"/vaddr":6442560464,"@id":"?ReinitCommon@LRPC_CLIENT_IO@@QEAAXXZ"}
 {"/rva":315240,"/size":0,"/vaddr":6442766184,"@id":"?ResetBindState@LRPC_FAST_BINDING_HANDLE@@QEAAXH@Z"}
 {"/rva":851796,"/size":140,"/vaddr":6443302740,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
@@ -17,7 +17,7 @@
 {"/procedure_size":57,"/rva":415220,"/size":57,"/vaddr":6442866164,"@id":"OSF_CASSOCIATION::ResetAssociation"}
 {"/procedure_size":221,"/rva":404900,"/size":221,"/vaddr":6442855844,"@id":"OSF_CCALL::UpdateMaxFragLength"}
 {"/rva":303968,"/size":788,"/vaddr":6442754912,"@id":"RpcBindingSetAuthInfoExW"}
-{"/rva":701376,"/size":96,"/vaddr":6443152320,"@id":"RpcServerCompleteSecurityCallback"}
+{"/rva":701360,"/size":96,"/vaddr":6443152304,"@id":"RpcServerCompleteSecurityCallback"}
 {"/rva":84256,"/size":64,"/vaddr":6442535200,"@id":"RpcSsGetContextBinding"}
 {"/procedure_size":163,"/rva":51640,"/size":163,"/vaddr":6442502584,"@id":"SECURITY_CREDENTIALS::InquireDefaultPrincName"}
 {"/procedure_size":462,"/rva":445984,"/size":462,"/vaddr":6442896928,"@id":"WS_SyncSend"}

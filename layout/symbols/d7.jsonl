@@ -2,7 +2,7 @@
 {"/rva":681024,"/size":452,"/vaddr":6443131968,"@id":"?ConnectionAborted@OSF_CCONNECTION@@QEAAXJH@Z"}
 {"/rva":456324,"/size":84,"/vaddr":6442907268,"@id":"?DeletePac@SECURITY_CONTEXT@@QEAAXPEAX@Z"}
 {"/rva":181328,"/size":0,"/vaddr":6442632272,"@id":"?EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEBX@Z"}
-{"/rva":781760,"/size":0,"/vaddr":6443232704,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":781792,"/size":0,"/vaddr":6443232736,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":400352,"/size":0,"/vaddr":6442851296,"@id":"?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":851152,"/size":144,"/vaddr":6443302096,"@id":"?HVSOCKET_ResolveVmId@@YAJPEAGPEAU_GUID@@@Z"}
 {"/rva":131852,"/size":0,"/vaddr":6442582796,"@id":"?Ndr64UserMarshallPointeeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
@@ -12,9 +12,9 @@
 {"/rva":242336,"/size":0,"/vaddr":6442693280,"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":67872,"/size":80,"/vaddr":6442518816,"@id":"?ValidateSubscribeArguments@@YAJPEAXW4_RPC_NOTIFICATIONS@@PEAPEAVSCALL@@@Z"}
 {"/rva":458640,"/size":0,"/vaddr":6442909584,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
-{"/rva":492272,"/size":0,"/vaddr":6442943216,"@id":"I_RpcBindingInqDynamicEndpointA"}
-{"/rva":735440,"/size":64,"/vaddr":6443186384,"@id":"I_RpcGetExtendedError"}
-{"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"ImpersonateSecurityContext"}
+{"/rva":492768,"/size":0,"/vaddr":6442943712,"@id":"I_RpcBindingInqDynamicEndpointA"}
+{"/rva":735392,"/size":64,"/vaddr":6443186336,"@id":"I_RpcGetExtendedError"}
+{"/rva":492752,"/size":0,"/vaddr":6442943696,"@id":"ImpersonateSecurityContext"}
 {"/procedure_size":1884,"/rva":324480,"/size":1884,"/vaddr":6442775424,"@id":"LRPC_BASE_BINDING_HANDLE::DriveStateForward"}
 {"/rva":17920,"/size":372,"/vaddr":6442468864,"@id":"MesBufferHandleReset"}
 {"/procedure_size":243,"/rva":453856,"/size":243,"/vaddr":6442904800,"@id":"OSF_SCALL::GetAuthorizationContext"}

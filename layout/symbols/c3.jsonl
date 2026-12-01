@@ -1,4 +1,4 @@
-{"/rva":707160,"/size":40,"/vaddr":6443158104,"@id":"??0OSF_CCALL_AVRF@@QEAA@PEAJ@Z"}
+{"/rva":707064,"/size":40,"/vaddr":6443158008,"@id":"??0OSF_CCALL_AVRF@@QEAA@PEAJ@Z"}
 {"/rva":46816,"/size":0,"/vaddr":6442497760,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
 {"/rva":101140,"/size":60,"/vaddr":6442552084,"@id":"?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
 {"/rva":231200,"/size":672,"/vaddr":6442682144,"@id":"?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
@@ -8,7 +8,7 @@
 {"/rva":155888,"/size":0,"/vaddr":6442606832,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":177776,"/size":64,"/vaddr":6442628720,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":14084,"/size":188,"/vaddr":6442465028,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
-{"/rva":726464,"/size":160,"/vaddr":6443177408,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
+{"/rva":726400,"/size":160,"/vaddr":6443177344,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
 {"/rva":1093792,"/size":0,"/vaddr":6443544736,"@id":"?UnsecureCallsMade@@3KA"}
 {"/rva":993088,"/size":0,"/vaddr":6443444032,"@id":"HV_GUID_ZERO"}
 {"/procedure_size":385,"/rva":28848,"/size":385,"/vaddr":6442479792,"@id":"Ndr64pPointerMemorySizeInternal"}

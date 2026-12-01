@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63876,"/size":157,"@id":"?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678800,"/size":48,"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850512,"/size":16,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701552,"/size":960,"@id":"RpcServerInterfaceGroupCreateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701536,"/size":960,"@id":"RpcServerInterfaceGroupCreateA"}

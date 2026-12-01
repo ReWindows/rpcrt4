@@ -3,7 +3,7 @@
 {"/rva":248752,"/size":0,"/vaddr":6442699696,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
 {"/rva":101200,"/size":0,"/vaddr":6442552144,"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"}
 {"/rva":80092,"/size":68,"/vaddr":6442531036,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
-{"/rva":704512,"/size":32,"/vaddr":6443155456,"@id":"I_RpcEnableWmiTrace"}
+{"/rva":704496,"/size":32,"/vaddr":6443155440,"@id":"I_RpcEnableWmiTrace"}
 {"/procedure_size":412,"/rva":342096,"/size":412,"/vaddr":6442793040,"@id":"LRPC_ADDRESS::ShutdownAddress"}
 {"/rva":269488,"/size":704,"/vaddr":6442720432,"@id":"MulNdrpInitializeContextFromProc"}
 {"/procedure_size":167,"/rva":28240,"/size":167,"/vaddr":6442479184,"@id":"Ndr64EmbeddedPointerMemorySize"}

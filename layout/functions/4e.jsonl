@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":422604,"/size":76,"@id":"?Unlock@CSECURITY_CONTEXT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74036,"/size":108,"@id":"EpCopyLookupHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68416,"/size":208,"@id":"I_RpcOpenClientProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705040,"/size":112,"@id":"RpcCertGeneratePrincipalNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705024,"/size":112,"@id":"RpcCertGeneratePrincipalNameW"}
