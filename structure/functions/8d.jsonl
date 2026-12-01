@@ -11,4 +11,5 @@
 {"@id":"?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z","symbol_ids":["?Return_GetLastError@in1diag3@details@wil@@YAJPEAXIPEBD@Z"]}
 {"@id":"?RpcpErrorAddRecord@@YAXKJG_K000@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJG_K000@Z"]}
 {"@id":"?Wait@EVENT@@QEAAHJ@Z","symbol_ids":["?Wait@EVENT@@QEAAHJ@Z"]}
+{"@id":"Feature_Servicing_Opnum_Filter__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_Opnum_Filter__private_IsEnabledDeviceUsage"]}
 {"@id":"I_RpcMapWin32Status","symbol_ids":["I_RpcMapWin32Status"]}
