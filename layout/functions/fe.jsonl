@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":203920,"/size":233,"@id":"??0OSF_CCALL@@AEAA@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303760,"/size":52,"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753700,"/size":160,"@id":"?GetTokenStats@@YAJPEAU_TOKEN_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753812,"/size":160,"@id":"?GetTokenStats@@YAJPEAU_TOKEN_STATISTICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173296,"/size":312,"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331664,"/size":16,"@id":"?NdrpPerformRpcInitialization@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885816,"/size":156,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441984,"/size":16,"@id":"UuidCreateNil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465173,"/size":18,"@id":"__imp_load_SspiEncryptAuthIdentity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886008,"/size":156,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442176,"/size":16,"@id":"UuidCreateNil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465365,"/size":18,"@id":"__imp_load_SspiEncryptAuthIdentity"}
