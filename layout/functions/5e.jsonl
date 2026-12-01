@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":18704,"/size":24,"@id":"?LrpcEpResolveCompleteRoutine@@YAXPEAVEP_LOOKUP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":324144,"/size":1040,"@id":"?Ndr64pPointerLayoutBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326368,"/size":1040,"@id":"?Ndr64pPointerLayoutBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":854276,"/size":514,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441520,"/size":344,"@id":"?NdrpConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443776,"/size":344,"@id":"?NdrpConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":885948,"/size":212,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":306496,"/size":59,"@id":"?RpcpGetThreadPointer@@YAPEAVTHREAD@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":392608,"/size":197,"@id":"?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441504,"/size":16,"@id":"?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308720,"/size":59,"@id":"?RpcpGetThreadPointer@@YAPEAVTHREAD@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394864,"/size":197,"@id":"?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443760,"/size":16,"@id":"?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":746160,"/size":32,"@id":"RpcMgmtEpUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677504,"/size":80,"@id":"RpcServerInterfaceGroupInqBindings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677392,"/size":80,"@id":"RpcServerInterfaceGroupInqBindings"}

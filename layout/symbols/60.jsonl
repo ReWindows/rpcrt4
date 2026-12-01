@@ -1,6 +1,6 @@
 {"/rva":196636,"/size":92,"/vaddr":6442647580,"@id":"?CancelIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":38576,"/size":596,"/vaddr":6442489520,"@id":"?ConvertToString@RPC_UUID@@QEAAPEAGPEAG@Z"}
-{"/rva":239620,"/size":40,"/vaddr":6442690564,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
+{"/rva":240244,"/size":40,"/vaddr":6442691188,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
 {"/rva":193464,"/size":0,"/vaddr":6442644408,"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"}
 {"/rva":175536,"/size":0,"/vaddr":6442626480,"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"}
 {"/rva":795552,"/size":96,"/vaddr":6443246496,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
@@ -8,11 +8,11 @@
 {"/rva":17936,"/size":16,"/vaddr":6442468880,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/rva":6804,"/size":0,"/vaddr":6442457748,"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/rva":189252,"/size":0,"/vaddr":6442640196,"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ"}
-{"/rva":386320,"/size":44,"/vaddr":6442837264,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":388576,"/size":44,"/vaddr":6442839520,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":42984,"/size":184,"/vaddr":6442493928,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
 {"/rva":1109744,"/size":0,"/vaddr":6443560688,"@id":"?gPartialReceiveQuotaDenyThreshold@@3_KA"}
-{"/rva":711872,"/size":128,"/vaddr":6443162816,"@id":"I_RpcBindingToStaticStringBindingW"}
-{"/procedure_size":249,"/rva":438480,"/size":249,"/vaddr":6442889424,"@id":"LRPC_CASSOCIATION::EnableAsync"}
+{"/rva":711808,"/size":128,"/vaddr":6443162752,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/procedure_size":249,"/rva":440736,"/size":249,"/vaddr":6442891680,"@id":"LRPC_CASSOCIATION::EnableAsync"}
 {"/rva":821536,"/size":96,"/vaddr":6443272480,"@id":"NdrStubGetBuffer"}
 {"/procedure_size":429,"/rva":21904,"/size":429,"/vaddr":6442472848,"@id":"SID_CACHE::Add"}
 {"/rva":1167560,"/size":0,"/vaddr":6443618504,"@id":"__imp_WSAEnumProtocolsW"}
