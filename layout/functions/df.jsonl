@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":144224,"/size":2045,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458124,"/size":164,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405616,"/size":66,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":358656,"/size":289,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":240324,"/size":539,"@id":"?ProcessBindAckOrNak@OSF_CASSOCIATION@@AEAAJPEAUrpcconn_common@@IPEAVOSF_CCONNECTION@@PEAVOSF_CCALL@@PEAPEAVOSF_BINDING@@PEAW4FAILURE_COUNT_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460892,"/size":164,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404368,"/size":66,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358992,"/size":289,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326516,"/size":539,"@id":"?ProcessBindAckOrNak@OSF_CASSOCIATION@@AEAAJPEAUrpcconn_common@@IPEAVOSF_CCONNECTION@@PEAVOSF_CCALL@@PEAPEAVOSF_BINDING@@PEAW4FAILURE_COUNT_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213528,"/size":133,"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204424,"/size":161,"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702672,"/size":96,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702928,"/size":96,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12273,"/size":77,"@id":"NdrAsyncServerCall$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":399792,"/size":48,"@id":"NdrpProxySendReceive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397440,"/size":48,"@id":"NdrpProxySendReceive"}
