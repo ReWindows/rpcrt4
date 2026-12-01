@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2803694458U || rva >= image_size) return nullptr;
+if (live_timestamp != 1220647746U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1075d5d9cb36d0844b73ffe5abe10a70a9a8447276c4b6ebf4bc9a3da63eef7d"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "e3e21a60066dce81fe141cb44b15be06af03b7b9f16eea0b94ea4ca0e36dbf4b"; }
 
 // RVA 0x1008; ?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z; PDB internal.
 inline void global_NdrpRegisterAsyncHandle(void* p0, void* p1) {
