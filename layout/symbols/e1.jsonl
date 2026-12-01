@@ -5,9 +5,9 @@
 {"/rva":380272,"/size":0,"/vaddr":6442831216,"@id":"?Ndr64FixedArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":379200,"/size":0,"/vaddr":6442830144,"@id":"?Ndr64pLateCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/rva":788144,"/size":120,"/vaddr":6443239088,"@id":"?ProcessComplexTSend@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
-{"/rva":871552,"/size":32,"/vaddr":6443322496,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
+{"/rva":871616,"/size":32,"/vaddr":6443322560,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
 {"/rva":812624,"/size":32,"/vaddr":6443263568,"@id":"?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"}
-{"/rva":434720,"/size":0,"/vaddr":6442885664,"@id":"?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"}
+{"/rva":434592,"/size":0,"/vaddr":6442885536,"@id":"?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"}
 {"/procedure_size":670,"/rva":43152,"/size":670,"/vaddr":6442494096,"@id":"BindingAndIfToTower"}
 {"/procedure_size":39,"/rva":161280,"/size":39,"/vaddr":6442612224,"@id":"CheckOsfBindingForDestruction"}
 {"/procedure_size":93,"/rva":82584,"/size":93,"/vaddr":6442533528,"@id":"LRPC_SASSOCIATION::MessageReceived"}

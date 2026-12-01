@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":93700,"/size":860,"@id":"?AlpcConnect@LRPC_CASSOCIATION@@AEAAJHKHPEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705292,"/size":308,"@id":"?AutoRetryCall@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@HPEAVOSF_BINDING_HANDLE@@JPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434784,"/size":16,"@id":"?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705372,"/size":308,"@id":"?AutoRetryCall@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@HPEAVOSF_BINDING_HANDLE@@JPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434656,"/size":16,"@id":"?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207844,"/size":84,"@id":"?HandleConnectionClose@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79828,"/size":120,"@id":"?ImpersonateClientEx@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":420880,"/size":213,"@id":"?NdrpConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796416,"/size":512,"@id":"?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420720,"/size":213,"@id":"?NdrpConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796464,"/size":512,"@id":"?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":121260,"/size":72,"@id":"?RpcpCloneCurrentEEInfoChain@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63000,"/size":52,"@id":"?SwapToken@OSF_BINDING_HANDLE@@QEAAHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":799936,"/size":240,"@id":"?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852512,"/size":32,"@id":"NdrGetSimpleTypeBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852544,"/size":32,"@id":"NdrGetSimpleTypeBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148976,"/size":864,"@id":"RpcStringBindingParseW"}

@@ -1,9 +1,9 @@
 {"/rva":926600,"/size":0,"/vaddr":6443377544,"@id":"??_7LRPC_SCALL@@6B@"}
 {"/rva":932592,"/size":0,"/vaddr":6443383536,"@id":"??_7LRPC_S_IN_PIPE@@6B@"}
 {"/rva":984752,"/size":0,"/vaddr":6443435696,"@id":"??_C@_1CE@IMMKOAPG@?$AA?2?$AAR?$AAP?$AAC?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?2?$AAD?$AAS?$AAE?$AAC?$AA?$AA@"}
-{"/rva":434720,"/size":0,"/vaddr":6442885664,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
+{"/rva":434592,"/size":0,"/vaddr":6442885536,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
 {"/rva":89408,"/size":0,"/vaddr":6442540352,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
-{"/rva":893160,"/size":152,"/vaddr":6443344104,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
+{"/rva":893176,"/size":152,"/vaddr":6443344120,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
 {"/rva":1105804,"/size":0,"/vaddr":6443556748,"@id":"?LoadedProviders@@3KA"}
 {"/rva":414560,"/size":0,"/vaddr":6442865504,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":389036,"/size":0,"/vaddr":6442839980,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
@@ -11,7 +11,7 @@
 {"/rva":45680,"/size":0,"/vaddr":6442496624,"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/rva":54100,"/size":0,"/vaddr":6442505044,"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ"}
 {"/procedure_size":222,"/rva":166320,"/size":222,"/vaddr":6442617264,"@id":"CALL::FreeReservedNotificationInfo"}
-{"/rva":701968,"/size":96,"/vaddr":6443152912,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
+{"/rva":702048,"/size":96,"/vaddr":6443152992,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
 {"/procedure_size":77,"/rva":16343,"/size":77,"/vaddr":6442467287,"@id":"NdrAsyncServerCall$filt$1"}
 {"/rva":414688,"/size":32,"/vaddr":6442865632,"@id":"NdrpProxySendReceive"}
 {"/procedure_size":77,"/rva":198332,"/size":77,"/vaddr":6442649276,"@id":"OSF_SCONNECTION::TransQueryClientProcess"}

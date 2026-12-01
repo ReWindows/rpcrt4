@@ -4,16 +4,16 @@
 {"/rva":70528,"/size":1396,"/vaddr":6442521472,"@id":"?ConvertFromString@RPC_UUID@@QEAAHPEAG@Z"}
 {"/rva":37692,"/size":40,"/vaddr":6442488636,"@id":"?ListFind@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAPEAVOBJECT_ENTRY@@AEAVRPC_UUID@@@Z"}
 {"/rva":771984,"/size":144,"/vaddr":6443222928,"@id":"?LockUnlockAssociationConnectParameters@@YAXHPEAX@Z"}
-{"/rva":742036,"/size":340,"/vaddr":6443192980,"@id":"?LrpcCancelThread@THREAD@@SAJPEAXJ@Z"}
-{"/rva":436224,"/size":0,"/vaddr":6442887168,"@id":"?Ndr64MesTypeAlignSize@@YA_KPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBEPEBX@Z"}
+{"/rva":742068,"/size":340,"/vaddr":6443193012,"@id":"?LrpcCancelThread@THREAD@@SAJPEAXJ@Z"}
+{"/rva":436096,"/size":0,"/vaddr":6442887040,"@id":"?Ndr64MesTypeAlignSize@@YA_KPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBEPEBX@Z"}
 {"/rva":397680,"/size":0,"/vaddr":6442848624,"@id":"?Ndr64UDTSimpleTypeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":365456,"/size":0,"/vaddr":6442816400,"@id":"?Ndr64pEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":69604,"/size":124,"/vaddr":6442520548,"@id":"?Remove@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAEAEA_K@Z"}
 {"/rva":752932,"/size":112,"/vaddr":6443203876,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG@Z"}
-{"/rva":726800,"/size":128,"/vaddr":6443177744,"@id":"?SetRdrData@OSF_BINDING_HANDLE@@QEAAJPEBVRPC_HTTP_RDR_DATA@@@Z"}
+{"/rva":726880,"/size":128,"/vaddr":6443177824,"@id":"?SetRdrData@OSF_BINDING_HANDLE@@QEAAJPEBVRPC_HTTP_RDR_DATA@@@Z"}
 {"/rva":238352,"/size":48,"/vaddr":6442689296,"@id":"?ToStringBinding@LRPC_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1107048,"/size":0,"/vaddr":6443557992,"@id":"?gFwRtIfDictSourceType@@3W4FwRtIfDictSourceType@@A"}
-{"/rva":674784,"/size":20,"/vaddr":6443125728,"@id":"I_RpcTransConnectionFreePacket"}
+{"/rva":674816,"/size":20,"/vaddr":6443125760,"@id":"I_RpcTransConnectionFreePacket"}
 {"/procedure_size":710,"/rva":30220,"/size":710,"/vaddr":6442481164,"@id":"InitSecurityFunctionTable"}
 {"/procedure_size":217,"/rva":237936,"/size":217,"/vaddr":6442688880,"@id":"LRPC_BINDING_HANDLE::AllocateCall"}
 {"/rva":401152,"/size":80,"/vaddr":6442852096,"@id":"NdrDllCanUnloadNow"}
@@ -24,5 +24,5 @@
 {"/rva":123200,"/size":144,"/vaddr":6442574144,"@id":"RpcBindingBind"}
 {"/rva":974400,"/size":0,"/vaddr":6443425344,"@id":"__imp_CreateThreadpoolTimer"}
 {"/rva":973408,"/size":0,"/vaddr":6443424352,"@id":"__imp_DelayLoadFailureHook"}
-{"/procedure_size":70,"/rva":715917,"/size":70,"/vaddr":6443166861,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1"}
+{"/procedure_size":70,"/rva":715997,"/size":70,"/vaddr":6443166941,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1"}
 {"/rva":973568,"/size":0,"/vaddr":6443424512,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

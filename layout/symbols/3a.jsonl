@@ -1,10 +1,10 @@
-{"/rva":694532,"/size":104,"/vaddr":6443145476,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
+{"/rva":694612,"/size":104,"/vaddr":6443145556,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
 {"/rva":773216,"/size":32,"/vaddr":6443224160,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
-{"/rva":433976,"/size":0,"/vaddr":6442884920,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
+{"/rva":433848,"/size":0,"/vaddr":6442884792,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
 {"/rva":82296,"/size":148,"/vaddr":6442533240,"@id":"?DeleteCausalFlowEntry@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@H@Z"}
 {"/rva":97948,"/size":64,"/vaddr":6442548892,"@id":"?GetShutdownError@LRPC_CASSOCIATION@@QEAAJXZ"}
 {"/rva":323264,"/size":0,"/vaddr":6442774208,"@id":"?Ndr64ComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":434432,"/size":0,"/vaddr":6442885376,"@id":"?NdrNoopComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":434304,"/size":0,"/vaddr":6442885248,"@id":"?NdrNoopComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":783596,"/size":84,"/vaddr":6443234540,"@id":"?RemoveRecursiveCall@LRPC_BINDING_HANDLE@@QEAAXH@Z"}
 {"/rva":971616,"/size":0,"/vaddr":6443422560,"@id":"?pfnMarshallRoutines@@3QEBQ6APEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
 {"/procedure_size":327,"/rva":235232,"/size":327,"/vaddr":6442686176,"@id":"LRPC_SYSTEM_HANDLE_DATA::CleanupSystemHandles"}
@@ -13,6 +13,6 @@
 {"/procedure_size":453,"/rva":401364,"/size":453,"/vaddr":6442852308,"@id":"NdrpLoadNdrOleExtension"}
 {"/procedure_size":39,"/rva":53880,"/size":39,"/vaddr":6442504824,"@id":"OSF_CCALL::SetSendBufferSizeIfNecessary"}
 {"/procedure_size":256,"/rva":183492,"/size":256,"/vaddr":6442634436,"@id":"RPC_INTERFACE::RegisterTypeManager"}
-{"/rva":420352,"/size":112,"/vaddr":6442871296,"@id":"RpcProtseqVectorFreeW"}
+{"/rva":420192,"/size":112,"/vaddr":6442871136,"@id":"RpcProtseqVectorFreeW"}
 {"/rva":974160,"/size":0,"/vaddr":6443425104,"@id":"__imp_ResetEvent"}
 {"/rva":1107116,"/size":0,"/vaddr":6443558060,"@id":"fFirewallTableFullyInitialized"}

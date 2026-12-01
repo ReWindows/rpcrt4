@@ -3,8 +3,8 @@
 {"/rva":28740,"/size":0,"/vaddr":6442479684,"@id":"?EndActivity@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":327520,"/size":0,"/vaddr":6442778464,"@id":"?Ndr64FixedArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":369880,"/size":0,"/vaddr":6442820824,"@id":"?NdrpArrayDimensions@@YAJPEAU_MIDL_STUB_MESSAGE@@PEBEH@Z"}
-{"/rva":850832,"/size":48,"/vaddr":6443301776,"@id":"?NdrpSystemHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":691152,"/size":412,"/vaddr":6443142096,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
+{"/rva":850864,"/size":48,"/vaddr":6443301808,"@id":"?NdrpSystemHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":691232,"/size":412,"/vaddr":6443142176,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
 {"/rva":1107040,"/size":0,"/vaddr":6443557984,"@id":"?UnknownSecCallsMade@@3KA"}
 {"/rva":247168,"/size":0,"/vaddr":6442698112,"@id":"?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ"}
 {"/rva":767888,"/size":32,"/vaddr":6443218832,"@id":"?ValidateAuthIdentity@@YAJPEAX@Z"}
@@ -14,10 +14,10 @@
 {"/procedure_size":466,"/rva":117744,"/size":466,"/vaddr":6442568688,"@id":"NDRCContextUnmarshallInternal"}
 {"/rva":409600,"/size":224,"/vaddr":6442860544,"@id":"NdrFixedArrayUnmarshall"}
 {"/rva":380592,"/size":256,"/vaddr":6442831536,"@id":"NdrMesTypeFree3"}
-{"/procedure_size":168,"/rva":854408,"/size":168,"/vaddr":6443305352,"@id":"NdrpReleaseMemory"}
+{"/procedure_size":168,"/rva":854440,"/size":168,"/vaddr":6443305384,"@id":"NdrpReleaseMemory"}
 {"/procedure_size":160,"/rva":381840,"/size":160,"/vaddr":6442832784,"@id":"NdrpUnionFree"}
 {"/procedure_size":44,"/rva":168412,"/size":44,"/vaddr":6442619356,"@id":"RPC_SERVER::WaitForStopServerListening"}
 {"/rva":1001288,"/size":0,"/vaddr":6443452232,"@id":"RpcFwRejectEvent"}
 {"/procedure_size":239,"/rva":37284,"/size":239,"/vaddr":6442488228,"@id":"SID_CACHE::Query"}
 {"/rva":975824,"/size":0,"/vaddr":6443426768,"@id":"__imp_RtlAcquireResourceShared"}
-{"/rva":465003,"/size":12,"/vaddr":6442915947,"@id":"__imp_load_GeneratePrincipalName"}
+{"/rva":464875,"/size":12,"/vaddr":6442915819,"@id":"__imp_load_GeneratePrincipalName"}
