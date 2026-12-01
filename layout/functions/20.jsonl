@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181360,"/size":348,"@id":"??0LRPC_BASE_BINDING_HANDLE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477968,"/size":140,"@id":"?AbortAssociation@LRPC_CASSOCIATION@@QEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707660,"/size":484,"@id":"?AlpcPipeSend@LRPC_SCALL@@AEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707676,"/size":484,"@id":"?AlpcPipeSend@LRPC_SCALL@@AEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":612752,"/size":16,"@id":"?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81064,"/size":352,"@id":"?CO_SubmitSyncRead@@YAJPEAVBASE_CONNECTION@@PEAPEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560584,"/size":56,"@id":"?CloseCapturedToken@@YAXPEAX@Z"}
@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":521672,"/size":744,"@id":"?Ndr64pEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377776,"/size":32,"@id":"?NdrUDTSimpleTypeUnmarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451720,"/size":396,"@id":"?SendFault@OSF_SCONNECTION@@QEAAXJHKG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772368,"/size":100,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846832,"/size":292,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720768,"/size":96,"@id":"I_RpcBindingInqSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772384,"/size":100,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846848,"/size":292,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720784,"/size":96,"@id":"I_RpcBindingInqSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13188,"/size":140,"@id":"NdrClientMapCommFault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769408,"/size":80,"@id":"RpcServerUseProtseqIfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769424,"/size":80,"@id":"RpcServerUseProtseqIfA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":699017,"/size":18,"@id":"__imp_load_RemoteWinRTActivation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864351,"/size":68,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864367,"/size":68,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

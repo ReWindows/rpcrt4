@@ -5,11 +5,11 @@
 {"/rva":966776,"/size":0,"/vaddr":6443417720,"@id":"?LocalSystem@@3U_SID@@B"}
 {"/rva":379808,"/size":3136,"/vaddr":6442830752,"@id":"?Ndr64ComplexStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":495696,"/size":1132,"/vaddr":6442946640,"@id":"?Send@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":793140,"/size":284,"/vaddr":6443244084,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
+{"/rva":793156,"/size":284,"/vaddr":6443244100,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
 {"/rva":1065744,"/size":0,"/vaddr":6443516688,"@id":"?gGarbageCollectionPeriod@@3KA"}
 {"/rva":90704,"/size":120,"/vaddr":6442541648,"@id":"RpcServerSubscribeForNotification"}
-{"/rva":817680,"/size":96,"/vaddr":6443268624,"@id":"RpcUserFree"}
-{"/rva":792144,"/size":0,"/vaddr":6443243088,"@id":"UnsealMessage"}
+{"/rva":817696,"/size":96,"/vaddr":6443268640,"@id":"RpcUserFree"}
+{"/rva":792160,"/size":0,"/vaddr":6443243104,"@id":"UnsealMessage"}
 {"/rva":955368,"/size":0,"/vaddr":6443406312,"@id":"__imp_NtAlpcDeleteSecurityContext"}
 {"/rva":955320,"/size":0,"/vaddr":6443406264,"@id":"__imp_RtlCopySid"}
 {"/rva":1110272,"/size":0,"/vaddr":6443561216,"@id":"__imp_listen"}

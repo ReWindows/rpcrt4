@@ -5,12 +5,12 @@
 {"/rva":644944,"/size":0,"/vaddr":6443095888,"@id":"?GetDefaultIdentityTracking@LRPC_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"}
 {"/rva":665008,"/size":124,"/vaddr":6443115952,"@id":"?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z"}
 {"/rva":966664,"/size":0,"/vaddr":6443417608,"@id":"?LocalService@@3U_SID@@B"}
-{"/rva":780128,"/size":124,"/vaddr":6443231072,"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/rva":780144,"/size":124,"/vaddr":6443231088,"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/rva":694872,"/size":188,"/vaddr":6443145816,"@id":"?MaybeQueueThisCall@OSF_SCONNECTION@@QEAAHPEAVOSF_SCALL@@@Z"}
 {"/rva":1065556,"/size":0,"/vaddr":6443516500,"@id":"?NTLMCallsMade@@3KA"}
 {"/rva":557760,"/size":188,"/vaddr":6443008704,"@id":"?Ndr64FixedArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":1065400,"/size":0,"/vaddr":6443516344,"@id":"?NullPackageList@@3PAKA"}
-{"/rva":794516,"/size":364,"/vaddr":6443245460,"@id":"?PrepareForAuditEvent@@YAHHPEAW4_AuditEventPrepareActions@@@Z"}
+{"/rva":794532,"/size":364,"/vaddr":6443245476,"@id":"?PrepareForAuditEvent@@YAHHPEAW4_AuditEventPrepareActions@@@Z"}
 {"/rva":615360,"/size":64,"/vaddr":6443066304,"@id":"?ReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAV1@@Z@Z"}
 {"/rva":450160,"/size":224,"/vaddr":6442901104,"@id":"?ResolveBinding@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":625616,"/size":0,"/vaddr":6443076560,"@id":"?RestoreKeepAlivesIfNecessary@BASE_CONNECTION@@UEAAJPEAXH@Z"}
@@ -18,9 +18,9 @@
 {"/rva":612752,"/size":0,"/vaddr":6443063696,"@id":"?SetTransportOption@SCALL@@UEAAXK_K@Z"}
 {"/rva":609408,"/size":64,"/vaddr":6443060352,"@id":"?ValidatePacketBasic@@YAJPEAUrpcconn_common@@I@Z"}
 {"/rva":1065960,"/size":0,"/vaddr":6443516904,"@id":"Feature_4038823224__private_reporting"}
-{"/rva":811008,"/size":128,"/vaddr":6443261952,"@id":"Ndr64DcomAsyncStubCall"}
+{"/rva":811024,"/size":128,"/vaddr":6443261968,"@id":"Ndr64DcomAsyncStubCall"}
 {"/rva":395872,"/size":208,"/vaddr":6442846816,"@id":"NdrFullPointerFree"}
-{"/rva":815872,"/size":320,"/vaddr":6443266816,"@id":"NdrMesSimpleTypeDecode"}
+{"/rva":815888,"/size":320,"/vaddr":6443266832,"@id":"NdrMesSimpleTypeDecode"}
 {"/rva":1048280,"/size":0,"/vaddr":6443499224,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
 {"/rva":955568,"/size":0,"/vaddr":6443406512,"@id":"__imp_NtAlpcSendWaitReceivePort"}
 {"/procedure_size":52,"/rva":13927,"/size":52,"/vaddr":6442464871,"@id":"`NdrpCompleteAsyncServerCall'::`1'::filt$0"}

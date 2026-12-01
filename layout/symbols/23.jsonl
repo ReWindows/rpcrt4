@@ -4,7 +4,7 @@
 {"/rva":595360,"/size":136,"/vaddr":6443046304,"@id":"?CompRpcpErrorAddRecord@@YAXKKG@Z"}
 {"/rva":1062844,"/size":0,"/vaddr":6443513788,"@id":"?DefaultAuthLevel@@3KA"}
 {"/rva":639492,"/size":124,"/vaddr":6443090436,"@id":"?IsMyAssocGroupId@OSF_ASSOCIATION@@QEAAHKPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
-{"/rva":856656,"/size":80,"/vaddr":6443307600,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":856672,"/size":80,"/vaddr":6443307616,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":226468,"/size":324,"/vaddr":6442677412,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
 {"/rva":344368,"/size":32,"/vaddr":6442795312,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
 {"/rva":1066012,"/size":0,"/vaddr":6443516956,"@id":"?gDisableTurnOffKeepAlives@@3HA"}

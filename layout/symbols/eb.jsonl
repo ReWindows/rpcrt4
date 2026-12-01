@@ -1,7 +1,7 @@
 {"/rva":933064,"/size":0,"/vaddr":6443384008,"@id":"??_7NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
-{"/rva":782624,"/size":0,"/vaddr":6443233568,"@id":"??_ELRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
+{"/rva":782640,"/size":0,"/vaddr":6443233584,"@id":"??_ELRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
 {"/rva":54400,"/size":404,"/vaddr":6442505344,"@id":"?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z"}
-{"/rva":792512,"/size":64,"/vaddr":6443243456,"@id":"?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"}
+{"/rva":792528,"/size":64,"/vaddr":6443243472,"@id":"?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"}
 {"/rva":477376,"/size":80,"/vaddr":6442928320,"@id":"?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z"}
 {"/rva":183824,"/size":448,"/vaddr":6442634768,"@id":"?DuplicateString@@YAPEAGPEBG@Z"}
 {"/rva":668736,"/size":0,"/vaddr":6443119680,"@id":"?NMP_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}

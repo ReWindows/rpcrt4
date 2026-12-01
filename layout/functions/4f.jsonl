@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":233144,"/size":224,"@id":"??0LRPC_FAST_CCALL@@QEAA@PEAJPEAVLRPC_FAST_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":602644,"/size":140,"@id":"?CancelAndWaitToDisappear@CLIENT_IO_PROVIDER@@IEAAXPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798160,"/size":16,"@id":"?InquireTransportType@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798176,"/size":16,"@id":"?InquireTransportType@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373184,"/size":272,"@id":"?NdrpAddCorrelationData@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE_JH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711228,"/size":164,"@id":"?NewPipeCallIdSeen@LRPC_PIPE_HISTORY_INFORMATION@@QEAAH_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711244,"/size":164,"@id":"?NewPipeCallIdSeen@LRPC_PIPE_HISTORY_INFORMATION@@QEAAH_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25712,"/size":68,"@id":"?RpcpPurgeAndSetEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775904,"/size":268,"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775920,"/size":268,"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":690944,"/size":116,"@id":"?SqmCallRecvNdr@@YAXHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425264,"/size":144,"@id":"NdrDllGetClassObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":312016,"/size":48,"@id":"NdrServerCall2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523280,"/size":128,"@id":"NdrpInitArrayInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716272,"/size":80,"@id":"RpcRevertContainerImpersonation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716288,"/size":80,"@id":"RpcRevertContainerImpersonation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702021,"/size":19,"@id":"__imp_load_FreeAddrInfoW"}

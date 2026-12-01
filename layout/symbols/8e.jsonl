@@ -8,4 +8,4 @@
 {"/rva":1048480,"/size":0,"/vaddr":6443499424,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":955504,"/size":0,"/vaddr":6443406448,"@id":"__imp_RtlIntegerToUnicodeString"}
 {"/rva":700104,"/size":18,"/vaddr":6443151048,"@id":"__imp_load_ntohs"}
-{"/procedure_size":52,"/rva":863904,"/size":52,"/vaddr":6443314848,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/procedure_size":52,"/rva":863920,"/size":52,"/vaddr":6443314864,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":609112,"/size":280,"@id":"?Ndr64UserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":597868,"/size":268,"@id":"?Ndr64UserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68320,"/size":104,"@id":"?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712800,"/size":32,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712816,"/size":32,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83896,"/size":132,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287368,"/size":104,"@id":"GetFirewallTableCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654320,"/size":32,"@id":"RpcEpRegisterW"}

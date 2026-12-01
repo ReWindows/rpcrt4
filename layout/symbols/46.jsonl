@@ -1,4 +1,4 @@
-{"/rva":727072,"/size":0,"/vaddr":6443178016,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":727088,"/size":0,"/vaddr":6443178032,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1065416,"/size":0,"/vaddr":6443516360,"@id":"?DefaultSecurityDLLRead@@3HA"}
 {"/rva":95984,"/size":188,"/vaddr":6442546928,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":224400,"/size":968,"/vaddr":6442675344,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
@@ -9,9 +9,9 @@
 {"/rva":236208,"/size":204,"/vaddr":6442687152,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":627788,"/size":240,"/vaddr":6443078732,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/rva":644976,"/size":144,"/vaddr":6443095920,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/rva":772468,"/size":220,"/vaddr":6443223412,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
-{"/rva":752580,"/size":520,"/vaddr":6443203524,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqbr13_EtwEventWriteTransfer"}
+{"/rva":772484,"/size":220,"/vaddr":6443223428,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/rva":752596,"/size":520,"/vaddr":6443203540,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqbr13_EtwEventWriteTransfer"}
 {"/rva":12896,"/size":292,"/vaddr":6442463840,"@id":"NdrClearOutParameters"}
 {"/rva":559264,"/size":288,"/vaddr":6443010208,"@id":"NdrClientInitializeNew"}
-{"/procedure_size":60,"/rva":867370,"/size":60,"/vaddr":6443318314,"@id":"NdrMesTypeFree2$fin$0"}
+{"/procedure_size":60,"/rva":867386,"/size":60,"/vaddr":6443318330,"@id":"NdrMesTypeFree2$fin$0"}
 {"/rva":701187,"/size":21,"/vaddr":6443152131,"@id":"__imp_load_ConvertSecurityDescriptorToStringSecurityDescriptorW"}

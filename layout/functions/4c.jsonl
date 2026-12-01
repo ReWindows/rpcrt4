@@ -5,8 +5,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":627148,"/size":212,"@id":"?FreeSCall@OSF_SCONNECTION@@QEAAXPEAVOSF_SCALL@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128944,"/size":496,"@id":"?HandleReply@LRPC_BASE_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89108,"/size":284,"@id":"?IssueNotification@CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853852,"/size":564,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853868,"/size":564,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662032,"/size":112,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772688,"/size":48,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772704,"/size":48,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":426224,"/size":160,"@id":"NdrpGetProcFormatString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701248,"/size":376,"@id":"__report_gsfailure"}

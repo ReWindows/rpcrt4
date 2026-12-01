@@ -14,13 +14,13 @@
 {"/rva":242392,"/size":1108,"/vaddr":6442693336,"@id":"?ProcessNextChunk@EP_LOOKUP_DATA@@QEAAJXZ"}
 {"/rva":676060,"/size":116,"/vaddr":6443127004,"@id":"?RemoveObjectFromList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":33108,"/size":64,"/vaddr":6442484052,"@id":"?SetCallState@OSF_CCALL@@IEAAXW4OSF_CCALL_STATE@@@Z"}
-{"/rva":733556,"/size":72,"/vaddr":6443184500,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
+{"/rva":733572,"/size":72,"/vaddr":6443184516,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
 {"/rva":672400,"/size":608,"/vaddr":6443123344,"@id":"?WS_Bind@@YAJ_KPEATWS_SOCKADDR@@HK@Z"}
 {"/rva":1066048,"/size":0,"/vaddr":6443516992,"@id":"?g_NotifyRt@@3JA"}
 {"/rva":1066496,"/size":0,"/vaddr":6443517440,"@id":"Feature_939237690__private_featureState"}
 {"/rva":279120,"/size":180,"/vaddr":6442730064,"@id":"I_RpcServerUseProtseqEp2W"}
 {"/rva":367232,"/size":1432,"/vaddr":6442818176,"@id":"NdrConformantStructUnmarshall"}
-{"/rva":829728,"/size":112,"/vaddr":6443280672,"@id":"NdrRpcSmClientAllocate"}
+{"/rva":829744,"/size":112,"/vaddr":6443280688,"@id":"NdrRpcSmClientAllocate"}
 {"/rva":639616,"/size":96,"/vaddr":6443090560,"@id":"RpcServerListen"}
 {"/rva":611308,"/size":52,"/vaddr":6443062252,"@id":"RpcpfAttachListToEmptyHead"}
 {"/rva":955048,"/size":0,"/vaddr":6443405992,"@id":"__imp_RtlCaptureStackBackTrace"}

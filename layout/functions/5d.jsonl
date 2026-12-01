@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":288880,"/size":200,"@id":"?NMP_ConnectionQueryClientAddress@@YAJPEAXPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86032,"/size":248,"@id":"?NMP_FlushPipe@@YAJPEAVNMP_PIPE_INSTANCE@@PEAUNMP_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":590776,"/size":184,"@id":"?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843488,"/size":16,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716704,"/size":880,"@id":"RpcServerInterfaceGroupCreateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843504,"/size":16,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716720,"/size":880,"@id":"RpcServerInterfaceGroupCreateA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":901136,"/size":4080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

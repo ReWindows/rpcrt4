@@ -1,13 +1,13 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":848164,"/size":28,"@id":"??2@YAPEAX_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721756,"/size":40,"@id":"??_GRPC_HTTP_RDR_DATA@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848180,"/size":28,"@id":"??2@YAPEAX_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721772,"/size":40,"@id":"??_GRPC_HTTP_RDR_DATA@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455856,"/size":40,"@id":"??_GSECURITY_CREDENTIALS@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23520,"/size":356,"@id":"?AdvanceToNextCall@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596432,"/size":32,"@id":"?Dispatch@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713972,"/size":28,"@id":"?FwExtGetLogonIdFromCurrentThread@@YAJPEAU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713988,"/size":28,"@id":"?FwExtGetLogonIdFromCurrentThread@@YAJPEAU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49556,"/size":52,"@id":"?GetCallSecurityContext@OSF_CCALL@@QEAAPEAVCSECURITY_CONTEXT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87636,"/size":172,"@id":"?NMP_FreePipeInstance@@YAXPEAUNMP_ADDRESS@@PEAVNMP_PIPE_INSTANCE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538300,"/size":216,"@id":"?NdrpExprGetVar@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773984,"/size":48,"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774000,"/size":48,"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695180,"/size":188,"@id":"?SameSecurityDescriptor@RPC_ADDRESS@@QEAAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479828,"/size":588,"@id":"?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":650992,"/size":80,"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"}

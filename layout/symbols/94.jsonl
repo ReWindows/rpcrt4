@@ -3,7 +3,7 @@
 {"/rva":698032,"/size":40,"/vaddr":6443148976,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
 {"/rva":500032,"/size":96,"/vaddr":6442950976,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1064872,"/size":0,"/vaddr":6443515816,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
-{"/rva":792144,"/size":0,"/vaddr":6443243088,"@id":"EnumerateSecurityPackagesW"}
+{"/rva":792160,"/size":0,"/vaddr":6443243104,"@id":"EnumerateSecurityPackagesW"}
 {"/rva":1066336,"/size":0,"/vaddr":6443517280,"@id":"HotPatchSpareGlobals"}
 {"/rva":985104,"/size":0,"/vaddr":6443436048,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":954248,"/size":0,"/vaddr":6443405192,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}

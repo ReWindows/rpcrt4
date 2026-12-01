@@ -1,14 +1,14 @@
 {"/rva":300400,"/size":724,"/vaddr":6442751344,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":31360,"/size":0,"/vaddr":6442482304,"@id":"??_EOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":43464,"/size":1276,"/vaddr":6442494408,"@id":"?ActuallyProcessPDU@OSF_CCALL@@AEAAJPEAUrpcconn_common@@IPEAU_RPC_MESSAGE@@HPEAH@Z"}
-{"/rva":771008,"/size":416,"/vaddr":6443221952,"@id":"?ConvertAuthIdentity@@YAPEAU_SEC_WINNT_AUTH_IDENTITY_W@@PEAU_SEC_WINNT_AUTH_IDENTITY_A@@@Z"}
-{"/rva":762640,"/size":84,"/vaddr":6443213584,"@id":"?DuplicatePrivateString@@YAJPEAUtagEEAString@@0@Z"}
+{"/rva":771024,"/size":416,"/vaddr":6443221968,"@id":"?ConvertAuthIdentity@@YAPEAU_SEC_WINNT_AUTH_IDENTITY_W@@PEAU_SEC_WINNT_AUTH_IDENTITY_A@@@Z"}
+{"/rva":762656,"/size":84,"/vaddr":6443213600,"@id":"?DuplicatePrivateString@@YAJPEAUtagEEAString@@0@Z"}
 {"/rva":457696,"/size":224,"/vaddr":6442908640,"@id":"?FreeOldLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
 {"/rva":675328,"/size":380,"/vaddr":6443126272,"@id":"?GetAuthorizationContext@OSF_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"}
 {"/rva":495504,"/size":192,"/vaddr":6442946448,"@id":"?GetBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":625616,"/size":0,"/vaddr":6443076560,"@id":"?IsClientSender@LRPC_SERVER_PIPE_SENDER@@EEAAHXZ"}
 {"/rva":636912,"/size":32,"/vaddr":6443087856,"@id":"?IsSecure@RPC_INTERFACE@@QEAAHXZ"}
-{"/rva":858256,"/size":16,"/vaddr":6443309200,"@id":"?Ndr64TopLevelXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":858272,"/size":16,"/vaddr":6443309216,"@id":"?Ndr64TopLevelXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":562512,"/size":384,"/vaddr":6443013456,"@id":"?Ndr64VaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":582928,"/size":144,"/vaddr":6443033872,"@id":"?NdrSupplementUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/rva":398480,"/size":64,"/vaddr":6442849424,"@id":"?NdrpWritePicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@PEAE_K@Z"}

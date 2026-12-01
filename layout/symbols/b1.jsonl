@@ -13,7 +13,7 @@
 {"/rva":678128,"/size":32,"/vaddr":6443129072,"@id":"?Receive@WS_SAN_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":86280,"/size":136,"/vaddr":6442537224,"@id":"?RpcpErrorAddRecord@@YAXKJGK_KK@Z"}
 {"/rva":1025312,"/size":0,"/vaddr":6443476256,"@id":"Feature_Servicing_RpcBufferAuditing__private_descriptor"}
-{"/rva":715520,"/size":192,"/vaddr":6443166464,"@id":"RpcMgmtInqIfIds"}
+{"/rva":715536,"/size":192,"/vaddr":6443166480,"@id":"RpcMgmtInqIfIds"}
 {"/rva":266080,"/size":96,"/vaddr":6442717024,"@id":"RpcRevertToSelf"}
 {"/rva":413520,"/size":128,"/vaddr":6442864464,"@id":"RpcSsDestroyClientContext"}
 {"/rva":1110480,"/size":0,"/vaddr":6443561424,"@id":"__imp_AuthziLogAuditEvent"}

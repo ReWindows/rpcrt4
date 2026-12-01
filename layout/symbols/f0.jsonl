@@ -16,7 +16,7 @@
 {"/rva":971704,"/size":0,"/vaddr":6443422648,"@id":"HV_GUID_PARENT"}
 {"/rva":635728,"/size":32,"/vaddr":6443086672,"@id":"I_RpcTransGetThreadEvent"}
 {"/rva":620784,"/size":256,"/vaddr":6443071728,"@id":"McGenControlCallbackV2"}
-{"/rva":754544,"/size":96,"/vaddr":6443205488,"@id":"RpcCancelThreadEx"}
+{"/rva":754560,"/size":96,"/vaddr":6443205504,"@id":"RpcCancelThreadEx"}
 {"/rva":954760,"/size":0,"/vaddr":6443405704,"@id":"__imp_WinSqmIsOptedIn"}
 {"/rva":700176,"/size":18,"/vaddr":6443151120,"@id":"__imp_load_WSAGetLastError"}
 {"/rva":1110312,"/size":0,"/vaddr":6443561256,"@id":"__imp_setsockopt"}

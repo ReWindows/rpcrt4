@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":675708,"/size":52,"@id":"??1IP_ADDRESS_RESOLVER@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":600524,"/size":84,"@id":"?Attach@CHeapAnsi@@QEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804640,"/size":1664,"@id":"?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762760,"/size":332,"@id":"?GetLengthOfPickledEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804656,"/size":1664,"@id":"?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762776,"/size":332,"@id":"?GetLengthOfPickledEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":646120,"/size":120,"@id":"?HandleRumpMessage@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271140,"/size":44,"@id":"?IsStdCredsSecurityProvider@CLIENT_AUTH_INFO@@SAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732080,"/size":128,"@id":"?ResetCallId@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862368,"/size":240,"@id":"I_RpcTransValidateOsfRpcHttpPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732096,"/size":128,"@id":"?ResetCallId@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862384,"/size":240,"@id":"I_RpcTransValidateOsfRpcHttpPacket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":519760,"/size":720,"@id":"NdrpServerMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":699417,"/size":139,"@id":"__imp_load_ValidatePrincipalName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863712,"/size":48,"@id":"_guard_xfg_dispatch_icall_nop"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863728,"/size":48,"@id":"_guard_xfg_dispatch_icall_nop"}

@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21616,"/size":948,"@id":"?ProcessResponse@OSF_CCALL@@AEAAJPEAUrpcconn_response@@PEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450384,"/size":348,"@id":"?ResolveBindingWorker@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71752,"/size":216,"@id":"?RpcpCopyInterfaceTemplate@@YAJPEAURPC_INTERFACE_TEMPLATEW@@PEBU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791944,"/size":200,"@id":"?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791960,"/size":200,"@id":"?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704784,"/size":20,"@id":"Feature_Servicing_RpcBufferAuditing__private_IsEnabledFallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720864,"/size":144,"@id":"I_RpcBindingInqSecurityContextKeyInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720880,"/size":144,"@id":"I_RpcBindingInqSecurityContextKeyInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682240,"/size":160,"@id":"NdrEncapsulatedUnionBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802016,"/size":160,"@id":"NdrEncapsulatedUnionFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830400,"/size":32,"@id":"RpcSmSwapClientAllocFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868705,"/size":53,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802032,"/size":160,"@id":"NdrEncapsulatedUnionFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830416,"/size":32,"@id":"RpcSmSwapClientAllocFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868721,"/size":53,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}

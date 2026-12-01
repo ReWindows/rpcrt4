@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":181708,"/size":200,"@id":"??0BINDING_HANDLE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32728,"/size":56,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721656,"/size":48,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721672,"/size":48,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415092,"/size":444,"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":651788,"/size":96,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139616,"/size":720,"@id":"?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}

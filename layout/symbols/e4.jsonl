@@ -1,7 +1,7 @@
 {"/rva":181708,"/size":200,"/vaddr":6442632652,"@id":"??0BINDING_HANDLE@@QEAA@XZ"}
 {"/rva":32728,"/size":56,"/vaddr":6442483672,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
 {"/rva":938368,"/size":0,"/vaddr":6443389312,"@id":"??_7LRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@6B@"}
-{"/rva":721656,"/size":48,"/vaddr":6443172600,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
+{"/rva":721672,"/size":48,"/vaddr":6443172616,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
 {"/rva":1065600,"/size":0,"/vaddr":6443516544,"@id":"?AsyncPipeCallsReceived@@3KA"}
 {"/rva":415092,"/size":444,"/vaddr":6442866036,"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z"}
 {"/rva":651788,"/size":96,"/vaddr":6443102732,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}

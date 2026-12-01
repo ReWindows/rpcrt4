@@ -12,8 +12,8 @@
 {"/rva":271776,"/size":288,"/vaddr":6442722720,"@id":"I_RpcServerUnsubscribeForDisconnectNotification"}
 {"/rva":339200,"/size":1248,"/vaddr":6442790144,"@id":"NdrComplexArrayMarshall"}
 {"/rva":597216,"/size":72,"/vaddr":6443048160,"@id":"NdrConformantArrayMemorySize"}
-{"/rva":830016,"/size":16,"/vaddr":6443280960,"@id":"NdrRpcSsDefaultAllocate"}
+{"/rva":830032,"/size":16,"/vaddr":6443280976,"@id":"NdrRpcSsDefaultAllocate"}
 {"/rva":625616,"/size":12,"/vaddr":6443076560,"@id":"RpcAsyncRegisterInfo"}
-{"/rva":716544,"/size":160,"/vaddr":6443167488,"@id":"RpcServerInqIf"}
+{"/rva":716560,"/size":160,"/vaddr":6443167504,"@id":"RpcServerInqIf"}
 {"/rva":955864,"/size":0,"/vaddr":6443406808,"@id":"__imp_TpSetDefaultPoolStackInformation"}
-{"/rva":770400,"/size":80,"/vaddr":6443221344,"@id":"rpc_mgmt_inq_if_ids"}
+{"/rva":770416,"/size":80,"/vaddr":6443221360,"@id":"rpc_mgmt_inq_if_ids"}

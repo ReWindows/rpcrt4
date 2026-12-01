@@ -10,5 +10,5 @@
 {"/rva":1066124,"/size":0,"/vaddr":6443517068,"@id":"?g_SBSqmEnabled@@3HA"}
 {"/rva":172464,"/size":736,"/vaddr":6442623408,"@id":"NdrGetBuffer"}
 {"/rva":598336,"/size":64,"/vaddr":6443049280,"@id":"RpcFreeAuthorizationContext"}
-{"/rva":792144,"/size":16,"/vaddr":6443243088,"@id":"VerifySignature"}
-{"/procedure_size":85,"/rva":869132,"/size":85,"/vaddr":6443320076,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/rva":792160,"/size":16,"/vaddr":6443243104,"@id":"VerifySignature"}
+{"/procedure_size":85,"/rva":869148,"/size":85,"/vaddr":6443320092,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
