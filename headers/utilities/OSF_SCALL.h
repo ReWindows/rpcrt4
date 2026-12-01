@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 89 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 79 member(s).
 class OSF_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -20,20 +20,8 @@ public:
     // Symbol: ?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long AsyncSend(_RPC_MESSAGE *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z
-    long AuditInboundRpcCall(_GUID *, unsigned short *, unsigned long, RPC_CLIENT_IP_ADDRESS *, unsigned short *, unsigned short *, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditInboundRpcCall_new@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z
-    long AuditInboundRpcCall_new(_GUID *, unsigned short *, unsigned long, RPC_CLIENT_IP_ADDRESS *, unsigned short *, unsigned short *, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditInboundRpcCall_old@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z
-    long AuditInboundRpcCall_old(_GUID *, unsigned short *, unsigned long, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KI@Z
-    void AuditRemoteRpcCall(rpcconn_request *, unsigned long, unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditRemoteRpcCallBlocked@OSF_SCALL@@QEAAXJI@Z
-    void AuditRemoteRpcCallBlocked(long, unsigned int);
+    // Symbol: ?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z
+    long AuditInboundRpcCall(_GUID *, unsigned short *, unsigned long, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z
     int BeginRpcCall(rpcconn_common *, unsigned int);
@@ -65,17 +53,11 @@ public:
     // Symbol: ?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z
     int DispatchRPCCall(unsigned char);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?DoSecurityCallbackAndAccessCheck@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAI@Z
-    long DoSecurityCallbackAndAccessCheck(rpcconn_request *, unsigned int *);
+    // Symbol: ?DoSecurityCallbackAndAccessCheck@OSF_SCALL@@QEAAJPEAUrpcconn_request@@@Z
+    long DoSecurityCallbackAndAccessCheck(rpcconn_request *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z
-    long EatAuthInfoFromPacket(rpcconn_request *, unsigned long *, int, unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?EatAuthInfoFromPacket_new@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z
-    long EatAuthInfoFromPacket_new(rpcconn_request *, unsigned long *, int, unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?EatAuthInfoFromPacket_old@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z
-    long EatAuthInfoFromPacket_old(rpcconn_request *, unsigned long *, int);
+    // Symbol: ?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z
+    long EatAuthInfoFromPacket(rpcconn_request *, unsigned long *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
     virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
@@ -92,8 +74,8 @@ public:
     // Symbol: ?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreePipeBuffer(_RPC_MESSAGE *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FwFilter@OSF_SCALL@@QEAAJPEAU_GUID@@GPEAGPEAHPEAI@Z
-    long FwFilter(_GUID *, unsigned short, unsigned short *, int *, unsigned int *);
+    // Symbol: ?FwFilter@OSF_SCALL@@QEAAJPEAU_GUID@@GPEAGPEAH@Z
+    long FwFilter(_GUID *, unsigned short, unsigned short *, int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z
     long GetActualAuthService(unsigned long *);
@@ -124,15 +106,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ
     virtual RPC_INTERFACE * GetInterface();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetProtocolSequence@OSF_SCALL@@QEAAKXZ
-    unsigned long GetProtocolSequence();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetRpcCallAuditParmeters@OSF_SCALL@@QEAAHPEAU_RPC_AUDIT_PARAMETERS@@@Z
-    int GetRpcCallAuditParmeters(_RPC_AUDIT_PARAMETERS *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetRpcCallConnectionAuditParmeters@OSF_SCALL@@QEAAXPEAU_RPC_AUDIT_PARAMETERS@@@Z
-    void GetRpcCallConnectionAuditParmeters(_RPC_AUDIT_PARAMETERS *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetServerPrincipalName@OSF_SCALL@@QEAAJKPEAPEAG@Z
     long GetServerPrincipalName(unsigned long, unsigned short * *);
@@ -208,9 +181,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Receive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z
     virtual long Receive(_RPC_MESSAGE *, unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ReleaseRpcCallAuditParmeters@OSF_SCALL@@QEAAXPEAU_RPC_AUDIT_PARAMETERS@@@Z
-    void ReleaseRpcCallAuditParmeters(_RPC_AUDIT_PARAMETERS *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveReference@OSF_SCALL@@UEAAXXZ
     virtual void RemoveReference();
