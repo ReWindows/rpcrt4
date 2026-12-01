@@ -1,6 +1,6 @@
 {"/rva":688684,"/size":92,"/vaddr":6443139628,"@id":"??_GRPC_HTTP_RDR_DATA@@QEAAPEAXI@Z"}
 {"/rva":181272,"/size":104,"/vaddr":6442632216,"@id":"??_GSECURITY_CREDENTIALS@@QEAAPEAXI@Z"}
-{"/rva":1111688,"/size":0,"/vaddr":6443562632,"@id":"?AddressListLock@@3U_RTL_CRITICAL_SECTION@@A"}
+{"/rva":1111648,"/size":0,"/vaddr":6443562592,"@id":"?AddressListLock@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":690128,"/size":384,"/vaddr":6443141072,"@id":"?AdvanceToNextCall@OSF_CCONNECTION@@QEAAXXZ"}
 {"/rva":397504,"/size":32,"/vaddr":6442848448,"@id":"?Dispatch@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":679768,"/size":24,"/vaddr":6443130712,"@id":"?FwExtGetLogonIdFromCurrentThread@@YAJPEAU_LUID@@@Z"}

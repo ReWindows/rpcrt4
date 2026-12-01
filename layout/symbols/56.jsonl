@@ -1,6 +1,6 @@
 {"/rva":932296,"/size":0,"/vaddr":6443383240,"@id":"??_7OSF_BINDING_HANDLE@@6B@"}
-{"/rva":1006760,"/size":0,"/vaddr":6443457704,"@id":"??_C@_0BL@HGKMGNIL@Server2003NegotiateDisable@"}
-{"/rva":993120,"/size":0,"/vaddr":6443444064,"@id":"??_C@_19CIJIHAKK@?$AAN?$AAU?$AAL?$AAL@"}
+{"/rva":1006744,"/size":0,"/vaddr":6443457688,"@id":"??_C@_0BL@HGKMGNIL@Server2003NegotiateDisable@"}
+{"/rva":993104,"/size":0,"/vaddr":6443444048,"@id":"??_C@_19CIJIHAKK@?$AAN?$AAU?$AAL?$AAL@"}
 {"/rva":759476,"/size":172,"/vaddr":6443210420,"@id":"?AlpcSetPortFlags@@YAXPEAXK@Z"}
 {"/rva":393732,"/size":108,"/vaddr":6442844676,"@id":"?DuplicatePrivateString@@YAJPEAUtagEEUString@@0@Z"}
 {"/rva":334120,"/size":0,"/vaddr":6442785064,"@id":"?InitializeDefaultSecurityDescriptor@@YAJXZ"}
@@ -20,7 +20,7 @@
 {"/rva":744384,"/size":48,"/vaddr":6443195328,"@id":"RpcErrorResetEnumeration"}
 {"/rva":463232,"/size":48,"/vaddr":6442914176,"@id":"RpcServerUseProtseqEpExW"}
 {"/rva":305104,"/size":80,"/vaddr":6442756048,"@id":"UuidFromStringW"}
-{"/rva":1093840,"/size":0,"/vaddr":6443544784,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
+{"/rva":1093824,"/size":0,"/vaddr":6443544768,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-1-0"}
 {"/rva":1108104,"/size":0,"/vaddr":6443559048,"@id":"__hmod__SspiCli_dll"}
-{"/rva":979784,"/size":0,"/vaddr":6443430728,"@id":"__imp_NtCreateSection"}
+{"/rva":979768,"/size":0,"/vaddr":6443430712,"@id":"__imp_NtCreateSection"}
 {"/rva":514048,"/size":16,"/vaddr":6442964992,"@id":"_guard_dispatch_icall_nop"}

@@ -1,4 +1,4 @@
-{"/rva":989776,"/size":0,"/vaddr":6443440720,"@id":"??_C@_1CM@GHDHNMBM@?$AAR?$AAp?$AAc?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi@"}
+{"/rva":989760,"/size":0,"/vaddr":6443440704,"@id":"??_C@_1CM@GHDHNMBM@?$AAR?$AAp?$AAc?$AAR?$AAu?$AAn?$AAt?$AAi?$AAm?$AAe?$AAC?$AAo?$AAn?$AAf?$AAi@"}
 {"/rva":889200,"/size":64,"/vaddr":6443340144,"@id":"?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":753632,"/size":36,"/vaddr":6443204576,"@id":"?FreeAuthIdentity@@YAXPEAX@Z"}
 {"/rva":227392,"/size":160,"/vaddr":6442678336,"@id":"?LoadableTransportInfo@@YAJPEAGPEAPEAVTRANS_INFO@@@Z"}
@@ -15,7 +15,7 @@
 {"/rva":850336,"/size":32,"/vaddr":6443301280,"@id":"NdrpPipeSendReceive"}
 {"/procedure_size":35,"/rva":447492,"/size":35,"/vaddr":6442898436,"@id":"OSF_SCONNECTION::TransQueryClientIpAddress"}
 {"/rva":749568,"/size":1144,"/vaddr":6443200512,"@id":"RpcMgmtEpEltInqNextA"}
-{"/rva":978592,"/size":0,"/vaddr":6443429536,"@id":"__imp_CreateSemaphoreExW"}
-{"/rva":977848,"/size":0,"/vaddr":6443428792,"@id":"__imp_GetProcessHeap"}
-{"/rva":979296,"/size":0,"/vaddr":6443430240,"@id":"__imp_wcsstr"}
-{"/rva":978016,"/size":0,"/vaddr":6443428960,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":978576,"/size":0,"/vaddr":6443429520,"@id":"__imp_CreateSemaphoreExW"}
+{"/rva":977832,"/size":0,"/vaddr":6443428776,"@id":"__imp_GetProcessHeap"}
+{"/rva":979280,"/size":0,"/vaddr":6443430224,"@id":"__imp_wcsstr"}
+{"/rva":978000,"/size":0,"/vaddr":6443428944,"@id":"api-ms-win-core-libraryloader-l1-2-0_NULL_THUNK_DATA"}

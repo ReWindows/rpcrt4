@@ -14,8 +14,8 @@
 {"/procedure_size":45,"/rva":838941,"/size":45,"/vaddr":6443289885,"@id":"NdrXmitOrRepAsMemorySize$fin$0"}
 {"/rva":301824,"/size":288,"/vaddr":6442752768,"@id":"RpcBindingInqAuthInfoExW"}
 {"/rva":679184,"/size":80,"/vaddr":6443130128,"@id":"RpcpReportFatalErrorExceptionFilter"}
-{"/rva":978264,"/size":0,"/vaddr":6443429208,"@id":"__imp_GetCurrentProcess"}
-{"/rva":979832,"/size":0,"/vaddr":6443430776,"@id":"__imp_NtAlpcCreatePortSection"}
-{"/rva":978728,"/size":0,"/vaddr":6443429672,"@id":"__imp_SetThreadpoolTimer"}
+{"/rva":978248,"/size":0,"/vaddr":6443429192,"@id":"__imp_GetCurrentProcess"}
+{"/rva":979816,"/size":0,"/vaddr":6443430760,"@id":"__imp_NtAlpcCreatePortSection"}
+{"/rva":978712,"/size":0,"/vaddr":6443429656,"@id":"__imp_SetThreadpoolTimer"}
 {"/rva":1167488,"/size":0,"/vaddr":6443618432,"@id":"__imp_SspiEncodeAuthIdentityAsStrings"}
 {"/rva":496804,"/size":136,"/vaddr":6442947748,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

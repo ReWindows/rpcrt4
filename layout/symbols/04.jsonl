@@ -1,5 +1,5 @@
 {"/rva":223540,"/size":456,"/vaddr":6442674484,"@id":"??0LRPC_SASSOCIATION@@QEAA@PEAVLRPC_ADDRESS@@@Z"}
-{"/rva":992048,"/size":0,"/vaddr":6443442992,"@id":"??_C@_08IAOKKAJK@FailFast@"}
+{"/rva":992032,"/size":0,"/vaddr":6443442976,"@id":"??_C@_08IAOKKAJK@FailFast@"}
 {"/rva":340336,"/size":0,"/vaddr":6442791280,"@id":"??_ELRPC_ADDRESS@@UEAAPEAXI@Z"}
 {"/rva":781472,"/size":304,"/vaddr":6443232416,"@id":"?AckAndFreePipeBuffers@LRPC_BASE_CCALL@@IEAAJPEAU_LIST_ENTRY@@@Z"}
 {"/rva":691200,"/size":352,"/vaddr":6443142144,"@id":"?AsyncReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
@@ -23,7 +23,7 @@
 {"/rva":147744,"/size":128,"/vaddr":6442598688,"@id":"RpcStringFreeW"}
 {"/procedure_size":133,"/rva":448824,"/size":133,"/vaddr":6442899768,"@id":"SaveHeader"}
 {"/rva":1167904,"/size":0,"/vaddr":6443618848,"@id":"__imp_GetLocalVmAliasName"}
-{"/rva":980504,"/size":0,"/vaddr":6443431448,"@id":"__imp_NtOpenDirectoryObject"}
-{"/rva":980328,"/size":0,"/vaddr":6443431272,"@id":"__imp_RtlReleaseSRWLockShared"}
+{"/rva":980488,"/size":0,"/vaddr":6443431432,"@id":"__imp_NtOpenDirectoryObject"}
+{"/rva":980312,"/size":0,"/vaddr":6443431256,"@id":"__imp_RtlReleaseSRWLockShared"}
 {"/rva":466744,"/size":18,"/vaddr":6442917688,"@id":"__imp_load_AuthziInitializeAuditEvent"}
-{"/rva":1072408,"/size":0,"/vaddr":6443523352,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1072392,"/size":0,"/vaddr":6443523336,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLN"}

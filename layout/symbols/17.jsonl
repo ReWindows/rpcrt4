@@ -15,6 +15,6 @@
 {"/rva":385232,"/size":84,"/vaddr":6442836176,"@id":"NdrNonEncapsulatedUnionFree"}
 {"/rva":370800,"/size":32,"/vaddr":6442821744,"@id":"RpcExceptionFilter"}
 {"/procedure_size":36,"/rva":287764,"/size":36,"/vaddr":6442738708,"@id":"SetThreadSecurityContext"}
-{"/rva":979640,"/size":0,"/vaddr":6443430584,"@id":"__imp_NtWaitForAlertByThreadId"}
-{"/rva":978080,"/size":0,"/vaddr":6443429024,"@id":"__imp_VirtualProtect"}
+{"/rva":979624,"/size":0,"/vaddr":6443430568,"@id":"__imp_NtWaitForAlertByThreadId"}
+{"/rva":978064,"/size":0,"/vaddr":6443429008,"@id":"__imp_VirtualProtect"}
 {"/procedure_size":37,"/rva":514548,"/size":37,"/vaddr":6442965492,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}

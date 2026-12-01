@@ -1,6 +1,6 @@
 {"/rva":203300,"/size":156,"/vaddr":6442654244,"@id":"??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
 {"/rva":934536,"/size":0,"/vaddr":6443385480,"@id":"??_7LRPC_CCALL@@6B@"}
-{"/rva":989728,"/size":0,"/vaddr":6443440672,"@id":"??_C@_0BH@OPFKINPM@Software?2Microsoft?2Rpc@"}
+{"/rva":989712,"/size":0,"/vaddr":6443440656,"@id":"??_C@_0BH@OPFKINPM@Software?2Microsoft?2Rpc@"}
 {"/rva":310932,"/size":0,"/vaddr":6442761876,"@id":"?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z"}
 {"/rva":277536,"/size":0,"/vaddr":6442728480,"@id":"?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"}
 {"/rva":436656,"/size":0,"/vaddr":6442887600,"@id":"?Free@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
@@ -14,5 +14,5 @@
 {"/procedure_size":90,"/rva":288464,"/size":90,"/vaddr":6442739408,"@id":"DispatchIOHelper"}
 {"/procedure_size":244,"/rva":156176,"/size":244,"/vaddr":6442607120,"@id":"LrpcTowerExplode"}
 {"/procedure_size":94,"/rva":411560,"/size":94,"/vaddr":6442862504,"@id":"THREAD::UnregisterLrpcCallForCancels"}
-{"/rva":1093720,"/size":0,"/vaddr":6443544664,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
+{"/rva":1093704,"/size":0,"/vaddr":6443544648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
 {"/rva":1112192,"/size":0,"/vaddr":6443563136,"@id":"g_wil_details_pfnFeatureLoggingHook"}

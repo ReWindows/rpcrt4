@@ -2,7 +2,7 @@
 {"/rva":191800,"/size":0,"/vaddr":6442642744,"@id":"??_GLRPC_SCONTEXT@@QEAAPEAXI@Z"}
 {"/rva":414648,"/size":0,"/vaddr":6442865592,"@id":"?DoAbortStateTransitions@LRPC_BASE_CCALL@@IEAAHJ@Z"}
 {"/rva":172936,"/size":72,"/vaddr":6442623880,"@id":"?EndContextIfNecessary@NDR_MINICOMPUTE_QUEUE@@QEAAXXZ"}
-{"/rva":1111316,"/size":0,"/vaddr":6443562260,"@id":"?HTTPCallsReceived@@3KA"}
+{"/rva":1111324,"/size":0,"/vaddr":6443562268,"@id":"?HTTPCallsReceived@@3KA"}
 {"/rva":282720,"/size":0,"/vaddr":6442733664,"@id":"?HandleReply@LRPC_BASE_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":192440,"/size":88,"/vaddr":6442643384,"@id":"?IssueNotification@CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":1105936,"/size":0,"/vaddr":6443556880,"@id":"?NMP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
@@ -16,5 +16,5 @@
 {"/rva":452544,"/size":128,"/vaddr":6442903488,"@id":"NdrpGetProcFormatString"}
 {"/procedure_size":1088,"/rva":309328,"/size":1088,"/vaddr":6442760272,"@id":"OSF_CASSOCIATION::AllocateOrInitCCall"}
 {"/rva":437936,"/size":0,"/vaddr":6442888880,"@id":"SealMessage"}
-{"/rva":978536,"/size":0,"/vaddr":6443429480,"@id":"__imp_InitializeCriticalSectionEx"}
+{"/rva":978520,"/size":0,"/vaddr":6443429464,"@id":"__imp_InitializeCriticalSectionEx"}
 {"/rva":467024,"/size":332,"/vaddr":6442917968,"@id":"__report_gsfailure"}

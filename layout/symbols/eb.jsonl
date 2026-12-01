@@ -12,7 +12,7 @@
 {"/rva":759824,"/size":104,"/vaddr":6443210768,"@id":"DispatchToStubInCAvrf"}
 {"/procedure_size":196,"/rva":414648,"/size":196,"/vaddr":6442865592,"@id":"LRPC_BASE_CCALL::DoAbortStateTransitions"}
 {"/procedure_size":1307,"/rva":330020,"/size":1307,"/vaddr":6442780964,"@id":"RPC_SERVER::UseRpcProtocolSequence"}
-{"/rva":980208,"/size":0,"/vaddr":6443431152,"@id":"__imp_RtlCaptureContext"}
+{"/rva":980192,"/size":0,"/vaddr":6443431136,"@id":"__imp_RtlCaptureContext"}
 {"/rva":1167544,"/size":0,"/vaddr":6443618488,"@id":"__imp_WSASend"}
-{"/rva":993480,"/size":0,"/vaddr":6443444424,"@id":"_fltused"}
-{"/rva":1074512,"/size":0,"/vaddr":6443525456,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLB"}
+{"/rva":993464,"/size":0,"/vaddr":6443444408,"@id":"_fltused"}
+{"/rva":1074496,"/size":0,"/vaddr":6443525440,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLB"}

@@ -1,6 +1,6 @@
-{"/rva":992832,"/size":0,"/vaddr":6443443776,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
-{"/rva":1003832,"/size":0,"/vaddr":6443454776,"@id":"??_C@_1DM@PODIICDC@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
-{"/rva":1000048,"/size":0,"/vaddr":6443450992,"@id":"??_C@_1GO@MOCABLPC@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AA?5?$AAR?$AAP?$AAC?$AA?5?$AAt?$AAo?$AA?5?$AAa@"}
+{"/rva":992816,"/size":0,"/vaddr":6443443760,"@id":"??_C@_0DH@NLIDBBNH@onecore?2internal?2sdk?2inc?2wil?2op@"}
+{"/rva":1003816,"/size":0,"/vaddr":6443454760,"@id":"??_C@_1DM@PODIICDC@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
+{"/rva":1000112,"/size":0,"/vaddr":6443451056,"@id":"??_C@_1GO@MOCABLPC@?$AAS?$AAw?$AAi?$AAt?$AAc?$AAh?$AA?5?$AAR?$AAP?$AAC?$AA?5?$AAt?$AAo?$AA?5?$AAa@"}
 {"/rva":275888,"/size":0,"/vaddr":6442726832,"@id":"?AlpcSend@LRPC_BASE_CCALL@@QEAAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":348848,"/size":0,"/vaddr":6442799792,"@id":"?CreateIoEx@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@00K_KPEAU_TP_IO@@@Z0HPEAPEAVRPC_THREAD_POOL_IO@@@Z"}
 {"/rva":150312,"/size":168,"/vaddr":6442601256,"@id":"?FindInterface@RPC_SERVER@@QEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@@Z"}
@@ -23,6 +23,6 @@
 {"/rva":127008,"/size":1168,"/vaddr":6442577952,"@id":"NdrpClientMarshal"}
 {"/procedure_size":279,"/rva":200248,"/size":279,"/vaddr":6442651192,"@id":"OSF_CASSOCIATION::~OSF_CASSOCIATION"}
 {"/procedure_size":250,"/rva":159016,"/size":250,"/vaddr":6442609960,"@id":"RpcpCopySecurityDescriptor"}
-{"/rva":1071720,"/size":0,"/vaddr":6443522664,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":1071704,"/size":0,"/vaddr":6443522648,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":466816,"/size":160,"/vaddr":6442917760,"@id":"__imp_load_ConvertStringSidToSidW"}
-{"/rva":1110456,"/size":0,"/vaddr":6443561400,"@id":"g_ProtocolChangeNotification"}
+{"/rva":1110460,"/size":0,"/vaddr":6443561404,"@id":"g_ProtocolChangeNotification"}

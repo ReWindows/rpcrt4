@@ -1,4 +1,4 @@
-{"/rva":1007392,"/size":0,"/vaddr":6443458336,"@id":"??_C@_0DF@FIHGKNCA@RPC?3?5Starting?5to?5listen?5on?5prot@"}
+{"/rva":1007376,"/size":0,"/vaddr":6443458320,"@id":"??_C@_0DF@FIHGKNCA@RPC?3?5Starting?5to?5listen?5on?5prot@"}
 {"/rva":854272,"/size":176,"/vaddr":6443305216,"@id":"?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":293144,"/size":0,"/vaddr":6442744088,"@id":"?CopyAssociationDictionary@LRPC_ADDRESS@@AEAAJPEAVLRPC_SASSOCIATION_DICT@@@Z"}
 {"/rva":472464,"/size":128,"/vaddr":6442923408,"@id":"?EnsureSubscribedToStateChangesUnderLock@FeatureStateManager@details@wil@@AEAA_NXZ"}
@@ -15,5 +15,5 @@
 {"/procedure_size":84,"/rva":414972,"/size":84,"/vaddr":6442865916,"@id":"Ndr64UserMarshallPointeeMemorySize"}
 {"/rva":94352,"/size":976,"/vaddr":6442545296,"@id":"NdrMesTypeEncode2"}
 {"/rva":1167984,"/size":0,"/vaddr":6443618928,"@id":"__imp_MatchPrincipalName"}
-{"/rva":979768,"/size":0,"/vaddr":6443430712,"@id":"__imp_NtAlpcConnectPortEx"}
+{"/rva":979752,"/size":0,"/vaddr":6443430696,"@id":"__imp_NtAlpcConnectPortEx"}
 {"/rva":465167,"/size":18,"/vaddr":6442916111,"@id":"__imp_load_ProcessAndProvisionCertificate"}

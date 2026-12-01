@@ -1,5 +1,5 @@
-{"/rva":1009992,"/size":0,"/vaddr":6443460936,"@id":"??_C@_1BK@CEOEAFD@?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAR?$AAp?$AAc?$AAD?$AAl?$AAl@"}
-{"/rva":1008904,"/size":0,"/vaddr":6443459848,"@id":"??_C@_1O@MLMILHIB@?$AAp?$AAa?$AAr?$AAe?$AAn?$AAt@"}
+{"/rva":1009976,"/size":0,"/vaddr":6443460920,"@id":"??_C@_1BK@CEOEAFD@?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAR?$AAp?$AAc?$AAD?$AAl?$AAl@"}
+{"/rva":1008888,"/size":0,"/vaddr":6443459832,"@id":"??_C@_1O@MLMILHIB@?$AAp?$AAa?$AAr?$AAe?$AAn?$AAt@"}
 {"/rva":470444,"/size":468,"/vaddr":6442921388,"@id":"?Acquire@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@SAJPEBDPEAPEAV123@@Z"}
 {"/rva":155680,"/size":176,"/vaddr":6442606624,"@id":"?GetProtseqAndEndpointFromFloor3@@YAJPEFAU_FLOOR_234@@PEAEKPEAPEAD22@Z"}
 {"/rva":437536,"/size":0,"/vaddr":6442888480,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
@@ -20,5 +20,5 @@
 {"/procedure_size":46,"/rva":441216,"/size":46,"/vaddr":6442892160,"@id":"Ndr64pCommonTypeHeaderSize"}
 {"/procedure_size":294,"/rva":125700,"/size":294,"/vaddr":6442576644,"@id":"NdrpCheckClientTopLevelConformance"}
 {"/procedure_size":97,"/rva":321336,"/size":97,"/vaddr":6442772280,"@id":"OSF_CASSOCIATION::NotifyConnectionBindCompleted"}
-{"/rva":979008,"/size":0,"/vaddr":6443429952,"@id":"__imp_GetTokenInformation"}
+{"/rva":978992,"/size":0,"/vaddr":6443429936,"@id":"__imp_GetTokenInformation"}
 {"/rva":1167736,"/size":0,"/vaddr":6443618680,"@id":"WS2_32_NULL_THUNK_DATA_DLA"}

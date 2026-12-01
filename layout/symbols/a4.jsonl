@@ -1,11 +1,11 @@
-{"/rva":992160,"/size":0,"/vaddr":6443443104,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
+{"/rva":992144,"/size":0,"/vaddr":6443443088,"@id":"??_C@_1DC@MFHOKFOG@?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAd?$AA?$CJ?$AA?5?$AAt?$AAi?$AAd?$AA?$CI?$AA?$CF?$AAx?$AA?$CJ@"}
 {"/rva":423532,"/size":0,"/vaddr":6442874476,"@id":"??_G?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAPEAXI@Z"}
 {"/rva":230240,"/size":0,"/vaddr":6442681184,"@id":"?ActivateCall@OSF_SCALL@@QEAAXXZ"}
 {"/rva":399200,"/size":0,"/vaddr":6442850144,"@id":"?AllocBlock@BCACHE@@AEAAPEAX_K@Z"}
 {"/rva":19008,"/size":48,"/vaddr":6442469952,"@id":"?FreeObject@REFERENCED_OBJECT@@UEAAXXZ"}
 {"/rva":729504,"/size":48,"/vaddr":6443180448,"@id":"?GetImpersonationLevel@BINDING_HANDLE@@QEAAKXZ"}
 {"/rva":759648,"/size":128,"/vaddr":6443210592,"@id":"?LrpcCreateBindingHandle@@YAJPEAPEAVBINDING_HANDLE@@@Z"}
-{"/rva":988736,"/size":0,"/vaddr":6443439680,"@id":"?MgmtIf@@3U_GUID@@B"}
+{"/rva":988720,"/size":0,"/vaddr":6443439664,"@id":"?MgmtIf@@3U_GUID@@B"}
 {"/rva":889440,"/size":16,"/vaddr":6443340384,"@id":"?Ndr64EmbeddedXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":166016,"/size":480,"/vaddr":6442616960,"@id":"?Ndr64SimpleStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":130432,"/size":0,"/vaddr":6442581376,"@id":"?NdrMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
@@ -21,6 +21,6 @@
 {"/procedure_size":15,"/rva":460960,"/size":15,"/vaddr":6442911904,"@id":"OSF_ASSOCIATION_DICT::~OSF_ASSOCIATION_DICT"}
 {"/rva":10480,"/size":248,"/vaddr":6442461424,"@id":"RpcAsyncAbortCall"}
 {"/rva":371840,"/size":336,"/vaddr":6442822784,"@id":"RpcImpersonateClient"}
-{"/rva":978488,"/size":0,"/vaddr":6443429432,"@id":"__imp_AcquireSRWLockShared"}
-{"/rva":978912,"/size":0,"/vaddr":6443429856,"@id":"__imp_GetSecurityDescriptorDacl"}
+{"/rva":978472,"/size":0,"/vaddr":6443429416,"@id":"__imp_AcquireSRWLockShared"}
+{"/rva":978896,"/size":0,"/vaddr":6443429840,"@id":"__imp_GetSecurityDescriptorDacl"}
 {"/rva":467761,"/size":18,"/vaddr":6442918705,"@id":"__imp_load_htonl"}

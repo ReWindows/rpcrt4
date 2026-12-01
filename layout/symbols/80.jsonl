@@ -1,7 +1,7 @@
 {"/rva":229328,"/size":0,"/vaddr":6442680272,"@id":"??0LRPC_FAST_BINDING_HANDLE@@AEAA@PEAJ@Z"}
 {"/rva":935296,"/size":0,"/vaddr":6443386240,"@id":"??_7RPCP_INTERFACE_GROUP@@6B@"}
 {"/rva":1009120,"/size":0,"/vaddr":6443460064,"@id":"??_C@_0CG@MAPKJADB@System?2CurrentControlSet?2Servic@"}
-{"/rva":1000160,"/size":0,"/vaddr":6443451104,"@id":"??_C@_1CI@JDLBJLMC@?$AAR?$AAp?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAP?$AAo?$AAo?$AAl?$AAB?$AAr@"}
+{"/rva":1000024,"/size":0,"/vaddr":6443450968,"@id":"??_C@_1CI@JDLBJLMC@?$AAR?$AAp?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAP?$AAo?$AAo?$AAl?$AAB?$AAr@"}
 {"/rva":251596,"/size":0,"/vaddr":6442702540,"@id":"?Connect@LRPC_CASSOCIATION@@QEAAJPEAVLRPC_CLIENT_IO@@HKPEAVLPC_NORMALIZED_SID@@PEAX@Z"}
 {"/rva":438064,"/size":32,"/vaddr":6442889008,"@id":"?CopyBindingHandleWithoutFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@@Z"}
 {"/rva":298724,"/size":0,"/vaddr":6442749668,"@id":"?FindOrCreateBinding@MTSyntaxBinding@@SAJPEAU_RPC_CLIENT_INTERFACE@@PEAVSIMPLE_DICT@@P6APEAV1@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@ZP6AHPEAV1@PEAX@Z6PEAHQEAPEAV1@QEAH@Z"}

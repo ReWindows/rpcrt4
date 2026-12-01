@@ -17,5 +17,5 @@
 {"/procedure_size":262,"/rva":404452,"/size":262,"/vaddr":6442855396,"@id":"ParseReservedMessage"}
 {"/rva":436704,"/size":16,"/vaddr":6442887648,"@id":"RpcAsyncRegisterInfo"}
 {"/rva":682560,"/size":80,"/vaddr":6443133504,"@id":"RpcServerInqIf"}
-{"/rva":980280,"/size":0,"/vaddr":6443431224,"@id":"__imp_TpSetDefaultPoolStackInformation"}
+{"/rva":980264,"/size":0,"/vaddr":6443431208,"@id":"__imp_TpSetDefaultPoolStackInformation"}
 {"/rva":750976,"/size":80,"/vaddr":6443201920,"@id":"rpc_mgmt_inq_if_ids"}

@@ -1,5 +1,5 @@
 {"/rva":201616,"/size":0,"/vaddr":6442652560,"@id":"??1SECURITY_CONTEXT@@QEAA@XZ"}
-{"/rva":1003512,"/size":0,"/vaddr":6443454456,"@id":"??_C@_1CK@MJKJCGIC@?$AAP?$AAa?$AAg?$AAe?$AAH?$AAe?$AAa?$AAp?$AAF?$AAa?$AAu?$AAl?$AAt?$AAT?$AAi@"}
+{"/rva":1003496,"/size":0,"/vaddr":6443454440,"@id":"??_C@_1CK@MJKJCGIC@?$AAP?$AAa?$AAg?$AAe?$AAH?$AAe?$AAa?$AAp?$AAF?$AAa?$AAu?$AAl?$AAt?$AAT?$AAi@"}
 {"/rva":444452,"/size":76,"/vaddr":6442895396,"@id":"?AllocateCellSection@CellHeap@@AEAAJH@Z"}
 {"/rva":209928,"/size":0,"/vaddr":6442660872,"@id":"?AssociationRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z"}
 {"/rva":300400,"/size":0,"/vaddr":6442751344,"@id":"?FetchViewsForFreeing@LRPC_VIEW_CACHE_BASE@@QEAAXHPEAU_LIST_ENTRY@@@Z"}

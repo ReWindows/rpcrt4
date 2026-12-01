@@ -18,6 +18,6 @@
 {"/rva":730992,"/size":80,"/vaddr":6443181936,"@id":"RpcCancelThread"}
 {"/rva":744272,"/size":48,"/vaddr":6443195216,"@id":"RpcErrorGetNumberOfRecords"}
 {"/rva":1108120,"/size":0,"/vaddr":6443559064,"@id":"__hmod__IPHLPAPI_DLL"}
-{"/rva":980152,"/size":0,"/vaddr":6443431096,"@id":"__imp_wcsncpy_s"}
-{"/rva":991792,"/size":0,"/vaddr":6443442736,"@id":"__sz_api_ms_win_security_lsalookup_l1_1_0_dll"}
+{"/rva":980136,"/size":0,"/vaddr":6443431080,"@id":"__imp_wcsncpy_s"}
+{"/rva":991776,"/size":0,"/vaddr":6443442720,"@id":"__sz_api_ms_win_security_lsalookup_l1_1_0_dll"}
 {"/procedure_size":57,"/rva":855339,"/size":57,"/vaddr":6443306283,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

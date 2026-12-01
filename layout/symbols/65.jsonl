@@ -1,6 +1,6 @@
 {"/rva":468492,"/size":144,"/vaddr":6442919436,"@id":"??$EnsureCoalescedTimerSRUM@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVFeatureStateManager@01@@Z"}
 {"/rva":460960,"/size":0,"/vaddr":6442911904,"@id":"??1OSF_ASSOCIATION_DICT@@QEAA@XZ"}
-{"/rva":1000424,"/size":0,"/vaddr":6443451368,"@id":"??_C@_1DO@MGAPJNDK@?$AAU?$AAs?$AAe?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
+{"/rva":1000352,"/size":0,"/vaddr":6443451296,"@id":"??_C@_1DO@MGAPJNDK@?$AAU?$AAs?$AAe?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
 {"/rva":366320,"/size":0,"/vaddr":6442817264,"@id":"?AlpcAllocateSectionAndView@@YAJPEAX_KPEAPEAX2PEA_K@Z"}
 {"/rva":439024,"/size":80,"/vaddr":6442889968,"@id":"?HVSOCKET_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/rva":338600,"/size":0,"/vaddr":6442789544,"@id":"?InitializeRpcProtocolOfsClient@@YAHXZ"}
@@ -15,8 +15,8 @@
 {"/procedure_size":438,"/rva":199332,"/size":438,"/vaddr":6442650276,"@id":"OSF_CCONNECTION::FreeCCall"}
 {"/rva":749344,"/size":155,"/vaddr":6443200288,"@id":"RpcMgmtEpEltInqDone"}
 {"/procedure_size":145,"/rva":396248,"/size":145,"/vaddr":6442847192,"@id":"UTIL_WriteFile"}
-{"/rva":978544,"/size":0,"/vaddr":6443429488,"@id":"__imp_DeleteCriticalSection"}
-{"/rva":978968,"/size":0,"/vaddr":6443429912,"@id":"__imp_GetSecurityDescriptorLength"}
-{"/rva":979224,"/size":0,"/vaddr":6443430168,"@id":"__imp_wcsncmp"}
-{"/rva":978128,"/size":0,"/vaddr":6443429072,"@id":"api-ms-win-core-misc-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1074496,"/size":0,"/vaddr":6443525440,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":978528,"/size":0,"/vaddr":6443429472,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":978952,"/size":0,"/vaddr":6443429896,"@id":"__imp_GetSecurityDescriptorLength"}
+{"/rva":979208,"/size":0,"/vaddr":6443430152,"@id":"__imp_wcsncmp"}
+{"/rva":978112,"/size":0,"/vaddr":6443429056,"@id":"api-ms-win-core-misc-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":1074480,"/size":0,"/vaddr":6443525424,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}

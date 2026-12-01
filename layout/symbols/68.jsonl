@@ -12,5 +12,5 @@
 {"/procedure_size":82,"/rva":172636,"/size":82,"/vaddr":6442623580,"@id":"NdrpConformanceRangeSizeCheck"}
 {"/procedure_size":100,"/rva":200024,"/size":100,"/vaddr":6442650968,"@id":"OSF_CASSOCIATION::DestroyBinding"}
 {"/procedure_size":586,"/rva":215392,"/size":586,"/vaddr":6442666336,"@id":"RPC_INTERFACE::DispatchToStub"}
-{"/rva":979880,"/size":0,"/vaddr":6443430824,"@id":"__imp_EtwEventWriteTransfer"}
-{"/rva":979648,"/size":0,"/vaddr":6443430592,"@id":"__imp_NtAlertThreadByThreadId"}
+{"/rva":979864,"/size":0,"/vaddr":6443430808,"@id":"__imp_EtwEventWriteTransfer"}
+{"/rva":979632,"/size":0,"/vaddr":6443430576,"@id":"__imp_NtAlertThreadByThreadId"}

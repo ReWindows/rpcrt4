@@ -24,9 +24,9 @@
 {"/procedure_size":77,"/rva":11227,"/size":77,"/vaddr":6442462171,"@id":"NdrAsyncClientCall$filt$0"}
 {"/rva":424736,"/size":208,"/vaddr":6442875680,"@id":"NdrpDcomClientExceptionHandling"}
 {"/procedure_size":118,"/rva":308712,"/size":118,"/vaddr":6442759656,"@id":"REFERENCED_OBJECT::Delete"}
-{"/rva":978800,"/size":0,"/vaddr":6443429744,"@id":"__imp_StartThreadpoolIo"}
-{"/rva":978272,"/size":0,"/vaddr":6443429216,"@id":"__imp_TerminateProcess"}
-{"/rva":978552,"/size":0,"/vaddr":6443429496,"@id":"__imp_WaitForSingleObject"}
+{"/rva":978784,"/size":0,"/vaddr":6443429728,"@id":"__imp_StartThreadpoolIo"}
+{"/rva":978256,"/size":0,"/vaddr":6443429200,"@id":"__imp_TerminateProcess"}
+{"/rva":978536,"/size":0,"/vaddr":6443429480,"@id":"__imp_WaitForSingleObject"}
 {"/procedure_size":94,"/rva":516176,"/size":94,"/vaddr":6442967120,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/procedure_size":92,"/rva":925304,"/size":92,"/vaddr":6443376248,"@id":"`Ndr64pCompleteAsyncClientCall'::`1'::filt$0"}
 {"/rva":1112168,"/size":0,"/vaddr":6443563112,"@id":"g_wil_details_apiRecordFeatureUsage"}

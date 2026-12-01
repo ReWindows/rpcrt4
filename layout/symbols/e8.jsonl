@@ -19,4 +19,4 @@
 {"/rva":340400,"/size":636,"/vaddr":6442791344,"@id":"RpcStringBindingComposeA"}
 {"/procedure_size":37,"/rva":13664,"/size":37,"/vaddr":6442464608,"@id":"SIMPLE_DICT2::Find"}
 {"/procedure_size":443,"/rva":456304,"/size":443,"/vaddr":6442907248,"@id":"WS_Bind"}
-{"/rva":979392,"/size":0,"/vaddr":6443430336,"@id":"__imp_RtlDeleteElementGenericTableAvl"}
+{"/rva":979376,"/size":0,"/vaddr":6443430320,"@id":"__imp_RtlDeleteElementGenericTableAvl"}

@@ -8,7 +8,7 @@
 {"/rva":891904,"/size":16,"/vaddr":6443342848,"@id":"?Ndr64EmbeddedXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":969664,"/size":0,"/vaddr":6443420608,"@id":"?Ndr64MiniComputeConformanceRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@ZB"}
 {"/rva":170640,"/size":28,"/vaddr":6442621584,"@id":"?Ndr64TopLevelUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":1001792,"/size":0,"/vaddr":6443452736,"@id":"?Ndr64TypeFlags@@3QBKB"}
+{"/rva":1001776,"/size":0,"/vaddr":6443452720,"@id":"?Ndr64TypeFlags@@3QBKB"}
 {"/rva":435432,"/size":0,"/vaddr":6442886376,"@id":"?OsfCreateRpcAddress@@YAPEAVRPC_ADDRESS@@PEAVTRANS_INFO@@@Z"}
 {"/rva":448136,"/size":0,"/vaddr":6442899080,"@id":"?RemoveReference@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":866784,"/size":612,"/vaddr":6443317728,"@id":"?cvt_vax_f_to_ieee_single@@YAXQEAEJ0@Z"}
@@ -18,11 +18,11 @@
 {"/rva":363312,"/size":64,"/vaddr":6442814256,"@id":"I_RpcSetSystemHandle"}
 {"/procedure_size":211,"/rva":284368,"/size":211,"/vaddr":6442735312,"@id":"LRPC_BIND_CCALL::HandleReply"}
 {"/rva":824816,"/size":128,"/vaddr":6443275760,"@id":"NdrDcomAsyncClientCall"}
-{"/rva":1111648,"/size":0,"/vaddr":6443562592,"@id":"PNPNotificationsLock"}
+{"/rva":1111688,"/size":0,"/vaddr":6443562632,"@id":"PNPNotificationsLock"}
 {"/rva":436656,"/size":16,"/vaddr":6442887600,"@id":"RpcThreadPoolCurrentBranch"}
 {"/rva":156116,"/size":60,"/vaddr":6442607060,"@id":"VerifyFloorLHSAndRHS"}
-{"/rva":1010288,"/size":0,"/vaddr":6443461232,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
-{"/rva":978136,"/size":0,"/vaddr":6443429080,"@id":"__imp_DisconnectNamedPipe"}
+{"/rva":1010272,"/size":0,"/vaddr":6443461216,"@id":"__DefaultResolveDelayLoadedAPIFlags"}
+{"/rva":978120,"/size":0,"/vaddr":6443429064,"@id":"__imp_DisconnectNamedPipe"}
 {"/rva":1167928,"/size":0,"/vaddr":6443618872,"@id":"__imp_WaitRemotePipe"}
 {"/procedure_size":55,"/rva":516454,"/size":55,"/vaddr":6442967398,"@id":"`EP_LOOKUP_DATA::LookupNextChunk'::`1'::filt$0"}
-{"/rva":1071848,"/size":0,"/vaddr":6443522792,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLN"}
+{"/rva":1071832,"/size":0,"/vaddr":6443522776,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLN"}

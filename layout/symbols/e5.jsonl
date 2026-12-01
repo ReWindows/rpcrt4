@@ -11,12 +11,12 @@
 {"/rva":726432,"/size":256,"/vaddr":6443177376,"@id":"?Receive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":779140,"/size":284,"/vaddr":6443230084,"@id":"?ValidateCallbackRequest@@YAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_ADDRESS@@HPEAPEAU_LRPC_RESPONSE_MESSAGE@@@Z"}
 {"/rva":488204,"/size":68,"/vaddr":6442939148,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"}
-{"/rva":1112412,"/size":0,"/vaddr":6443563356,"@id":"?gfUnsecureInterfaceRegistered@@3HA"}
+{"/rva":1112408,"/size":0,"/vaddr":6443563352,"@id":"?gfUnsecureInterfaceRegistered@@3HA"}
 {"/rva":1110156,"/size":0,"/vaddr":6443561100,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
 {"/rva":434080,"/size":292,"/vaddr":6442885024,"@id":"NdrNonConformantStringUnmarshall"}
 {"/procedure_size":121,"/rva":317312,"/size":121,"/vaddr":6442768256,"@id":"SwapTokenOnThread"}
-{"/rva":1093500,"/size":0,"/vaddr":6443544444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
-{"/rva":978400,"/size":0,"/vaddr":6443429344,"@id":"__imp_RegCreateKeyExA"}
-{"/rva":980144,"/size":0,"/vaddr":6443431088,"@id":"__imp_SbSelectProcedure"}
-{"/rva":980272,"/size":0,"/vaddr":6443431216,"@id":"__imp_TpAllocAlpcCompletionEx"}
+{"/rva":1093484,"/size":0,"/vaddr":6443544428,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
+{"/rva":978384,"/size":0,"/vaddr":6443429328,"@id":"__imp_RegCreateKeyExA"}
+{"/rva":980128,"/size":0,"/vaddr":6443431072,"@id":"__imp_SbSelectProcedure"}
+{"/rva":980256,"/size":0,"/vaddr":6443431200,"@id":"__imp_TpAllocAlpcCompletionEx"}
 {"/rva":492124,"/size":124,"/vaddr":6442943068,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

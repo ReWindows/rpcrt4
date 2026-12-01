@@ -1,4 +1,4 @@
-{"/rva":989256,"/size":0,"/vaddr":6443440200,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe@"}
+{"/rva":989240,"/size":0,"/vaddr":6443440184,"@id":"??_C@_1M@HLGKFCJM@?$AAf?$AAa?$AAl?$AAs?$AAe@"}
 {"/rva":762912,"/size":48,"/vaddr":6443213856,"@id":"??_GLRPC_C_IN_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
 {"/rva":179024,"/size":0,"/vaddr":6442629968,"@id":"?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":436656,"/size":0,"/vaddr":6442887600,"@id":"?CleanupCachedSections@RPC_ADDRESS@@UEAAXXZ"}
@@ -14,6 +14,6 @@
 {"/rva":833040,"/size":176,"/vaddr":6443283984,"@id":"NdrServerInitializeNew"}
 {"/rva":176912,"/size":496,"/vaddr":6442627856,"@id":"NdrVaryingArrayUnmarshall"}
 {"/procedure_size":252,"/rva":208596,"/size":252,"/vaddr":6442659540,"@id":"OSF_ASSOCIATION::OSF_ASSOCIATION"}
-{"/rva":978824,"/size":0,"/vaddr":6443429768,"@id":"__imp_CreateThreadpoolWork"}
-{"/rva":979656,"/size":0,"/vaddr":6443430600,"@id":"__imp_RtlRunOnceExecuteOnce"}
+{"/rva":978808,"/size":0,"/vaddr":6443429752,"@id":"__imp_CreateThreadpoolWork"}
+{"/rva":979640,"/size":0,"/vaddr":6443430584,"@id":"__imp_RtlRunOnceExecuteOnce"}
 {"/procedure_size":111,"/rva":11110,"/size":111,"/vaddr":6442462054,"@id":"`NdrpClientCall2'::`1'::fin$1"}

@@ -15,7 +15,7 @@
 {"/rva":371616,"/size":128,"/vaddr":6442822560,"@id":"RpcBindingInqObject"}
 {"/rva":302112,"/size":112,"/vaddr":6442753056,"@id":"RpcBindingToStringBindingW"}
 {"/procedure_size":77,"/rva":448136,"/size":77,"/vaddr":6442899080,"@id":"SSECURITY_CONTEXT::RemoveReference"}
-{"/rva":979056,"/size":0,"/vaddr":6443430000,"@id":"__imp_GetLengthSid"}
-{"/rva":980384,"/size":0,"/vaddr":6443431328,"@id":"__imp_RtlSetDaclSecurityDescriptor"}
+{"/rva":979040,"/size":0,"/vaddr":6443429984,"@id":"__imp_GetLengthSid"}
+{"/rva":980368,"/size":0,"/vaddr":6443431312,"@id":"__imp_RtlSetDaclSecurityDescriptor"}
 {"/rva":1167664,"/size":0,"/vaddr":6443618608,"@id":"__imp_WSAGetLastError"}
 {"/procedure_size":52,"/rva":925246,"/size":52,"/vaddr":6443376190,"@id":"`Ndr64pCompleteAsyncServerCall'::`1'::filt$0"}

@@ -20,5 +20,5 @@
 {"/procedure_size":158,"/rva":425000,"/size":158,"/vaddr":6442875944,"@id":"RPCP_INTERFACE_GROUP::BeginActivity"}
 {"/rva":1109536,"/size":0,"/vaddr":6443560480,"@id":"__hmod__bcryptPrimitives_dll"}
 {"/rva":1167416,"/size":0,"/vaddr":6443618360,"@id":"__imp_LogonUserExExW"}
-{"/rva":979496,"/size":0,"/vaddr":6443430440,"@id":"__imp_TpCallbackIndependent"}
+{"/rva":979480,"/size":0,"/vaddr":6443430424,"@id":"__imp_TpCallbackIndependent"}
 {"/rva":1110008,"/size":0,"/vaddr":6443560952,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}

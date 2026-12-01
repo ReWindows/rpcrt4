@@ -23,4 +23,4 @@
 {"/procedure_size":134,"/rva":205832,"/size":134,"/vaddr":6442656776,"@id":"OSF_CLIENT_MESSAGE_SENDER::SendReceive"}
 {"/rva":463680,"/size":48,"/vaddr":6442914624,"@id":"RpcServerUseProtseqExW"}
 {"/rva":409168,"/size":276,"/vaddr":6442860112,"@id":"UuidCreateSequential"}
-{"/rva":980304,"/size":0,"/vaddr":6443431248,"@id":"__imp_RtlLeaveCriticalSection"}
+{"/rva":980288,"/size":0,"/vaddr":6443431232,"@id":"__imp_RtlLeaveCriticalSection"}

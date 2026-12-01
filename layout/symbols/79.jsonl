@@ -12,11 +12,11 @@
 {"/rva":479876,"/size":108,"/vaddr":6442930820,"@id":"?RecordUsage@FeatureStateData@details_abi@wil@@QEAAXXZ"}
 {"/rva":416280,"/size":144,"/vaddr":6442867224,"@id":"?RpcpErrorAddRecord@@YAXKJGKFKK@Z"}
 {"/rva":1110424,"/size":0,"/vaddr":6443561368,"@id":"?SecuritySupportLoaded@@3HA"}
-{"/rva":1111416,"/size":0,"/vaddr":6443562360,"@id":"?g_NotificationHandle@@3PEAXEA"}
+{"/rva":1111408,"/size":0,"/vaddr":6443562352,"@id":"?g_NotificationHandle@@3PEAXEA"}
 {"/rva":1109696,"/size":0,"/vaddr":6443560640,"@id":"HotPatchSpareGlobal5"}
 {"/procedure_size":195,"/rva":339872,"/size":195,"/vaddr":6442790816,"@id":"LRPC_ADDRESS::~LRPC_ADDRESS"}
 {"/procedure_size":149,"/rva":408612,"/size":149,"/vaddr":6442859556,"@id":"LRPC_BIND_CCALL::AttemptRetry"}
 {"/rva":88624,"/size":256,"/vaddr":6442539568,"@id":"NdrConformantArrayMarshall"}
 {"/rva":825792,"/size":80,"/vaddr":6443276736,"@id":"NdrProxySendReceive"}
-{"/rva":978704,"/size":0,"/vaddr":6443429648,"@id":"__imp_GetTickCount64"}
-{"/rva":1074032,"/size":0,"/vaddr":6443524976,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
+{"/rva":978688,"/size":0,"/vaddr":6443429632,"@id":"__imp_GetTickCount64"}
+{"/rva":1074016,"/size":0,"/vaddr":6443524960,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
