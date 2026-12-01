@@ -10,7 +10,7 @@
 {"@id":"?NdrpGetDisableClientHardeningAndLog@@YAHXZ","symbol_ids":["?NdrpGetDisableClientHardeningAndLog@@YAHXZ"]}
 {"@id":"?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z","symbol_ids":["?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z"]}
 {"@id":"?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z","symbol_ids":["?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"]}
-{"@id":"?ProcessReceiveComplete@OSF_SCONNECTION@@QEAAXJPEAEI@Z","symbol_ids":["?ProcessReceiveComplete@OSF_SCONNECTION@@QEAAXJPEAEI@Z","OSF_SCONNECTION::ProcessReceiveComplete"]}
+{"@id":"?ProcessReceiveComplete@OSF_SCONNECTION@@QEAAXJPEAEI@Z","symbol_ids":["?ProcessReceiveComplete@OSF_SCONNECTION@@QEAAXJPEAEI@Z"]}
 {"@id":"?_LockSpin@CSpinLock@@AEAAXXZ","symbol_ids":["?_LockSpin@CSpinLock@@AEAAXXZ","CSpinLock::_LockSpin"]}
 {"@id":"NdrConformantVaryingArrayMemorySize","symbol_ids":["NdrConformantVaryingArrayMemorySize"]}
 {"@id":"NdrNonConformantStringBufferSize","symbol_ids":["NdrNonConformantStringBufferSize"]}
