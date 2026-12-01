@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":175988,"/size":474,"@id":"??1OSF_SCONNECTION@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734916,"/size":580,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":137644,"/size":71,"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857864,"/size":88,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":71952,"/size":143,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488186,"/size":70,"@id":"RegisterEntries$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835056,"/size":32,"@id":"RpcSmSetThreadHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477595,"/size":12,"@id":"__imp_load_GetEndPointMapperCrossVmPipeNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176052,"/size":474,"@id":"??1OSF_SCONNECTION@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734980,"/size":580,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137708,"/size":71,"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857928,"/size":88,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":72016,"/size":143,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488250,"/size":70,"@id":"RegisterEntries$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835120,"/size":32,"@id":"RpcSmSetThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477659,"/size":12,"@id":"__imp_load_GetEndPointMapperCrossVmPipeNamespace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":895382,"/size":77,"@id":"`Ndr64AsyncServerWorker'::`1'::filt$1"}
