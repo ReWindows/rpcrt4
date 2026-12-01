@@ -1,19 +1,19 @@
-{"/rva":381632,"/size":0,"/vaddr":6442832576,"@id":"??0EP_LOOKUP_DATA@@QEAA@PEAV0@PEAVMUTEX@@PEAJ@Z"}
+{"/rva":383872,"/size":0,"/vaddr":6442834816,"@id":"??0EP_LOOKUP_DATA@@QEAA@PEAV0@PEAVMUTEX@@PEAJ@Z"}
 {"/rva":979448,"/size":0,"/vaddr":6443430392,"@id":"??_C@_1BI@KJLMFBNF@?$AAs?$AAs?$AAp?$AAi?$AAc?$AAl?$AAi?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
-{"/rva":977096,"/size":0,"/vaddr":6443428040,"@id":"??_C@_1DM@EIEAHILF@?$AAN?$AAD?$AAR?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAM?$AAa?$AAx?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAF?$AAa?$AAc?$AAt?$AAo?$AAr?$AA?$AA@"}
-{"/rva":977296,"/size":0,"/vaddr":6443428240,"@id":"??_C@_1EG@BKEFJKEF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs?$AAe?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAI?$AAn?$AAt?$AAe?$AAr?$AAv?$AAa?$AAl?$AAT?$AAy@"}
+{"/rva":977112,"/size":0,"/vaddr":6443428056,"@id":"??_C@_1DM@EIEAHILF@?$AAN?$AAD?$AAR?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAM?$AAa?$AAx?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAF?$AAa?$AAc?$AAt?$AAo?$AAr?$AA?$AA@"}
+{"/rva":977312,"/size":0,"/vaddr":6443428256,"@id":"??_C@_1EG@BKEFJKEF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs?$AAe?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAI?$AAn?$AAt?$AAe?$AAr?$AAv?$AAa?$AAl?$AAT?$AAy@"}
 {"/rva":232720,"/size":0,"/vaddr":6442683664,"@id":"?CleanupCachedSections@LRPC_ADDRESS@@EEAAXXZ"}
-{"/rva":668560,"/size":104,"/vaddr":6443119504,"@id":"?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"}
-{"/rva":253572,"/size":0,"/vaddr":6442704516,"@id":"?InquireBinding@RPC_ADDRESS@@QEAAPEAVBINDING_HANDLE@@PEAG@Z"}
-{"/rva":784832,"/size":80,"/vaddr":6443235776,"@id":"?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":668320,"/size":104,"/vaddr":6443119264,"@id":"?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"}
+{"/rva":255252,"/size":0,"/vaddr":6442706196,"@id":"?InquireBinding@RPC_ADDRESS@@QEAAPEAVBINDING_HANDLE@@PEAG@Z"}
+{"/rva":784720,"/size":80,"/vaddr":6443235664,"@id":"?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":159232,"/size":192,"/vaddr":6442610176,"@id":"?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/rva":715488,"/size":0,"/vaddr":6443166432,"@id":"?TransConnectionAllocatePacket@@YAPEAEPEAXI@Z"}
-{"/rva":282760,"/size":0,"/vaddr":6442733704,"@id":"?UseRpcProtocolSequence@RPC_SERVER@@QEAAJPEAG0I0PEAXKKPEAPEAGHPEAVMTMLinkSymmetric@@PEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":808832,"/size":80,"/vaddr":6443259776,"@id":"CStdStubBuffer_CountRefs"}
-{"/procedure_size":92,"/rva":423892,"/size":92,"/vaddr":6442874836,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Remove"}
-{"/procedure_size":367,"/rva":409296,"/size":367,"/vaddr":6442860240,"@id":"LRPC_ADDRESS::ServerSetupAddress"}
+{"/rva":715312,"/size":0,"/vaddr":6443166256,"@id":"?TransConnectionAllocatePacket@@YAPEAEPEAXI@Z"}
+{"/rva":284440,"/size":0,"/vaddr":6442735384,"@id":"?UseRpcProtocolSequence@RPC_SERVER@@QEAAJPEAG0I0PEAXKKPEAPEAGHPEAVMTMLinkSymmetric@@PEAVRPCP_INTERFACE_GROUP@@@Z"}
+{"/rva":808720,"/size":80,"/vaddr":6443259664,"@id":"CStdStubBuffer_CountRefs"}
+{"/procedure_size":92,"/rva":426132,"/size":92,"/vaddr":6442877076,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Remove"}
+{"/procedure_size":367,"/rva":411536,"/size":367,"/vaddr":6442862480,"@id":"LRPC_ADDRESS::ServerSetupAddress"}
 {"/procedure_size":216,"/rva":197568,"/size":216,"/vaddr":6442648512,"@id":"LRPC_CCALL::AsyncSend"}
-{"/procedure_size":399,"/rva":238192,"/size":399,"/vaddr":6442689136,"@id":"OSF_SCALL::Send"}
-{"/rva":415040,"/size":164,"/vaddr":6442865984,"@id":"RpcBindingServerFromClient"}
-{"/rva":836960,"/size":16,"/vaddr":6443287904,"@id":"RpcSsEnableAllocate"}
+{"/procedure_size":399,"/rva":239872,"/size":399,"/vaddr":6442690816,"@id":"OSF_SCALL::Send"}
+{"/rva":417280,"/size":164,"/vaddr":6442868224,"@id":"RpcBindingServerFromClient"}
+{"/rva":836848,"/size":16,"/vaddr":6443287792,"@id":"RpcSsEnableAllocate"}
 {"/rva":953912,"/size":0,"/vaddr":6443404856,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
