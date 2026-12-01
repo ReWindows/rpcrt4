@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202880,"/size":20,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730304,"/size":128,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672172,"/size":1108,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463304,"/size":688,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730336,"/size":128,"@id":"?EvaluateCurrentStateFromRegistry@@YAHIHW4reg_FeatureStage@@EPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672180,"/size":1108,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463100,"/size":688,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259984,"/size":80,"@id":"?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10876,"/size":554,"@id":"?NdrpCompleteAsyncServerCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372368,"/size":224,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485180,"/size":184,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474068,"/size":144,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738820,"/size":216,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738852,"/size":216,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13792,"/size":208,"@id":"NdrClearOutParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390240,"/size":252,"@id":"NdrClientInitializeNew"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507617,"/size":60,"@id":"NdrMesTypeFree2$fin$0"}

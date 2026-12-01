@@ -3,7 +3,7 @@
 {"/rva":167424,"/size":0,"/vaddr":6442618368,"@id":"??_ELRPC_CAUSAL_FLOW@@UEAAPEAXI@Z"}
 {"/rva":263552,"/size":16,"/vaddr":6442714496,"@id":"?CompleteListenAbort@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":197240,"/size":80,"/vaddr":6442648184,"@id":"?GetAnonymousToken@@YAPEAXXZ"}
-{"/rva":464000,"/size":0,"/vaddr":6442914944,"@id":"?InitializeThirdLeg@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@KPEAU_SecBufferDesc@@1@Z"}
+{"/rva":463796,"/size":0,"/vaddr":6442914740,"@id":"?InitializeThirdLeg@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@KPEAU_SecBufferDesc@@1@Z"}
 {"/rva":57504,"/size":768,"/vaddr":6442508448,"@id":"?Ndr64UnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":61712,"/size":0,"/vaddr":6442512656,"@id":"?Ndr64pEarlyCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/rva":249732,"/size":0,"/vaddr":6442700676,"@id":"?RemoveReference@OSF_BINDING@@QEAAHXZ"}

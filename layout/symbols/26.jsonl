@@ -1,11 +1,11 @@
 {"/rva":937440,"/size":0,"/vaddr":6443388384,"@id":"??_7LRPC_C_IN_SENT_PIPE_BUFFER_INFO@@6B@"}
 {"/rva":968636,"/size":0,"/vaddr":6443419580,"@id":"??_C@_13DEFPDAGF@?$AA?0?$AA?$AA@"}
 {"/rva":373792,"/size":64,"/vaddr":6442824736,"@id":"??_GLRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
-{"/rva":504192,"/size":0,"/vaddr":6442955136,"@id":"?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":504224,"/size":0,"/vaddr":6442955168,"@id":"?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":466712,"/size":96,"/vaddr":6442917656,"@id":"?InitializeNewPage@CellSection@@AEAAXPEAX@Z"}
-{"/rva":721928,"/size":240,"/vaddr":6443172872,"@id":"?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z"}
+{"/rva":721880,"/size":240,"/vaddr":6443172824,"@id":"?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z"}
 {"/rva":263488,"/size":32,"/vaddr":6442714432,"@id":"?LrpcServerIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
-{"/rva":815488,"/size":176,"/vaddr":6443266432,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":815520,"/size":176,"/vaddr":6443266464,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":504144,"/size":16,"/vaddr":6442955088,"@id":"?ServerStoppedListening@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":1069696,"/size":0,"/vaddr":6443520640,"@id":"?gpstrComputerName@@3PAGA"}
 {"/procedure_size":120,"/rva":394528,"/size":120,"/vaddr":6442845472,"@id":"BCache2::AllocFromTheHeap"}
@@ -13,7 +13,7 @@
 {"/rva":162176,"/size":192,"/vaddr":6442613120,"@id":"NdrContextHandleInitialize"}
 {"/rva":20480,"/size":624,"/vaddr":6442471424,"@id":"NdrUserMarshalMarshall"}
 {"/rva":77200,"/size":816,"/vaddr":6442528144,"@id":"NdrpFreeParams"}
-{"/rva":504464,"/size":0,"/vaddr":6442955408,"@id":"QueryContextAttributesW"}
+{"/rva":504480,"/size":0,"/vaddr":6442955424,"@id":"QueryContextAttributesW"}
 {"/rva":943312,"/size":0,"/vaddr":6443394256,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":941504,"/size":0,"/vaddr":6443392448,"@id":"__imp_SubmitThreadpoolWork"}
 {"/rva":1126704,"/size":0,"/vaddr":6443577648,"@id":"__imp_WSASocketW"}

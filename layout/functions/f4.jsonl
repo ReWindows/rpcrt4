@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240672,"/size":132,"@id":"?BindingFree@OSF_BINDING_HANDLE@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347952,"/size":32,"@id":"?CleanupSystemHandles@LRPC_BASE_CCALL@@UEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721848,"/size":80,"@id":"?InquireInterfaceId@RPC_INTERFACE@@QEAAPEAU_RPC_IF_ID@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721800,"/size":80,"@id":"?InquireInterfaceId@RPC_INTERFACE@@QEAAPEAU_RPC_IF_ID@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381840,"/size":252,"@id":"?LookupNotifyRoutine@EP_LOOKUP_DATA@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476128,"/size":48,"@id":"?NMP_CommitDeactivateAddress@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126836,"/size":908,"@id":"?NdrpUnionMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":418672,"/size":344,"@id":"?SelectTransferSyntax@RPC_INTERFACE@@QEAAIPEAU_RPC_SYNTAX_IDENTIFIER@@I0PEAH11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481360,"/size":16,"@id":"?WS_Initialize@@YAJPEAXPEAG1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216416,"/size":144,"@id":"I_RpcTransServerNewConnection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781248,"/size":64,"@id":"NDRSContextUnmarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793952,"/size":176,"@id":"NdrInterfacePointerUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781280,"/size":64,"@id":"NDRSContextUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793984,"/size":176,"@id":"NdrInterfacePointerUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398964,"/size":296,"@id":"ResolveEndpointWithEpMapper"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729696,"/size":64,"@id":"RpcErrorLoadErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683872,"/size":48,"@id":"RpcServerUseAllProtseqs"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729728,"/size":64,"@id":"RpcErrorLoadErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683888,"/size":48,"@id":"RpcServerUseAllProtseqs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173232,"/size":204,"@id":"SafeAllocaInitialize"}
