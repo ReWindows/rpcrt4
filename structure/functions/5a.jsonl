@@ -6,7 +6,7 @@
 {"@id":"?NdrComplexArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrComplexArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrComplexArrayComputeConformanceSetup"]}
 {"@id":"?NdrpComputeConformance@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpComputeConformance@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpComputeConformance"]}
 {"@id":"?PostIdleChangeNotification@RPCP_INTERFACE_GROUP@@AEAAXXZ","symbol_ids":["?PostIdleChangeNotification@RPCP_INTERFACE_GROUP@@AEAAXXZ"]}
-{"@id":"?SendBindPacket@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@HPEAVOSF_CCALL@@EKPEAW4AssocGroupIdLockMode@@HPEAPEAUrpcconn_common@@PEAIPEAU5@I@Z","symbol_ids":["?SendBindPacket@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@HPEAVOSF_CCALL@@EKPEAW4AssocGroupIdLockMode@@HPEAPEAUrpcconn_common@@PEAIPEAU5@I@Z","OSF_CCONNECTION::SendBindPacket"]}
+{"@id":"?SendBindPacket@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@HPEAVOSF_CCALL@@EKPEAW4AssocGroupIdLockMode@@HPEAPEAUrpcconn_common@@PEAIPEAU5@I@Z","symbol_ids":["?SendBindPacket@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@HPEAVOSF_CCALL@@EKPEAW4AssocGroupIdLockMode@@HPEAPEAUrpcconn_common@@PEAIPEAU5@I@Z"]}
 {"@id":"?SignalAsync@LRPC_CLIENT_IO@@QEAAXJ@Z","symbol_ids":["?SignalAsync@LRPC_CLIENT_IO@@QEAAXJ@Z"]}
 {"@id":"Ndr64pClientSetupTransferSyntax","symbol_ids":["Ndr64pClientSetupTransferSyntax"]}
 {"@id":"Template_zzjd","symbol_ids":["Template_zzjd"]}
