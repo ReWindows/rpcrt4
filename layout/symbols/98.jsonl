@@ -11,7 +11,7 @@
 {"/rva":30320,"/size":0,"/vaddr":6442481264,"@id":"?Ndr64UserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
 {"/rva":43516,"/size":0,"/vaddr":6442494460,"@id":"?Ndr64UserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/rva":351216,"/size":108,"/vaddr":6442802160,"@id":"?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"}
-{"/rva":697792,"/size":24,"/vaddr":6443148736,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/rva":697776,"/size":24,"/vaddr":6443148720,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":679172,"/size":120,"/vaddr":6443130116,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
 {"/procedure_size":150,"/rva":99744,"/size":150,"/vaddr":6442550688,"@id":"CO_NmpThreadPoolCallback"}
 {"/rva":89288,"/size":48,"/vaddr":6442540232,"@id":"GetFirewallTableCopy"}

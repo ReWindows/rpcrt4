@@ -1,7 +1,7 @@
 {"/rva":120256,"/size":32,"/vaddr":6442571200,"@id":"??1CHeapAnsi@@QEAA@XZ"}
 {"/rva":412148,"/size":0,"/vaddr":6442863092,"@id":"?CleanupConnectionList@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z"}
 {"/rva":486944,"/size":0,"/vaddr":6442937888,"@id":"?ConvertType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
-{"/rva":781232,"/size":32,"/vaddr":6443232176,"@id":"?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"}
+{"/rva":781264,"/size":32,"/vaddr":6443232208,"@id":"?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"}
 {"/rva":850944,"/size":20,"/vaddr":6443301888,"@id":"?HVSOCKET_QueryClientAddress@@YAJPEAXPEAPEAG@Z"}
 {"/rva":126724,"/size":0,"/vaddr":6442577668,"@id":"?Init@?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAJXZ"}
 {"/rva":468816,"/size":0,"/vaddr":6442919760,"@id":"?NMP_PrepareDeactivateAddress@@YAJPEAX@Z"}
@@ -9,14 +9,14 @@
 {"/rva":59344,"/size":68,"/vaddr":6442510288,"@id":"?Ndr64pValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
 {"/rva":34660,"/size":0,"/vaddr":6442485604,"@id":"?NdrpUnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJ@Z"}
 {"/rva":1093552,"/size":0,"/vaddr":6443544496,"@id":"?ProviderList@@3PEAUSECURITY_PROVIDER_INFO@@EA"}
-{"/rva":790232,"/size":176,"/vaddr":6443241176,"@id":"?Remove@SID_CACHE@@QEAAJPEBG@Z"}
+{"/rva":790264,"/size":176,"/vaddr":6443241208,"@id":"?Remove@SID_CACHE@@QEAAJPEBG@Z"}
 {"/rva":336808,"/size":140,"/vaddr":6442787752,"@id":"?RemoveActiveCall@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCALL@@@Z"}
-{"/rva":697520,"/size":272,"/vaddr":6443148464,"@id":"?SaveClientToken@LRPC_SCALL@@QEAAJPEAPEAX@Z"}
-{"/rva":861824,"/size":128,"/vaddr":6443312768,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/rva":697504,"/size":272,"/vaddr":6443148448,"@id":"?SaveClientToken@LRPC_SCALL@@QEAAJPEAPEAX@Z"}
+{"/rva":861840,"/size":128,"/vaddr":6443312784,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/rva":64048,"/size":128,"/vaddr":6442514992,"@id":"I_RpcGetSystemHandle"}
 {"/procedure_size":263,"/rva":132608,"/size":263,"/vaddr":6442583552,"@id":"Ndr64pLateCheckCorrelation"}
 {"/procedure_size":220,"/rva":70176,"/size":220,"/vaddr":6442521120,"@id":"NdrConformantVaryingArrayComputeConformanceSetup"}
-{"/rva":822192,"/size":336,"/vaddr":6443273136,"@id":"NdrConformantVaryingStructMemorySize"}
+{"/rva":822224,"/size":336,"/vaddr":6443273168,"@id":"NdrConformantVaryingStructMemorySize"}
 {"/procedure_size":71,"/rva":368480,"/size":71,"/vaddr":6442819424,"@id":"RPC_INTERFACE::EndAutoListenCall"}
 {"/rva":77920,"/size":44,"/vaddr":6442528864,"@id":"RpcBindingSetAuthInfoW"}
 {"/rva":78320,"/size":80,"/vaddr":6442529264,"@id":"RpcBindingSetObject"}

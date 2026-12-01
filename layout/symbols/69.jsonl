@@ -5,10 +5,10 @@
 {"/rva":464060,"/size":0,"/vaddr":6442915004,"@id":"?AddRecursiveEntry@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@PEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":118344,"/size":132,"/vaddr":6442569288,"@id":"?AllocateExtendedErrorInfoRecord@@YAPEAUtagExtendedErrorInfo@@K@Z"}
 {"/rva":1093824,"/size":0,"/vaddr":6443544768,"@id":"?AsyncCallsMade@@3KA"}
-{"/rva":866448,"/size":180,"/vaddr":6443317392,"@id":"?DbgPrintUUID@@YAXPEAU_GUID@@@Z"}
-{"/rva":769216,"/size":68,"/vaddr":6443220160,"@id":"?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":866464,"/size":180,"/vaddr":6443317408,"@id":"?DbgPrintUUID@@YAXPEAU_GUID@@@Z"}
+{"/rva":769248,"/size":68,"/vaddr":6443220192,"@id":"?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":81008,"/size":0,"/vaddr":6442531952,"@id":"?I_RpcInitNdrImports@@YAXPEAPEBU_NDR_CALLBACK_ROUTINES_TABLE@@@Z"}
-{"/rva":828144,"/size":80,"/vaddr":6443279088,"@id":"?NdrUDTSimpeTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":828176,"/size":80,"/vaddr":6443279120,"@id":"?NdrUDTSimpeTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":843732,"/size":390,"/vaddr":6443294676,"@id":"?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z"}
 {"/rva":110176,"/size":48,"/vaddr":6442561120,"@id":"?RpcpCloneAndAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":45124,"/size":60,"/vaddr":6442496068,"@id":"?StringCharSearchWithEscape@@YAPEAGPEAGI@Z"}
@@ -18,8 +18,8 @@
 {"/rva":294192,"/size":144,"/vaddr":6442745136,"@id":"NDRCContextMarshall"}
 {"/procedure_size":66,"/rva":160016,"/size":66,"/vaddr":6442610960,"@id":"Ndr64FixedArrayFree"}
 {"/procedure_size":44,"/rva":365720,"/size":44,"/vaddr":6442816664,"@id":"RPC_INTERFACE::EndNullManagerCall"}
-{"/rva":751712,"/size":688,"/vaddr":6443202656,"@id":"RpcMgmtEpEltInqBegin"}
+{"/rva":751744,"/size":688,"/vaddr":6443202688,"@id":"RpcMgmtEpEltInqBegin"}
 {"/procedure_size":179,"/rva":437988,"/size":179,"/vaddr":6442888932,"@id":"RpcpCopyInterfaceTemplate"}
-{"/rva":737648,"/size":312,"/vaddr":6443188592,"@id":"Template_zqzzjq"}
+{"/rva":737600,"/size":312,"/vaddr":6443188544,"@id":"Template_zqzzjq"}
 {"/rva":1151312,"/size":0,"/vaddr":6443602256,"@id":"__imp_connect"}
 {"/rva":485520,"/size":32,"/vaddr":6442936464,"@id":"__imp_load_freeaddrinfo"}

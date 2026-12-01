@@ -1,12 +1,12 @@
 {"/rva":959504,"/size":0,"/vaddr":6443410448,"@id":"??_7LRPC_SCALL_AVRF@@6B@"}
 {"/rva":985280,"/size":0,"/vaddr":6443436224,"@id":"??_C@_1CI@DMDKHNIO@?$AAA?$AAl?$AAg?$AAo?$AAr?$AAi?$AAt?$AAh?$AAm?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":449288,"/size":0,"/vaddr":6442900232,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
-{"/rva":794608,"/size":112,"/vaddr":6443245552,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
-{"/rva":731040,"/size":64,"/vaddr":6443181984,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
+{"/rva":794640,"/size":112,"/vaddr":6443245584,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
+{"/rva":730992,"/size":64,"/vaddr":6443181936,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":436144,"/size":16,"/vaddr":6442887088,"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/rva":67428,"/size":0,"/vaddr":6442518372,"@id":"?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":19436,"/size":100,"/vaddr":6442470380,"@id":"?NdrpHandleAllocate@@YAJPEAPEAX@Z"}
-{"/rva":786192,"/size":240,"/vaddr":6443237136,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
+{"/rva":786224,"/size":240,"/vaddr":6443237168,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
 {"/rva":467804,"/size":0,"/vaddr":6442918748,"@id":"?RpcpDuplicateAuthzContext@@YAJPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAU1@@Z"}
 {"/rva":64176,"/size":32,"/vaddr":6442515120,"@id":"?Size@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAKXZ"}
 {"/rva":446768,"/size":0,"/vaddr":6442897712,"@id":"?WS_CheckForShutdowns@@YAJPEAX@Z"}
@@ -25,7 +25,7 @@
 {"/procedure_size":639,"/rva":138992,"/size":639,"/vaddr":6442589936,"@id":"NdrpConformantVaryingArrayUnmarshall"}
 {"/procedure_size":308,"/rva":361440,"/size":308,"/vaddr":6442812384,"@id":"RPC_INTERFACE::DoSecurityCallbackHelper"}
 {"/rva":116112,"/size":656,"/vaddr":6442567056,"@id":"RpcServerInqCallAttributesW"}
-{"/rva":703344,"/size":320,"/vaddr":6443154288,"@id":"RpcServerUseProtseqIfExW"}
+{"/rva":703328,"/size":320,"/vaddr":6443154272,"@id":"RpcServerUseProtseqIfExW"}
 {"/procedure_size":326,"/rva":465840,"/size":326,"/vaddr":6442916784,"@id":"WS_SyncRecv"}
 {"/rva":966416,"/size":0,"/vaddr":6443417360,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":965984,"/size":0,"/vaddr":6443416928,"@id":"__imp_ReleaseSemaphore"}

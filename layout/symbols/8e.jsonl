@@ -8,7 +8,7 @@
 {"/procedure_size":84,"/rva":30320,"/size":84,"/vaddr":6442481264,"@id":"Ndr64UserMarshalMemorySize"}
 {"/rva":26432,"/size":80,"/vaddr":6442477376,"@id":"NdrFreeBuffer"}
 {"/rva":979072,"/size":0,"/vaddr":6443430016,"@id":"NdrTypeFlags"}
-{"/rva":701088,"/size":48,"/vaddr":6443152032,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":701072,"/size":48,"/vaddr":6443152016,"@id":"RpcMgmtWaitServerListen"}
 {"/rva":967328,"/size":0,"/vaddr":6443418272,"@id":"__imp_RtlIntegerToUnicodeString"}
 {"/rva":484720,"/size":32,"/vaddr":6442935664,"@id":"__imp_load_ntohs"}
 {"/procedure_size":52,"/rva":496608,"/size":52,"/vaddr":6442947552,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

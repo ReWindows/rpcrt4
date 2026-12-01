@@ -6,10 +6,10 @@
 {"/rva":321440,"/size":0,"/vaddr":6442772384,"@id":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
 {"/rva":1093784,"/size":0,"/vaddr":6443544728,"@id":"?hEpContext@@3PEAXEA"}
 {"/rva":22384,"/size":32,"/vaddr":6442473328,"@id":"NdrConformantVaryingArrayBufferSize"}
-{"/rva":819264,"/size":0,"/vaddr":6443270208,"@id":"NdrNsGetBuffer"}
+{"/rva":819296,"/size":0,"/vaddr":6443270240,"@id":"NdrNsGetBuffer"}
 {"/procedure_size":1673,"/rva":363968,"/size":1673,"/vaddr":6442814912,"@id":"RPC_INTERFACE::DispatchToStubWorker"}
-{"/rva":747920,"/size":414,"/vaddr":6443198864,"@id":"RpcErrorSaveErrorInfo"}
-{"/rva":836416,"/size":16,"/vaddr":6443287360,"@id":"RpcSsFree"}
+{"/rva":747952,"/size":414,"/vaddr":6443198896,"@id":"RpcErrorSaveErrorInfo"}
+{"/rva":836448,"/size":16,"/vaddr":6443287392,"@id":"RpcSsFree"}
 {"/rva":1077872,"/size":0,"/vaddr":6443528816,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":967176,"/size":0,"/vaddr":6443418120,"@id":"__imp_NtAlpcDeleteSectionView"}
 {"/rva":967656,"/size":0,"/vaddr":6443418600,"@id":"__imp_RtlUnicodeStringToAnsiString"}

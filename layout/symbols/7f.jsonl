@@ -1,5 +1,5 @@
 {"/rva":259040,"/size":0,"/vaddr":6442709984,"@id":"??0LRPC_CCALL@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
-{"/rva":707296,"/size":56,"/vaddr":6443158240,"@id":"??_GOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":707200,"/size":56,"/vaddr":6443158144,"@id":"??_GOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":117496,"/size":48,"/vaddr":6442568440,"@id":"?AddPrivateRecord@@YAJPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":361440,"/size":0,"/vaddr":6442812384,"@id":"?DoSecurityCallbackHelper@RPC_INTERFACE@@QEAAJPEAXPEAH@Z"}
 {"/rva":299124,"/size":0,"/vaddr":6442750068,"@id":"?DuplicateDceBinding@DCE_BINDING@@QEAAPEAV1@XZ"}
@@ -9,7 +9,7 @@
 {"/rva":22992,"/size":64,"/vaddr":6442473936,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":23208,"/size":0,"/vaddr":6442474152,"@id":"?NdrpUnionMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
 {"/rva":486944,"/size":0,"/vaddr":6442937888,"@id":"?PnpNotify@RPC_ADDRESS@@UEAAXXZ"}
-{"/rva":723392,"/size":176,"/vaddr":6443174336,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
+{"/rva":723328,"/size":176,"/vaddr":6443174272,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
 {"/procedure_size":121,"/rva":53932,"/size":121,"/vaddr":6442504876,"@id":"DLL::DLL"}
 {"/rva":974960,"/size":0,"/vaddr":6443425904,"@id":"Microsoft_Windows_Networking_CorrelationId"}
 {"/procedure_size":67,"/rva":873116,"/size":67,"/vaddr":6443324060,"@id":"Ndr64pCleanupServerContextHandles"}
