@@ -1,7 +1,7 @@
 {"/rva":822200,"/size":270,"/vaddr":6443273144,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":131504,"/size":0,"/vaddr":6442582448,"@id":"??_EOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":128648,"/size":56,"/vaddr":6442579592,"@id":"?GetBindingHandleTimeout@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@@Z"}
-{"/rva":738824,"/size":184,"/vaddr":6443189768,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
+{"/rva":738856,"/size":184,"/vaddr":6443189800,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
 {"/rva":139644,"/size":36,"/vaddr":6442590588,"@id":"?IsNullUuid@RPC_UUID@@QEAAHXZ"}
 {"/rva":1085148,"/size":0,"/vaddr":6443536092,"@id":"?MachineAccountSidLastError@@3JA"}
 {"/rva":859284,"/size":28,"/vaddr":6443310228,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
@@ -11,10 +11,10 @@
 {"/rva":1084924,"/size":0,"/vaddr":6443535868,"@id":"?g_fRestrictRemoteClients@@3IA"}
 {"/rva":1085392,"/size":0,"/vaddr":6443536336,"@id":"?hRpcssContext@@3PEAXEA"}
 {"/procedure_size":107,"/rva":51392,"/size":107,"/vaddr":6442502336,"@id":"CaptureThreadToken"}
-{"/rva":431712,"/size":0,"/vaddr":6442882656,"@id":"FreeCredentialsHandle"}
-{"/procedure_size":750,"/rva":289376,"/size":750,"/vaddr":6442740320,"@id":"Ndr64ConformantArrayBufferSize"}
+{"/rva":431840,"/size":0,"/vaddr":6442882784,"@id":"FreeCredentialsHandle"}
+{"/procedure_size":750,"/rva":289504,"/size":750,"/vaddr":6442740448,"@id":"Ndr64ConformantArrayBufferSize"}
 {"/rva":36704,"/size":64,"/vaddr":6442487648,"@id":"NdrOleAllocate"}
 {"/procedure_size":38,"/rva":182384,"/size":38,"/vaddr":6442633328,"@id":"REFERENCED_OBJECT::SingleThreadedAddReference"}
-{"/rva":445904,"/size":80,"/vaddr":6442896848,"@id":"RpcServerUseProtseqIfW"}
-{"/procedure_size":131,"/rva":444932,"/size":131,"/vaddr":6442895876,"@id":"WS_TransportLoad"}
+{"/rva":446032,"/size":80,"/vaddr":6442896976,"@id":"RpcServerUseProtseqIfW"}
+{"/procedure_size":131,"/rva":445060,"/size":131,"/vaddr":6442896004,"@id":"WS_TransportLoad"}
 {"/rva":955288,"/size":0,"/vaddr":6443406232,"@id":"__imp_TpSetPoolStackInformation"}

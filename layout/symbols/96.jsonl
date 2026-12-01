@@ -1,11 +1,11 @@
 {"/rva":973008,"/size":0,"/vaddr":6443423952,"@id":"??_C@_17JGKBAOOF@?$AA1?$AA3?$AA5?$AA?$AA@"}
-{"/rva":384608,"/size":0,"/vaddr":6442835552,"@id":"?NDRCContextUnmarshallInternal@@YAXPEAPEAXPEAX11K@Z"}
+{"/rva":384736,"/size":0,"/vaddr":6442835680,"@id":"?NDRCContextUnmarshallInternal@@YAXPEAPEAXPEAX11K@Z"}
 {"/rva":32816,"/size":0,"/vaddr":6442483760,"@id":"?Ndr64ConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/rva":785136,"/size":208,"/vaddr":6443236080,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":385072,"/size":240,"/vaddr":6442836016,"@id":"I_RpcSend"}
-{"/rva":695712,"/size":192,"/vaddr":6443146656,"@id":"I_RpcServerTurnOnOffKeepalives"}
-{"/rva":795600,"/size":32,"/vaddr":6443246544,"@id":"NDRSContextMarshallEx"}
-{"/procedure_size":45,"/rva":799927,"/size":45,"/vaddr":6443250871,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
+{"/rva":785104,"/size":208,"/vaddr":6443236048,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":385200,"/size":240,"/vaddr":6442836144,"@id":"I_RpcSend"}
+{"/rva":695680,"/size":192,"/vaddr":6443146624,"@id":"I_RpcServerTurnOnOffKeepalives"}
+{"/rva":795568,"/size":32,"/vaddr":6443246512,"@id":"NDRSContextMarshallEx"}
+{"/procedure_size":45,"/rva":799895,"/size":45,"/vaddr":6443250839,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
 {"/procedure_size":400,"/rva":27532,"/size":400,"/vaddr":6442478476,"@id":"NdrpFreeOlePointer"}
 {"/procedure_size":11,"/rva":115056,"/size":11,"/vaddr":6442566000,"@id":"OSF_CCONNECTION::TransAbortConnection"}
 {"/procedure_size":115,"/rva":167344,"/size":115,"/vaddr":6442618288,"@id":"OSF_SCALL::RemoveReference"}
@@ -15,5 +15,5 @@
 {"/rva":953064,"/size":0,"/vaddr":6443404008,"@id":"__imp_HeapReAlloc"}
 {"/rva":954272,"/size":0,"/vaddr":6443405216,"@id":"__imp_RtlEnterCriticalSection"}
 {"/rva":954744,"/size":0,"/vaddr":6443405688,"@id":"__imp_RtlInitUnicodeString"}
-{"/rva":478153,"/size":12,"/vaddr":6442929097,"@id":"__imp_load_SspiDecryptAuthIdentity"}
+{"/rva":478281,"/size":12,"/vaddr":6442929225,"@id":"__imp_load_SspiDecryptAuthIdentity"}
 {"/procedure_size":52,"/rva":11919,"/size":52,"/vaddr":6442462863,"@id":"`Ndr64pCompleteAsyncCall'::`1'::filt$0"}
