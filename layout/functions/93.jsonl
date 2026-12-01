@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":178144,"/size":289,"@id":"?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784248,"/size":72,"@id":"?FreeSendContextFromReceive@LRPC_BASE_CCALL@@IEAAXPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723376,"/size":92,"@id":"?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725568,"/size":400,"@id":"?ProcessVerificationTrailer@OSF_SCALL@@QEAAHPEAUrpc_sec_verification_trailer_command@@PEAEPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504456,"/size":72,"@id":"?ReleaseRpcCallAuditParmeters@OSF_SCALL@@QEAAXPEAU_RPC_AUDIT_PARAMETERS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":376048,"/size":48,"@id":"I_RpcFreeSystemHandleCollection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832480,"/size":176,"@id":"NdrServerInitializeNew"}
-{"/cfg_edges":[],"/instructions":[],"/rva":176032,"/size":496,"@id":"NdrVaryingArrayUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":178432,"/size":289,"@id":"?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784344,"/size":72,"@id":"?FreeSendContextFromReceive@LRPC_BASE_CCALL@@IEAAXPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723472,"/size":92,"@id":"?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725664,"/size":400,"@id":"?ProcessVerificationTrailer@OSF_SCALL@@QEAAHPEAUrpc_sec_verification_trailer_command@@PEAEPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504744,"/size":72,"@id":"?ReleaseRpcCallAuditParmeters@OSF_SCALL@@QEAAXPEAU_RPC_AUDIT_PARAMETERS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376336,"/size":48,"@id":"I_RpcFreeSystemHandleCollection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832576,"/size":176,"@id":"NdrServerInitializeNew"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176320,"/size":496,"@id":"NdrVaryingArrayUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11110,"/size":111,"@id":"`NdrpClientCall2'::`1'::fin$1"}

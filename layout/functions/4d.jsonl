@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":889936,"/size":144,"@id":"?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":326536,"/size":88,"@id":"?InterfaceExported@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAU_UUID_VECTOR@@PEAEH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":362016,"/size":48,"@id":"?NdrSystemHandleMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":890032,"/size":144,"@id":"?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326824,"/size":88,"@id":"?InterfaceExported@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAU_UUID_VECTOR@@PEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":362304,"/size":48,"@id":"?NdrSystemHandleMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71056,"/size":48,"@id":"?NdrpSimpleTypeLongMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":703256,"/size":204,"@id":"?ProcessFaultPacket@@YAJPEAUrpcconn_fault@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887384,"/size":88,"@id":"?ValidateMesSimpleTypeAll@@YAXPEBU_MIDL_STUBLESS_PROXY_INFO@@W4MIDL_ES_CODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":486132,"/size":60,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746080,"/size":176,"@id":"RpcBindingInqAuthInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465384,"/size":18,"@id":"__imp_load_getsockname"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703352,"/size":204,"@id":"?ProcessFaultPacket@@YAJPEAUrpcconn_fault@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887480,"/size":88,"@id":"?ValidateMesSimpleTypeAll@@YAXPEBU_MIDL_STUBLESS_PROXY_INFO@@W4MIDL_ES_CODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486420,"/size":60,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746176,"/size":176,"@id":"RpcBindingInqAuthInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465672,"/size":18,"@id":"__imp_load_getsockname"}
