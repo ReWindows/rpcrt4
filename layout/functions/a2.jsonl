@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133860,"/size":2540,"@id":"?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272264,"/size":293,"@id":"?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423488,"/size":48,"@id":"NdrFixedArrayFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495992,"/size":212,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496984,"/size":160,"@id":"wil_details_MapReportingKind"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495996,"/size":212,"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496988,"/size":160,"@id":"wil_details_MapReportingKind"}

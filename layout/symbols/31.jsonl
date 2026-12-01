@@ -1,4 +1,4 @@
-{"/rva":994944,"/size":0,"/vaddr":6443445888,"@id":"??_C@_0O@OGMIBIDF@CloseAlpcPort@"}
+{"/rva":994960,"/size":0,"/vaddr":6443445904,"@id":"??_C@_0O@OGMIBIDF@CloseAlpcPort@"}
 {"/rva":432320,"/size":0,"/vaddr":6442883264,"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ"}
 {"/rva":200568,"/size":0,"/vaddr":6442651512,"@id":"?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":353632,"/size":172,"/vaddr":6442804576,"@id":"?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z"}
@@ -16,5 +16,5 @@
 {"/rva":390336,"/size":128,"/vaddr":6442841280,"@id":"NdrFixedArrayBufferSize"}
 {"/procedure_size":232,"/rva":167108,"/size":232,"/vaddr":6442618052,"@id":"NdrpCheckCorrelation"}
 {"/procedure_size":194,"/rva":915647,"/size":194,"/vaddr":6443366591,"@id":"NdrpClientCall3$fin$1"}
-{"/rva":971104,"/size":0,"/vaddr":6443422048,"@id":"__imp_NtAllocateUuids"}
+{"/rva":971120,"/size":0,"/vaddr":6443422064,"@id":"__imp_NtAllocateUuids"}
 {"/rva":1101800,"/size":0,"/vaddr":6443552744,"@id":"g_wil_details_pfnRtlSubscribeWnfStateChangeNotification"}

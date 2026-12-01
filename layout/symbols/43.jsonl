@@ -1,10 +1,10 @@
 {"/rva":210064,"/size":0,"/vaddr":6442661008,"@id":"??1CALL@@UEAA@XZ"}
 {"/rva":922616,"/size":0,"/vaddr":6443373560,"@id":"??_7OSF_CCONNECTION@@6B@"}
-{"/rva":980536,"/size":0,"/vaddr":6443431480,"@id":"??_C@_1BO@FJJMOBHP@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAh?$AAv?$AAs?$AAo?$AAc?$AAk?$AAe?$AAt@"}
+{"/rva":980552,"/size":0,"/vaddr":6443431496,"@id":"??_C@_1BO@FJJMOBHP@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAh?$AAv?$AAs?$AAo?$AAc?$AAk?$AAe?$AAt@"}
 {"/rva":752384,"/size":0,"/vaddr":6443203328,"@id":"??_ELRPC_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":437600,"/size":0,"/vaddr":6442888544,"@id":"?GetDefaultIdentityTracking@LRPC_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"}
 {"/rva":755748,"/size":124,"/vaddr":6443206692,"@id":"?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z"}
-{"/rva":981232,"/size":0,"/vaddr":6443432176,"@id":"?LocalService@@3U_SID@@B"}
+{"/rva":981248,"/size":0,"/vaddr":6443432192,"@id":"?LocalService@@3U_SID@@B"}
 {"/rva":754352,"/size":180,"/vaddr":6443205296,"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/rva":717004,"/size":196,"/vaddr":6443167948,"@id":"?MaybeQueueThisCall@OSF_SCONNECTION@@QEAAHPEAVOSF_SCALL@@@Z"}
 {"/rva":1102936,"/size":0,"/vaddr":6443553880,"@id":"?NTLMCallsMade@@3KA"}
@@ -20,6 +20,6 @@
 {"/rva":816416,"/size":128,"/vaddr":6443267360,"@id":"Ndr64DcomAsyncStubCall"}
 {"/procedure_size":84,"/rva":23152,"/size":84,"/vaddr":6442474096,"@id":"NdrFullPointerFree"}
 {"/rva":821776,"/size":240,"/vaddr":6443272720,"@id":"NdrMesSimpleTypeDecode"}
-{"/rva":1085048,"/size":0,"/vaddr":6443535992,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
-{"/rva":971680,"/size":0,"/vaddr":6443422624,"@id":"__imp_NtAlpcSendWaitReceivePort"}
+{"/rva":1085064,"/size":0,"/vaddr":6443536008,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":971696,"/size":0,"/vaddr":6443422640,"@id":"__imp_NtAlpcSendWaitReceivePort"}
 {"/procedure_size":52,"/rva":11929,"/size":52,"/vaddr":6442462873,"@id":"`NdrpCompleteAsyncServerCall'::`1'::filt$0"}

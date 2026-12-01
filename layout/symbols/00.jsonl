@@ -5,7 +5,7 @@
 {"/rva":415648,"/size":88,"/vaddr":6442866592,"@id":"?Bind@LRPC_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"}
 {"/rva":438448,"/size":16,"/vaddr":6442889392,"@id":"?CommitBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}
 {"/rva":439392,"/size":32,"/vaddr":6442890336,"@id":"?ConvertRuntimeTimeoutToWSTimeout@@YAKK@Z"}
-{"/rva":982480,"/size":0,"/vaddr":6443433424,"@id":"?ExtensionFunctionsUuids@WS_ADDRESS@@2QBU_GUID@@B"}
+{"/rva":982496,"/size":0,"/vaddr":6443433440,"@id":"?ExtensionFunctionsUuids@WS_ADDRESS@@2QBU_GUID@@B"}
 {"/rva":140524,"/size":0,"/vaddr":6442591468,"@id":"?GenericHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
 {"/rva":786448,"/size":276,"/vaddr":6443237392,"@id":"?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z"}
 {"/rva":309380,"/size":0,"/vaddr":6442760324,"@id":"?GetBufferWithoutCleanup@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
@@ -24,7 +24,7 @@
 {"/procedure_size":576,"/rva":151084,"/size":576,"/vaddr":6442602028,"@id":"RPC_INTERFACE::UpdateRpcInterfaceInformation"}
 {"/rva":226656,"/size":64,"/vaddr":6442677600,"@id":"RpcpfRemoveEntryListAndZeroOutLinks"}
 {"/procedure_size":107,"/rva":447672,"/size":107,"/vaddr":6442898616,"@id":"SECURITY_CONTEXT::SetMaximumLengths"}
-{"/rva":972200,"/size":0,"/vaddr":6443423144,"@id":"__imp_NtAlpcImpersonateClientContainerOfPort"}
-{"/rva":970024,"/size":0,"/vaddr":6443420968,"@id":"__imp_OpenThreadToken"}
+{"/rva":972216,"/size":0,"/vaddr":6443423160,"@id":"__imp_NtAlpcImpersonateClientContainerOfPort"}
+{"/rva":970040,"/size":0,"/vaddr":6443420984,"@id":"__imp_OpenThreadToken"}
 {"/rva":467248,"/size":18,"/vaddr":6442918192,"@id":"__imp_load_AuthzInitializeContextFromToken"}
-{"/rva":970688,"/size":0,"/vaddr":6443421632,"@id":"api-ms-win-core-threadpool-legacy-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":970704,"/size":0,"/vaddr":6443421648,"@id":"api-ms-win-core-threadpool-legacy-l1-1-0_NULL_THUNK_DATA"}

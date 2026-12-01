@@ -1,6 +1,6 @@
 {"/rva":439552,"/size":48,"/vaddr":6442890496,"@id":"??0TransportProtocol@@QEAA@XZ"}
-{"/rva":984288,"/size":0,"/vaddr":6443435232,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
-{"/rva":997648,"/size":0,"/vaddr":6443448592,"@id":"??_C@_1BE@JDLPANCI@?$AAl?$AAo?$AAc?$AAa?$AAl?$AAh?$AAo?$AAs?$AAt@"}
+{"/rva":984304,"/size":0,"/vaddr":6443435248,"@id":"??_C@_0BO@ELAFCPOP@RtlDisownModuleHeapAllocation@"}
+{"/rva":997664,"/size":0,"/vaddr":6443448608,"@id":"??_C@_1BE@JDLPANCI@?$AAl?$AAo?$AAc?$AAa?$AAl?$AAh?$AAo?$AAs?$AAt@"}
 {"/rva":761080,"/size":120,"/vaddr":6443212024,"@id":"??_GLRPC_CCALLBACK@@QEAAPEAXI@Z"}
 {"/rva":460368,"/size":56,"/vaddr":6442911312,"@id":"??_GOSF_ADDRESS@@UEAAPEAXI@Z"}
 {"/rva":195688,"/size":0,"/vaddr":6442646632,"@id":"?ConnectionAborted@OSF_CASSOCIATION@@QEAAHPEAVOSF_CCONNECTION@@@Z"}
@@ -21,5 +21,5 @@
 {"/rva":392384,"/size":132,"/vaddr":6442843328,"@id":"Ndr64pPicklingClientFinally"}
 {"/procedure_size":93,"/rva":315704,"/size":93,"/vaddr":6442766648,"@id":"OSF_CCONNECTION::ValidateHeader"}
 {"/procedure_size":380,"/rva":400336,"/size":380,"/vaddr":6442851280,"@id":"OSF_SCALL::InquireCallAttributes"}
-{"/rva":970072,"/size":0,"/vaddr":6443421016,"@id":"__imp_TlsGetValue"}
+{"/rva":970088,"/size":0,"/vaddr":6443421032,"@id":"__imp_TlsGetValue"}
 {"/rva":466718,"/size":18,"/vaddr":6442917662,"@id":"__imp_load_WSAStartup"}

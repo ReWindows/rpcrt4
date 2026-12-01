@@ -1,4 +1,4 @@
-{"/rva":984680,"/size":0,"/vaddr":6443435624,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
+{"/rva":984696,"/size":0,"/vaddr":6443435640,"@id":"??_C@_17ONNCDEJM@?$AA_?$AAp?$AA0@"}
 {"/rva":438176,"/size":32,"/vaddr":6442889120,"@id":"?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"}
 {"/rva":284972,"/size":0,"/vaddr":6442735916,"@id":"?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z"}
 {"/rva":736812,"/size":116,"/vaddr":6443187756,"@id":"?FreeSecurityQOSThunk@@YAXPEAU_RPC_SECURITY_QOS_V5_W@@@Z"}
@@ -20,4 +20,4 @@
 {"/procedure_size":117,"/rva":161012,"/size":117,"/vaddr":6442611956,"@id":"NDRHash<_REFID_TO_FULLPTR_ELEMENT>::Init"}
 {"/rva":844992,"/size":112,"/vaddr":6443295936,"@id":"RpcSsSetClientAllocFree"}
 {"/procedure_size":156,"/rva":389932,"/size":156,"/vaddr":6442840876,"@id":"RpcpSystemHandleTypeSpecificWork"}
-{"/rva":1062976,"/size":0,"/vaddr":6443513920,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
+{"/rva":1062992,"/size":0,"/vaddr":6443513936,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}

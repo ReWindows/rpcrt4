@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":421472,"/size":104,"@id":"NdrStubForwardingFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371680,"/size":28,"@id":"RpcRaiseException"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505205,"/size":57,"@id":"`Ndr64MesTypeDecode'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496516,"/size":332,"@id":"wil_details_GetCurrentFeatureEnabledState"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496520,"/size":332,"@id":"wil_details_GetCurrentFeatureEnabledState"}

@@ -7,12 +7,12 @@
 {"/rva":283876,"/size":0,"/vaddr":6442734820,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
 {"/rva":383536,"/size":32,"/vaddr":6442834480,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
 {"/rva":1104160,"/size":0,"/vaddr":6443555104,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
-{"/rva":1102216,"/size":0,"/vaddr":6443553160,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
+{"/rva":1102208,"/size":0,"/vaddr":6443553152,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
 {"/procedure_size":303,"/rva":295808,"/size":303,"/vaddr":6442746752,"@id":"LRPC_ADDRESS::EnumerateAndCallEachAssociation"}
 {"/rva":370112,"/size":96,"/vaddr":6442821056,"@id":"MesHandleFree"}
 {"/procedure_size":156,"/rva":364576,"/size":156,"/vaddr":6442815520,"@id":"OICF_POINTER_QUEUE_STATE::Allocate"}
 {"/procedure_size":167,"/rva":195688,"/size":167,"/vaddr":6442646632,"@id":"OSF_CASSOCIATION::ConnectionAborted"}
 {"/procedure_size":792,"/rva":198736,"/size":792,"/vaddr":6442649680,"@id":"OSF_CCONNECTION::OSF_CCONNECTION"}
 {"/procedure_size":115,"/rva":276732,"/size":115,"/vaddr":6442727676,"@id":"THREAD::SetThreadPoolCallbackInstance"}
-{"/rva":971928,"/size":0,"/vaddr":6443422872,"@id":"__imp_RtlGetNtProductType"}
+{"/rva":971944,"/size":0,"/vaddr":6443422888,"@id":"__imp_RtlGetNtProductType"}
 {"/rva":1159336,"/size":0,"/vaddr":6443610280,"@id":"__imp_WSAStartup"}
