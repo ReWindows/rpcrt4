@@ -4441,166 +4441,6 @@ inline void LRPC_S_OUT_PIPE_vslot_2_PreinitRequestAlpcHeaders(void* self, void* 
 }
 
 // Slot 1; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* LRPC_FAST_CCALL_AVRF_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self, p0);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_5_SendReceive(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    return function_ptr(self, p0);
-}
-
-// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_6_Send(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
-    return function_ptr(self, p0);
-}
-
-// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_7_Receive(void* self, void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_8_AsyncSend(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
-    return function_ptr(self, p0);
-}
-
-// Slot 12; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_12_GetCallStatus(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[12]));
-    return function_ptr(self);
-}
-
-// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_14_GetBuffer(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
-inline void LRPC_FAST_CCALL_AVRF_vslot_16_FreePipeBuffer(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
-    function_ptr(self, p0);
-}
-
-// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_17_ReallocPipeBuffer(void* self, void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_29_SetSystemHandle(void* self, void* p0, std::uint8_t p1, std::uint32_t p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint8_t, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
-    return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_30_GetSystemHandle(void* self, std::uint32_t p0, std::uint8_t p1, std::uint32_t p2, void* p3) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint8_t, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
-    return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_31_IsSystemHandleSet(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
-    return function_ptr(self);
-}
-
-// Slot 32; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_32_CleanupSystemHandles(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
-    return function_ptr(self, p0);
-}
-
-// Slot 33; identity_ambiguous=false; ABI-equivalent=true.
-inline void LRPC_FAST_CCALL_AVRF_vslot_33_GenerateCorrelationID(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[33]));
-    function_ptr(self, p0);
-}
-
-// Slot 34; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* LRPC_FAST_CCALL_AVRF_vslot_34_GetBindingHandle(void* self) {
-    using Fn = void* (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
-    return function_ptr(self);
-}
-
-// Slot 35; identity_ambiguous=false; ABI-equivalent=true.
-inline void LRPC_FAST_CCALL_AVRF_vslot_35_BindingHandleIsDestroyed(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[35]));
-    function_ptr(self);
-}
-
-// Slot 37; identity_ambiguous=false; ABI-equivalent=true.
-inline void LRPC_FAST_CCALL_AVRF_vslot_37_AbortCall(void* self, std::int32_t p0) {
-    using Fn = void (*)(void*, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[37]));
-    function_ptr(self, p0);
-}
-
-// Slot 40; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_40_HandleAsyncSendFailure(void* self, std::int32_t p0, std::int32_t p1) {
-    using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[40]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 43; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_43_HandleSendReceiveFailure(void* self, std::int32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[43]));
-    return function_ptr(self, p0);
-}
-
-// Slot 45; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_45_GetPresentationContext(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[45]));
-    return function_ptr(self);
-}
-
-// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* LRPC_CCALL_AVRF_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -4766,6 +4606,166 @@ inline void LRPC_CCALL_AVRF_vslot_35_BindingHandleIsDestroyed(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[49]));
     return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* LRPC_FAST_CCALL_AVRF_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self, p0);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_5_SendReceive(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_6_Send(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_7_Receive(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_8_AsyncSend(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0);
+}
+
+// Slot 12; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_12_GetCallStatus(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[12]));
+    return function_ptr(self);
+}
+
+// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_14_GetBuffer(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 16; identity_ambiguous=false; ABI-equivalent=true.
+inline void LRPC_FAST_CCALL_AVRF_vslot_16_FreePipeBuffer(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[16]));
+    function_ptr(self, p0);
+}
+
+// Slot 17; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_17_ReallocPipeBuffer(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_29_SetSystemHandle(void* self, void* p0, std::uint8_t p1, std::uint32_t p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint8_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_30_GetSystemHandle(void* self, std::uint32_t p0, std::uint8_t p1, std::uint32_t p2, void* p3) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint8_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_31_IsSystemHandleSet(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
+    return function_ptr(self);
+}
+
+// Slot 32; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_32_CleanupSystemHandles(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
+    return function_ptr(self, p0);
+}
+
+// Slot 33; identity_ambiguous=false; ABI-equivalent=true.
+inline void LRPC_FAST_CCALL_AVRF_vslot_33_GenerateCorrelationID(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[33]));
+    function_ptr(self, p0);
+}
+
+// Slot 34; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* LRPC_FAST_CCALL_AVRF_vslot_34_GetBindingHandle(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
+    return function_ptr(self);
+}
+
+// Slot 35; identity_ambiguous=false; ABI-equivalent=true.
+inline void LRPC_FAST_CCALL_AVRF_vslot_35_BindingHandleIsDestroyed(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[35]));
+    function_ptr(self);
+}
+
+// Slot 37; identity_ambiguous=false; ABI-equivalent=true.
+inline void LRPC_FAST_CCALL_AVRF_vslot_37_AbortCall(void* self, std::int32_t p0) {
+    using Fn = void (*)(void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[37]));
+    function_ptr(self, p0);
+}
+
+// Slot 40; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_40_HandleAsyncSendFailure(void* self, std::int32_t p0, std::int32_t p1) {
+    using Fn = std::int32_t (*)(void*, std::int32_t, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[40]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 43; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_43_HandleSendReceiveFailure(void* self, std::int32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[43]));
+    return function_ptr(self, p0);
+}
+
+// Slot 45; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_FAST_CCALL_AVRF_vslot_45_GetPresentationContext(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[45]));
+    return function_ptr(self);
 }
 
 // Slot 1; identity_ambiguous=true; ABI-equivalent=true.
@@ -5088,6 +5088,30 @@ inline void NDR_PIPE_HELPER32_vslot_13_MarshallChunkCounter(void* self, void* p0
     return function_ptr(self);
 }
 
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t WS_CLIENT_CONNECTION_vslot_6_Abort(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t WS_CLIENT_CONNECTION_vslot_7_TurnOnKeepAlivesTemp(void* self, void* p0, std::int32_t p1, std::uint32_t p2, std::uint32_t p3) {
+    using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::uint32_t, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0, p1, p2, p3);
+}
+
+// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t WS_CLIENT_CONNECTION_vslot_8_RestoreKeepAlivesIfNecessary(void* self, void* p0, std::int32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
+    return function_ptr(self, p0, p1);
+}
+
 // Slot 3; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t WS_SAN_CLIENT_CONNECTION_vslot_3_Receive(void* self, void* p0, void* p1, std::uint32_t p2, void* p3, void* p4) {
     using Fn = std::int32_t (*)(void*, void*, void*, std::uint32_t, void*, void*);
@@ -5122,30 +5146,6 @@ inline void NDR_PIPE_HELPER32_vslot_13_MarshallChunkCounter(void* self, void* p0
 
 // Slot 8; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t WS_SAN_CLIENT_CONNECTION_vslot_8_RestoreKeepAlivesIfNecessary(void* self, void* p0, std::int32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t WS_CLIENT_CONNECTION_vslot_6_Abort(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
-    return function_ptr(self);
-}
-
-// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t WS_CLIENT_CONNECTION_vslot_7_TurnOnKeepAlivesTemp(void* self, void* p0, std::int32_t p1, std::uint32_t p2, std::uint32_t p3) {
-    using Fn = std::int32_t (*)(void*, void*, std::int32_t, std::uint32_t, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
-    return function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 8; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t WS_CLIENT_CONNECTION_vslot_8_RestoreKeepAlivesIfNecessary(void* self, void* p0, std::int32_t p1) {
     using Fn = std::int32_t (*)(void*, void*, std::int32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[8]));
