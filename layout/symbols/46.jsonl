@@ -1,6 +1,7 @@
 {"/rva":435040,"/size":16,"/vaddr":6442885984,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1094920,"/size":0,"/vaddr":6443545864,"@id":"?DefaultSecurityDLLRead@@3HA"}
 {"/rva":109136,"/size":0,"/vaddr":6442560080,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
+{"/rva":473480,"/size":104,"/vaddr":6442924424,"@id":"?Feature_1910196541__private_IsEnabled@@YAHXZ"}
 {"/rva":665392,"/size":1136,"/vaddr":6443116336,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
 {"/rva":792212,"/size":1132,"/vaddr":6443243156,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
 {"/rva":408160,"/size":76,"/vaddr":6442859104,"@id":"?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}

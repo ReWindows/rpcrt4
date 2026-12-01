@@ -6,6 +6,7 @@
 {"/rva":299820,"/size":0,"/vaddr":6442750764,"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
 {"/rva":891448,"/size":240,"/vaddr":6443342392,"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"}
 {"/rva":474572,"/size":144,"/vaddr":6442925516,"@id":"?wil_details_FeatureReporting_ReportUsageToService@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"}
+{"/rva":1053000,"/size":0,"/vaddr":6443503944,"@id":"Feature_1910196541__private_descriptor"}
 {"/procedure_size":68,"/rva":27232,"/size":68,"/vaddr":6442478176,"@id":"InitTransportProtocols"}
 {"/procedure_size":225,"/rva":913180,"/size":225,"/vaddr":6443364124,"@id":"Ndr64SetupClientContextVtbl"}
 {"/procedure_size":217,"/rva":323748,"/size":217,"/vaddr":6442774692,"@id":"NdrReceive"}
