@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":688424,"/size":40,"@id":"??0OSF_CCALL_AVRF@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688408,"/size":40,"@id":"??0OSF_CCALL_AVRF@@QEAA@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167492,"/size":108,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":219716,"/size":60,"@id":"?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330480,"/size":672,"@id":"?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":182920,"/size":24,"@id":"?GetEntryPoint@DLL@@QEAAPEAXPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286316,"/size":148,"@id":"?LrpcCreateFastBindingHandle@@YAJPEAU_RPC_BINDING_HANDLE_TEMPLATE_V1_W@@PEAU_RPC_BINDING_HANDLE_SECURITY_V1_W@@PEAU_RPC_BINDING_HANDLE_OPTIONS_V1@@PEAPEAVBINDING_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39952,"/size":1392,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848496,"/size":108,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848480,"/size":108,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14100,"/size":188,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707900,"/size":164,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707884,"/size":164,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}

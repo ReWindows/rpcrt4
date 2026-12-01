@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260348,"/size":124,"@id":"?GetListNetworkAddress@RPC_ADDRESS@@QEAAPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284172,"/size":160,"@id":"?IncreaseNumberOfItemsInCache@LRPC_VIEW_CACHE_BASE@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328256,"/size":128,"@id":"?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831744,"/size":112,"@id":"?InternalAllocate@NONOICF_POINTER_QUEUE_STATE@@AEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831648,"/size":112,"@id":"?InternalAllocate@NONOICF_POINTER_QUEUE_STATE@@AEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474720,"/size":160,"@id":"?TCP_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230088,"/size":60,"@id":"?TransClose@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413516,"/size":577,"@id":"?UpdateRpcInterfaceInformation@RPC_INTERFACE@@QEAAJPEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508592,"/size":52,"@id":"I_RpcSystemFunction001$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820448,"/size":32,"@id":"NdrRpcSmSetClientToOsf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820352,"/size":32,"@id":"NdrRpcSmSetClientToOsf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444856,"/size":368,"@id":"OsfTowerConstruct"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851664,"/size":32,"@id":"SafeAllocaFreeToHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851648,"/size":32,"@id":"SafeAllocaFreeToHeap"}
