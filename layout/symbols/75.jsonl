@@ -1,4 +1,4 @@
-{"/rva":491056,"/size":0,"/vaddr":6442942000,"@id":"?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"}
+{"/rva":491072,"/size":0,"/vaddr":6442942016,"@id":"?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"}
 {"/rva":690648,"/size":200,"/vaddr":6443141592,"@id":"?HandleBrokenPipeMessage@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_PIPE_MESSAGE@@@Z"}
 {"/rva":347872,"/size":0,"/vaddr":6442798816,"@id":"?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z"}
 {"/rva":716848,"/size":80,"/vaddr":6443167792,"@id":"?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}

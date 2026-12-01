@@ -7,7 +7,7 @@
 {"/rva":467264,"/size":0,"/vaddr":6442918208,"@id":"?NMP_CompleteListenAbort@@YAXPEAX@Z"}
 {"/rva":34804,"/size":0,"/vaddr":6442485748,"@id":"?NdrpRaisePipeException@@YAXPEAU_NDR_PIPE_DESC@@J@Z"}
 {"/rva":414868,"/size":0,"/vaddr":6442865812,"@id":"?ResetAssociation@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/rva":854016,"/size":320,"/vaddr":6443304960,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
+{"/rva":853984,"/size":320,"/vaddr":6443304928,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
 {"/rva":84836,"/size":76,"/vaddr":6442535780,"@id":"I_RpcGetNDRClientHardeningOption"}
 {"/procedure_size":84,"/rva":906415,"/size":84,"/vaddr":6443357359,"@id":"Ndr64AsyncClientCall$filt$0"}
 {"/procedure_size":129,"/rva":74864,"/size":129,"/vaddr":6442525808,"@id":"Ndr64UserMarshalMarshall"}

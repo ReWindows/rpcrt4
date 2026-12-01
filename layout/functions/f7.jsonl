@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":229072,"/size":32,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838624,"/size":32,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861456,"/size":32,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376544,"/size":32,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75760,"/size":32,"@id":"?RpcpSetThreadContext@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459516,"/size":34,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}

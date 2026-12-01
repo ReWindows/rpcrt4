@@ -1,5 +1,5 @@
 {"/rva":959000,"/size":0,"/vaddr":6443409944,"@id":"??_7NDR_FREE_POINTER_QUEUE_ELEMENT@@6B@"}
-{"/rva":782080,"/size":116,"/vaddr":6443233024,"@id":"?FreePipeChunk@LRPC_BASE_CCALL@@IEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KH@Z"}
+{"/rva":782144,"/size":116,"/vaddr":6443233088,"@id":"?FreePipeChunk@LRPC_BASE_CCALL@@IEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KH@Z"}
 {"/rva":333296,"/size":32,"/vaddr":6442784240,"@id":"?GetPresentationContext@LRPC_FAST_CCALL@@EEAAHXZ"}
 {"/rva":33384,"/size":0,"/vaddr":6442484328,"@id":"?NdrCalculateExpr@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_EXPR_OP_FORMAT@@PEAPEBE@Z"}
 {"/rva":198528,"/size":0,"/vaddr":6442649472,"@id":"?NdrpComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}

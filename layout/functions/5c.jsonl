@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":827616,"/size":136,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":772836,"/size":164,"@id":"?PrepareForCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727876,"/size":308,"@id":"?TransAsyncSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXI1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853696,"/size":112,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853664,"/size":112,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83280,"/size":128,"@id":"I_RpcTransConnectionReallocPacket"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833792,"/size":32,"@id":"NdrGetSimpleTypeBufferAlignment"}

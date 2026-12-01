@@ -22,6 +22,6 @@
 {"/procedure_size":346,"/rva":137328,"/size":346,"/vaddr":6442588272,"@id":"Ndr64TopLevelPointerBufferSize"}
 {"/procedure_size":125,"/rva":462660,"/size":125,"/vaddr":6442913604,"@id":"OSF_BINDING_HANDLE::RemoveRecursiveCall"}
 {"/rva":83840,"/size":140,"/vaddr":6442534784,"@id":"RpcServerInterfaceGroupCreateW"}
-{"/procedure_size":52,"/rva":856856,"/size":52,"/vaddr":6443307800,"@id":"UnpickleEEInfo$filt$0"}
+{"/procedure_size":52,"/rva":856824,"/size":52,"/vaddr":6443307768,"@id":"UnpickleEEInfo$filt$0"}
 {"/rva":965768,"/size":0,"/vaddr":6443416712,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":1151552,"/size":0,"/vaddr":6443602496,"@id":"__imp_RemoteWinRTActivation"}

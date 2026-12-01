@@ -3,7 +3,7 @@
 {"/rva":680780,"/size":180,"/vaddr":6443131724,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
 {"/rva":312832,"/size":0,"/vaddr":6442763776,"@id":"?AllocateCall@LRPC_FAST_BINDING_HANDLE@@QEAAJHKPEAU_RPC_CLIENT_INTERFACE@@PEAPEAVLRPC_FAST_BIND_CCALL@@@Z"}
 {"/rva":94928,"/size":0,"/vaddr":6442545872,"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ"}
-{"/rva":716604,"/size":40,"/vaddr":6443167548,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
+{"/rva":716636,"/size":40,"/vaddr":6443167580,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
 {"/rva":249184,"/size":32,"/vaddr":6442700128,"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"}
 {"/rva":157824,"/size":0,"/vaddr":6442608768,"@id":"?Ndr64SimpleStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":815220,"/size":284,"/vaddr":6443266164,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}

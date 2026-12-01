@@ -1,13 +1,13 @@
 {"/rva":974376,"/size":0,"/vaddr":6443425320,"@id":"??_C@_0CB@FAGACENF@I_RpcExtInitializeExtensionPoint@"}
 {"/rva":352892,"/size":0,"/vaddr":6442803836,"@id":"?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z"}
-{"/rva":714544,"/size":32,"/vaddr":6443165488,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
-{"/rva":491216,"/size":0,"/vaddr":6442942160,"@id":"?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
-{"/rva":491680,"/size":0,"/vaddr":6442942624,"@id":"?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
+{"/rva":714576,"/size":32,"/vaddr":6443165520,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
+{"/rva":491360,"/size":0,"/vaddr":6442942304,"@id":"?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/rva":491456,"/size":0,"/vaddr":6442942400,"@id":"?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":1093464,"/size":0,"/vaddr":6443544408,"@id":"?LrpcAssociations@@3PEAVHANDLE_TABLE@@EA"}
 {"/rva":8072,"/size":0,"/vaddr":6442459016,"@id":"?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/rva":15556,"/size":0,"/vaddr":6442466500,"@id":"?Ndr64pMesProcEncodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KW4MIDL_ES_CODE@@PEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
 {"/rva":139600,"/size":0,"/vaddr":6442590544,"@id":"?NdrpConformantVaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
-{"/rva":491344,"/size":16,"/vaddr":6442942288,"@id":"?TestCancel@OSF_SCALL@@UEAAIXZ"}
+{"/rva":491328,"/size":16,"/vaddr":6442942272,"@id":"?TestCancel@OSF_SCALL@@UEAAIXZ"}
 {"/rva":440540,"/size":0,"/vaddr":6442891484,"@id":"?TransSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIHHK@Z"}
 {"/rva":414708,"/size":0,"/vaddr":6442865652,"@id":"?UnlockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
 {"/procedure_size":47,"/rva":879664,"/size":47,"/vaddr":6443330608,"@id":"Ndr64ServerInitialize"}
@@ -19,4 +19,4 @@
 {"/procedure_size":199,"/rva":441772,"/size":199,"/vaddr":6442892716,"@id":"WS_ClientBind"}
 {"/rva":1091592,"/size":0,"/vaddr":6443542536,"@id":"__hmod__IPHLPAPI_DLL"}
 {"/rva":967376,"/size":0,"/vaddr":6443418320,"@id":"__imp_wcsncpy_s"}
-{"/procedure_size":57,"/rva":839386,"/size":57,"/vaddr":6443290330,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":839354,"/size":57,"/vaddr":6443290298,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

@@ -4,7 +4,7 @@
 {"/rva":1094720,"/size":0,"/vaddr":6443545664,"@id":"?FourLeggedPackages@@3PEAKEA"}
 {"/rva":1094056,"/size":0,"/vaddr":6443545000,"@id":"?GlobalMutex@@3PADA"}
 {"/rva":704704,"/size":100,"/vaddr":6443155648,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
-{"/rva":787296,"/size":64,"/vaddr":6443238240,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":781344,"/size":64,"/vaddr":6443232288,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":23040,"/size":104,"/vaddr":6442473984,"@id":"NdrNonEncapsulatedUnionMarshall"}
 {"/procedure_size":93,"/rva":408192,"/size":93,"/vaddr":6442859136,"@id":"OSF_BINDING_HANDLE::AcquireTokenForTransport"}
 {"/procedure_size":538,"/rva":476708,"/size":538,"/vaddr":6442927652,"@id":"RPCP_INTERFACE_GROUP::PruneForEpRegistration"}

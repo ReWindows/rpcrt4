@@ -8,10 +8,10 @@
 {"/rva":189024,"/size":0,"/vaddr":6442639968,"@id":"?Ndr64ConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":137680,"/size":0,"/vaddr":6442588624,"@id":"?Ndr64ConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":35572,"/size":0,"/vaddr":6442486516,"@id":"?Ndr64SaveContextHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU<unnamed-type-NDR_SCONTEXT>@@PEAPEAEPEBE@Z"}
-{"/rva":859360,"/size":16,"/vaddr":6443310304,"@id":"?Ndr64TopLevelUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/rva":859328,"/size":16,"/vaddr":6443310272,"@id":"?Ndr64TopLevelUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":831728,"/size":44,"/vaddr":6443282672,"@id":"?NdrpRangeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":372944,"/size":0,"/vaddr":6442823888,"@id":"?ProcessReceivedPDU@OSF_SCALL@@QEAAHPEAUrpcconn_common@@IH@Z"}
-{"/rva":698240,"/size":16,"/vaddr":6443149184,"@id":"?RpcAllocateBuffer@@YAPEAX_K@Z"}
+{"/rva":698080,"/size":16,"/vaddr":6443149024,"@id":"?RpcAllocateBuffer@@YAPEAX_K@Z"}
 {"/rva":95760,"/size":0,"/vaddr":6442546704,"@id":"?UnicodeToAnsiString@@YAPEAEPEBGPEAJ@Z"}
 {"/procedure_size":96,"/rva":352328,"/size":96,"/vaddr":6442803272,"@id":"LRPC_ADDRESS::AddAddressToLrpcAddressList"}
 {"/procedure_size":266,"/rva":347600,"/size":266,"/vaddr":6442798544,"@id":"LRPC_ADDRESS::GetClientSid"}

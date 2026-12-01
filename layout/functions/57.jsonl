@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":467264,"/size":412,"@id":"?NMP_CompleteListenAbort@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34804,"/size":29,"@id":"?NdrpRaisePipeException@@YAXPEAU_NDR_PIPE_DESC@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414868,"/size":57,"@id":"?ResetAssociation@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854016,"/size":320,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853984,"/size":320,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84836,"/size":76,"@id":"I_RpcGetNDRClientHardeningOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":906415,"/size":84,"@id":"Ndr64AsyncClientCall$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182848,"/size":1124,"@id":"NdrMesTypeEncode2"}

@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":338268,"/size":224,"@id":"?CleanupIdleSContexts@LRPC_SASSOCIATION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333640,"/size":48,"@id":"?Find@SIMPLE_DICT2@@QEAAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778208,"/size":92,"@id":"?MaybeMakePartiallyBound@DCE_BINDING@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@PEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859328,"/size":32,"@id":"?Ndr64TopLevelTypeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850928,"/size":16,"@id":"?RpcpErrorAddRecord_LPWSTR_ULONG@@YAXKKGPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859296,"/size":32,"@id":"?Ndr64TopLevelTypeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850896,"/size":16,"@id":"?RpcpErrorAddRecord_LPWSTR_ULONG@@YAXKKGPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438320,"/size":16,"@id":"I_RpcSystemHandleTypeSpecificWork"}
 {"/cfg_edges":[],"/instructions":[],"/rva":289936,"/size":1488,"@id":"NDRSContextUnmarshall2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26608,"/size":240,"@id":"NdrStubCall3"}

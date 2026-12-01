@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":854832,"/size":48,"@id":"?CO_RecvInlineCompletion@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854800,"/size":48,"@id":"?CO_RecvInlineCompletion@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329408,"/size":191,"@id":"?CaptureModifiedIdEx@@YAJPEAU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":740304,"/size":20,"@id":"?FwEpEndpointFlags@@YAKPEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788352,"/size":80,"@id":"?FwRtBindToFwMan@@YAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716496,"/size":12,"@id":"?GetProtSeq@OSF_BINDING_HANDLE@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716528,"/size":12,"@id":"?GetProtSeq@OSF_BINDING_HANDLE@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866180,"/size":116,"@id":"?GetSelectiveBindingSubnets@@YAKKPEAXPEAKPEAPEAUVER_SUBNETS_SETTINGS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441984,"/size":119,"@id":"?IsUserModeSocket@@YAH_KPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76652,"/size":50,"@id":"?Ndr64pFindUnionArm@@YAPEBXPEAU_MIDL_STUB_MESSAGE@@PEBU_NDR64_UNION_ARM_SELECTOR@@_J@Z"}

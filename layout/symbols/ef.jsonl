@@ -7,7 +7,7 @@
 {"/rva":50752,"/size":0,"/vaddr":6442501696,"@id":"?Ndr64MesTypeDecode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
 {"/rva":100140,"/size":1012,"/vaddr":6442551084,"@id":"?PerformRpcInitialization@@YAJXZ"}
 {"/rva":720144,"/size":208,"/vaddr":6443171088,"@id":"?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"}
-{"/rva":851008,"/size":16,"/vaddr":6443301952,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":850976,"/size":16,"/vaddr":6443301920,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":32688,"/size":128,"/vaddr":6442483632,"@id":"I_RpcBindingInqLocalClientPID"}
 {"/procedure_size":459,"/rva":244592,"/size":459,"/vaddr":6442695536,"@id":"LRPC_BASE_CCALL::GetBuffer"}
 {"/procedure_size":814,"/rva":372112,"/size":814,"/vaddr":6442823056,"@id":"OSF_SCALL::DispatchHelper"}

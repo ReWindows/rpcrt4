@@ -4,11 +4,11 @@
 {"/rva":731920,"/size":32,"/vaddr":6443182864,"@id":"?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":879664,"/size":0,"/vaddr":6443330608,"@id":"?Ndr64ServerInitialize@@YAPEAEPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"}
 {"/rva":304204,"/size":148,"/vaddr":6442755148,"@id":"?NdrFreeTypeMemory@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/rva":491648,"/size":0,"/vaddr":6442942592,"@id":"?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":491744,"/size":0,"/vaddr":6442942688,"@id":"?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":778664,"/size":348,"/vaddr":6443229608,"@id":"?RpcpLookupAccountSid@@YAJPEAXPEAPEAG@Z"}
 {"/rva":936960,"/size":0,"/vaddr":6443387904,"@id":"?SyncDcomDceClient@@3U_SYNTAX_DISPATCH_TABLE@@B"}
 {"/rva":811712,"/size":96,"/vaddr":6443262656,"@id":"CStdStubBuffer_Connect"}
-{"/rva":851024,"/size":16,"/vaddr":6443301968,"@id":"I_RpcTransConnectionAllocatePacket"}
+{"/rva":851008,"/size":16,"/vaddr":6443301952,"@id":"I_RpcTransConnectionAllocatePacket"}
 {"/procedure_size":441,"/rva":252256,"/size":441,"/vaddr":6442703200,"@id":"LRPC_BINDING_HANDLE::SetAuthInformation"}
 {"/rva":815504,"/size":274,"/vaddr":6443266448,"@id":"MesInqProcEncodingId"}
 {"/rva":985096,"/size":0,"/vaddr":6443436040,"@id":"Microsoft_Windows_RPCLevels"}

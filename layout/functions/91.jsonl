@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":690592,"/size":56,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS_AVRF@@EEAAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363920,"/size":338,"@id":"?InterfaceExported@RPC_INTERFACE@@QEAAJPEAU_UUID_VECTOR@@PEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28784,"/size":385,"@id":"?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785744,"/size":224,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785808,"/size":224,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83564,"/size":79,"@id":"?SetStackSize@RPC_THREAD_POOL@@SAJ_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728928,"/size":128,"@id":"I_RpcBindingInqMarshalledTargetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700544,"/size":48,"@id":"I_RpcMgmtEnableDedicatedThreadPool"}
