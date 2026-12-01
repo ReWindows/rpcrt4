@@ -14,6 +14,7 @@
 {"/rva":713060,"/size":124,"/vaddr":6443164004,"@id":"?SetRdrData@OSF_BINDING_HANDLE@@QEAAJPEBVRPC_HTTP_RDR_DATA@@@Z"}
 {"/rva":418736,"/size":56,"/vaddr":6442869680,"@id":"?ToStringBinding@LRPC_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1116388,"/size":0,"/vaddr":6443567332,"@id":"?gFwRtIfDictSourceType@@3W4FwRtIfDictSourceType@@A"}
+{"/rva":993268,"/size":0,"/vaddr":6443444212,"@id":"Feature_2380745022_logged_traits"}
 {"/rva":716128,"/size":32,"/vaddr":6443167072,"@id":"I_RpcTransConnectionFreePacket"}
 {"/procedure_size":723,"/rva":36836,"/size":723,"/vaddr":6442487780,"@id":"InitSecurityFunctionTable"}
 {"/rva":371440,"/size":80,"/vaddr":6442822384,"@id":"NdrDllCanUnloadNow"}

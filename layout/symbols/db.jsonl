@@ -14,7 +14,6 @@
 {"/rva":733072,"/size":72,"/vaddr":6443184016,"@id":"?ShouldSkipLogging@@YAHK@Z"}
 {"/rva":714360,"/size":192,"/vaddr":6443165304,"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
 {"/procedure_size":172,"/rva":318176,"/size":172,"/vaddr":6442769120,"@id":"CO_AddressThreadPoolCallback"}
-{"/rva":993268,"/size":0,"/vaddr":6443444212,"@id":"Feature_MSRC71389_RpcEncapsulatedUnionCorrFlags_logged_traits"}
 {"/procedure_size":607,"/rva":303856,"/size":607,"/vaddr":6442754800,"@id":"LRPC_ADDRESS::AlpcSend"}
 {"/procedure_size":1358,"/rva":285552,"/size":1358,"/vaddr":6442736496,"@id":"LRPC_ADDRESS::HandleRequest"}
 {"/rva":1008024,"/size":0,"/vaddr":6443458968,"@id":"RpcPacketReceivedEvent"}
