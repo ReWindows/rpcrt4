@@ -2,7 +2,7 @@
 {"/rva":743744,"/size":0,"/vaddr":6443194688,"@id":"??_ELRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
 {"/rva":419536,"/size":32,"/vaddr":6442870480,"@id":"?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"}
 {"/rva":460912,"/size":0,"/vaddr":6442911856,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
-{"/rva":697220,"/size":32,"/vaddr":6443148164,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
+{"/rva":697300,"/size":32,"/vaddr":6443148244,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
 {"/rva":847248,"/size":96,"/vaddr":6443298192,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":19724,"/size":0,"/vaddr":6442470668,"@id":"?NdrpReadPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
 {"/rva":1068720,"/size":0,"/vaddr":6443519664,"@id":"?pNdrOleExtensionsTable@@3PEBU_NDROLE_EXTENSION_ROUTINES_TABLE@@EB"}

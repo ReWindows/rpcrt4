@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":483988,"/size":108,"@id":"?RemoveObjectFromList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232436,"/size":54,"@id":"?SetCallState@OSF_CCALL@@IEAAXW4OSF_CCALL_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155408,"/size":69,"@id":"?ThreadSelfHelper@@YAPEAVTHREAD@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709140,"/size":68,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709220,"/size":68,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212052,"/size":272,"@id":"?WS_Bind@@YAJ_KPEATWS_SOCKADDR@@HK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187664,"/size":176,"@id":"I_RpcServerUseProtseqEp2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124016,"/size":1072,"@id":"NdrConformantStructUnmarshall"}

@@ -13,7 +13,7 @@
 {"/rva":738416,"/size":28,"/vaddr":6443189360,"@id":"?WipeOutAuthIdentity@@YAXPEAX@Z"}
 {"/procedure_size":193,"/rva":306160,"/size":193,"/vaddr":6442757104,"@id":"DuplicateString"}
 {"/rva":385016,"/size":136,"/vaddr":6442835960,"@id":"ExtractStringFromUntrustedPacket"}
-{"/rva":709904,"/size":112,"/vaddr":6443160848,"@id":"I_RpcBindingInqWireIdForSnego"}
+{"/rva":709984,"/size":112,"/vaddr":6443160928,"@id":"I_RpcBindingInqWireIdForSnego"}
 {"/procedure_size":68,"/rva":273784,"/size":68,"/vaddr":6442724728,"@id":"LRPC_ADDRESS::AlpcFreeView"}
 {"/procedure_size":1611,"/rva":298912,"/size":1611,"/vaddr":6442749856,"@id":"LRPC_CASSOCIATION::IoCompleted"}
 {"/rva":801152,"/size":320,"/vaddr":6443252096,"@id":"NdrMesTypeDecode"}

@@ -11,7 +11,7 @@
 {"/rva":441584,"/size":44,"/vaddr":6442892528,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":395260,"/size":0,"/vaddr":6442846204,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
 {"/rva":1068736,"/size":0,"/vaddr":6443519680,"@id":"?gPartialReceiveQuotaDenyThreshold@@3_KA"}
-{"/rva":710208,"/size":128,"/vaddr":6443161152,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/rva":710288,"/size":128,"/vaddr":6443161232,"@id":"I_RpcBindingToStaticStringBindingW"}
 {"/procedure_size":233,"/rva":292676,"/size":233,"/vaddr":6442743620,"@id":"LRPC_CASSOCIATION::EnableAsync"}
 {"/procedure_size":362,"/rva":43360,"/size":362,"/vaddr":6442494304,"@id":"NDR_POINTER_QUEUE::Dispatch"}
 {"/rva":796720,"/size":96,"/vaddr":6443247664,"@id":"NdrStubGetBuffer"}

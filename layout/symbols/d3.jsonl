@@ -4,7 +4,7 @@
 {"/rva":252184,"/size":56,"/vaddr":6442703128,"@id":"??_GServerContextHandle@@QEAAPEAXI@Z"}
 {"/rva":263988,"/size":92,"/vaddr":6442714932,"@id":"?DisconnectAlpcPort@LRPC_ADDRESS@@AEAAXPEAXPEAK@Z"}
 {"/rva":292676,"/size":0,"/vaddr":6442743620,"@id":"?EnableAsync@LRPC_CASSOCIATION@@AEAAJXZ"}
-{"/rva":839608,"/size":124,"/vaddr":6443290552,"@id":"?GetIpAddrTableHelper@@YAKPEAPEAU_MIB_IPADDRTABLE@@@Z"}
+{"/rva":839576,"/size":124,"/vaddr":6443290520,"@id":"?GetIpAddrTableHelper@@YAKPEAPEAU_MIB_IPADDRTABLE@@@Z"}
 {"/rva":132440,"/size":56,"/vaddr":6442583384,"@id":"?MultiplyWithOverflowCheck@@YAK_K0@Z"}
 {"/rva":126080,"/size":160,"/vaddr":6442577024,"@id":"?NdrpCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":1066984,"/size":0,"/vaddr":6443517928,"@id":"?g_AuditCacheEnabled@@3HA"}
@@ -13,7 +13,7 @@
 {"/procedure_size":444,"/rva":405456,"/size":444,"/vaddr":6442856400,"@id":"RPC_SERVER::FindInterfaceTransfer"}
 {"/rva":200384,"/size":80,"/vaddr":6442651328,"@id":"RpcServerInterfaceGroupDeactivate"}
 {"/rva":400704,"/size":168,"/vaddr":6442851648,"@id":"RpcServerRegisterIf3"}
-{"/rva":503320,"/size":100,"/vaddr":6442954264,"@id":"__GSHandlerCheckCommon"}
+{"/rva":503332,"/size":100,"/vaddr":6442954276,"@id":"__GSHandlerCheckCommon"}
 {"/rva":1126928,"/size":0,"/vaddr":6443577872,"@id":"__imp_AuthzInitializeContextFromToken"}
 {"/rva":942480,"/size":0,"/vaddr":6443393424,"@id":"__imp_NtAlpcCancelMessage"}
 {"/rva":942320,"/size":0,"/vaddr":6443393264,"@id":"__imp_RtlAcquireResourceExclusive"}

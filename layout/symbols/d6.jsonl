@@ -10,7 +10,7 @@
 {"/rva":781472,"/size":0,"/vaddr":6443232416,"@id":"?NdrFullPointerQueryRefId@@YAHPEAU_FULL_PTR_XLAT_TABLES@@KEPEAPEAXPEAPEAE@Z"}
 {"/rva":726380,"/size":192,"/vaddr":6443177324,"@id":"?RpcpErrorAddRecord@@YAXKJGKKPEAGK@Z"}
 {"/rva":285964,"/size":52,"/vaddr":6442736908,"@id":"?RpcpPurgeEEInfoFromThreadIfNecessary@@YAXPEAVTHREAD@@@Z"}
-{"/rva":707172,"/size":632,"/vaddr":6443158116,"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"}
+{"/rva":707252,"/size":632,"/vaddr":6443158196,"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"}
 {"/rva":730292,"/size":44,"/vaddr":6443181236,"@id":"?SqmPortAllocation@@YAXXZ"}
 {"/rva":292516,"/size":0,"/vaddr":6442743460,"@id":"?TriggerCloseClientPort@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/procedure_size":52,"/rva":507760,"/size":52,"/vaddr":6442958704,"@id":"NdrGetUserMarshalInfo$filt$0"}

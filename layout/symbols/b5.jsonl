@@ -6,7 +6,7 @@
 {"/rva":370416,"/size":0,"/vaddr":6442821360,"@id":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
 {"/rva":1069288,"/size":0,"/vaddr":6443520232,"@id":"?hEpContext@@3PEAXEA"}
 {"/rva":135776,"/size":96,"/vaddr":6442586720,"@id":"NdrConformantVaryingArrayBufferSize"}
-{"/rva":502640,"/size":0,"/vaddr":6442953584,"@id":"NdrNsGetBuffer"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"NdrNsGetBuffer"}
 {"/procedure_size":1673,"/rva":414720,"/size":1673,"/vaddr":6442865664,"@id":"RPC_INTERFACE::DispatchToStubWorker"}
 {"/rva":729776,"/size":414,"/vaddr":6443180720,"@id":"RpcErrorSaveErrorInfo"}
 {"/rva":821152,"/size":16,"/vaddr":6443272096,"@id":"RpcSsFree"}

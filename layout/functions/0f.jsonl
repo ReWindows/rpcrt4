@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":163724,"/size":452,"@id":"?NdrpLoadNdrOleExtension@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770640,"/size":44,"@id":"?UnLockIfDictIfNecessary@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496720,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715968,"/size":48,"@id":"I_RpcFreePipeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716048,"/size":48,"@id":"I_RpcFreePipeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":783344,"/size":48,"@id":"NdrInterfacePointerFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143344,"/size":48,"@id":"NdrTypeUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478512,"/size":48,"@id":"RpcServerUseProtseqEpExA"}

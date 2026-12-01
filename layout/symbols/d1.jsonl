@@ -7,8 +7,8 @@
 {"/rva":1068844,"/size":0,"/vaddr":6443519788,"@id":"?OsfLingeredAssociations@@3JA"}
 {"/rva":240480,"/size":0,"/vaddr":6442691424,"@id":"?PrepareBindingHandle@OSF_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/rva":355824,"/size":0,"/vaddr":6442806768,"@id":"?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ"}
-{"/rva":714128,"/size":192,"/vaddr":6443165072,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/rva":504144,"/size":16,"/vaddr":6442955088,"@id":"?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/rva":714208,"/size":192,"/vaddr":6443165152,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":504240,"/size":16,"/vaddr":6442955184,"@id":"?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/procedure_size":46,"/rva":508176,"/size":46,"/vaddr":6442959120,"@id":"NDRCContextMarshall$filt$0"}
 {"/rva":965352,"/size":0,"/vaddr":6443416296,"@id":"RPC_EVENTLOG_ASYNC_HWND_USE_ERR"}
 {"/rva":485392,"/size":144,"/vaddr":6442936336,"@id":"RpcNetworkInqProtseqsA"}

@@ -10,7 +10,7 @@
 {"/rva":175788,"/size":0,"/vaddr":6442626732,"@id":"?LookupUser@LRPC_SCONTEXT@@CAJPEAU_SID@@PEAPEAG@Z"}
 {"/rva":806240,"/size":208,"/vaddr":6443257184,"@id":"?NdrpEmbeddedRepeatPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEBE@Z"}
 {"/rva":479616,"/size":80,"/vaddr":6442930560,"@id":"?TCP_CompareResolverHint@@YAHPEAX0@Z"}
-{"/rva":723348,"/size":44,"/vaddr":6443174292,"@id":"?UnLink@MTMLinkSymmetric@@QEAAXPEAV1@@Z"}
+{"/rva":723428,"/size":44,"/vaddr":6443174372,"@id":"?UnLink@MTMLinkSymmetric@@QEAAXPEAV1@@Z"}
 {"/rva":1068576,"/size":0,"/vaddr":6443519520,"@id":"?gLocalComputerNameLength@@3KA"}
 {"/rva":1068796,"/size":0,"/vaddr":6443519740,"@id":"?g_fClientSideDebugInfoEnabled@@3HA"}
 {"/procedure_size":455,"/rva":125328,"/size":455,"/vaddr":6442576272,"@id":"Ndr64pCommonStringUnmarshall"}
@@ -23,4 +23,4 @@
 {"/rva":1050704,"/size":0,"/vaddr":6443501648,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":940808,"/size":0,"/vaddr":6443391752,"@id":"__imp_QueryDepthSList"}
 {"/rva":498192,"/size":32,"/vaddr":6442949136,"@id":"__imp_load_WSASocketW"}
-{"/rva":503600,"/size":12,"/vaddr":6442954544,"@id":"memset"}
+{"/rva":503612,"/size":12,"/vaddr":6442954556,"@id":"memset"}

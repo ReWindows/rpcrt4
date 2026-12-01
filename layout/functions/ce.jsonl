@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":246112,"/size":56,"@id":"??_EOSF_CASSOCIATION@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231936,"/size":129,"@id":"?AddPContext@OSF_CCONNECTION@@QEAAHPEAVOSF_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186596,"/size":36,"@id":"?AllocateEmptyString@@YAPEAGXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716400,"/size":40,"@id":"?CancelAPCRoutine@@YAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692632,"/size":436,"@id":"?CheckAsyncEpResolutionProgress@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716480,"/size":40,"@id":"?CancelAPCRoutine@@YAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692712,"/size":436,"@id":"?CheckAsyncEpResolutionProgress@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":724344,"/size":248,"@id":"?ConvertPublicEEInfoToPrivateEEInfo@@YAJPEAUtagRPC_EXTENDED_ERROR_INFO@@PEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428448,"/size":239,"@id":"?FreeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187468,"/size":68,"@id":"?GetErrorClass@LRPC_CASSOCIATION@@SA?AVLRPC_ERROR_CLASS@@J@Z"}

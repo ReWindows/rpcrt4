@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":504752,"/size":16,"@id":"?HasChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216560,"/size":150,"@id":"?NMP_SubmitConnect@@YAXPEAUBASE_ADDRESS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824688,"/size":304,"@id":"?NdrPipePull@@YAXPEADPEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824656,"/size":304,"@id":"?NdrPipePull@@YAXPEADPEAXKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":243044,"/size":60,"@id":"?ReleaseBindingListWithException@@YAXPEAVOSF_BINDING@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333128,"/size":483,"@id":"?SendReply@LRPC_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275776,"/size":298,"@id":"?SubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@@Z"}

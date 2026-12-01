@@ -3,7 +3,7 @@
 {"/rva":184188,"/size":84,"/vaddr":6442635132,"@id":"?AdvanceRecord@LRPC_CANCEL_HISTORY_INFORMATION@@QEAAXKPEAVMUTEX@@@Z"}
 {"/rva":333632,"/size":0,"/vaddr":6442784576,"@id":"?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":449012,"/size":0,"/vaddr":6442899956,"@id":"?COMMON_ListenForPNPNotifications@@YAXXZ"}
-{"/rva":502640,"/size":0,"/vaddr":6442953584,"@id":"?EnsureNSLoaded@@YAXXZ"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"?EnsureNSLoaded@@YAXXZ"}
 {"/rva":232544,"/size":0,"/vaddr":6442683488,"@id":"?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/rva":670752,"/size":64,"/vaddr":6443121696,"@id":"?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":822496,"/size":64,"/vaddr":6443273440,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
@@ -19,4 +19,4 @@
 {"/procedure_size":199,"/rva":471388,"/size":199,"/vaddr":6442922332,"@id":"OSF_BINDING_HANDLE::AddRecursiveEntry"}
 {"/rva":943104,"/size":0,"/vaddr":6443394048,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":942176,"/size":0,"/vaddr":6443393120,"@id":"__imp_RtlLookupElementGenericTableAvl"}
-{"/procedure_size":70,"/rva":699146,"/size":70,"/vaddr":6443150090,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}
+{"/procedure_size":70,"/rva":699226,"/size":70,"/vaddr":6443150170,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}
