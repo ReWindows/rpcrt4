@@ -2,5 +2,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":95392,"/size":50,"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130956,"/size":1001,"@id":"?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":126772,"/size":132,"@id":"?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":614432,"/size":208,"@id":"I_RpcServerIsClientDisconnected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614656,"/size":208,"@id":"I_RpcServerIsClientDisconnected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33936,"/size":720,"@id":"NdrUserMarshalUnmarshall"}

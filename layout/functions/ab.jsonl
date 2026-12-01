@@ -3,8 +3,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241164,"/size":100,"@id":"?GetCachedCall@LRPC_BASE_BINDING_HANDLE@@IEAAPEAVLRPC_BASE_CCALL@@W4_LrpcCachedCallTypes@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114268,"/size":100,"@id":"?GetEffectiveTimeoutForBind@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52420,"/size":85,"@id":"?ImpersonateClient@OSF_SCONNECTION@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797288,"/size":680,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":620576,"/size":416,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":640476,"/size":208,"@id":"?ProcessReceivedPDU@OSF_CCALL@@AEAAHPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":419680,"/size":160,"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654576,"/size":16,"@id":"RestoreTokenFromTransportIfNecessary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797512,"/size":680,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620800,"/size":416,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640700,"/size":208,"@id":"?ProcessReceivedPDU@OSF_CCALL@@AEAAHPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419900,"/size":160,"@id":"?wil_details_MapReportingKind@@YA?AW4wil_details_ServiceReportingKind@@W4wil_ReportingKind@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654800,"/size":16,"@id":"RestoreTokenFromTransportIfNecessary"}

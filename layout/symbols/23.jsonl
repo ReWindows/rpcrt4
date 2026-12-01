@@ -4,9 +4,9 @@
 {"/rva":236984,"/size":0,"/vaddr":6442687928,"@id":"?Compare@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@HPEAVLRPC_CLIENT_IO@@K@Z"}
 {"/rva":1054684,"/size":0,"/vaddr":6443505628,"@id":"?DefaultAuthLevel@@3KA"}
 {"/rva":15128,"/size":136,"/vaddr":6442466072,"@id":"?FreeCallToCache@LRPC_BASE_BINDING_HANDLE@@QEAAHW4_LrpcCachedCallTypes@@PEAVLRPC_BASE_CCALL@@@Z"}
-{"/rva":846320,"/size":80,"/vaddr":6443297264,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":846544,"/size":80,"/vaddr":6443297488,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":171220,"/size":0,"/vaddr":6442622164,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
-{"/rva":363852,"/size":32,"/vaddr":6442814796,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
+{"/rva":363900,"/size":32,"/vaddr":6442814844,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
 {"/rva":1058208,"/size":0,"/vaddr":6443509152,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
 {"/rva":1056912,"/size":0,"/vaddr":6443507856,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
 {"/procedure_size":281,"/rva":160752,"/size":281,"/vaddr":6442611696,"@id":"LRPC_ADDRESS::EnumerateAndCallEachAssociation"}

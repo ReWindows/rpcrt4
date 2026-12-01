@@ -10,10 +10,10 @@
 {"/rva":25584,"/size":240,"/vaddr":6442476528,"@id":"I_RpcServerUnsubscribeForDisconnectNotification"}
 {"/procedure_size":105,"/rva":77728,"/size":105,"/vaddr":6442528672,"@id":"LRPC_SCALL::PostDispatchCleanup"}
 {"/procedure_size":998,"/rva":138464,"/size":998,"/vaddr":6442589408,"@id":"NMP_Open"}
-{"/rva":279264,"/size":764,"/vaddr":6442730208,"@id":"NdrComplexArrayMarshall"}
-{"/rva":367168,"/size":80,"/vaddr":6442818112,"@id":"NdrConformantArrayMemorySize"}
-{"/rva":805008,"/size":16,"/vaddr":6443255952,"@id":"NdrRpcSsDefaultAllocate"}
-{"/rva":689696,"/size":16,"/vaddr":6443140640,"@id":"RpcAsyncRegisterInfo"}
-{"/rva":617280,"/size":96,"/vaddr":6443068224,"@id":"RpcServerInqIf"}
+{"/rva":279312,"/size":764,"/vaddr":6442730256,"@id":"NdrComplexArrayMarshall"}
+{"/rva":367216,"/size":80,"/vaddr":6442818160,"@id":"NdrConformantArrayMemorySize"}
+{"/rva":805232,"/size":16,"/vaddr":6443256176,"@id":"NdrRpcSsDefaultAllocate"}
+{"/rva":689920,"/size":16,"/vaddr":6443140864,"@id":"RpcAsyncRegisterInfo"}
+{"/rva":617504,"/size":96,"/vaddr":6443068448,"@id":"RpcServerInqIf"}
 {"/rva":935248,"/size":0,"/vaddr":6443386192,"@id":"__imp_TpSetDefaultPoolStackInformation"}
-{"/rva":692672,"/size":96,"/vaddr":6443143616,"@id":"rpc_mgmt_inq_if_ids"}
+{"/rva":692896,"/size":96,"/vaddr":6443143840,"@id":"rpc_mgmt_inq_if_ids"}

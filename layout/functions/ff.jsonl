@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":709832,"/size":540,"@id":"?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710056,"/size":540,"@id":"?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":124008,"/size":84,"@id":"?AddReference@OSF_BINDING@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":120732,"/size":699,"@id":"?AllocateCCall@OSF_BINDING_HANDLE@@QEAAJPEAPEAVOSF_CCALL@@PEAU_RPC_MESSAGE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848608,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":632996,"/size":620,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848832,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633220,"/size":620,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156600,"/size":108,"@id":"?GetRpcIdleTimerWindow@@YAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":357552,"/size":16,"@id":"?Ndr64TopLevelUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357600,"/size":16,"@id":"?Ndr64TopLevelUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81372,"/size":92,"@id":"?RtlStringCchCopyW@@YAJPEAG_KPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":681825,"/size":52,"@id":"`TrimEEInfoToLengthByRemovingRecords'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693248,"/size":80,"@id":"rpc_mgmt_stop_server_listening"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682049,"/size":52,"@id":"`TrimEEInfoToLengthByRemovingRecords'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693472,"/size":80,"@id":"rpc_mgmt_stop_server_listening"}
