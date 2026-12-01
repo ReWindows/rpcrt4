@@ -1,5 +1,5 @@
 {"/rva":138272,"/size":160,"/vaddr":6442589216,"@id":"?AbortAssociation@LRPC_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"}
-{"/rva":1065768,"/size":0,"/vaddr":6443516712,"@id":"?EnableLingeredAssociationCleanupCount@@3KA"}
+{"/rva":1065704,"/size":0,"/vaddr":6443516648,"@id":"?EnableLingeredAssociationCleanupCount@@3KA"}
 {"/rva":787224,"/size":264,"/vaddr":6443238168,"@id":"?ForceCallFailure@LRPC_FAST_CCALL@@QEAAXXZ"}
 {"/rva":614976,"/size":0,"/vaddr":6443065920,"@id":"?GetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAPEAGXZ"}
 {"/rva":132832,"/size":104,"/vaddr":6442583776,"@id":"?InitializeObjectDictionary@@YAHXZ"}
@@ -10,6 +10,6 @@
 {"/rva":863376,"/size":180,"/vaddr":6443314320,"@id":"?SetSelectiveBindingBuffer@@YAKKPEAX@Z"}
 {"/rva":90128,"/size":944,"/vaddr":6442541072,"@id":"NdrpClientUnMarshal"}
 {"/rva":599472,"/size":48,"/vaddr":6443050416,"@id":"NdrpProxyGetBuffer"}
-{"/rva":1048584,"/size":0,"/vaddr":6443499528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
-{"/rva":953976,"/size":0,"/vaddr":6443404920,"@id":"__imp_OpenProcessToken"}
+{"/rva":1048472,"/size":0,"/vaddr":6443499416,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":953960,"/size":0,"/vaddr":6443404904,"@id":"__imp_OpenProcessToken"}
 {"/rva":704057,"/size":0,"/vaddr":6443155001,"@id":"__tailMerge_ws2_32_dll"}

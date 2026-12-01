@@ -9,7 +9,7 @@
 {"/rva":408248,"/size":104,"/vaddr":6442859192,"@id":"?RtlStringCbCopyA@@YAJPEAD_KPEBD@Z"}
 {"/rva":423224,"/size":152,"/vaddr":6442874168,"@id":"?WS_TransportLoad@@YAPEBURPC_CONNECTION_TRANSPORT@@H@Z"}
 {"/rva":347312,"/size":304,"/vaddr":6442798256,"@id":"NdrServerInitialize"}
-{"/rva":969056,"/size":0,"/vaddr":6443420000,"@id":"RpcClientCallEndEvent"}
-{"/rva":953464,"/size":0,"/vaddr":6443404408,"@id":"__imp_GetLastError"}
-{"/rva":954448,"/size":0,"/vaddr":6443405392,"@id":"__imp_WaitForThreadpoolIoCallbacks"}
+{"/rva":969040,"/size":0,"/vaddr":6443419984,"@id":"RpcClientCallEndEvent"}
+{"/rva":953448,"/size":0,"/vaddr":6443404392,"@id":"__imp_GetLastError"}
+{"/rva":954432,"/size":0,"/vaddr":6443405376,"@id":"__imp_WaitForThreadpoolIoCallbacks"}
 {"/rva":705092,"/size":18,"/vaddr":6443156036,"@id":"__imp_load_AuthzFreeAuditEvent"}

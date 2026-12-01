@@ -15,4 +15,4 @@
 {"/procedure_size":1382,"/rva":482624,"/size":1382,"/vaddr":6442933568,"@id":"Ndr64pPointerLayoutUnmarshallCallback"}
 {"/rva":805616,"/size":112,"/vaddr":6443256560,"@id":"NdrConformantStructFree"}
 {"/rva":857680,"/size":432,"/vaddr":6443308624,"@id":"NdrMesSimpleTypeDecodeAll"}
-{"/rva":1066120,"/size":0,"/vaddr":6443517064,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUmwiGEUmwiGEUlyquivUznwGEUkivxlnkOlyq@rpcndr64"}
+{"/rva":1066056,"/size":0,"/vaddr":6443517000,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUmwiGEUmwiGEUlyquivUznwGEUkivxlnkOlyq@rpcndr64"}

@@ -12,9 +12,9 @@
 {"/rva":784204,"/size":136,"/vaddr":6443235148,"@id":"?SignalBrokenPipe@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BROKEN_PIPE_DATA@@@Z"}
 {"/rva":716880,"/size":184,"/vaddr":6443167824,"@id":"?TrimIfNecessaryAndSetImmediateBuffer@@YAXPEAU_LRPC_FAULT_MESSAGE@@J_KPEAUtagExtendedErrorInfo@@HH@Z"}
 {"/rva":679632,"/size":16,"/vaddr":6443130576,"@id":"?WS_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}
-{"/rva":1066016,"/size":0,"/vaddr":6443516960,"@id":"?fWinsockLoaded@@3HA"}
+{"/rva":1065952,"/size":0,"/vaddr":6443516896,"@id":"?fWinsockLoaded@@3HA"}
 {"/rva":1064832,"/size":0,"/vaddr":6443515776,"@id":"?gDCOMAppId@@3U_GUID@@A"}
-{"/rva":1066096,"/size":0,"/vaddr":6443517040,"@id":"FirewallTableNumActiveEntries"}
+{"/rva":1066032,"/size":0,"/vaddr":6443516976,"@id":"FirewallTableNumActiveEntries"}
 {"/rva":7200,"/size":1136,"/vaddr":6442458144,"@id":"NdrAsyncClientCall"}
 {"/rva":53008,"/size":4192,"/vaddr":6442503952,"@id":"NdrComplexStructMarshall"}
 {"/rva":694272,"/size":96,"/vaddr":6443145216,"@id":"NdrInterfacePointerMarshall"}

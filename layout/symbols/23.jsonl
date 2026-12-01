@@ -7,9 +7,9 @@
 {"/rva":859536,"/size":80,"/vaddr":6443310480,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":358052,"/size":324,"/vaddr":6442808996,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
 {"/rva":58352,"/size":32,"/vaddr":6442509296,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
-{"/rva":1066020,"/size":0,"/vaddr":6443516964,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
-{"/rva":1065808,"/size":0,"/vaddr":6443516752,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
+{"/rva":1065956,"/size":0,"/vaddr":6443516900,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
+{"/rva":1065744,"/size":0,"/vaddr":6443516688,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
 {"/rva":399856,"/size":328,"/vaddr":6442850800,"@id":"MesHandleFree"}
 {"/rva":1110432,"/size":0,"/vaddr":6443561376,"@id":"__imp_ConvertSecurityDescriptorToStringSecurityDescriptorW"}
-{"/rva":955776,"/size":0,"/vaddr":6443406720,"@id":"__imp_RtlGetNtProductType"}
+{"/rva":955760,"/size":0,"/vaddr":6443406704,"@id":"__imp_RtlGetNtProductType"}
 {"/rva":1110184,"/size":0,"/vaddr":6443561128,"@id":"__imp_WSAStartup"}

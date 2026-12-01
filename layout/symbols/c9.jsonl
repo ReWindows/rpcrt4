@@ -15,5 +15,5 @@
 {"/rva":693296,"/size":160,"/vaddr":6443144240,"@id":"NdrEncapsulatedUnionBufferSize"}
 {"/rva":805888,"/size":160,"/vaddr":6443256832,"@id":"NdrEncapsulatedUnionFree"}
 {"/rva":833520,"/size":32,"/vaddr":6443284464,"@id":"RpcSmSwapClientAllocFree"}
-{"/rva":955464,"/size":0,"/vaddr":6443406408,"@id":"__imp_RtlGetCurrentProcessorNumber"}
+{"/rva":955448,"/size":0,"/vaddr":6443406392,"@id":"__imp_RtlGetCurrentProcessorNumber"}
 {"/procedure_size":53,"/rva":871092,"/size":53,"/vaddr":6443322036,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}

@@ -8,4 +8,4 @@
 {"/rva":408352,"/size":196,"/vaddr":6442859296,"@id":"I_RpcAsyncAbortCall"}
 {"/rva":650144,"/size":20,"/vaddr":6443101088,"@id":"I_RpcLogEvent"}
 {"/rva":604768,"/size":92,"/vaddr":6443055712,"@id":"RpcServerTestCancel"}
-{"/rva":956032,"/size":0,"/vaddr":6443406976,"@id":"__imp_NtCreateWnfStateName"}
+{"/rva":956016,"/size":0,"/vaddr":6443406960,"@id":"__imp_NtCreateWnfStateName"}

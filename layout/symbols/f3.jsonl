@@ -19,4 +19,4 @@
 {"/rva":806688,"/size":80,"/vaddr":6443257632,"@id":"NdrServerContextMarshall"}
 {"/rva":420208,"/size":48,"/vaddr":6442871152,"@id":"RpcServerUseProtseqExW"}
 {"/rva":624576,"/size":300,"/vaddr":6443075520,"@id":"UuidCreateSequential"}
-{"/rva":956200,"/size":0,"/vaddr":6443407144,"@id":"__imp_RtlLeaveCriticalSection"}
+{"/rva":956184,"/size":0,"/vaddr":6443407128,"@id":"__imp_RtlLeaveCriticalSection"}

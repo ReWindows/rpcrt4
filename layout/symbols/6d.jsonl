@@ -1,5 +1,5 @@
-{"/rva":972776,"/size":0,"/vaddr":6443423720,"@id":"??_C@_0CC@GHOPLFAC@UnRegisterThreadForPauseInjecti@"}
-{"/rva":966328,"/size":0,"/vaddr":6443417272,"@id":"??_C@_1BE@OMAOMKE@?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$DN@"}
+{"/rva":972760,"/size":0,"/vaddr":6443423704,"@id":"??_C@_0CC@GHOPLFAC@UnRegisterThreadForPauseInjecti@"}
+{"/rva":966312,"/size":0,"/vaddr":6443417256,"@id":"??_C@_1BE@OMAOMKE@?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$DN@"}
 {"/rva":606144,"/size":0,"/vaddr":6443057088,"@id":"??_ELRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
 {"/rva":553960,"/size":200,"/vaddr":6443004904,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
 {"/rva":743872,"/size":400,"/vaddr":6443194816,"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ"}
@@ -11,6 +11,6 @@
 {"/rva":132356,"/size":56,"/vaddr":6442583300,"@id":"?SetActivityIDFromThread@CALL@@QEAAXXZ"}
 {"/rva":550736,"/size":368,"/vaddr":6443001680,"@id":"NdrMesTypeFree2"}
 {"/rva":519248,"/size":1472,"/vaddr":6442970192,"@id":"NdrPointerUnmarshall"}
-{"/rva":955112,"/size":0,"/vaddr":6443406056,"@id":"__imp__wcsnicmp"}
+{"/rva":955096,"/size":0,"/vaddr":6443406040,"@id":"__imp__wcsnicmp"}
 {"/rva":862668,"/size":392,"/vaddr":6443313612,"@id":"_resetstkoflw_static"}
 {"/rva":710640,"/size":100,"/vaddr":6443161584,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

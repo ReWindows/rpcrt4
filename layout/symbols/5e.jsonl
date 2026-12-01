@@ -9,7 +9,7 @@
 {"/rva":1062832,"/size":0,"/vaddr":6443513776,"@id":"?gMaxRpcSize@@3KA"}
 {"/rva":774288,"/size":32,"/vaddr":6443225232,"@id":"RpcMgmtEpUnregister"}
 {"/rva":721440,"/size":80,"/vaddr":6443172384,"@id":"RpcServerInterfaceGroupInqBindings"}
-{"/rva":955168,"/size":0,"/vaddr":6443406112,"@id":"__imp_RtlInitializeBitMap"}
-{"/rva":955864,"/size":0,"/vaddr":6443406808,"@id":"__imp_TpAlpcRegisterCompletionList"}
+{"/rva":955152,"/size":0,"/vaddr":6443406096,"@id":"__imp_RtlInitializeBitMap"}
+{"/rva":955848,"/size":0,"/vaddr":6443406792,"@id":"__imp_TpAlpcRegisterCompletionList"}
 {"/rva":1065240,"/size":0,"/vaddr":6443516184,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
-{"/rva":1028264,"/size":0,"/vaddr":6443479208,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1028152,"/size":0,"/vaddr":6443479096,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLB"}

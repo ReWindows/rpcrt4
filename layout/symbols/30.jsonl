@@ -10,5 +10,5 @@
 {"/rva":1065160,"/size":0,"/vaddr":6443516104,"@id":"?g_fAuthenticatedEpResolution@@3HA"}
 {"/rva":226032,"/size":96,"/vaddr":6442676976,"@id":"RpcServerUnregisterIf"}
 {"/rva":1110640,"/size":0,"/vaddr":6443561584,"@id":"__imp_ValidatePrincipalName"}
-{"/rva":955024,"/size":0,"/vaddr":6443405968,"@id":"__imp__wcsicmp"}
+{"/rva":955008,"/size":0,"/vaddr":6443405952,"@id":"__imp__wcsicmp"}
 {"/rva":709140,"/size":228,"/vaddr":6443160084,"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache"}

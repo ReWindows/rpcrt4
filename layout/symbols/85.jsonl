@@ -19,6 +19,6 @@
 {"/rva":702892,"/size":205,"/vaddr":6443153836,"@id":"IsRemoteWinRTActivationPresent"}
 {"/rva":634964,"/size":44,"/vaddr":6443085908,"@id":"McGenEventRegister_EtwEventRegister"}
 {"/rva":805728,"/size":160,"/vaddr":6443256672,"@id":"NdrConformantVaryingStructFree"}
-{"/rva":955240,"/size":0,"/vaddr":6443406184,"@id":"__imp_RtlDeleteResource"}
-{"/rva":954784,"/size":0,"/vaddr":6443405728,"@id":"__imp___C_specific_handler"}
-{"/rva":954360,"/size":0,"/vaddr":6443405304,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":955224,"/size":0,"/vaddr":6443406168,"@id":"__imp_RtlDeleteResource"}
+{"/rva":954768,"/size":0,"/vaddr":6443405712,"@id":"__imp___C_specific_handler"}
+{"/rva":954344,"/size":0,"/vaddr":6443405288,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}
