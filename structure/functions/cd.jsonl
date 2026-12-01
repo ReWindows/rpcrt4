@@ -6,7 +6,6 @@
 {"@id":"?ImpersonateClient@OSF_SCALL@@UEAAJK@Z","symbol_ids":["?ImpersonateClient@OSF_SCALL@@UEAAJK@Z","OSF_SCALL::ImpersonateClient"]}
 {"@id":"?NMP_ConnectNamedPipe@@YAJPEAUNMP_ADDRESS@@@Z","symbol_ids":["?NMP_ConnectNamedPipe@@YAJPEAUNMP_ADDRESS@@@Z","NMP_ConnectNamedPipe"]}
 {"@id":"?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrConformantArrayComputeConformanceSetup"]}
-{"@id":"?NdrExtGetCallMethod@@YAXPEAXPEAPEAU_MIDL_SERVER_INFO_@@PEAPEBQ6AJXZ@Z","symbol_ids":["?NdrExtGetCallMethod@@YAXPEAXPEAPEAU_MIDL_SERVER_INFO_@@PEAPEBQ6AJXZ@Z"]}
 {"@id":"?ProcessEvent@CALL@@UEAAXXZ","symbol_ids":["?ProcessEvent@CALL@@UEAAXXZ"]}
 {"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"]}
 {"@id":"I_RpcServerAllocateIpPort","symbol_ids":["I_RpcServerAllocateIpPort"]}
