@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":204632,"/size":168,"@id":"??0BCACHE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364892,"/size":64,"@id":"??0SIMPLE_DICT2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705624,"/size":116,"@id":"?AgeOldestCachedSContext@LRPC_SASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811312,"/size":176,"@id":"?BindingCopy@SVR_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396804,"/size":161,"@id":"?DeleteSecurityContext@SECURITY_CONTEXT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845184,"/size":64,"@id":"?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":332148,"/size":143,"@id":"?FatalLookupErrorEncountered@EP_LOOKUP_DATA@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45504,"/size":331,"@id":"?NMP_NewConnection@@YAJPEAUCO_ADDRESS@@PEAPEAVBASE_CONNECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280112,"/size":253,"@id":"?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846288,"/size":112,"@id":"?NdrConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":38716,"/size":148,"@id":"?WS_SetSockOptForConnection@@YAXPEBUWS_TRANS_INFO@@_K@Z"}

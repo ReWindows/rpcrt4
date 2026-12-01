@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":377208,"/size":501,"@id":"?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708412,"/size":276,"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477172,"/size":28,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502720,"/size":79,"@id":"DispatchToStubInCNoAvrf$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":911904,"/size":1360,"@id":"Ndr64pFreeParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824864,"/size":256,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491936,"/size":32,"@id":"__imp_load_htons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504334,"/size":85,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

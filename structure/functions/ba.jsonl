@@ -1,0 +1,16 @@
+{"@id":"??0LRPC_FAST_BIND_CCALL@@QEAA@PEAJPEAVLRPC_FAST_BINDING_HANDLE@@HKPEAU_RPC_CLIENT_INTERFACE@@@Z","symbol_ids":["??0LRPC_FAST_BIND_CCALL@@QEAA@PEAJPEAVLRPC_FAST_BINDING_HANDLE@@HKPEAU_RPC_CLIENT_INTERFACE@@@Z"]}
+{"@id":"?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?DuplicateSID@@YAPEAXQEAX@Z","symbol_ids":["?DuplicateSID@@YAPEAXQEAX@Z"]}
+{"@id":"?Free@BCache2@@QEAAXPEAX@Z","symbol_ids":["?Free@BCache2@@QEAAXPEAX@Z","BCache2::Free"]}
+{"@id":"?FwEpProtseq@@YAPEAGPEAU_FwEp@@@Z","symbol_ids":["?FwEpProtseq@@YAPEAGPEAU_FwEp@@@Z"]}
+{"@id":"?LrpcTrimCachedViews@LRPC_CASSOCIATION@@SAXXZ","symbol_ids":["?LrpcTrimCachedViews@LRPC_CASSOCIATION@@SAXXZ"]}
+{"@id":"?Ndr64ConformantStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64ConformantStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64ConformantStructMarshall"]}
+{"@id":"?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z","symbol_ids":["?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z","NdrSafeAllocate"]}
+{"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z","symbol_ids":["?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"]}
+{"@id":"?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","WS_SAN_CONNECTION::Send"]}
+{"@id":"I_RpcBindingInqDynamicEndpointW","symbol_ids":["I_RpcBindingInqDynamicEndpointW"]}
+{"@id":"NdrMesTypeDecode3","symbol_ids":["NdrMesTypeDecode3"]}
+{"@id":"RpcEpRegisterNoReplaceA","symbol_ids":["RpcEpRegisterNoReplaceA"]}
+{"@id":"RpcRevertToSelfEx","symbol_ids":["RpcRevertToSelfEx"]}
+{"@id":"__imp_load_SspiCompareAuthIdentities","symbol_ids":["__imp_load_SspiCompareAuthIdentities"]}
+{"@id":"`NdrpAsyncHandlePipeError'::`1'::filt$0","symbol_ids":["`NdrpAsyncHandlePipeError'::`1'::filt$0"]}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":502320,"/size":16,"@id":"?HasChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46080,"/size":126,"@id":"?NMP_SubmitConnect@@YAXPEAUBASE_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861920,"/size":304,"@id":"?NdrPipePull@@YAXPEADPEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368244,"/size":60,"@id":"?ReleaseBindingListWithException@@YAXPEAVOSF_BINDING@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166776,"/size":282,"@id":"?SendReply@LRPC_SCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338344,"/size":294,"@id":"?SubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698624,"/size":16,"@id":"?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809020,"/size":148,"@id":"?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":34876,"/size":570,"@id":"?WS_ServerListenCommon@@YAJPEAUWS_ADDRESS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832144,"/size":80,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
+{"/cfg_edges":[],"/instructions":[],"/rva":289344,"/size":502,"@id":"Ndr64pPointerLayoutFreeCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502848,"/size":263,"@id":"NdrComplexStructMarshall$fin$0"}

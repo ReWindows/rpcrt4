@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":41456,"/size":16,"@id":"??1OSF_ASSOCIATION_DICT@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450844,"/size":189,"@id":"?AlpcAllocateSectionAndView@@YAJPEAX_KPEAPEAX2PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417240,"/size":150,"@id":"?InitializeRpcProtocolOfsClient@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":917660,"/size":564,"@id":"?Ndr64pCompleteAsyncServerCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312288,"/size":1164,"@id":"?Ndr64pMemoryIncrement@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276368,"/size":293,"@id":"?NdrpPointerMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699184,"/size":156,"@id":"?SetAsyncHandle@CALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74228,"/size":76,"@id":"?SetSecurityContext@OSF_SCALL@@QEAAXPEAVSSECURITY_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887376,"/size":100,"@id":"I_RpcTransValidateRpcHttpBindOrAlterContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779824,"/size":154,"@id":"RpcMgmtEpEltInqDone"}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":844388,"/size":308,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752756,"/size":156,"@id":"?AbortQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":184112,"/size":64,"@id":"?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47008,"/size":203,"@id":"?CO_AddressThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469576,"/size":88,"@id":"?ConstructPContextList@@YAXPEAUp_cont_list_t@@PEAVOSF_BINDING@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734796,"/size":196,"@id":"?ForceIdleLeastEfficientConnection@OSF_CASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476096,"/size":33,"@id":"?FwManInstalledStateChangeNotification@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157664,"/size":79,"@id":"?MessageReceived@LRPC_CASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27956,"/size":766,"@id":"?NMP_BuildDefaultDaclForPipe@@YAJPEAXPEAPEAU_ACL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314080,"/size":1677,"@id":"?Ndr64EmbeddedPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846176,"/size":112,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796816,"/size":32,"@id":"?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785612,"/size":264,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886952,"/size":184,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":236912,"/size":1872,"@id":"NdrComplexStructBufferSize"}

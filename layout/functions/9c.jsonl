@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":814672,"/size":104,"@id":"??0BCache2Cache@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340512,"/size":252,"@id":"?CommonConstructor@THREAD@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69664,"/size":666,"@id":"?DispatchHelper@OSF_SCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736944,"/size":48,"@id":"?GetEndpointUnsafe@OSF_BINDING_HANDLE@@UEAAPEAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447808,"/size":167,"@id":"?Ndr64pCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851360,"/size":228,"@id":"?NdrpConformantVaryingArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156048,"/size":515,"@id":"?RemoveReference@LRPC_CASSOCIATION@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772292,"/size":248,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG000@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93200,"/size":112,"@id":"?SameEndpointAndProtocolSequence@RPC_ADDRESS@@QEAAHPEAG00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855712,"/size":64,"@id":"DefaultFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828976,"/size":1536,"@id":"NdrConformantVaryingStructUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721552,"/size":112,"@id":"RpcObjectInqType"}

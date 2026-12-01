@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":183216,"/size":274,"@id":"??0LRPC_BINDING_HANDLE@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477952,"/size":44,"@id":"??_GRPC_TOKEN@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819448,"/size":408,"@id":"?NDRSContextEmergencyCleanup@@YAXPEAXPEAU<unnamed-type-NDR_SCONTEXT>@@P6AX0@Z0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":299328,"/size":636,"@id":"?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283600,"/size":231,"@id":"?Ndr64UserMarshallPointeeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461232,"/size":160,"@id":"?Ndr64pDcomClientExceptionHandling@@YAXPEAU_MIDL_STUB_MESSAGE@@KJPEAT_CLIENT_CALL_RETURN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27028,"/size":177,"@id":"?PerformIdleChangeNotification@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465728,"/size":46,"@id":"?RpcpStrictAlpcToRpcStatus@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438736,"/size":152,"@id":"I_RpcSendReceive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838240,"/size":224,"@id":"NdrMesSimpleTypeEncode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270976,"/size":232,"@id":"NdrMesTypeAlignSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501128,"/size":12,"@id":"memcpy"}

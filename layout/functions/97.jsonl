@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":136836,"/size":1350,"@id":"?BaseBindingCopy@LRPC_BASE_BINDING_HANDLE@@QEAAJPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730632,"/size":80,"@id":"?CallCancelled@OSF_CCALL@@AEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816652,"/size":520,"@id":"?Cancel@CLIENT_IO_PROVIDER@@QEAA?AW4tagLrpcCancelCleansing@@PEAVMUTEX@@PEAVLRPC_CLIENT_IO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371388,"/size":119,"@id":"?DereferenceToken@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346568,"/size":281,"@id":"?EnumerateAndCallEachAssociation@LRPC_ADDRESS@@AEAAXW4AssociationCallbackType@1@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":417192,"/size":41,"@id":"?Find@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@QEAAPEAVOBJECT_ENTRY@@AEAVRPC_UUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808480,"/size":32,"@id":"?FwRtEnableUmFilteringForInterface@@YAXPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419076,"/size":153,"@id":"?GetDefaultLevel@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404920,"/size":28,"@id":"?InitializeServerSideCellHeapIfNecessary@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276668,"/size":86,"@id":"?NdrpConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496976,"/size":40,"@id":"?NdrpGetLHBackwardCompatOption@@YAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806064,"/size":208,"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":335968,"/size":57,"@id":"?RpcpConvertToLongRunning@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872416,"/size":32,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749740,"/size":116,"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":20720,"/size":128,"@id":"UuidToStringA"}

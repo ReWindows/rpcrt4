@@ -1,0 +1,11 @@
+{"@id":"?CompRpcpErrorAddRecord@@YAXKKGK_K@Z","symbol_ids":["?CompRpcpErrorAddRecord@@YAXKKGK_K@Z"]}
+{"@id":"?ConvertToExclusive@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@@Z","symbol_ids":["?ConvertToExclusive@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@@Z","SWMRLock::ConvertToExclusive"]}
+{"@id":"?DecrementPeriodicGarbageCollectItems@@YAXXZ","symbol_ids":["?DecrementPeriodicGarbageCollectItems@@YAXXZ","DecrementPeriodicGarbageCollectItems"]}
+{"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z","symbol_ids":["?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"]}
+{"@id":"?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ","symbol_ids":["?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"]}
+{"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z","symbol_ids":["?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"]}
+{"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z","symbol_ids":["?ServerListen@RPC_SERVER@@QEAAJIII@Z","RPC_SERVER::ServerListen"]}
+{"@id":"I_RpcBindingIsClientLocal","symbol_ids":["I_RpcBindingIsClientLocal"]}
+{"@id":"RpcSmEnableAllocate","symbol_ids":["RpcSmEnableAllocate"]}
+{"@id":"Template_ccxxx","symbol_ids":["Template_ccxxx"]}
+{"@id":"wcscmp","symbol_ids":["wcscmp"]}

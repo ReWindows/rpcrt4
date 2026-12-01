@@ -1,0 +1,10 @@
+{"@id":"??1LRPC_ADDRESS@@UEAA@XZ","symbol_ids":["??1LRPC_ADDRESS@@UEAA@XZ","LRPC_ADDRESS::~LRPC_ADDRESS"]}
+{"@id":"?CaptureThreadToken@@YAJPEAPEAXH@Z","symbol_ids":["?CaptureThreadToken@@YAJPEAPEAXH@Z","CaptureThreadToken"]}
+{"@id":"?CheckLrpcBindingAndUseNDR20@@YAHPEAVMTSyntaxBinding@@PEAX@Z","symbol_ids":["?CheckLrpcBindingAndUseNDR20@@YAHPEAVMTSyntaxBinding@@PEAX@Z"]}
+{"@id":"?LogEventToEtw@@YAXEE_J00@Z","symbol_ids":["?LogEventToEtw@@YAXEE_J00@Z"]}
+{"@id":"?LrpcSyncCancelCallback@@YAXPEAXE@Z","symbol_ids":["?LrpcSyncCancelCallback@@YAXPEAXE@Z"]}
+{"@id":"?Ndr64RangeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64RangeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","Ndr64RangeUnmarshall"]}
+{"@id":"?NdrpComplexArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpComplexArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpComplexArrayMarshall"]}
+{"@id":"?ProcessSendComplete@OSF_SCALL@@UEAAXJPEAE@Z","symbol_ids":["?ProcessSendComplete@OSF_SCALL@@UEAAXJPEAE@Z"]}
+{"@id":"?UpdateStatsIfNecessary@BCache2Stats@@QEAAXXZ","symbol_ids":["?UpdateStatsIfNecessary@BCache2Stats@@QEAAXXZ"]}
+{"@id":"`NdrpValidateMesHandle'::`1'::filt$0","symbol_ids":["`NdrpValidateMesHandle'::`1'::filt$0"]}

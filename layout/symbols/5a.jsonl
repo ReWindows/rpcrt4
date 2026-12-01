@@ -1,0 +1,24 @@
+{"/rva":997200,"/size":0,"/vaddr":6443448144,"@id":"??_C@_0BK@BAMLPMAB@VerifierQueryRuntimeFlags?$AA@"}
+{"/rva":501728,"/size":0,"/vaddr":6442952672,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/rva":816176,"/size":32,"/vaddr":6443267120,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/rva":418528,"/size":0,"/vaddr":6442869472,"@id":"?LrpcIoComplete@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_ALPC@@1@Z"}
+{"/rva":335548,"/size":0,"/vaddr":6442786492,"@id":"?LrpcTowerExplode@@YAJPEFAU_FLOOR_234@@PEAEKPEAPEAD22@Z"}
+{"/rva":883136,"/size":16,"/vaddr":6443334080,"@id":"?Ndr64TopLevelXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":270192,"/size":0,"/vaddr":6442721136,"@id":"?NdrComplexArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":240464,"/size":0,"/vaddr":6442691408,"@id":"?NdrpComputeConformance@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":27212,"/size":60,"/vaddr":6442478156,"@id":"?PostIdleChangeNotification@RPCP_INTERFACE_GROUP@@AEAAXXZ"}
+{"/rva":384504,"/size":3056,"/vaddr":6442835448,"@id":"?SendBindPacket@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@HPEAVOSF_CCALL@@EKPEAW4AssocGroupIdLockMode@@HPEAPEAUrpcconn_common@@PEAIPEAU5@I@Z"}
+{"/rva":103080,"/size":60,"/vaddr":6442554024,"@id":"?SignalAsync@LRPC_CLIENT_IO@@QEAAXJ@Z"}
+{"/rva":1113408,"/size":0,"/vaddr":6443564352,"@id":"?TransportProtocolArray@@3PEAVTransportProtocol@@EA"}
+{"/rva":1114736,"/size":0,"/vaddr":6443565680,"@id":"?WmiTraceData@@3U_WMILIB_REG_STRUCT@@A"}
+{"/procedure_size":794,"/rva":155244,"/size":794,"/vaddr":6442606188,"@id":"LRPC_CASSOCIATION::Connect"}
+{"/procedure_size":102,"/rva":463784,"/size":102,"/vaddr":6442914728,"@id":"LRPC_SCALLBACK::`scalar deleting destructor'"}
+{"/procedure_size":130,"/rva":440676,"/size":130,"/vaddr":6442891620,"@id":"Ndr64UserMarshallPointeeUnmarshall"}
+{"/rva":913456,"/size":468,"/vaddr":6443364400,"@id":"Ndr64pClientSetupTransferSyntax"}
+{"/procedure_size":42,"/rva":486908,"/size":42,"/vaddr":6442937852,"@id":"Ndr64pCommonTypeHeaderSize"}
+{"/procedure_size":296,"/rva":256904,"/size":296,"/vaddr":6442707848,"@id":"NdrpCheckClientTopLevelConformance"}
+{"/procedure_size":96,"/rva":370272,"/size":96,"/vaddr":6442821216,"@id":"OSF_CASSOCIATION::NotifyConnectionBindCompleted"}
+{"/procedure_size":714,"/rva":397560,"/size":714,"/vaddr":6442848504,"@id":"SECURITY_CONTEXT::InitializeFirstTime"}
+{"/rva":841148,"/size":228,"/vaddr":6443292092,"@id":"Template_zzjd"}
+{"/rva":935080,"/size":0,"/vaddr":6443386024,"@id":"__imp_GetTokenInformation"}
+{"/rva":1171824,"/size":0,"/vaddr":6443622768,"@id":"WS2_32_NULL_THUNK_DATA_DLA"}

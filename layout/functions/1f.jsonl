@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":50960,"/size":242,"@id":"?CO_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460944,"/size":64,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEUString@@HPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842112,"/size":624,"@id":"?Dispatch@NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754736,"/size":176,"@id":"?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111180,"/size":36,"@id":"?GetDceBinding@OSF_BINDING_HANDLE@@AEAAPEAVDCE_BINDING@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103392,"/size":73,"@id":"?LrpcBaseProviderComplete@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":108016,"/size":32,"@id":"?MapAuthenticationLevel@OSF_BINDING_HANDLE@@UEAAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849792,"/size":84,"@id":"?NdrXmitOrRepAsConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64104,"/size":88,"@id":"?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491328,"/size":32,"@id":"__imp_load_SspiValidateAuthIdentity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12132,"/size":52,"@id":"`NdrpFreeAsyncMsg'::`1'::filt$0"}

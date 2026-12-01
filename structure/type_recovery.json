@@ -1,0 +1,30 @@
+{
+  "forward_references": 0,
+  "note": "PDB TPI stream contains zero records",
+  "parse_errors": 0,
+  "pdb_stream_coverage": {
+    "annotations": 0,
+    "blocks": 0,
+    "build_info": 0,
+    "constants": 0,
+    "data_symbols": 0,
+    "inline_sites": 0,
+    "locals": 0,
+    "procedures": 1289,
+    "source_lines": 0,
+    "thunks": 0,
+    "tls_symbols": 0
+  },
+  "pe_allocation_size_proofs": 14,
+  "pe_bitfield_proofs": 0,
+  "pe_rtti_complete_object_locators": 0,
+  "pe_rtti_discovered_vftables": 0,
+  "pe_rtti_status": "unavailable-or-disabled",
+  "pe_this_dataflow_observations": 2143,
+  "pe_this_dataflow_observations_retained": false,
+  "pe_vftable_status": "recovered",
+  "pe_vftables": 74,
+  "records": 0,
+  "source": "pdb-tpi",
+  "status": "unavailable-stripped-pdb"
+}

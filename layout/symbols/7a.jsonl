@@ -1,0 +1,16 @@
+{"/rva":1005272,"/size":0,"/vaddr":6443456216,"@id":"??_C@_0BP@BHOCBPPF@RPC?3?5Unsecure?5interface?5UUID?3?5?$AA@"}
+{"/rva":1003720,"/size":0,"/vaddr":6443454664,"@id":"??_C@_1CG@PMJOKJO@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd?$AAK?$AAr?$AAb?$AAH?$AAo?$AAs?$AAt?$AA?1?$AA?$AA@"}
+{"/rva":404956,"/size":0,"/vaddr":6442855900,"@id":"?AllocateCellSection@CellSection@@SAPEAV1@PEAJHPEAU_SECURITY_DESCRIPTOR@@PEAVCellHeap@@@Z"}
+{"/rva":464108,"/size":0,"/vaddr":6442915052,"@id":"?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ"}
+{"/rva":709932,"/size":272,"/vaddr":6443160876,"@id":"?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z"}
+{"/rva":922684,"/size":0,"/vaddr":6443373628,"@id":"?Ndr64pCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/rva":480576,"/size":72,"/vaddr":6442931520,"@id":"?NdrSupplementComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":31904,"/size":0,"/vaddr":6442482848,"@id":"?TCP_ServerListenEx@@YAJPEAXPEAGPEAPEAGI0KKH@Z"}
+{"/rva":1110048,"/size":0,"/vaddr":6443560992,"@id":"?g_dwIdleTimerWindow@@3KA"}
+{"/rva":1113416,"/size":0,"/vaddr":6443564360,"@id":"?g_fServerSideDebugInfoEnabled@@3HA"}
+{"/procedure_size":115,"/rva":343984,"/size":115,"/vaddr":6442794928,"@id":"LRPC_ADDRESS::HandleReply"}
+{"/procedure_size":126,"/rva":46080,"/size":126,"/vaddr":6442497024,"@id":"NMP_SubmitConnect"}
+{"/procedure_size":156,"/rva":11300,"/size":156,"/vaddr":6442462244,"@id":"NdrpAsyncAbortCall"}
+{"/rva":774464,"/size":336,"/vaddr":6443225408,"@id":"RpcErrorAddRecord"}
+{"/procedure_size":369,"/rva":39280,"/size":369,"/vaddr":6442490224,"@id":"WS_SubmitAccept"}
+{"/rva":935392,"/size":0,"/vaddr":6443386336,"@id":"__imp_RtlInitializeGenericTableAvl"}
