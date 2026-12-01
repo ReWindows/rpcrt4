@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":464728,"/size":40,"@id":"?DoesAsyncCallHavePipe@@YAHPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260472,"/size":246,"@id":"?EquaivalentDynamicEndpoint@RPC_ADDRESS@@QEAAJPEAG0PEAU_SECURITY_DESCRIPTOR@@KPEAVRPCP_INTERFACE_GROUP@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":274432,"/size":571,"@id":"?Ndr64MarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841424,"/size":296,"@id":"?Ndr64pMesProcDecodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@W4SYNTAX_TYPE@@KPEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830836,"/size":156,"@id":"?NdrpVerifyPipe@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841312,"/size":296,"@id":"?Ndr64pMesProcDecodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@W4SYNTAX_TYPE@@KPEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830724,"/size":156,"@id":"?NdrpVerifyPipe@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726048,"/size":52,"@id":"?RpcpErrorAddRecord@@YAXKJGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306744,"/size":44,"@id":"?RpcpGetThreadContext@@YAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454036,"/size":72,"@id":"?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
