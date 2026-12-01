@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":431408,"/size":103,"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431600,"/size":103,"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204952,"/size":139,"@id":"?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351728,"/size":172,"@id":"?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194372,"/size":426,"@id":"?DestroyContextHandlesForGuard@@YAXPEAXH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724512,"/size":32,"@id":"?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":511248,"/size":240,"@id":"?Ndr64UserMarshallUnmarshallInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724624,"/size":32,"@id":"?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":511568,"/size":240,"@id":"?Ndr64UserMarshallUnmarshallInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206784,"/size":244,"@id":"?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":730600,"/size":120,"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":452816,"/size":387,"@id":"?WS_SubmitAccept@@YAXPEAUBASE_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730712,"/size":120,"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453008,"/size":387,"@id":"?WS_SubmitAccept@@YAXPEAUBASE_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377552,"/size":64,"@id":"I_RpcFreeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917360,"/size":112,"@id":"Ndr64ClientNegotiateTransferSyntax"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388560,"/size":128,"@id":"NdrFixedArrayBufferSize"}

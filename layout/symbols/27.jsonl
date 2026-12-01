@@ -1,10 +1,10 @@
 {"/rva":974912,"/size":0,"/vaddr":6443425856,"@id":"??_7LRPC_CCALLBACK@@6B@"}
 {"/rva":198160,"/size":64,"/vaddr":6442649104,"@id":"??_GOSF_CASSOCIATION@@UEAAPEAXI@Z"}
-{"/rva":1111280,"/size":0,"/vaddr":6443562224,"@id":"?AsyncPipeCallsMade@@3KA"}
-{"/rva":399088,"/size":160,"/vaddr":6442850032,"@id":"?CreateOsfBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z"}
+{"/rva":1111296,"/size":0,"/vaddr":6443562240,"@id":"?AsyncPipeCallsMade@@3KA"}
+{"/rva":399280,"/size":160,"/vaddr":6442850224,"@id":"?CreateOsfBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z"}
 {"/rva":24240,"/size":544,"/vaddr":6442475184,"@id":"?Ndr64EmbeddedPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":409920,"/size":0,"/vaddr":6442860864,"@id":"?SafeAllocFreeProc@@YAXPEAX@Z"}
-{"/rva":677144,"/size":112,"/vaddr":6443128088,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
+{"/rva":410112,"/size":0,"/vaddr":6442861056,"@id":"?SafeAllocFreeProc@@YAXPEAX@Z"}
+{"/rva":677256,"/size":112,"/vaddr":6443128200,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
 {"/rva":205416,"/size":32,"/vaddr":6442656360,"@id":"?UnregisterForCancels@THREAD@@QEAAXXZ"}
 {"/rva":1002960,"/size":0,"/vaddr":6443453904,"@id":"HV_GUID_LOOPBACK"}
 {"/procedure_size":851,"/rva":348672,"/size":851,"/vaddr":6442799616,"@id":"NMP_ServerListen"}
@@ -12,7 +12,7 @@
 {"/procedure_size":900,"/rva":315212,"/size":900,"/vaddr":6442766156,"@id":"OSF_CCALL::FastSendReceive"}
 {"/rva":328672,"/size":160,"/vaddr":6442779616,"@id":"RpcServerUseProtseqW"}
 {"/rva":345820,"/size":444,"/vaddr":6442796764,"@id":"RpcpGenerateEpmGroupRegistrationId"}
-{"/procedure_size":532,"/rva":445560,"/size":532,"/vaddr":6442896504,"@id":"SECURITY_CONTEXT::AcceptFirstTime"}
-{"/rva":1071336,"/size":0,"/vaddr":6443522280,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rpc_ssl_l1_1_0_dll"}
-{"/rva":979048,"/size":0,"/vaddr":6443429992,"@id":"__imp_InitializeAcl"}
-{"/rva":978368,"/size":0,"/vaddr":6443429312,"@id":"__imp_RegCloseKey"}
+{"/procedure_size":532,"/rva":445752,"/size":532,"/vaddr":6442896696,"@id":"SECURITY_CONTEXT::AcceptFirstTime"}
+{"/rva":1071376,"/size":0,"/vaddr":6443522320,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_rpc_ssl_l1_1_0_dll"}
+{"/rva":979032,"/size":0,"/vaddr":6443429976,"@id":"__imp_InitializeAcl"}
+{"/rva":978352,"/size":0,"/vaddr":6443429296,"@id":"__imp_RegCloseKey"}
