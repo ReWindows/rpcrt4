@@ -1,7 +1,7 @@
 {"/rva":386064,"/size":0,"/vaddr":6442837008,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
 {"/rva":674112,"/size":56,"/vaddr":6443125056,"@id":"??_GLRPC_SCALL_BROKEN_FLOW@@UEAAPEAXI@Z"}
 {"/rva":1081840,"/size":0,"/vaddr":6443532784,"@id":"?CallbackEnvironment@RPC_THREAD_POOL@@0REAU_TP_CALLBACK_ENVIRON_V3@@EA"}
-{"/rva":744376,"/size":76,"/vaddr":6443195320,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
+{"/rva":744360,"/size":76,"/vaddr":6443195304,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
 {"/rva":266356,"/size":68,"/vaddr":6442717300,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":370588,"/size":24,"/vaddr":6442821532,"@id":"?IntLogBase2@@YAII@Z"}
 {"/rva":85000,"/size":332,"/vaddr":6442535944,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}

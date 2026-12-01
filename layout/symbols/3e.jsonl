@@ -3,11 +3,11 @@
 {"/rva":386320,"/size":0,"/vaddr":6442837264,"@id":"?EndActivity@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":66608,"/size":480,"/vaddr":6442517552,"@id":"?Ndr64FixedArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":404060,"/size":0,"/vaddr":6442855004,"@id":"?NdrpArrayDimensions@@YAJPEAU_MIDL_STUB_MESSAGE@@PEBEH@Z"}
-{"/rva":822016,"/size":56,"/vaddr":6443272960,"@id":"?NdrpSystemHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":684620,"/size":416,"/vaddr":6443135564,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
+{"/rva":821920,"/size":56,"/vaddr":6443272864,"@id":"?NdrpSystemHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":684604,"/size":416,"/vaddr":6443135548,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
 {"/rva":1082524,"/size":0,"/vaddr":6443533468,"@id":"?UnknownSecCallsMade@@3KA"}
 {"/rva":183472,"/size":0,"/vaddr":6442634416,"@id":"?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ"}
-{"/rva":745468,"/size":36,"/vaddr":6443196412,"@id":"?ValidateAuthIdentity@@YAJPEAX@Z"}
+{"/rva":745452,"/size":36,"/vaddr":6443196396,"@id":"?ValidateAuthIdentity@@YAJPEAX@Z"}
 {"/rva":1081428,"/size":0,"/vaddr":6443532372,"@id":"?g_fExceptionFilterDisabled@@3HA"}
 {"/procedure_size":88,"/rva":396688,"/size":88,"/vaddr":6442847632,"@id":"AllocWrapper"}
 {"/procedure_size":441,"/rva":175936,"/size":441,"/vaddr":6442626880,"@id":"LRPC_BASE_CCALL::FreeBuffer"}
@@ -15,7 +15,7 @@
 {"/procedure_size":258,"/rva":485152,"/size":258,"/vaddr":6442936096,"@id":"NDR_FREE_POINTER_QUEUE_ELEMENT::Dispatch"}
 {"/rva":419264,"/size":240,"/vaddr":6442870208,"@id":"NdrFixedArrayUnmarshall"}
 {"/rva":22368,"/size":272,"/vaddr":6442473312,"@id":"NdrMesTypeFree3"}
-{"/procedure_size":165,"/rva":825940,"/size":165,"/vaddr":6443276884,"@id":"NdrpReleaseMemory"}
+{"/procedure_size":165,"/rva":825844,"/size":165,"/vaddr":6443276788,"@id":"NdrpReleaseMemory"}
 {"/procedure_size":164,"/rva":23316,"/size":164,"/vaddr":6442474260,"@id":"NdrpUnionFree"}
 {"/procedure_size":225,"/rva":270464,"/size":225,"/vaddr":6442721408,"@id":"RPC_SERVER::WaitForStopServerListening"}
 {"/rva":980168,"/size":0,"/vaddr":6443431112,"@id":"RpcFwRejectEvent"}

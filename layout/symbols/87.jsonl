@@ -7,7 +7,7 @@
 {"/rva":360416,"/size":124,"/vaddr":6442811360,"@id":"?GetListNetworkAddress@RPC_ADDRESS@@QEAAPEAGI@Z"}
 {"/rva":246300,"/size":160,"/vaddr":6442697244,"@id":"?IncreaseNumberOfItemsInCache@LRPC_VIEW_CACHE_BASE@@IEAAXXZ"}
 {"/rva":156720,"/size":128,"/vaddr":6442607664,"@id":"?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"}
-{"/rva":842416,"/size":112,"/vaddr":6443293360,"@id":"?InternalAllocate@NONOICF_POINTER_QUEUE_STATE@@AEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/rva":842352,"/size":112,"/vaddr":6443293296,"@id":"?InternalAllocate@NONOICF_POINTER_QUEUE_STATE@@AEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/rva":480256,"/size":160,"/vaddr":6442931200,"@id":"?TCP_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/rva":317196,"/size":60,"/vaddr":6442768140,"@id":"?TransClose@OSF_CCONNECTION@@QEAAXXZ"}
 {"/rva":278764,"/size":0,"/vaddr":6442729708,"@id":"?UpdateRpcInterfaceInformation@RPC_INTERFACE@@QEAAJPEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAVRPCP_INTERFACE_GROUP@@@Z"}
@@ -15,8 +15,8 @@
 {"/procedure_size":238,"/rva":378176,"/size":238,"/vaddr":6442829120,"@id":"CO_SyncRecv"}
 {"/procedure_size":52,"/rva":508533,"/size":52,"/vaddr":6442959477,"@id":"I_RpcSystemFunction001$filt$0"}
 {"/procedure_size":1136,"/rva":73808,"/size":1136,"/vaddr":6442524752,"@id":"Ndr64CalculateExpr"}
-{"/rva":826384,"/size":32,"/vaddr":6443277328,"@id":"NdrRpcSmSetClientToOsf"}
+{"/rva":826288,"/size":32,"/vaddr":6443277232,"@id":"NdrRpcSmSetClientToOsf"}
 {"/rva":344556,"/size":372,"/vaddr":6442795500,"@id":"OsfTowerConstruct"}
 {"/procedure_size":60,"/rva":361856,"/size":60,"/vaddr":6442812800,"@id":"SVR_BINDING_HANDLE::ToStringBinding"}
-{"/rva":861664,"/size":32,"/vaddr":6443312608,"@id":"SafeAllocaFreeToHeap"}
+{"/rva":861648,"/size":32,"/vaddr":6443312592,"@id":"SafeAllocaFreeToHeap"}
 {"/procedure_size":152,"/rva":341320,"/size":152,"/vaddr":6442792264,"@id":"TransportProtocol::ResubmitQueriesIfNecessary"}

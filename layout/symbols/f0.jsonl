@@ -21,9 +21,9 @@
 {"/procedure_size":1001,"/rva":287264,"/size":1001,"/vaddr":6442738208,"@id":"OSF_SCALL::SendNextFragment"}
 {"/procedure_size":273,"/rva":263136,"/size":273,"/vaddr":6442714080,"@id":"ParseAndCopyEndpointField"}
 {"/procedure_size":350,"/rva":271344,"/size":350,"/vaddr":6442722288,"@id":"RPC_SERVER::InquireBindings"}
-{"/rva":724320,"/size":80,"/vaddr":6443175264,"@id":"RpcCancelThreadEx"}
+{"/rva":724384,"/size":80,"/vaddr":6443175328,"@id":"RpcCancelThreadEx"}
 {"/rva":954216,"/size":0,"/vaddr":6443405160,"@id":"__imp_WinSqmIsOptedIn"}
 {"/rva":497792,"/size":32,"/vaddr":6442948736,"@id":"__imp_load_WSAGetLastError"}
 {"/rva":1138976,"/size":0,"/vaddr":6443589920,"@id":"__imp_setsockopt"}
 {"/rva":964720,"/size":0,"/vaddr":6443415664,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/procedure_size":34,"/rva":831859,"/size":34,"/vaddr":6443282803,"@id":"`NdrStubCall2Stack'::`1'::filt$0"}
+{"/procedure_size":34,"/rva":831763,"/size":34,"/vaddr":6443282707,"@id":"`NdrStubCall2Stack'::`1'::filt$0"}
