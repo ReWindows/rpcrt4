@@ -1,8 +1,8 @@
-{"/rva":613792,"/size":108,"/vaddr":6443064736,"@id":"?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"}
+{"/rva":613824,"/size":108,"/vaddr":6443064768,"@id":"?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"}
 {"/rva":905264,"/size":0,"/vaddr":6443356208,"@id":"?Ndr64FreeRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
-{"/rva":304096,"/size":244,"/vaddr":6442755040,"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"}
-{"/rva":782144,"/size":192,"/vaddr":6443233088,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
-{"/rva":657576,"/size":344,"/vaddr":6443108520,"@id":"?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ"}
+{"/rva":304352,"/size":244,"/vaddr":6442755296,"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"}
+{"/rva":782288,"/size":192,"/vaddr":6443233232,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
+{"/rva":657608,"/size":344,"/vaddr":6443108552,"@id":"?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ"}
 {"/rva":955224,"/size":0,"/vaddr":6443406168,"@id":"__imp_NtAlpcConnectPort"}
 {"/rva":955280,"/size":0,"/vaddr":6443406224,"@id":"__imp_NtAlpcDeletePortSection"}
 {"/rva":955480,"/size":0,"/vaddr":6443406424,"@id":"__imp_RtlAllocateHeap"}
