@@ -1,6 +1,6 @@
 {"/rva":314032,"/size":0,"/vaddr":6442764976,"@id":"??_GLRPC_SCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":421784,"/size":968,"/vaddr":6442872728,"@id":"?EnforceInterfaceSecurityDescriptor@RPC_INTERFACE@@QEAAJPEAX@Z"}
-{"/rva":636592,"/size":0,"/vaddr":6443087536,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SASSOCIATION@@EEAAJJ@Z"}
+{"/rva":635648,"/size":0,"/vaddr":6443086592,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SASSOCIATION@@EEAAJJ@Z"}
 {"/rva":778032,"/size":16,"/vaddr":6443228976,"@id":"?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"}
 {"/rva":978504,"/size":0,"/vaddr":6443429448,"@id":"?NullUuid@@3U_GUID@@B"}
 {"/rva":802936,"/size":680,"/vaddr":6443253880,"@id":"?RpcpGenerateInboundRpcCallAudit@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXG11H@Z"}
@@ -10,7 +10,7 @@
 {"/rva":420288,"/size":1408,"/vaddr":6442871232,"@id":"?StringBindingCompose@DCE_BINDING@@QEAAPEAGPEAVRPC_UUID@@H@Z"}
 {"/rva":726944,"/size":20,"/vaddr":6443177888,"@id":"I_RpcTurnOnEEInfoPropagation"}
 {"/rva":44128,"/size":172,"/vaddr":6442495072,"@id":"NdrFullPointerInsertRefId"}
-{"/rva":833376,"/size":48,"/vaddr":6443284320,"@id":"NdrPartialIgnoreServerInitialize"}
-{"/rva":834896,"/size":32,"/vaddr":6443285840,"@id":"RpcSmSetClientAllocFree"}
+{"/rva":833568,"/size":48,"/vaddr":6443284512,"@id":"NdrPartialIgnoreServerInitialize"}
+{"/rva":835088,"/size":32,"/vaddr":6443286032,"@id":"RpcSmSetClientAllocFree"}
 {"/rva":198016,"/size":80,"/vaddr":6442648960,"@id":"UuidCreate"}
 {"/rva":1114632,"/size":0,"/vaddr":6443565576,"@id":"__imp_AuthzFreeResourceManager"}

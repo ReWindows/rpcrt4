@@ -8,7 +8,7 @@
 {"/rva":801188,"/size":284,"/vaddr":6443252132,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
 {"/rva":1069928,"/size":0,"/vaddr":6443520872,"@id":"?gGarbageCollectionPeriod@@3KA"}
 {"/rva":184064,"/size":120,"/vaddr":6442635008,"@id":"RpcServerSubscribeForNotification"}
-{"/rva":823168,"/size":96,"/vaddr":6443274112,"@id":"RpcUserFree"}
+{"/rva":823360,"/size":96,"/vaddr":6443274304,"@id":"RpcUserFree"}
 {"/rva":800160,"/size":0,"/vaddr":6443251104,"@id":"UnsealMessage"}
 {"/rva":955184,"/size":0,"/vaddr":6443406128,"@id":"__imp_NtAlpcDeleteSecurityContext"}
 {"/rva":955136,"/size":0,"/vaddr":6443406080,"@id":"__imp_RtlCopySid"}

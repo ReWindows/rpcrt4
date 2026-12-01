@@ -5,8 +5,8 @@
 {"/rva":605984,"/size":112,"/vaddr":6443056928,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
 {"/rva":610484,"/size":44,"/vaddr":6443061428,"@id":"?RpcpShouldFreeHandle@@YAHKK@Z"}
 {"/rva":715680,"/size":0,"/vaddr":6443166624,"@id":"?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/procedure_size":72,"/rva":871425,"/size":72,"/vaddr":6443322369,"@id":"DispatchToStubInCNoAvrf$filt$0"}
+{"/procedure_size":72,"/rva":871681,"/size":72,"/vaddr":6443322625,"@id":"DispatchToStubInCNoAvrf$filt$0"}
 {"/rva":889424,"/size":744,"/vaddr":6443340368,"@id":"Ndr64pFreeParams"}
 {"/rva":809872,"/size":304,"/vaddr":6443260816,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/rva":711183,"/size":18,"/vaddr":6443162127,"@id":"__imp_load_htons"}
-{"/procedure_size":94,"/rva":870479,"/size":94,"/vaddr":6443321423,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}
+{"/procedure_size":94,"/rva":870735,"/size":94,"/vaddr":6443321679,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

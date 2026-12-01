@@ -1,7 +1,7 @@
 {"/rva":804132,"/size":32,"/vaddr":6443255076,"@id":"??1BCache2Cache@@QEAA@XZ"}
 {"/rva":978656,"/size":0,"/vaddr":6443429600,"@id":"??_C@_0CD@GLBGGJMM@NDR_PFNFREE_POINTER_QUEUE_ELEME@"}
 {"/rva":964360,"/size":0,"/vaddr":6443415304,"@id":"??_C@_1BK@GHHIOFLL@?$AAN?$AAd?$AAr?$AAO?$AAl?$AAe?$AAE?$AAx?$AAt?$AAD?$AAL?$AAL@"}
-{"/rva":980120,"/size":0,"/vaddr":6443431064,"@id":"??_C@_1CE@IMMKOAPG@?$AA?2?$AAR?$AAP?$AAC?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?2?$AAD?$AAS@"}
+{"/rva":980128,"/size":0,"/vaddr":6443431072,"@id":"??_C@_1CE@IMMKOAPG@?$AA?2?$AAR?$AAP?$AAC?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?2?$AAD?$AAS@"}
 {"/rva":313028,"/size":40,"/vaddr":6442763972,"@id":"??_GTHREAD@@QEAAPEAXI@Z"}
 {"/rva":539028,"/size":76,"/vaddr":6442989972,"@id":"?DeleteAddressIfNecessary@RPC_SERVER@@QEAAXPEAVRPC_ADDRESS@@@Z"}
 {"/rva":493776,"/size":340,"/vaddr":6442944720,"@id":"?GetBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
@@ -15,6 +15,6 @@
 {"/rva":974816,"/size":0,"/vaddr":6443425760,"@id":"RPC_EVENTLOG_SYNC_PIPE_USE_ERR"}
 {"/rva":965952,"/size":0,"/vaddr":6443416896,"@id":"RpcServerCallStartEvent"}
 {"/rva":528544,"/size":16,"/vaddr":6442979488,"@id":"RpcStringFreeA"}
-{"/rva":1028632,"/size":0,"/vaddr":6443479576,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":1028752,"/size":0,"/vaddr":6443479696,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":1114736,"/size":0,"/vaddr":6443565680,"@id":"__imp_ProcessAndProvisionCertificate"}
 {"/rva":954320,"/size":0,"/vaddr":6443405264,"@id":"__imp_SetCriticalSectionSpinCount"}

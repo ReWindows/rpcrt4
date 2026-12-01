@@ -7,7 +7,7 @@
 {"/rva":529824,"/size":1348,"/vaddr":6442980768,"@id":"?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
 {"/rva":917408,"/size":0,"/vaddr":6443368352,"@id":"?Ndr64EmbeddedUnmarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@ZB"}
 {"/rva":231856,"/size":752,"/vaddr":6442682800,"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":847616,"/size":64,"/vaddr":6443298560,"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
+{"/rva":847808,"/size":64,"/vaddr":6443298752,"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
 {"/rva":295536,"/size":992,"/vaddr":6442746480,"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"}
-{"/rva":823136,"/size":32,"/vaddr":6443274080,"@id":"NdrServerInitializeUnmarshall"}
+{"/rva":823328,"/size":32,"/vaddr":6443274272,"@id":"NdrServerInitializeUnmarshall"}
 {"/rva":945104,"/size":0,"/vaddr":6443396048,"@id":"pfnFreeRoutines"}

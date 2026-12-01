@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":487840,"/size":352,"@id":"?EndAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298528,"/size":288,"@id":"?FreeCachedCalls@LRPC_BASE_BINDING_HANDLE@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777716,"/size":92,"@id":"?GetDecryptedAuthIdentity@BINDING_HANDLE@@KAJPEAXPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633232,"/size":80,"@id":"?NMP_ConnectionImpersonateClient@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633328,"/size":240,"@id":"?Ndr64ContextHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828992,"/size":144,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632288,"/size":80,"@id":"?NMP_ConnectionImpersonateClient@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632384,"/size":240,"@id":"?Ndr64ContextHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829184,"/size":144,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459224,"/size":164,"@id":"?PrepareForCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172680,"/size":356,"@id":"?TransAsyncSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXI1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849104,"/size":112,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":615968,"/size":120,"@id":"I_RpcTransConnectionReallocPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833312,"/size":32,"@id":"NdrGetSimpleTypeBufferAlignment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849296,"/size":112,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668848,"/size":120,"@id":"I_RpcTransConnectionReallocPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833504,"/size":32,"@id":"NdrGetSimpleTypeBufferAlignment"}

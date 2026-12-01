@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":312676,"/size":92,"@id":"??0EVENT@@QEAA@PEAJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":634816,"/size":72,"@id":"?CheckOsfBindingForDestruction@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621868,"/size":324,"@id":"?FindOrCreateToken@OSF_CASSOCIATION@@QEAAJPEAXPEAU_LUID@@PEAPEAVRPC_TOKEN@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":633872,"/size":72,"@id":"?CheckOsfBindingForDestruction@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620924,"/size":324,"@id":"?FindOrCreateToken@OSF_CASSOCIATION@@QEAAJPEAXPEAU_LUID@@PEAPEAVRPC_TOKEN@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180976,"/size":560,"@id":"?NMP_CreatePipeInstance@@YAJPEAUNMP_ADDRESS@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477712,"/size":1232,"@id":"?Ndr64ComplexArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860860,"/size":212,"@id":"?Ndr64UserMarshallPointeeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861116,"/size":212,"@id":"?Ndr64UserMarshallPointeeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":611344,"/size":80,"@id":"?NdrSystemHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545016,"/size":72,"@id":"?NdrpCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742448,"/size":412,"@id":"?Receive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
@@ -12,9 +12,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":542988,"/size":100,"@id":"?RpcpGetFileDeviceType@@YAJPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":527032,"/size":48,"@id":"?SetThreadSecurityContext@@YAJPEAVSECURITY_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":757856,"/size":32,"@id":"?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847680,"/size":64,"@id":"?TCP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847872,"/size":64,"@id":"?TCP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353880,"/size":884,"@id":"BindToEpMapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518352,"/size":52,"@id":"DispatchToStubInCNoAvrf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":771616,"/size":240,"@id":"I_RpcRecordCalloutFailure"}
-{"/cfg_edges":[],"/instructions":[],"/rva":636928,"/size":148,"@id":"RpcServerInterfaceGroupCreateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635984,"/size":148,"@id":"RpcServerInterfaceGroupCreateW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727572,"/size":160,"@id":"wil_details_AreDependenciesEnabled"}

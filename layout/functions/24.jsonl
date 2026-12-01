@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":706972,"/size":56,"@id":"?ThreadHandle@THREAD@@QEAAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64928,"/size":1520,"@id":"NdrpMemoryIncrement"}
 {"/cfg_edges":[],"/instructions":[],"/rva":537344,"/size":52,"@id":"RpcServerInterfaceGroupClose"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869982,"/size":74,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870238,"/size":74,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

@@ -1,5 +1,5 @@
-{"/rva":648020,"/size":44,"/vaddr":6443098964,"@id":"??_GEVENT@@QEAAPEAXI@Z"}
-{"/rva":651408,"/size":56,"/vaddr":6443102352,"@id":"??_GLRPC_ADDRESS_AVRF@@UEAAPEAXI@Z"}
+{"/rva":647156,"/size":44,"/vaddr":6443098100,"@id":"??_GEVENT@@QEAAPEAXI@Z"}
+{"/rva":650544,"/size":56,"/vaddr":6443101488,"@id":"??_GLRPC_ADDRESS_AVRF@@UEAAPEAXI@Z"}
 {"/rva":305044,"/size":324,"/vaddr":6442755988,"@id":"?CompleteOnePart@LRPC_BASE_BINDING_HANDLE@@QEAAXJJPEAVLRPC_CLIENT_IO@@HHPEAG@Z"}
 {"/rva":325628,"/size":564,"/vaddr":6442776572,"@id":"?CreateConnection@OSF_CASSOCIATION@@AEAAJPEAVOSF_BINDING_HANDLE@@HHHPEAPEAVOSF_CCALL@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCONNECTION@@@Z"}
 {"/rva":531172,"/size":212,"/vaddr":6442982116,"@id":"?DuplicateString2@@YAPEAGPEBG0@Z"}
@@ -10,15 +10,15 @@
 {"/rva":800768,"/size":68,"/vaddr":6443251712,"@id":"?InquireTransportType@SVR_BINDING_HANDLE@@UEAAJPEAI@Z"}
 {"/rva":534084,"/size":556,"/vaddr":6442985028,"@id":"?LookupUser@LRPC_SCONTEXT@@CAJPEAU_SID@@PEAPEAG@Z"}
 {"/rva":700896,"/size":72,"/vaddr":6443151840,"@id":"?NdrOiSaveContextHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_SCONTEXT@@PEAPEAEPEBE@Z"}
-{"/rva":824308,"/size":220,"/vaddr":6443275252,"@id":"?NdrpEmbeddedRepeatPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEBE@Z"}
-{"/rva":847504,"/size":80,"/vaddr":6443298448,"@id":"?TCP_CompareResolverHint@@YAHPEAX0@Z"}
+{"/rva":824500,"/size":220,"/vaddr":6443275444,"@id":"?NdrpEmbeddedRepeatPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEBE@Z"}
+{"/rva":847696,"/size":80,"/vaddr":6443298640,"@id":"?TCP_CompareResolverHint@@YAHPEAX0@Z"}
 {"/rva":767580,"/size":48,"/vaddr":6443218524,"@id":"?UnLink@MTMLinkSymmetric@@QEAAXPEAV1@@Z"}
 {"/rva":1068728,"/size":0,"/vaddr":6443519672,"@id":"?gLocalComputerNameLength@@3KA"}
 {"/rva":1069340,"/size":0,"/vaddr":6443520284,"@id":"?g_fClientSideDebugInfoEnabled@@3HA"}
 {"/rva":808544,"/size":64,"/vaddr":6443259488,"@id":"NdrXmitOrRepAsFree"}
-{"/rva":679424,"/size":64,"/vaddr":6443130368,"@id":"RpcBindingInqAuthClientA"}
+{"/rva":678976,"/size":64,"/vaddr":6443129920,"@id":"RpcBindingInqAuthClientA"}
 {"/rva":360992,"/size":224,"/vaddr":6442811936,"@id":"RpcBindingSetOption"}
 {"/rva":419712,"/size":128,"/vaddr":6442870656,"@id":"RpcMgmtInqServerPrincNameA"}
 {"/rva":953688,"/size":0,"/vaddr":6443404632,"@id":"__imp_QueryDepthSList"}
 {"/rva":711075,"/size":18,"/vaddr":6443162019,"@id":"__imp_load_WSASocketW"}
-{"/rva":866963,"/size":12,"/vaddr":6443317907,"@id":"memset"}
+{"/rva":867219,"/size":12,"/vaddr":6443318163,"@id":"memset"}

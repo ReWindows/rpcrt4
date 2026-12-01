@@ -9,9 +9,9 @@
 {"/rva":738128,"/size":0,"/vaddr":6443189072,"@id":"?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":701244,"/size":376,"/vaddr":6443152188,"@id":"?RpcpLookupAccountSid@@YAJPEAXPEAPEAG@Z"}
 {"/rva":913968,"/size":0,"/vaddr":6443364912,"@id":"?SyncDcomDceClient@@3U_SYNTAX_DISPATCH_TABLE@@B"}
-{"/rva":815840,"/size":96,"/vaddr":6443266784,"@id":"CStdStubBuffer_Connect"}
-{"/rva":652784,"/size":16,"/vaddr":6443103728,"@id":"I_RpcTransConnectionAllocatePacket"}
-{"/rva":819200,"/size":288,"/vaddr":6443270144,"@id":"MesInqProcEncodingId"}
+{"/rva":816032,"/size":96,"/vaddr":6443266976,"@id":"CStdStubBuffer_Connect"}
+{"/rva":651920,"/size":16,"/vaddr":6443102864,"@id":"I_RpcTransConnectionAllocatePacket"}
+{"/rva":819392,"/size":288,"/vaddr":6443270336,"@id":"MesInqProcEncodingId"}
 {"/rva":974808,"/size":0,"/vaddr":6443425752,"@id":"Microsoft_Windows_RPCLevels"}
 {"/rva":713277,"/size":18,"/vaddr":6443164221,"@id":"__imp_load_MatchPrincipalName"}
-{"/procedure_size":74,"/rva":868253,"/size":74,"/vaddr":6443319197,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$1"}
+{"/procedure_size":74,"/rva":868509,"/size":74,"/vaddr":6443319453,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$1"}

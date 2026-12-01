@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":395712,"/size":260,"@id":"?AllocateServerContextHandle@@YAPEAVServerContextHandle@@PEAXPEAVSCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408140,"/size":84,"@id":"?AsyncCliCallStateInCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657264,"/size":48,"@id":"?CredentialsMatch@CLIENT_AUTH_INFO@@QEBAHPEAVSECURITY_CREDENTIALS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656400,"/size":48,"@id":"?CredentialsMatch@CLIENT_AUTH_INFO@@QEBAHPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":134332,"/size":68,"@id":"?Delete@SIMPLE_DICT2@@QEAAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231136,"/size":720,"@id":"?DropUnwantedAttrIfNecessary@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761024,"/size":128,"@id":"?EpAddError@@YAXKPEAG0PEAU_GUID@@J@Z"}

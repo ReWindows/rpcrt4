@@ -8,8 +8,8 @@
 {"/rva":967296,"/size":0,"/vaddr":6443418240,"@id":"?WsTransportTable@@3QBUWS_TRANS_INFO@@B"}
 {"/rva":363920,"/size":52,"/vaddr":6442814864,"@id":"NDRCContextBinding"}
 {"/procedure_size":41,"/rva":900288,"/size":41,"/vaddr":6443351232,"@id":"Ndr64pClientUnMarshal$fin$0"}
-{"/rva":649408,"/size":96,"/vaddr":6443100352,"@id":"RpcMgmtSetServerStackSize"}
-{"/rva":1051248,"/size":0,"/vaddr":6443502192,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
+{"/rva":648544,"/size":96,"/vaddr":6443099488,"@id":"RpcMgmtSetServerStackSize"}
+{"/rva":1051376,"/size":0,"/vaddr":6443502320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-0"}
 {"/rva":1114440,"/size":0,"/vaddr":6443565384,"@id":"__imp_FreeAddrInfoW"}
 {"/rva":953744,"/size":0,"/vaddr":6443404688,"@id":"__imp_GetModuleHandleExW"}
 {"/rva":956296,"/size":0,"/vaddr":6443407240,"@id":"__imp_RtlClearBits"}

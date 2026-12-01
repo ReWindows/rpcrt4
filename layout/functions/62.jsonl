@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":129224,"/size":172,"@id":"?TransAsyncReceive@OSF_CCONNECTION@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":363920,"/size":52,"@id":"NDRCContextBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":900288,"/size":41,"@id":"Ndr64pClientUnMarshal$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":649408,"/size":96,"@id":"RpcMgmtSetServerStackSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":648544,"/size":96,"@id":"RpcMgmtSetServerStackSize"}

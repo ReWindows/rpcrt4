@@ -8,8 +8,8 @@
 {"/rva":806128,"/size":192,"/vaddr":6443257072,"@id":"?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":468888,"/size":552,"/vaddr":6442919832,"@id":"?MaybeQueueCall@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAHPEAPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/rva":523392,"/size":140,"/vaddr":6442974336,"@id":"?Ndr64UserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
-{"/rva":641056,"/size":0,"/vaddr":6443092000,"@id":"?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"}
-{"/rva":616088,"/size":296,"/vaddr":6443067032,"@id":"?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z"}
+{"/rva":640192,"/size":0,"/vaddr":6443091136,"@id":"?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"}
+{"/rva":671648,"/size":288,"/vaddr":6443122592,"@id":"?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z"}
 {"/rva":720768,"/size":128,"/vaddr":6443171712,"@id":"I_RpcServerStartService"}
 {"/rva":894928,"/size":672,"/vaddr":6443345872,"@id":"Ndr64pClientInit"}
 {"/rva":528432,"/size":112,"/vaddr":6442979376,"@id":"UuidEqual"}

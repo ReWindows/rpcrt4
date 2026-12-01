@@ -1,9 +1,9 @@
-{"/rva":657340,"/size":40,"/vaddr":6443108284,"@id":"??1CStackUnicode@@QEAA@XZ"}
+{"/rva":656476,"/size":40,"/vaddr":6443107420,"@id":"??1CStackUnicode@@QEAA@XZ"}
 {"/rva":906016,"/size":0,"/vaddr":6443356960,"@id":"??_7NMP_CONNECTION@@6B@"}
-{"/rva":651940,"/size":236,"/vaddr":6443102884,"@id":"?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z"}
+{"/rva":651076,"/size":236,"/vaddr":6443102020,"@id":"?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z"}
 {"/rva":734688,"/size":732,"/vaddr":6443185632,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
 {"/rva":740040,"/size":84,"/vaddr":6443190984,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
-{"/rva":668128,"/size":0,"/vaddr":6443119072,"@id":"?NMP_Abort@@YAJPEAX@Z"}
+{"/rva":667264,"/size":0,"/vaddr":6443118208,"@id":"?NMP_Abort@@YAJPEAX@Z"}
 {"/rva":743392,"/size":72,"/vaddr":6443194336,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/procedure_size":207,"/rva":14051,"/size":207,"/vaddr":6442464995,"@id":"NdrAsyncServerCall$fin$2"}
 {"/rva":606240,"/size":416,"/vaddr":6443057184,"@id":"NdrByteCountPointerUnmarshall"}

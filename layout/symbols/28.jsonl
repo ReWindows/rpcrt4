@@ -11,9 +11,10 @@
 {"/rva":757632,"/size":64,"/vaddr":6443208576,"@id":"?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":310272,"/size":80,"/vaddr":6442761216,"@id":"?TrySubmitWork@RPC_THREAD_POOL@@SAJP6AXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z1@Z"}
 {"/rva":442024,"/size":792,"/vaddr":6442892968,"@id":"?WS_ClientBind@@YAJ_KPEATWS_SOCKADDR@@H@Z"}
+{"/rva":812968,"/size":52,"/vaddr":6443263912,"@id":"Feature_3837496632__private_IsEnabledDeviceUsageNoInline"}
 {"/rva":975392,"/size":0,"/vaddr":6443426336,"@id":"Feature_RPCNTLM_AutoRedirect_logged_traits"}
 {"/rva":876880,"/size":176,"/vaddr":6443327824,"@id":"Ndr64ClientInitializeContext"}
-{"/rva":833504,"/size":32,"/vaddr":6443284448,"@id":"NdrpNsSendReceive"}
+{"/rva":833696,"/size":32,"/vaddr":6443284640,"@id":"NdrpNsSendReceive"}
 {"/rva":414880,"/size":240,"/vaddr":6442865824,"@id":"RpcAsyncCancelCall"}
 {"/rva":419840,"/size":272,"/vaddr":6442870784,"@id":"RpcMgmtInqServerPrincNameW"}
 {"/rva":713524,"/size":18,"/vaddr":6443164468,"@id":"__imp_load_GetAddrInfoW"}

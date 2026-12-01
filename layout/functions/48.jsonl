@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":806128,"/size":192,"@id":"?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468888,"/size":552,"@id":"?MaybeQueueCall@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAHPEAPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523392,"/size":140,"@id":"?Ndr64UserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":616088,"/size":296,"@id":"?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671648,"/size":288,"@id":"?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720768,"/size":128,"@id":"I_RpcServerStartService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":894928,"/size":672,"@id":"Ndr64pClientInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528432,"/size":112,"@id":"UuidEqual"}

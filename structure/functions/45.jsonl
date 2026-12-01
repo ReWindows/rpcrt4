@@ -6,3 +6,4 @@
 {"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
 {"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z","symbol_ids":["?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"]}
 {"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z","symbol_ids":["?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"]}
+{"@id":"Feature_3035072827__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_3035072827__private_IsEnabledDeviceUsageNoInline"]}

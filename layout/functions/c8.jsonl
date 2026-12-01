@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302852,"/size":308,"@id":"?Query@SID_CACHE@@QEAAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252736,"/size":2640,"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708256,"/size":32,"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863052,"/size":566,"@id":"CreateNewEventEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863308,"/size":566,"@id":"CreateNewEventEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763440,"/size":308,"@id":"McTemplateU0zdzzjd_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500656,"/size":384,"@id":"NdrConformantStructMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866648,"/size":36,"@id":"__GSHandlerCheck"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866904,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711875,"/size":18,"@id":"__imp_load_AuthziLogAuditEvent"}

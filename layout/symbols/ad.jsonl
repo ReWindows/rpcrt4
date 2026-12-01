@@ -6,5 +6,5 @@
 {"/rva":742208,"/size":240,"/vaddr":6443193152,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":1069056,"/size":0,"/vaddr":6443520000,"@id":"?gLoadableTransport@@3PEAVLOADABLE_TRANSPORT@@EA"}
 {"/rva":557088,"/size":192,"/vaddr":6443008032,"@id":"NdrFixedArrayMemorySize"}
-{"/rva":834704,"/size":48,"/vaddr":6443285648,"@id":"RpcSmDisableAllocate"}
+{"/rva":834896,"/size":48,"/vaddr":6443285840,"@id":"RpcSmDisableAllocate"}
 {"/rva":1114216,"/size":0,"/vaddr":6443565160,"@id":"__imp_SspiCopyAuthIdentity"}
