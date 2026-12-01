@@ -1,6 +1,6 @@
 {"/rva":161228,"/size":36,"/vaddr":6442612172,"@id":"??1QUEUE@@QEAA@XZ"}
-{"/rva":970792,"/size":0,"/vaddr":6443421736,"@id":"??_C@_1DA@KGJNADBP@?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAD?$AAe?$AAl?$AAe?$AAg?$AAa?$AAt?$AAi?$AAo@"}
-{"/rva":978392,"/size":0,"/vaddr":6443429336,"@id":"??_C@_1O@DCILLBBA@?$AAm?$AAs?$AAw?$AAm?$AAs?$AAg@"}
+{"/rva":970776,"/size":0,"/vaddr":6443421720,"@id":"??_C@_1DA@KGJNADBP@?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAD?$AAe?$AAl?$AAe?$AAg?$AAa?$AAt?$AAi?$AAo@"}
+{"/rva":978376,"/size":0,"/vaddr":6443429320,"@id":"??_C@_1O@DCILLBBA@?$AAm?$AAs?$AAw?$AAm?$AAs?$AAg@"}
 {"/rva":627456,"/size":124,"/vaddr":6443078400,"@id":"?CallBound@LRPC_CCALL@@UEAAJH@Z"}
 {"/rva":634288,"/size":0,"/vaddr":6443085232,"@id":"?CancelAsyncCall@CALL@@UEAAJH@Z"}
 {"/rva":593944,"/size":140,"/vaddr":6443044888,"@id":"?CompareWithDceBinding@OSF_CASSOCIATION@@QEAAHPEAVDCE_BINDING@@PEAH@Z"}
@@ -11,9 +11,9 @@
 {"/rva":597928,"/size":184,"/vaddr":6443048872,"@id":"?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z"}
 {"/rva":179712,"/size":48,"/vaddr":6442630656,"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"}
 {"/rva":846448,"/size":16,"/vaddr":6443297392,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/rva":974880,"/size":0,"/vaddr":6443425824,"@id":"Microsoft_Windows_RPC_AuditKeywords"}
+{"/rva":974864,"/size":0,"/vaddr":6443425808,"@id":"Microsoft_Windows_RPC_AuditKeywords"}
 {"/rva":720560,"/size":880,"/vaddr":6443171504,"@id":"RpcServerInterfaceGroupCreateA"}
-{"/rva":1048169,"/size":0,"/vaddr":6443499113,"@id":"RpcSsDontSerializeContext"}
-{"/rva":955672,"/size":0,"/vaddr":6443406616,"@id":"__imp_RtlSetAllBits"}
-{"/rva":955440,"/size":0,"/vaddr":6443406384,"@id":"__imp_TpCallbackSendPendingAlpcMessage"}
+{"/rva":1048057,"/size":0,"/vaddr":6443499001,"@id":"RpcSsDontSerializeContext"}
+{"/rva":955656,"/size":0,"/vaddr":6443406600,"@id":"__imp_RtlSetAllBits"}
+{"/rva":955424,"/size":0,"/vaddr":6443406368,"@id":"__imp_TpCallbackSendPendingAlpcMessage"}
 {"/rva":901136,"/size":4080,"/vaddr":6443352080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

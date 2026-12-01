@@ -3,13 +3,13 @@
 {"/rva":516912,"/size":104,"/vaddr":6442967856,"@id":"?CaptureModifiedId@@YAJPEAU_LUID@@@Z"}
 {"/rva":852368,"/size":304,"/vaddr":6443303312,"@id":"?ConvertAndSaveHelper@@YAHPEAUVER_INDICES_SETTINGS@@PEAU_MIB_IPADDRTABLE@@@Z"}
 {"/rva":159168,"/size":112,"/vaddr":6442610112,"@id":"?DestroyBinding@OSF_CASSOCIATION@@QEAAXPEAVOSF_BINDING@@@Z"}
-{"/rva":966256,"/size":0,"/vaddr":6443417200,"@id":"?EtwEventSubjectFilter@?1??LogEventToEtw@@YAXEE_J00@Z@4QBEB"}
+{"/rva":966240,"/size":0,"/vaddr":6443417184,"@id":"?EtwEventSubjectFilter@?1??LogEventToEtw@@YAXEE_J00@Z@4QBEB"}
 {"/rva":152592,"/size":180,"/vaddr":6442603536,"@id":"?ImpersonateClient@OSF_SCALL@@UEAAJK@Z"}
 {"/rva":214140,"/size":180,"/vaddr":6442665084,"@id":"?NMP_ConnectNamedPipe@@YAJPEAUNMP_ADDRESS@@@Z"}
 {"/rva":91728,"/size":288,"/vaddr":6442542672,"@id":"?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?ProcessEvent@CALL@@UEAAXXZ"}
 {"/rva":777984,"/size":16,"/vaddr":6443228928,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
-{"/rva":1065692,"/size":0,"/vaddr":6443516636,"@id":"?TCPCallsMade@@3KA"}
+{"/rva":1065628,"/size":0,"/vaddr":6443516572,"@id":"?TCPCallsMade@@3KA"}
 {"/rva":717312,"/size":160,"/vaddr":6443168256,"@id":"I_RpcFixTransferSyntax"}
 {"/rva":770528,"/size":384,"/vaddr":6443221472,"@id":"I_RpcServerAllocateIpPort"}
 {"/rva":703220,"/size":0,"/vaddr":6443154164,"@id":"IsMatchPrincipalNamePresent"}
@@ -18,6 +18,6 @@
 {"/rva":539232,"/size":320,"/vaddr":6442990176,"@id":"NdrVaryingArrayMarshall"}
 {"/rva":11664,"/size":144,"/vaddr":6442462608,"@id":"RpcAsyncInitializeHandle"}
 {"/rva":720064,"/size":64,"/vaddr":6443171008,"@id":"RpcObjectSetInqFn"}
-{"/rva":1026624,"/size":0,"/vaddr":6443477568,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcryptprimitives_dll"}
+{"/rva":1026512,"/size":0,"/vaddr":6443477456,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcryptprimitives_dll"}
 {"/rva":1110544,"/size":0,"/vaddr":6443561488,"@id":"__imp_AuthzFreeContext"}
-{"/rva":954048,"/size":0,"/vaddr":6443404992,"@id":"__imp_GetCurrentThreadId"}
+{"/rva":954032,"/size":0,"/vaddr":6443404976,"@id":"__imp_GetCurrentThreadId"}

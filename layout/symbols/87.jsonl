@@ -1,5 +1,5 @@
 {"/rva":909320,"/size":0,"/vaddr":6443360264,"@id":"??_7NDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
-{"/rva":967488,"/size":0,"/vaddr":6443418432,"@id":"??_C@_1EK@OMJAPNNM@?$AAD?$AAA?$AA3?$AA2?$AAE?$AA2?$AA8?$AA1?$AA?9?$AA3?$AA8?$AA3?$AAE?$AA?9?$AA4@"}
+{"/rva":967472,"/size":0,"/vaddr":6443418416,"@id":"??_C@_1EK@OMJAPNNM@?$AAD?$AAA?$AA3?$AA2?$AAE?$AA2?$AA8?$AA1?$AA?9?$AA3?$AA8?$AA3?$AAE?$AA?9?$AA4@"}
 {"/rva":415352,"/size":80,"/vaddr":6442866296,"@id":"?AddAddress@RPC_SERVER@@QEAAHPEAVRPC_ADDRESS@@@Z"}
 {"/rva":742320,"/size":684,"/vaddr":6443193264,"@id":"?AuditInboundRpcCall_old@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z"}
 {"/rva":595792,"/size":32,"/vaddr":6443046736,"@id":"?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z"}

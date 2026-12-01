@@ -18,8 +18,8 @@
 {"/rva":730928,"/size":0,"/vaddr":6443181872,"@id":"?SendReceive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":693988,"/size":284,"/vaddr":6443144932,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
 {"/rva":864532,"/size":172,"/vaddr":6443315476,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
-{"/rva":1037678,"/size":0,"/vaddr":6443488622,"@id":"I_RpcNsBindingSetEntryName"}
+{"/rva":1037566,"/size":0,"/vaddr":6443488510,"@id":"I_RpcNsBindingSetEntryName"}
 {"/rva":439984,"/size":2624,"/vaddr":6442890928,"@id":"NdrComplexStructBufferSize"}
-{"/rva":956200,"/size":0,"/vaddr":6443407144,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":956184,"/size":0,"/vaddr":6443407128,"@id":"__imp_RtlFreeAnsiString"}
 {"/rva":1110064,"/size":0,"/vaddr":6443561008,"@id":"__imp_SspiValidateAuthIdentity"}
-{"/rva":956320,"/size":0,"/vaddr":6443407264,"@id":"__imp_memcpy"}
+{"/rva":956304,"/size":0,"/vaddr":6443407248,"@id":"__imp_memcpy"}

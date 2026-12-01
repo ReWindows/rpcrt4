@@ -12,10 +12,10 @@
 {"/rva":528684,"/size":96,"/vaddr":6442979628,"@id":"?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
 {"/rva":765148,"/size":224,"/vaddr":6443216092,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
 {"/rva":846464,"/size":12,"/vaddr":6443297408,"@id":"?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"}
-{"/rva":1065608,"/size":0,"/vaddr":6443516552,"@id":"?fHeapInitialized@@3HA"}
+{"/rva":1065544,"/size":0,"/vaddr":6443516488,"@id":"?fHeapInitialized@@3HA"}
 {"/rva":1064952,"/size":0,"/vaddr":6443515896,"@id":"?gPartialReceiveQuotaKeepaliveThreshold@@3_KA"}
 {"/rva":697888,"/size":80,"/vaddr":6443148832,"@id":"I_RpcReallocPipeBuffer"}
 {"/rva":392112,"/size":832,"/vaddr":6442843056,"@id":"MesEncodeFixedBufferHandleCreate"}
-{"/rva":963984,"/size":0,"/vaddr":6443414928,"@id":"__guard_iat_table"}
-{"/rva":953848,"/size":0,"/vaddr":6443404792,"@id":"__imp_MapViewOfFileEx"}
+{"/rva":963968,"/size":0,"/vaddr":6443414912,"@id":"__guard_iat_table"}
+{"/rva":953832,"/size":0,"/vaddr":6443404776,"@id":"__imp_MapViewOfFileEx"}
 {"/rva":1110112,"/size":0,"/vaddr":6443561056,"@id":"__imp_SspiEncryptAuthIdentity"}

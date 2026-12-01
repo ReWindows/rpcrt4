@@ -8,12 +8,12 @@
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"}
 {"/rva":632752,"/size":64,"/vaddr":6443083696,"@id":"?RpcpStrictAlpcToRpcStatus@@YAJJ@Z"}
 {"/rva":1064560,"/size":0,"/vaddr":6443515504,"@id":"?pBaseNameUnicodeString@@3PEAU_UNICODE_STRING@@EA"}
-{"/rva":1066528,"/size":0,"/vaddr":6443517472,"@id":"Feature_Servicing_RpcBufferAuditing__private_featureState"}
+{"/rva":1066464,"/size":0,"/vaddr":6443517408,"@id":"Feature_Servicing_RpcBufferAuditing__private_featureState"}
 {"/rva":347152,"/size":160,"/vaddr":6442798096,"@id":"I_RpcSendReceive"}
 {"/rva":713392,"/size":0,"/vaddr":6443164336,"@id":"I_RpcTransDatagramAllocate"}
 {"/rva":819312,"/size":224,"/vaddr":6443270256,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":74928,"/size":384,"/vaddr":6442525872,"@id":"NdrMesTypeAlignSize"}
 {"/rva":1110024,"/size":0,"/vaddr":6443560968,"@id":"__imp_GetUnicastIpAddressTable"}
-{"/rva":953720,"/size":0,"/vaddr":6443404664,"@id":"__imp_InterlockedPushEntrySList"}
+{"/rva":953704,"/size":0,"/vaddr":6443404648,"@id":"__imp_InterlockedPushEntrySList"}
 {"/rva":865671,"/size":12,"/vaddr":6443316615,"@id":"memcpy"}
 {"/rva":709368,"/size":240,"/vaddr":6443160312,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

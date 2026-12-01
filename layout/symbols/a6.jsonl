@@ -9,11 +9,11 @@
 {"/rva":108272,"/size":144,"/vaddr":6442559216,"@id":"?NdrSupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":224860,"/size":380,"/vaddr":6442675804,"@id":"?OsfDeleteLingeringAssociations@OSF_CASSOCIATION@@SAXXZ"}
 {"/rva":508080,"/size":2052,"/vaddr":6442959024,"@id":"?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
-{"/rva":1065880,"/size":0,"/vaddr":6443516824,"@id":"?g_fServerSideCellHeapInitialized@@3HA"}
+{"/rva":1065816,"/size":0,"/vaddr":6443516760,"@id":"?g_fServerSideCellHeapInitialized@@3HA"}
 {"/rva":852808,"/size":132,"/vaddr":6443303752,"@id":"DoFirewallUpdate"}
-{"/rva":971800,"/size":0,"/vaddr":6443422744,"@id":"HV_GUID_SILOHOST"}
+{"/rva":971784,"/size":0,"/vaddr":6443422728,"@id":"HV_GUID_SILOHOST"}
 {"/rva":398176,"/size":224,"/vaddr":6442849120,"@id":"I_RpcServerInqLocalConnAddress"}
 {"/rva":865744,"/size":32,"/vaddr":6443316688,"@id":"RpcInvokeCheckICall"}
 {"/rva":389312,"/size":608,"/vaddr":6442840256,"@id":"RpcServerInqCallAttributesA"}
-{"/rva":954336,"/size":0,"/vaddr":6443405280,"@id":"__imp_EnterCriticalSection"}
+{"/rva":954320,"/size":0,"/vaddr":6443405264,"@id":"__imp_EnterCriticalSection"}
 {"/rva":704346,"/size":18,"/vaddr":6443155290,"@id":"__imp_load_connect"}

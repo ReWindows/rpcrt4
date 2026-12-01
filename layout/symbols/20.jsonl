@@ -1,12 +1,12 @@
 {"/rva":312944,"/size":348,"/vaddr":6442763888,"@id":"??0LRPC_BASE_BINDING_HANDLE@@QEAA@XZ"}
 {"/rva":932352,"/size":0,"/vaddr":6443383296,"@id":"??_7WS_ADDRESS@@6B@"}
-{"/rva":973904,"/size":0,"/vaddr":6443424848,"@id":"??_C@_1EG@KBBOFNJK@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAM?$AAa?$AAx?$AAB@"}
+{"/rva":973888,"/size":0,"/vaddr":6443424832,"@id":"??_C@_1EG@KBBOFNJK@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAM?$AAa?$AAx?$AAB@"}
 {"/rva":138432,"/size":140,"/vaddr":6442589376,"@id":"?AbortAssociation@LRPC_CASSOCIATION@@QEAAXJ@Z"}
 {"/rva":711660,"/size":484,"/vaddr":6443162604,"@id":"?AlpcPipeSend@LRPC_SCALL@@AEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KH@Z"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"}
 {"/rva":209352,"/size":352,"/vaddr":6442660296,"@id":"?CO_SubmitSyncRead@@YAJPEAVBASE_CONNECTION@@PEAPEAEPEAI@Z"}
 {"/rva":565576,"/size":56,"/vaddr":6443016520,"@id":"?CloseCapturedToken@@YAXPEAX@Z"}
-{"/rva":1066320,"/size":0,"/vaddr":6443517264,"@id":"?CommitStackSize@RPC_THREAD_POOL@@0_KA"}
+{"/rva":1066256,"/size":0,"/vaddr":6443517200,"@id":"?CommitStackSize@RPC_THREAD_POOL@@0_KA"}
 {"/rva":515764,"/size":452,"/vaddr":6442966708,"@id":"?ConvertPrivateEEInfoToPublicEEInfo@@YAJPEAUtagExtendedErrorInfo@@HPEAUtagRPC_EXTENDED_ERROR_INFO@@@Z"}
 {"/rva":253868,"/size":556,"/vaddr":6442704812,"@id":"?EnumerateAndCallEachInterface@RPC_SERVER@@QEAAJW4InterfaceCallbackType@1@@Z"}
 {"/rva":618880,"/size":32,"/vaddr":6443069824,"@id":"?GetInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
@@ -19,7 +19,7 @@
 {"/rva":776320,"/size":100,"/vaddr":6443227264,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
 {"/rva":849792,"/size":292,"/vaddr":6443300736,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
 {"/rva":724624,"/size":96,"/vaddr":6443175568,"@id":"I_RpcBindingInqSecurityContext"}
-{"/rva":1066200,"/size":0,"/vaddr":6443517144,"@id":"Microsoft_Windows_Networking_CorrelationHandle"}
+{"/rva":1066136,"/size":0,"/vaddr":6443517080,"@id":"Microsoft_Windows_Networking_CorrelationHandle"}
 {"/rva":13188,"/size":140,"/vaddr":6442464132,"@id":"NdrClientMapCommFault"}
 {"/rva":773360,"/size":80,"/vaddr":6443224304,"@id":"RpcServerUseProtseqIfA"}
 {"/rva":703097,"/size":18,"/vaddr":6443154041,"@id":"__imp_load_RemoteWinRTActivation"}

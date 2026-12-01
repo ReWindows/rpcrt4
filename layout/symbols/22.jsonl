@@ -1,4 +1,4 @@
-{"/rva":966472,"/size":0,"/vaddr":6443417416,"@id":"??_C@_1BA@IMNFKOC@?$AAd?$AAy?$AAn?$AAa?$AAm?$AAi?$AAc@"}
+{"/rva":966456,"/size":0,"/vaddr":6443417400,"@id":"??_C@_1BA@IMNFKOC@?$AAd?$AAy?$AAn?$AAa?$AAm?$AAi?$AAc@"}
 {"/rva":712888,"/size":276,"/vaddr":6443163832,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
 {"/rva":890176,"/size":304,"/vaddr":6443341120,"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"}
 {"/rva":824000,"/size":160,"/vaddr":6443274944,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
@@ -13,6 +13,6 @@
 {"/rva":713392,"/size":0,"/vaddr":6443164336,"@id":"I_RpcServerSubscribeForDisconnectNotification"}
 {"/rva":93536,"/size":448,"/vaddr":6442544480,"@id":"NdrUnmarshallBasetypeInline"}
 {"/rva":991640,"/size":0,"/vaddr":6443442584,"@id":"_TraceLoggingMetadataEnd"}
-{"/rva":953808,"/size":0,"/vaddr":6443404752,"@id":"__imp_FormatMessageW"}
-{"/rva":955568,"/size":0,"/vaddr":6443406512,"@id":"__imp_RtlCheckForOrphanedCriticalSections"}
+{"/rva":953792,"/size":0,"/vaddr":6443404736,"@id":"__imp_FormatMessageW"}
+{"/rva":955552,"/size":0,"/vaddr":6443406496,"@id":"__imp_RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":85,"/rva":869749,"/size":85,"/vaddr":6443320693,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}

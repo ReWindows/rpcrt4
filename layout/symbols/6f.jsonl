@@ -5,4 +5,4 @@
 {"/rva":660388,"/size":40,"/vaddr":6443111332,"@id":"?SetFlagInterlockedOnce@CompositeFlags@@QEAAHI@Z"}
 {"/rva":924208,"/size":0,"/vaddr":6443375152,"@id":"?SyncNdr64Client@@3U_SYNTAX_DISPATCH_TABLE@@B"}
 {"/rva":270640,"/size":132,"/vaddr":6442721584,"@id":"RpcpReportFatalError"}
-{"/rva":955200,"/size":0,"/vaddr":6443406144,"@id":"__imp_NtClose"}
+{"/rva":955184,"/size":0,"/vaddr":6443406128,"@id":"__imp_NtClose"}
