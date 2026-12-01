@@ -8,7 +8,7 @@
 {"/rva":847484,"/size":244,"/vaddr":6443298428,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
 {"/rva":481524,"/size":252,"/vaddr":6442932468,"@id":"?Release@?$ProcessLocalStorageData@VFeatureStateData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":708584,"/size":332,"/vaddr":6443159528,"@id":"?SendAlterContextPDU@OSF_CCALL@@AEAAJXZ"}
-{"/rva":1000008,"/size":0,"/vaddr":6443450952,"@id":"Feature_1226803514_logged_traits"}
+{"/rva":999992,"/size":0,"/vaddr":6443450936,"@id":"Feature_1226803514_logged_traits"}
 {"/rva":291952,"/size":80,"/vaddr":6442742896,"@id":"I_RpcServerGetAssociationID"}
 {"/rva":716656,"/size":96,"/vaddr":6443167600,"@id":"I_RpcTransGetRdrData"}
 {"/procedure_size":174,"/rva":278200,"/size":174,"/vaddr":6442729144,"@id":"LRPC_ADDRESS::CopyAssociationDictionary"}
@@ -21,5 +21,5 @@
 {"/procedure_size":158,"/rva":424920,"/size":158,"/vaddr":6442875864,"@id":"RPCP_INTERFACE_GROUP::BeginActivity"}
 {"/rva":1109536,"/size":0,"/vaddr":6443560480,"@id":"__hmod__bcryptPrimitives_dll"}
 {"/rva":1167416,"/size":0,"/vaddr":6443618360,"@id":"__imp_LogonUserExExW"}
-{"/rva":980480,"/size":0,"/vaddr":6443431424,"@id":"__imp_TpCallbackIndependent"}
+{"/rva":980472,"/size":0,"/vaddr":6443431416,"@id":"__imp_TpCallbackIndependent"}
 {"/rva":1110008,"/size":0,"/vaddr":6443560952,"@id":"g_wil_details_internalUnsubscribeFeatureStateChangeNotification"}

@@ -1,5 +1,5 @@
-{"/rva":988720,"/size":0,"/vaddr":6443439664,"@id":"??_C@_0BK@GNNALPKL@QueryContextAttributesExW@"}
-{"/rva":989424,"/size":0,"/vaddr":6443440368,"@id":"??_C@_1DI@JJLDNHAC@?$AAN?$AAT?$AA?5?$AAA?$AAu?$AAt?$AAh?$AAo?$AAr?$AAi?$AAt?$AAy?$AA?2?$AAN?$AAe@"}
+{"/rva":988704,"/size":0,"/vaddr":6443439648,"@id":"??_C@_0BK@GNNALPKL@QueryContextAttributesExW@"}
+{"/rva":989408,"/size":0,"/vaddr":6443440352,"@id":"??_C@_1DI@JJLDNHAC@?$AAN?$AAT?$AA?5?$AAA?$AAu?$AAt?$AAh?$AAo?$AAr?$AAi?$AAt?$AAy?$AA?2?$AAN?$AAe@"}
 {"/rva":852640,"/size":64,"/vaddr":6443303584,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":437904,"/size":16,"/vaddr":6442888848,"@id":"?CommitBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}
 {"/rva":155520,"/size":16,"/vaddr":6442606464,"@id":"?CommitDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
@@ -26,7 +26,7 @@
 {"/rva":896192,"/size":32,"/vaddr":6443347136,"@id":"Microsoft_Windows_Networking_Correlation_EtwEnableCallback"}
 {"/rva":348112,"/size":60,"/vaddr":6442799056,"@id":"RpcServerInqBindings"}
 {"/rva":746256,"/size":96,"/vaddr":6443197200,"@id":"RpcServerUseProtseqEpA"}
-{"/rva":980080,"/size":0,"/vaddr":6443431024,"@id":"__imp_RtlDosPathNameToRelativeNtPathName_U_WithStatus"}
-{"/rva":979272,"/size":0,"/vaddr":6443430216,"@id":"__imp_RtlValidSecurityDescriptor"}
+{"/rva":980072,"/size":0,"/vaddr":6443431016,"@id":"__imp_RtlDosPathNameToRelativeNtPathName_U_WithStatus"}
+{"/rva":979264,"/size":0,"/vaddr":6443430208,"@id":"__imp_RtlValidSecurityDescriptor"}
 {"/rva":466924,"/size":0,"/vaddr":6442917868,"@id":"__tailMerge_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/procedure_size":85,"/rva":812807,"/size":85,"/vaddr":6443263751,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

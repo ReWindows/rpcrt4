@@ -1,6 +1,6 @@
 {"/rva":933088,"/size":0,"/vaddr":6443384032,"@id":"??_7LRPC_FAST_CCALL@@6B@"}
-{"/rva":1008016,"/size":0,"/vaddr":6443458960,"@id":"??_C@_0DL@IAFKJHDC@Possible?5security?5threat?3?5Clien@"}
-{"/rva":1002856,"/size":0,"/vaddr":6443453800,"@id":"??_C@_0P@HEDNPJDI@?2pipe?2epmapper@"}
+{"/rva":1008000,"/size":0,"/vaddr":6443458944,"@id":"??_C@_0DL@IAFKJHDC@Possible?5security?5threat?3?5Clien@"}
+{"/rva":1002840,"/size":0,"/vaddr":6443453784,"@id":"??_C@_0P@HEDNPJDI@?2pipe?2epmapper@"}
 {"/rva":418428,"/size":76,"/vaddr":6442869372,"@id":"?Attach@CHeapUnicode@@QEAAJPEAD@Z"}
 {"/rva":361952,"/size":48,"/vaddr":6442812896,"@id":"?Compare@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
 {"/rva":737584,"/size":120,"/vaddr":6443188528,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"}
@@ -15,11 +15,11 @@
 {"/rva":154832,"/size":148,"/vaddr":6442605776,"@id":"RpcBindingVectorFree"}
 {"/rva":746112,"/size":128,"/vaddr":6443197056,"@id":"RpcNsBindingInqEntryNameA"}
 {"/rva":289712,"/size":260,"/vaddr":6442740656,"@id":"TowerExplode"}
-{"/rva":979496,"/size":0,"/vaddr":6443430440,"@id":"__imp_AlpcUnregisterCompletionList"}
-{"/rva":979408,"/size":0,"/vaddr":6443430352,"@id":"__imp_NtAlpcOpenSenderProcess"}
-{"/rva":977784,"/size":0,"/vaddr":6443428728,"@id":"__imp_RaiseFailFastException"}
-{"/rva":979360,"/size":0,"/vaddr":6443430304,"@id":"__imp_RtlInsertElementGenericTableAvl"}
-{"/rva":979528,"/size":0,"/vaddr":6443430472,"@id":"__imp_TpCallbackSendAlpcMessageOnCompletion"}
+{"/rva":979488,"/size":0,"/vaddr":6443430432,"@id":"__imp_AlpcUnregisterCompletionList"}
+{"/rva":979400,"/size":0,"/vaddr":6443430344,"@id":"__imp_NtAlpcOpenSenderProcess"}
+{"/rva":977776,"/size":0,"/vaddr":6443428720,"@id":"__imp_RaiseFailFastException"}
+{"/rva":979352,"/size":0,"/vaddr":6443430296,"@id":"__imp_RtlInsertElementGenericTableAvl"}
+{"/rva":979520,"/size":0,"/vaddr":6443430464,"@id":"__imp_TpCallbackSendAlpcMessageOnCompletion"}
 {"/rva":464927,"/size":18,"/vaddr":6442915871,"@id":"__imp_load_ValidateRemoteVmNamedPipeEndpoint"}
 {"/rva":467730,"/size":0,"/vaddr":6442918674,"@id":"__tailMerge_bcryptprimitives_dll"}
 {"/rva":492576,"/size":140,"/vaddr":6442943520,"@id":"wil_details_StagingConfig_AreAnyFeaturesConfigured"}

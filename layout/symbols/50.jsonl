@@ -1,10 +1,10 @@
-{"/rva":1007032,"/size":0,"/vaddr":6443457976,"@id":"??_C@_1DK@BLOPNAKD@?$AAM?$AAa?$AAx?$AAN?$AAo?$AAn?$AAP?$AAa?$AAg?$AAe?$AAd?$AAP?$AAo?$AAo?$AAl@"}
+{"/rva":1007016,"/size":0,"/vaddr":6443457960,"@id":"??_C@_1DK@BLOPNAKD@?$AAM?$AAa?$AAx?$AAN?$AAo?$AAn?$AAP?$AAa?$AAg?$AAe?$AAd?$AAP?$AAo?$AAo?$AAl@"}
 {"/rva":496244,"/size":144,"/vaddr":6442947188,"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z"}
 {"/rva":1109984,"/size":0,"/vaddr":6443560928,"@id":"?GlobalRpcServer@@3PEAVRPC_SERVER@@EA"}
 {"/rva":772816,"/size":28,"/vaddr":6443223760,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
 {"/rva":189404,"/size":0,"/vaddr":6442640348,"@id":"?LookForExistingConnection@OSF_CASSOCIATION@@AEAAJHHKPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@PEAHHPEAPEAVOSF_CCONNECTION@@2PEAW4OSF_CCALL_STATE@@PEAPEAVCSECURITY_CONTEXT@@@Z"}
 {"/rva":883840,"/size":32,"/vaddr":6443334784,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
-{"/rva":989536,"/size":0,"/vaddr":6443440480,"@id":"?NetworkService@@3U_SID@@B"}
+{"/rva":989520,"/size":0,"/vaddr":6443440464,"@id":"?NetworkService@@3U_SID@@B"}
 {"/rva":869040,"/size":0,"/vaddr":6443319984,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":204268,"/size":0,"/vaddr":6442655212,"@id":"?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z"}
 {"/rva":265640,"/size":152,"/vaddr":6442716584,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
@@ -15,5 +15,5 @@
 {"/procedure_size":87,"/rva":513415,"/size":87,"/vaddr":6442964359,"@id":"NdrStubCall2$fin$3"}
 {"/procedure_size":84,"/rva":188672,"/size":84,"/vaddr":6442639616,"@id":"OSF_BINDING::AddReference"}
 {"/rva":346224,"/size":28,"/vaddr":6442797168,"@id":"UuidIsNil"}
-{"/rva":980008,"/size":0,"/vaddr":6443430952,"@id":"__imp_RtlReportException"}
+{"/rva":980000,"/size":0,"/vaddr":6443430944,"@id":"__imp_RtlReportException"}
 {"/procedure_size":28,"/rva":516082,"/size":28,"/vaddr":6442967026,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}

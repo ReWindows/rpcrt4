@@ -4785,6 +4785,38 @@ inline void LRPC_FAST_CCALL_AVRF_vslot_37_AbortCall(void* self, std::int32_t p0)
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_SCALLBACK_vslot_0_IsLargeBufferInGetBuffer(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    return function_ptr(self);
+}
+
+// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_SCALLBACK_vslot_1_ReplyWithLargeData(void* self, std::uint32_t p0) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self, p0);
+}
+
+// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_SCALLBACK_vslot_2_ReplyWithSmallData(void* self, void* p0, void* p1, std::int32_t p2) {
+    using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t LRPC_SCALLBACK_vslot_5_DealWithLargeResponse(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0);
+}
+
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t LRPC_CCALLBACK_vslot_0_IsLargeBufferInGetBuffer(void* self) {
     using Fn = std::int32_t (*)(void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -4832,35 +4864,11 @@ inline void LRPC_CCALLBACK_vslot_4_PostDispatch(void* self, void* p0) {
     return function_ptr(self, p0);
 }
 
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_SCALLBACK_vslot_0_IsLargeBufferInGetBuffer(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    return function_ptr(self);
-}
-
-// Slot 1; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_SCALLBACK_vslot_1_ReplyWithLargeData(void* self, std::uint32_t p0) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t);
+// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* LRPC_C_OUT_SENT_PIPE_BUFFER_INFO_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self, p0);
-}
-
-// Slot 2; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_SCALLBACK_vslot_2_ReplyWithSmallData(void* self, void* p0, void* p1, std::int32_t p2) {
-    using Fn = std::int32_t (*)(void*, void*, void*, std::int32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[2]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_SCALLBACK_vslot_5_DealWithLargeResponse(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
     return function_ptr(self, p0);
 }
 
@@ -4894,14 +4902,6 @@ inline void LRPC_C_OUT_PIPE_vslot_0_KillPipe(void* self, std::int32_t p0, std::i
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
     function_ptr(self, p0, p1, p2, p3);
-}
-
-// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* LRPC_C_OUT_SENT_PIPE_BUFFER_INFO_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self, p0);
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.

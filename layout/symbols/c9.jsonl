@@ -18,6 +18,6 @@
 {"/rva":851440,"/size":32,"/vaddr":6443302384,"@id":"RpcSmSwapClientAllocFree"}
 {"/procedure_size":54,"/rva":166528,"/size":54,"/vaddr":6442617472,"@id":"RpcpPurgeAndSetEEInfo"}
 {"/procedure_size":41,"/rva":184672,"/size":41,"/vaddr":6442635616,"@id":"SwapTokenIfNecessary"}
-{"/rva":1071504,"/size":0,"/vaddr":6443522448,"@id":"__DELAY_IMPORT_DESCRIPTOR_WS2_32_dll"}
-{"/rva":979800,"/size":0,"/vaddr":6443430744,"@id":"__imp_RtlGetCurrentProcessorNumber"}
+{"/rva":1071472,"/size":0,"/vaddr":6443522416,"@id":"__DELAY_IMPORT_DESCRIPTOR_WS2_32_dll"}
+{"/rva":979792,"/size":0,"/vaddr":6443430736,"@id":"__imp_RtlGetCurrentProcessorNumber"}
 {"/procedure_size":51,"/rva":819261,"/size":51,"/vaddr":6443270205,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}

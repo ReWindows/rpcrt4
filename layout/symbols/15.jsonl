@@ -21,9 +21,9 @@
 {"/procedure_size":233,"/rva":178220,"/size":233,"/vaddr":6442629164,"@id":"OSF_CCALL::OSF_CCALL"}
 {"/procedure_size":114,"/rva":341176,"/size":114,"/vaddr":6442792120,"@id":"OSF_CCONNECTION::OsfDeleteIdleConnections"}
 {"/rva":1167800,"/size":0,"/vaddr":6443618744,"@id":"__imp_AuthziFreeAuditEventType"}
-{"/rva":978824,"/size":0,"/vaddr":6443429768,"@id":"__imp_CreateThreadpoolIo"}
-{"/rva":979296,"/size":0,"/vaddr":6443430240,"@id":"__imp_DbgPrint"}
-{"/rva":978576,"/size":0,"/vaddr":6443429520,"@id":"__imp_LeaveCriticalSection"}
-{"/rva":979912,"/size":0,"/vaddr":6443430856,"@id":"__imp_RtlPublishWnfStateData"}
-{"/rva":978048,"/size":0,"/vaddr":6443428992,"@id":"__imp_VirtualFree"}
+{"/rva":978816,"/size":0,"/vaddr":6443429760,"@id":"__imp_CreateThreadpoolIo"}
+{"/rva":979288,"/size":0,"/vaddr":6443430232,"@id":"__imp_DbgPrint"}
+{"/rva":978568,"/size":0,"/vaddr":6443429512,"@id":"__imp_LeaveCriticalSection"}
+{"/rva":979904,"/size":0,"/vaddr":6443430848,"@id":"__imp_RtlPublishWnfStateData"}
+{"/rva":978040,"/size":0,"/vaddr":6443428984,"@id":"__imp_VirtualFree"}
 {"/rva":1167632,"/size":0,"/vaddr":6443618576,"@id":"__imp_getnameinfo"}

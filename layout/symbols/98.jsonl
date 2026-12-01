@@ -1,4 +1,4 @@
-{"/rva":992232,"/size":0,"/vaddr":6443443176,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
+{"/rva":992216,"/size":0,"/vaddr":6443443160,"@id":"??_C@_1BG@MCLOHHAM@?$AAM?$AAs?$AAg?$AA?3?$AA?$FL?$AA?$CF?$AAw?$AAs?$AA?$FN?$AA?5@"}
 {"/rva":687184,"/size":40,"/vaddr":6443138128,"@id":"??_GCSECURITY_CONTEXT@@QEAAPEAXI@Z"}
 {"/rva":18688,"/size":52,"/vaddr":6442469632,"@id":"?AbortCall@LRPC_FAST_CCALL@@UEAAXJ@Z"}
 {"/rva":399936,"/size":0,"/vaddr":6442850880,"@id":"?Alloc@BCache2@@QEAAPEAX_K@Z"}
@@ -16,6 +16,6 @@
 {"/procedure_size":158,"/rva":273648,"/size":158,"/vaddr":6442724592,"@id":"CO_NmpThreadPoolCallback"}
 {"/rva":432912,"/size":48,"/vaddr":6442883856,"@id":"GetFirewallTableCopy"}
 {"/procedure_size":584,"/rva":258240,"/size":584,"/vaddr":6442709184,"@id":"LRPC_FAST_BINDING_HANDLE::NegotiateTransferSyntax"}
-{"/rva":999840,"/size":0,"/vaddr":6443450784,"@id":"Microsoft_Windows_RPC_EventsLevels"}
+{"/rva":999824,"/size":0,"/vaddr":6443450768,"@id":"Microsoft_Windows_RPC_EventsLevels"}
 {"/rva":430896,"/size":32,"/vaddr":6442881840,"@id":"RpcEpRegisterW"}
-{"/rva":978912,"/size":0,"/vaddr":6443429856,"@id":"__imp_MakeSelfRelativeSD"}
+{"/rva":978904,"/size":0,"/vaddr":6443429848,"@id":"__imp_MakeSelfRelativeSD"}

@@ -13,7 +13,7 @@
 {"/procedure_size":91,"/rva":424248,"/size":91,"/vaddr":6442875192,"@id":"RPC_INTERFACE::BeginAutoListenCall"}
 {"/procedure_size":341,"/rva":351412,"/size":341,"/vaddr":6442802356,"@id":"RPC_THREAD_POOL::InitializeCallbackEnvironmentIfNecessary"}
 {"/rva":442336,"/size":160,"/vaddr":6442893280,"@id":"RpcServerRegisterAuthInfoA"}
-{"/rva":980104,"/size":0,"/vaddr":6443431048,"@id":"__imp_NtWriteFile"}
-{"/rva":979384,"/size":0,"/vaddr":6443430328,"@id":"__imp_RtlEnumerateGenericTableAvl"}
+{"/rva":980096,"/size":0,"/vaddr":6443431040,"@id":"__imp_NtWriteFile"}
+{"/rva":979376,"/size":0,"/vaddr":6443430320,"@id":"__imp_RtlEnumerateGenericTableAvl"}
 {"/rva":466575,"/size":139,"/vaddr":6442917519,"@id":"__imp_load_AuthzInitializeResourceManager"}
 {"/rva":494860,"/size":244,"/vaddr":6442945804,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

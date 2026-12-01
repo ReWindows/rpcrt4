@@ -20,6 +20,6 @@
 {"/rva":729952,"/size":16,"/vaddr":6443180896,"@id":"RpcTestCancel"}
 {"/rva":212956,"/size":44,"/vaddr":6442663900,"@id":"VerifyStackAvailable"}
 {"/rva":1167744,"/size":0,"/vaddr":6443618688,"@id":"__imp_LookupAccountSidLocalW"}
-{"/rva":978232,"/size":0,"/vaddr":6443429176,"@id":"__imp_TlsAlloc"}
+{"/rva":978224,"/size":0,"/vaddr":6443429168,"@id":"__imp_TlsAlloc"}
 {"/procedure_size":37,"/rva":515642,"/size":37,"/vaddr":6442966586,"@id":"`NdrpFreeOlePointer'::`1'::fin$0"}
 {"/rva":1110040,"/size":0,"/vaddr":6443560984,"@id":"g_wil_details_subscribeFeatureStateCacheToConfigurationChanges"}

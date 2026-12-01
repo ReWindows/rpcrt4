@@ -1,6 +1,6 @@
-{"/rva":1008408,"/size":0,"/vaddr":6443459352,"@id":"??_C@_0CD@GLBGGJMM@NDR_PFNFREE_POINTER_QUEUE_ELEME@"}
-{"/rva":990928,"/size":0,"/vaddr":6443441872,"@id":"??_C@_1BK@GHHIOFLL@?$AAN?$AAd?$AAr?$AAO?$AAl?$AAe?$AAE?$AAx?$AAt?$AAD?$AAL?$AAL@"}
-{"/rva":991176,"/size":0,"/vaddr":6443442120,"@id":"??_C@_1CE@IMMKOAPG@?$AA?2?$AAR?$AAP?$AAC?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?2?$AAD?$AAS@"}
+{"/rva":1008424,"/size":0,"/vaddr":6443459368,"@id":"??_C@_0CD@GLBGGJMM@NDR_PFNFREE_POINTER_QUEUE_ELEME@"}
+{"/rva":990912,"/size":0,"/vaddr":6443441856,"@id":"??_C@_1BK@GHHIOFLL@?$AAN?$AAd?$AAr?$AAO?$AAl?$AAe?$AAE?$AAx?$AAt?$AAD?$AAL?$AAL@"}
+{"/rva":991160,"/size":0,"/vaddr":6443442104,"@id":"??_C@_1CE@IMMKOAPG@?$AA?2?$AAR?$AAP?$AAC?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?2?$AAD?$AAS@"}
 {"/rva":395704,"/size":40,"/vaddr":6442846648,"@id":"??_GTHREAD@@QEAAPEAXI@Z"}
 {"/rva":151572,"/size":72,"/vaddr":6442602516,"@id":"?DeleteAddressIfNecessary@RPC_SERVER@@QEAAXPEAVRPC_ADDRESS@@@Z"}
 {"/rva":279584,"/size":0,"/vaddr":6442730528,"@id":"?GetBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
@@ -14,11 +14,11 @@
 {"/procedure_size":84,"/rva":210720,"/size":84,"/vaddr":6442661664,"@id":"EP_LOOKUP_DATA::ReturnLookupValues"}
 {"/procedure_size":148,"/rva":375728,"/size":148,"/vaddr":6442826672,"@id":"Ndr64FixedArrayMarshall"}
 {"/procedure_size":80,"/rva":402416,"/size":80,"/vaddr":6442853360,"@id":"OSF_SCALL::FreeObject"}
-{"/rva":1005216,"/size":0,"/vaddr":6443456160,"@id":"RPC_EVENTLOG_SYNC_PIPE_USE_ERR"}
+{"/rva":1005200,"/size":0,"/vaddr":6443456144,"@id":"RPC_EVENTLOG_SYNC_PIPE_USE_ERR"}
 {"/procedure_size":519,"/rva":153516,"/size":519,"/vaddr":6442604460,"@id":"RPC_SERVER::DeactivateInterfaceGroup"}
-{"/rva":1005248,"/size":0,"/vaddr":6443456192,"@id":"RpcServerCallStartEvent"}
+{"/rva":1005232,"/size":0,"/vaddr":6443456176,"@id":"RpcServerCallStartEvent"}
 {"/rva":432608,"/size":16,"/vaddr":6442883552,"@id":"RpcStringFreeA"}
 {"/procedure_size":50,"/rva":457156,"/size":50,"/vaddr":6442908100,"@id":"TransportProtocol::IsAddressChangeMonitoringOn"}
-{"/rva":1071664,"/size":0,"/vaddr":6443522608,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":1071632,"/size":0,"/vaddr":6443522576,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":1167968,"/size":0,"/vaddr":6443618912,"@id":"__imp_ProcessAndProvisionCertificate"}
-{"/rva":978616,"/size":0,"/vaddr":6443429560,"@id":"__imp_SetCriticalSectionSpinCount"}
+{"/rva":978608,"/size":0,"/vaddr":6443429552,"@id":"__imp_SetCriticalSectionSpinCount"}

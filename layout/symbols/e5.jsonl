@@ -15,8 +15,8 @@
 {"/rva":1110156,"/size":0,"/vaddr":6443561100,"@id":"?s_hrErrorLast@?1??RecordFailFast@details@wil@@YAHJ@Z@4JC"}
 {"/rva":433872,"/size":292,"/vaddr":6442884816,"@id":"NdrNonConformantStringUnmarshall"}
 {"/procedure_size":121,"/rva":180396,"/size":121,"/vaddr":6442631340,"@id":"SwapTokenOnThread"}
-{"/rva":1093388,"/size":0,"/vaddr":6443544332,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
-{"/rva":978384,"/size":0,"/vaddr":6443429328,"@id":"__imp_RegCreateKeyExA"}
-{"/rva":980160,"/size":0,"/vaddr":6443431104,"@id":"__imp_SbSelectProcedure"}
-{"/rva":980288,"/size":0,"/vaddr":6443431232,"@id":"__imp_TpAllocAlpcCompletionEx"}
+{"/rva":1093356,"/size":0,"/vaddr":6443544300,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-2"}
+{"/rva":978376,"/size":0,"/vaddr":6443429320,"@id":"__imp_RegCreateKeyExA"}
+{"/rva":980152,"/size":0,"/vaddr":6443431096,"@id":"__imp_SbSelectProcedure"}
+{"/rva":980280,"/size":0,"/vaddr":6443431224,"@id":"__imp_TpAllocAlpcCompletionEx"}
 {"/rva":492220,"/size":124,"/vaddr":6442943164,"@id":"wil_details_RtlRegisterFeatureConfigurationChangeNotification"}

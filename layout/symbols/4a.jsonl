@@ -14,8 +14,8 @@
 {"/procedure_size":91,"/rva":396288,"/size":91,"/vaddr":6442847232,"@id":"LRPC_FAST_BINDING_HANDLE::CallStateChangeNotify"}
 {"/procedure_size":67,"/rva":406800,"/size":67,"/vaddr":6442857744,"@id":"Ndr64VaryingArrayFree"}
 {"/rva":385728,"/size":80,"/vaddr":6442836672,"@id":"NdrCStdStubBuffer2_Release"}
-{"/rva":993040,"/size":0,"/vaddr":6443443984,"@id":"RpcAuditEtwGuid"}
+{"/rva":993024,"/size":0,"/vaddr":6443443968,"@id":"RpcAuditEtwGuid"}
 {"/procedure_size":172,"/rva":459036,"/size":172,"/vaddr":6442909980,"@id":"TransportProtocol::SubmitAddressChangeQuery"}
-{"/rva":977872,"/size":0,"/vaddr":6443428816,"@id":"__imp_LocalAlloc"}
-{"/rva":979152,"/size":0,"/vaddr":6443430096,"@id":"__imp_NtDelayExecution"}
+{"/rva":977864,"/size":0,"/vaddr":6443428808,"@id":"__imp_LocalAlloc"}
+{"/rva":979144,"/size":0,"/vaddr":6443430088,"@id":"__imp_NtDelayExecution"}
 {"/procedure_size":28,"/rva":515742,"/size":28,"/vaddr":6442966686,"@id":"`Ndr64MesTypeDecode'::`1'::fin$1"}

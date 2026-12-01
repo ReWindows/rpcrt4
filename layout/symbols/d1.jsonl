@@ -12,8 +12,8 @@
 {"/rva":437392,"/size":16,"/vaddr":6442888336,"@id":"?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/rva":1110160,"/size":0,"/vaddr":6443561104,"@id":"?s_hrErrorLast@?1??RecordLog@details@wil@@YAHJ@Z@4JC"}
 {"/procedure_size":46,"/rva":514688,"/size":46,"/vaddr":6442965632,"@id":"NDRCContextMarshall$filt$0"}
-{"/rva":1005784,"/size":0,"/vaddr":6443456728,"@id":"RPC_EVENTLOG_ASYNC_HWND_USE_ERR"}
+{"/rva":1005768,"/size":0,"/vaddr":6443456712,"@id":"RPC_EVENTLOG_ASYNC_HWND_USE_ERR"}
 {"/rva":745584,"/size":160,"/vaddr":6443196528,"@id":"RpcNetworkInqProtseqsA"}
 {"/rva":349552,"/size":56,"/vaddr":6442800496,"@id":"RpcServerInterfaceGroupActivate"}
 {"/rva":464192,"/size":128,"/vaddr":6442915136,"@id":"RpcServerRegisterIf"}
-{"/rva":978560,"/size":0,"/vaddr":6443429504,"@id":"__imp_InitializeCriticalSection"}
+{"/rva":978552,"/size":0,"/vaddr":6443429496,"@id":"__imp_InitializeCriticalSection"}

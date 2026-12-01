@@ -18,5 +18,5 @@
 {"/procedure_size":149,"/rva":408260,"/size":149,"/vaddr":6442859204,"@id":"LRPC_BIND_CCALL::AttemptRetry"}
 {"/rva":88640,"/size":256,"/vaddr":6442539584,"@id":"NdrConformantArrayMarshall"}
 {"/rva":824496,"/size":80,"/vaddr":6443275440,"@id":"NdrProxySendReceive"}
-{"/rva":978696,"/size":0,"/vaddr":6443429640,"@id":"__imp_GetTickCount64"}
-{"/rva":1073912,"/size":0,"/vaddr":6443524856,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
+{"/rva":978688,"/size":0,"/vaddr":6443429632,"@id":"__imp_GetTickCount64"}
+{"/rva":1073880,"/size":0,"/vaddr":6443524824,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

@@ -1,5 +1,5 @@
-{"/rva":992896,"/size":0,"/vaddr":6443443840,"@id":"??_C@_13CACJPPAP@?$AAh@"}
-{"/rva":1003536,"/size":0,"/vaddr":6443454480,"@id":"??_C@_1FI@CPJNODAB@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
+{"/rva":992880,"/size":0,"/vaddr":6443443824,"@id":"??_C@_13CACJPPAP@?$AAh@"}
+{"/rva":1003520,"/size":0,"/vaddr":6443454464,"@id":"??_C@_1FI@CPJNODAB@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
 {"/rva":721216,"/size":372,"/vaddr":6443172160,"@id":"?DestroyContextHandlesForInterface@OSF_ADDRESS@@UEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
 {"/rva":791344,"/size":32,"/vaddr":6443242288,"@id":"?FwRtEpAddOn@@YAXPEAT_FwCommandData@@@Z"}
 {"/rva":783344,"/size":96,"/vaddr":6443234288,"@id":"?GetBuffer@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
@@ -16,5 +16,5 @@
 {"/rva":836368,"/size":144,"/vaddr":6443287312,"@id":"NdrContextHandleMemorySize"}
 {"/rva":416992,"/size":32,"/vaddr":6442867936,"@id":"NdrGetTypeFlags"}
 {"/rva":359024,"/size":48,"/vaddr":6442809968,"@id":"RpcNetworkIsProtseqValidW"}
-{"/rva":980536,"/size":0,"/vaddr":6443431480,"@id":"__imp_memcmp"}
-{"/rva":1072112,"/size":0,"/vaddr":6443523056,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":980528,"/size":0,"/vaddr":6443431472,"@id":"__imp_memcmp"}
+{"/rva":1072080,"/size":0,"/vaddr":6443523024,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLN"}

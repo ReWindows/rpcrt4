@@ -1,5 +1,5 @@
 {"/rva":837584,"/size":291,"/vaddr":6443288528,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/rva":992432,"/size":0,"/vaddr":6443443376,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
+{"/rva":992416,"/size":0,"/vaddr":6443443360,"@id":"??_C@_0BL@JCIJNLFN@RtlNtStatusToDosErrorNoTeb@"}
 {"/rva":717800,"/size":164,"/vaddr":6443168744,"@id":"?AbortQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
 {"/rva":400752,"/size":56,"/vaddr":6442851696,"@id":"?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"}
 {"/rva":280992,"/size":0,"/vaddr":6442731936,"@id":"?CO_AddressThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
@@ -23,8 +23,8 @@
 {"/rva":897260,"/size":180,"/vaddr":6443348204,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
 {"/rva":1112360,"/size":0,"/vaddr":6443563304,"@id":"?g_fBreakOnFailure@wil@@3_NA"}
 {"/procedure_size":102,"/rva":459524,"/size":102,"/vaddr":6442910468,"@id":"HVSOCKET_BuildAddressVector"}
-{"/rva":1082286,"/size":0,"/vaddr":6443533230,"@id":"I_RpcNsBindingSetEntryName"}
+{"/rva":1082254,"/size":0,"/vaddr":6443533198,"@id":"I_RpcNsBindingSetEntryName"}
 {"/rva":105888,"/size":2240,"/vaddr":6442556832,"@id":"NdrComplexStructBufferSize"}
-{"/rva":980424,"/size":0,"/vaddr":6443431368,"@id":"__imp_RtlFreeAnsiString"}
+{"/rva":980416,"/size":0,"/vaddr":6443431360,"@id":"__imp_RtlFreeAnsiString"}
 {"/rva":1167408,"/size":0,"/vaddr":6443618352,"@id":"__imp_SspiValidateAuthIdentity"}
-{"/rva":980544,"/size":0,"/vaddr":6443431488,"@id":"__imp_memcpy"}
+{"/rva":980536,"/size":0,"/vaddr":6443431480,"@id":"__imp_memcpy"}

@@ -1,5 +1,5 @@
 {"/rva":816108,"/size":116,"/vaddr":6443267052,"@id":"??0NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@QEAA@PEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
-{"/rva":989216,"/size":0,"/vaddr":6443440160,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
+{"/rva":989200,"/size":0,"/vaddr":6443440144,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
 {"/rva":156960,"/size":0,"/vaddr":6442607904,"@id":"?AbortAsyncCall@LRPC_SCALL@@UEAAJK@Z"}
 {"/rva":358144,"/size":92,"/vaddr":6442809088,"@id":"?COMMON_ResubmitListen@@YAXPEAUBASE_ADDRESS@@@Z"}
 {"/rva":801876,"/size":108,"/vaddr":6443252820,"@id":"?EnableCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
@@ -13,7 +13,7 @@
 {"/rva":863956,"/size":76,"/vaddr":6443314900,"@id":"?NdrOiSaveContextHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU<unnamed-type-NDR_SCONTEXT>@@PEAPEAEPEBE@Z"}
 {"/rva":870496,"/size":32,"/vaddr":6443321440,"@id":"?Receive@WS_SAN_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":406876,"/size":132,"/vaddr":6442857820,"@id":"?RpcpErrorAddRecord@@YAXKJGK_KK@Z"}
-{"/rva":1071256,"/size":0,"/vaddr":6443522200,"@id":"Feature_Servicing_RpcBufferAuditing__private_descriptor"}
+{"/rva":1071224,"/size":0,"/vaddr":6443522168,"@id":"Feature_Servicing_RpcBufferAuditing__private_descriptor"}
 {"/procedure_size":261,"/rva":921792,"/size":261,"/vaddr":6443372736,"@id":"Ndr64ClientInitialize"}
 {"/procedure_size":583,"/rva":186020,"/size":583,"/vaddr":6442636964,"@id":"OSF_BINDING_HANDLE::FindOrCreateAssociation"}
 {"/procedure_size":84,"/rva":170472,"/size":84,"/vaddr":6442621416,"@id":"OSF_CASSOCIATION::LockAssocGroupId"}
@@ -22,4 +22,4 @@
 {"/rva":371648,"/size":144,"/vaddr":6442822592,"@id":"RpcRevertToSelf"}
 {"/rva":386288,"/size":128,"/vaddr":6442837232,"@id":"RpcSsDestroyClientContext"}
 {"/rva":1167816,"/size":0,"/vaddr":6443618760,"@id":"__imp_AuthziLogAuditEvent"}
-{"/rva":977792,"/size":0,"/vaddr":6443428736,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":977784,"/size":0,"/vaddr":6443428728,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}

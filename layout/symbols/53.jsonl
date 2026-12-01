@@ -1,6 +1,6 @@
 {"/rva":163884,"/size":72,"/vaddr":6442614828,"@id":"??0SECURITY_CREDENTIALS@@QEAA@XZ"}
 {"/rva":199144,"/size":100,"/vaddr":6442650088,"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ"}
-{"/rva":993208,"/size":0,"/vaddr":6443444152,"@id":"??_C@_07JKNNCAJG@?$AA?$AA?$AA?$AA?$AA?$AA?$AA@"}
+{"/rva":993192,"/size":0,"/vaddr":6443444136,"@id":"??_C@_07JKNNCAJG@?$AA?$AA?$AA?$AA?$AA?$AA?$AA@"}
 {"/rva":678988,"/size":52,"/vaddr":6443129932,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
 {"/rva":884520,"/size":228,"/vaddr":6443335464,"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHH@Z"}
 {"/rva":159348,"/size":0,"/vaddr":6442610292,"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"}
@@ -17,7 +17,7 @@
 {"/rva":1109552,"/size":0,"/vaddr":6443560496,"@id":"Microsoft_Windows_Networking_ProviderId"}
 {"/procedure_size":193,"/rva":442704,"/size":193,"/vaddr":6442893648,"@id":"NMP_FlushPipe"}
 {"/rva":744112,"/size":848,"/vaddr":6443195056,"@id":"RpcBindingCreateA"}
-{"/rva":1093408,"/size":0,"/vaddr":6443544352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
-{"/rva":979480,"/size":0,"/vaddr":6443430424,"@id":"__imp_NtQueryValueKey"}
-{"/rva":980352,"/size":0,"/vaddr":6443431296,"@id":"__imp_RtlUnicodeToMultiByteN"}
+{"/rva":1093376,"/size":0,"/vaddr":6443544320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":979472,"/size":0,"/vaddr":6443430416,"@id":"__imp_NtQueryValueKey"}
+{"/rva":980344,"/size":0,"/vaddr":6443431288,"@id":"__imp_RtlUnicodeToMultiByteN"}
 {"/rva":1110088,"/size":0,"/vaddr":6443561032,"@id":"g_wil_details_pfnRtlUnsubscribeWnfNotificationWaitForCompletion"}

@@ -16,6 +16,6 @@
 {"/rva":684544,"/size":112,"/vaddr":6443135488,"@id":"RpcCertGeneratePrincipalNameW"}
 {"/procedure_size":29,"/rva":175736,"/size":29,"/vaddr":6442626680,"@id":"SIMPLE_DICT2::~SIMPLE_DICT2"}
 {"/rva":1167960,"/size":0,"/vaddr":6443618904,"@id":"__imp_FreeCertificate"}
-{"/rva":980056,"/size":0,"/vaddr":6443431000,"@id":"__imp_RtlGetLastNtStatus"}
+{"/rva":980048,"/size":0,"/vaddr":6443430992,"@id":"__imp_RtlGetLastNtStatus"}
 {"/rva":1167624,"/size":0,"/vaddr":6443618568,"@id":"__imp_ntohs"}
 {"/rva":512135,"/size":12,"/vaddr":6442963079,"@id":"memmove"}

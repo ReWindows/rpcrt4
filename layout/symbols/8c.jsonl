@@ -1,4 +1,4 @@
-{"/rva":1010040,"/size":0,"/vaddr":6443460984,"@id":"??_C@_0DC@LOFGNOLN@?$CF08lx?9?$CF04x?9?$CF04x?9?$CF02x?$CF02x?9?$CF02x?$CF0@"}
+{"/rva":1009992,"/size":0,"/vaddr":6443460936,"@id":"??_C@_0DC@LOFGNOLN@?$CF08lx?9?$CF04x?9?$CF04x?9?$CF02x?$CF02x?9?$CF02x?$CF0@"}
 {"/rva":358096,"/size":48,"/vaddr":6442809040,"@id":"?COMMON_ServerCompleteListen@@YAXPEAX@Z"}
 {"/rva":439488,"/size":76,"/vaddr":6442890432,"@id":"?DoWork@BCache2@@QEAAXXZ"}
 {"/rva":458776,"/size":80,"/vaddr":6442909720,"@id":"?EndpointToPortNumber@@YAJPEAGAEAG@Z"}
@@ -25,9 +25,9 @@
 {"/procedure_size":77,"/rva":11526,"/size":77,"/vaddr":6442462470,"@id":"NdrAsyncClientCall$filt$0"}
 {"/rva":424720,"/size":200,"/vaddr":6442875664,"@id":"NdrpDcomClientExceptionHandling"}
 {"/procedure_size":118,"/rva":193560,"/size":118,"/vaddr":6442644504,"@id":"REFERENCED_OBJECT::Delete"}
-{"/rva":978792,"/size":0,"/vaddr":6443429736,"@id":"__imp_StartThreadpoolIo"}
-{"/rva":978272,"/size":0,"/vaddr":6443429216,"@id":"__imp_TerminateProcess"}
-{"/rva":978544,"/size":0,"/vaddr":6443429488,"@id":"__imp_WaitForSingleObject"}
+{"/rva":978784,"/size":0,"/vaddr":6443429728,"@id":"__imp_StartThreadpoolIo"}
+{"/rva":978264,"/size":0,"/vaddr":6443429208,"@id":"__imp_TerminateProcess"}
+{"/rva":978536,"/size":0,"/vaddr":6443429480,"@id":"__imp_WaitForSingleObject"}
 {"/procedure_size":94,"/rva":514512,"/size":94,"/vaddr":6442965456,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/procedure_size":92,"/rva":923618,"/size":92,"/vaddr":6443374562,"@id":"`Ndr64pCompleteAsyncClientCall'::`1'::filt$0"}
 {"/rva":1112264,"/size":0,"/vaddr":6443563208,"@id":"g_wil_details_apiRecordFeatureUsage"}

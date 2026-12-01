@@ -28,7 +28,7 @@
 {"/procedure_size":421,"/rva":257552,"/size":421,"/vaddr":6442708496,"@id":"RPC_INTERFACE::DoSecurityCallbackHelper"}
 {"/rva":263344,"/size":432,"/vaddr":6442714288,"@id":"RpcServerInqCallAttributesW"}
 {"/rva":461168,"/size":320,"/vaddr":6442912112,"@id":"RpcServerUseProtseqIfExW"}
-{"/rva":979072,"/size":0,"/vaddr":6443430016,"@id":"__imp_GetSidSubAuthorityCount"}
-{"/rva":978496,"/size":0,"/vaddr":6443429440,"@id":"__imp_ReleaseSemaphore"}
-{"/rva":979352,"/size":0,"/vaddr":6443430296,"@id":"__imp_RtlNumberGenericTableElementsAvl"}
-{"/rva":1073888,"/size":0,"/vaddr":6443524832,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":979064,"/size":0,"/vaddr":6443430008,"@id":"__imp_GetSidSubAuthorityCount"}
+{"/rva":978488,"/size":0,"/vaddr":6443429432,"@id":"__imp_ReleaseSemaphore"}
+{"/rva":979344,"/size":0,"/vaddr":6443430288,"@id":"__imp_RtlNumberGenericTableElementsAvl"}
+{"/rva":1073856,"/size":0,"/vaddr":6443524800,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLB"}

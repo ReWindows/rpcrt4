@@ -1,6 +1,6 @@
-{"/rva":974992,"/size":0,"/vaddr":6443425936,"@id":"??_7LRPC_C_OUT_PIPE@@6B@"}
+{"/rva":975032,"/size":0,"/vaddr":6443425976,"@id":"??_7LRPC_C_OUT_PIPE@@6B@"}
 {"/rva":342456,"/size":0,"/vaddr":6442793400,"@id":"?ActivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXH@Z"}
-{"/rva":993624,"/size":0,"/vaddr":6443444568,"@id":"?ConformanceDescIncrements@?1??GetConformanceDescriptor@@YAPEBEPEBE@Z@4QBEB"}
+{"/rva":993608,"/size":0,"/vaddr":6443444552,"@id":"?ConformanceDescIncrements@?1??GetConformanceDescriptor@@YAPEBEPEBE@Z@4QBEB"}
 {"/rva":805296,"/size":344,"/vaddr":6443256240,"@id":"?FindAndAddRefContextHandle@@YAPEAVServerContextHandle@@PEAVContextCollection@@PEAVWIRE_CONTEXT@@PEAXPEAH@Z"}
 {"/rva":349192,"/size":0,"/vaddr":6442800136,"@id":"?GetCurrentUserSid@@YAJPEAPEAX@Z"}
 {"/rva":457156,"/size":0,"/vaddr":6442908100,"@id":"?IsAddressChangeMonitoringOn@TransportProtocol@@AEAAHH@Z"}
@@ -16,5 +16,5 @@
 {"/procedure_size":64,"/rva":185532,"/size":64,"/vaddr":6442636476,"@id":"OSF_CCALL::SizeVerificationTrailer"}
 {"/rva":851312,"/size":64,"/vaddr":6443302256,"@id":"RpcSmGetThreadHandle"}
 {"/procedure_size":50,"/rva":261936,"/size":50,"/vaddr":6442712880,"@id":"RpcpConvertToLongRunning"}
-{"/rva":979008,"/size":0,"/vaddr":6443429952,"@id":"__imp_EqualSid"}
-{"/rva":980256,"/size":0,"/vaddr":6443431200,"@id":"__imp_TpWaitForAlpcCompletion"}
+{"/rva":979000,"/size":0,"/vaddr":6443429944,"@id":"__imp_EqualSid"}
+{"/rva":980248,"/size":0,"/vaddr":6443431192,"@id":"__imp_TpWaitForAlpcCompletion"}

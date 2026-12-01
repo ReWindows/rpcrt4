@@ -1,6 +1,6 @@
 {"/rva":152296,"/size":0,"/vaddr":6442603240,"@id":"??1LRPC_CASSOCIATION@@UEAA@XZ"}
 {"/rva":930592,"/size":0,"/vaddr":6443381536,"@id":"??_7LRPC_SCAUSAL_FLOW@@6B@"}
-{"/rva":1007752,"/size":0,"/vaddr":6443458696,"@id":"??_C@_0CM@KLGFBMJA@RPC?3?5Listening?5on?5protseq?3?5?$CFS?5e@"}
+{"/rva":1007736,"/size":0,"/vaddr":6443458680,"@id":"??_C@_0CM@KLGFBMJA@RPC?3?5Listening?5on?5protseq?3?5?$CFS?5e@"}
 {"/rva":662480,"/size":0,"/vaddr":6443113424,"@id":"??_ELRPC_SCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":470200,"/size":152,"/vaddr":6442921144,"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"}
 {"/rva":687136,"/size":48,"/vaddr":6443138080,"@id":"??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z"}
@@ -23,11 +23,11 @@
 {"/procedure_size":96,"/rva":513657,"/size":96,"/vaddr":6442964601,"@id":"NdrMesTypeDecode2$fin$1"}
 {"/rva":308704,"/size":896,"/vaddr":6442759648,"@id":"NdrNonEncapsulatedUnionBufferSize"}
 {"/rva":437792,"/size":0,"/vaddr":6442888736,"@id":"QuerySecurityPackageInfoW"}
-{"/rva":1008152,"/size":0,"/vaddr":6443459096,"@id":"RpcPacketSentEvent"}
+{"/rva":1008136,"/size":0,"/vaddr":6443459080,"@id":"RpcPacketSentEvent"}
 {"/rva":851616,"/size":16,"/vaddr":6443302560,"@id":"RpcSsDisableAllocate"}
 {"/rva":885600,"/size":150,"/vaddr":6443336544,"@id":"UnpickleEEInfo"}
 {"/procedure_size":71,"/rva":384488,"/size":71,"/vaddr":6442835432,"@id":"ValidateSubscribeArguments"}
-{"/rva":977920,"/size":0,"/vaddr":6443428864,"@id":"__imp_InitializeSListHead"}
+{"/rva":977912,"/size":0,"/vaddr":6443428856,"@id":"__imp_InitializeSListHead"}
 {"/procedure_size":118,"/rva":11008,"/size":118,"/vaddr":6442461952,"@id":"`NdrpClientCall2'::`1'::filt$0"}
-{"/rva":978896,"/size":0,"/vaddr":6443429840,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1073840,"/size":0,"/vaddr":6443524784,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":978888,"/size":0,"/vaddr":6443429832,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":1073808,"/size":0,"/vaddr":6443524752,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLB"}
