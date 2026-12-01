@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":455684,"/size":438,"@id":"?AllocateCellSection@CellSection@@SAPEAV1@PEAJHPEAU_SECURITY_DESCRIPTOR@@PEAVCellHeap@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":751696,"/size":68,"@id":"?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660484,"/size":288,"@id":"?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457876,"/size":438,"@id":"?AllocateCellSection@CellSection@@SAPEAV1@PEAJHPEAU_SECURITY_DESCRIPTOR@@PEAVCellHeap@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751680,"/size":68,"@id":"?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660340,"/size":288,"@id":"?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868380,"/size":80,"@id":"?Ndr64pCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841008,"/size":76,"@id":"?NdrSupplementComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480000,"/size":1437,"@id":"?TCP_ServerListenEx@@YAJPEAXPEAGPEAPEAGI0KKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":669644,"/size":180,"@id":"McTemplateU0uuxxx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721628,"/size":324,"@id":"McTemplateU0zzzqqq"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727040,"/size":320,"@id":"RpcErrorAddRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840992,"/size":76,"@id":"?NdrSupplementComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482192,"/size":1437,"@id":"?TCP_ServerListenEx@@YAJPEAXPEAGPEAPEAGI0KKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669500,"/size":180,"@id":"McTemplateU0uuxxx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721612,"/size":324,"@id":"McTemplateU0zzzqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727024,"/size":320,"@id":"RpcErrorAddRecord"}
