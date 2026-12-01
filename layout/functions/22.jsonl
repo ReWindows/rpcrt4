@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":677080,"/size":276,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":895040,"/size":222,"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814512,"/size":160,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816416,"/size":192,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814416,"/size":160,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816320,"/size":192,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22988,"/size":185,"@id":"?NdrMesTypeFree@@YAXPEAXPEBU_MIDL_STUB_DESC@@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817120,"/size":48,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811376,"/size":96,"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817024,"/size":48,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811280,"/size":96,"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229012,"/size":396,"@id":"?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263136,"/size":273,"@id":"?ParseAndCopyEndpointField@@YAJPEAPEAGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":223252,"/size":90,"@id":"?RestoreOldThreadToken@@YAXPEAX@Z"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":358988,"/size":180,"@id":"?W2AAttachHelper@@YAJPEBGPEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421312,"/size":160,"@id":"I_RpcServerSubscribeForDisconnectNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450240,"/size":456,"@id":"NdrUnmarshallBasetypeInline"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796341,"/size":85,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796245,"/size":85,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}

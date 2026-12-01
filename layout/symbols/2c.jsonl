@@ -1,6 +1,6 @@
 {"/rva":329816,"/size":184,"/vaddr":6442780760,"@id":"??0OSF_BINDING_HANDLE@@QEAA@XZ"}
 {"/rva":962808,"/size":0,"/vaddr":6443413752,"@id":"??_C@_0BO@BDEICIML@QueryCredentialsAttributesExW?$AA@"}
-{"/rva":747984,"/size":112,"/vaddr":6443198928,"@id":"??_GLRPC_CASSOCIATION_AVRF@@UEAAPEAXI@Z"}
+{"/rva":747968,"/size":112,"/vaddr":6443198912,"@id":"??_GLRPC_CASSOCIATION_AVRF@@UEAAPEAXI@Z"}
 {"/rva":674168,"/size":40,"/vaddr":6443125112,"@id":"??_GLRPC_S_IN_OUT_PIPE@@QEAAPEAXI@Z"}
 {"/rva":235912,"/size":0,"/vaddr":6442686856,"@id":"?AlpcFreeView@LRPC_ADDRESS@@QEAAXPEAX@Z"}
 {"/rva":500380,"/size":548,"/vaddr":6442951324,"@id":"?CallbackSendReceive@LRPC_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
@@ -8,11 +8,11 @@
 {"/rva":474740,"/size":0,"/vaddr":6442925684,"@id":"?DealWithCallback@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
 {"/rva":192844,"/size":0,"/vaddr":6442643788,"@id":"?DriveStateForwardAsyncCallback@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@JH@Z"}
 {"/rva":499760,"/size":0,"/vaddr":6442950704,"@id":"?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"}
-{"/rva":779448,"/size":88,"/vaddr":6443230392,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
-{"/rva":760684,"/size":144,"/vaddr":6443211628,"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/rva":779432,"/size":88,"/vaddr":6443230376,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
+{"/rva":760668,"/size":144,"/vaddr":6443211612,"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":173024,"/size":0,"/vaddr":6442623968,"@id":"?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z"}
-{"/rva":785588,"/size":204,"/vaddr":6443236532,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}
-{"/rva":755864,"/size":188,"/vaddr":6443206808,"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"}
+{"/rva":785572,"/size":204,"/vaddr":6443236516,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}
+{"/rva":755848,"/size":188,"/vaddr":6443206792,"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"}
 {"/rva":1081376,"/size":0,"/vaddr":6443532320,"@id":"?LrpcCachedCCallsCap@@3KA"}
 {"/rva":247548,"/size":92,"/vaddr":6442698492,"@id":"?Next@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAPEAVLRPC_SCAUSAL_FLOW@@E@Z"}
 {"/rva":499760,"/size":0,"/vaddr":6442950704,"@id":"?PostDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}

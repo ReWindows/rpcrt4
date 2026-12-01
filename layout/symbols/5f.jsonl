@@ -5,11 +5,11 @@
 {"/rva":242328,"/size":108,"/vaddr":6442693272,"@id":"?FreeAllCausalFlows@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/rva":974904,"/size":0,"/vaddr":6443425848,"@id":"?HexDigits@@3QBGB"}
 {"/rva":336788,"/size":0,"/vaddr":6442787732,"@id":"?IncrementCount@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/rva":504800,"/size":16,"/vaddr":6442955744,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":504768,"/size":16,"/vaddr":6442955712,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":378928,"/size":84,"/vaddr":6442829872,"@id":"?NMP_Initialize@@YAJPEAXPEAG1H@Z"}
-{"/rva":860928,"/size":528,"/vaddr":6443311872,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/rva":860912,"/size":528,"/vaddr":6443311856,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":80624,"/size":0,"/vaddr":6442531568,"@id":"?Ndr64ConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":835216,"/size":171,"/vaddr":6443286160,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
+{"/rva":835152,"/size":171,"/vaddr":6443286096,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
 {"/rva":379012,"/size":0,"/vaddr":6442829956,"@id":"?OsfDeleteIdleConnections@OSF_CCONNECTION@@SAXXZ"}
 {"/rva":441116,"/size":80,"/vaddr":6442892060,"@id":"?RPC_WSAStartup@@YAHXZ"}
 {"/rva":464124,"/size":0,"/vaddr":6442915068,"@id":"?SendRequestOrResponse@OSF_SCALL@@QEAAJPEAU_RPC_MESSAGE@@E@Z"}
@@ -20,9 +20,9 @@
 {"/procedure_size":234,"/rva":347060,"/size":234,"/vaddr":6442798004,"@id":"GenericHandleMgr"}
 {"/procedure_size":325,"/rva":162336,"/size":325,"/vaddr":6442613280,"@id":"LRPC_SCALL::GetBuffer"}
 {"/rva":393248,"/size":144,"/vaddr":6442844192,"@id":"MesEncodeDynBufferHandleCreate"}
-{"/rva":801200,"/size":128,"/vaddr":6443252144,"@id":"Ndr64DcomAsyncClientCall"}
-{"/rva":739168,"/size":240,"/vaddr":6443190112,"@id":"RpcBindingSetAuthInfoExA"}
-{"/rva":826592,"/size":64,"/vaddr":6443277536,"@id":"RpcSmAllocate"}
+{"/rva":801104,"/size":128,"/vaddr":6443252048,"@id":"Ndr64DcomAsyncClientCall"}
+{"/rva":739152,"/size":240,"/vaddr":6443190096,"@id":"RpcBindingSetAuthInfoExA"}
+{"/rva":826496,"/size":64,"/vaddr":6443277440,"@id":"RpcSmAllocate"}
 {"/procedure_size":310,"/rva":468428,"/size":310,"/vaddr":6442919372,"@id":"SECURITY_CONTEXT::VerifyOrUnseal"}
 {"/rva":1082592,"/size":0,"/vaddr":6443533536,"@id":"__@@_PchSym_@00@nrmrlUikxUifmgrnvUgizmhUxlnnlmUwzbglmzUlyquivUznwGEUkivxlnkOlyq@rpctrans"}
 {"/rva":1138960,"/size":0,"/vaddr":6443589904,"@id":"__imp_WSAIoctl"}

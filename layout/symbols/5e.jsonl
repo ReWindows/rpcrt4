@@ -1,9 +1,9 @@
 {"/rva":978904,"/size":0,"/vaddr":6443429848,"@id":"??_C@_1DA@KGJNADBP@?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAD?$AAe?$AAl?$AAe?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AAF?$AAa?$AAi?$AAl?$AAu?$AAr?$AAe?$AA?$AA@"}
 {"/rva":344928,"/size":24,"/vaddr":6442795872,"@id":"?LrpcEpResolveCompleteRoutine@@YAXPEAVEP_LOOKUP@@@Z"}
 {"/rva":41996,"/size":692,"/vaddr":6442492940,"@id":"?Ndr64pPointerLayoutBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
-{"/rva":837824,"/size":355,"/vaddr":6443288768,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
+{"/rva":837760,"/size":355,"/vaddr":6443288704,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
 {"/rva":90832,"/size":368,"/vaddr":6442541776,"@id":"?NdrpConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":857220,"/size":220,"/vaddr":6443308164,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
+{"/rva":857124,"/size":220,"/vaddr":6443308068,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
 {"/rva":258288,"/size":0,"/vaddr":6442709232,"@id":"?RpcpGetThreadPointer@@YAPEAVTHREAD@@XZ"}
 {"/rva":204736,"/size":0,"/vaddr":6442655680,"@id":"?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/rva":204944,"/size":16,"/vaddr":6442655888,"@id":"?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"}
@@ -17,8 +17,8 @@
 {"/procedure_size":357,"/rva":236192,"/size":357,"/vaddr":6442687136,"@id":"NdrMarshallHandle"}
 {"/procedure_size":869,"/rva":309080,"/size":869,"/vaddr":6442760024,"@id":"OSF_CCONNECTION::SupportedAuthInfo"}
 {"/procedure_size":38,"/rva":187380,"/size":38,"/vaddr":6442638324,"@id":"REFERENCED_OBJECT::SingleThreadedAddMultipleReferences"}
-{"/rva":742912,"/size":32,"/vaddr":6443193856,"@id":"RpcMgmtEpUnregister"}
-{"/rva":690912,"/size":80,"/vaddr":6443141856,"@id":"RpcServerInterfaceGroupInqBindings"}
+{"/rva":742896,"/size":32,"/vaddr":6443193840,"@id":"RpcMgmtEpUnregister"}
+{"/rva":690896,"/size":80,"/vaddr":6443141840,"@id":"RpcServerInterfaceGroupInqBindings"}
 {"/rva":954200,"/size":0,"/vaddr":6443405144,"@id":"__imp_RtlInitializeBitMap"}
 {"/rva":955184,"/size":0,"/vaddr":6443406128,"@id":"__imp_TpAlpcRegisterCompletionList"}
 {"/rva":1044352,"/size":0,"/vaddr":6443495296,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLB"}

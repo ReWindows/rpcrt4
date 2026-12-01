@@ -3,7 +3,7 @@
 {"/rva":176528,"/size":0,"/vaddr":6442627472,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
 {"/rva":365856,"/size":0,"/vaddr":6442816800,"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"}
 {"/rva":438508,"/size":68,"/vaddr":6442889452,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
-{"/rva":692912,"/size":32,"/vaddr":6443143856,"@id":"I_RpcEnableWmiTrace"}
+{"/rva":692896,"/size":32,"/vaddr":6443143840,"@id":"I_RpcEnableWmiTrace"}
 {"/procedure_size":412,"/rva":225696,"/size":412,"/vaddr":6442676640,"@id":"LRPC_ADDRESS::ShutdownAddress"}
 {"/rva":144832,"/size":704,"/vaddr":6442595776,"@id":"MulNdrpInitializeContextFromProc"}
 {"/rva":398784,"/size":208,"/vaddr":6442849728,"@id":"NdrGetUserMarshalInfo"}

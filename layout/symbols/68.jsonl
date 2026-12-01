@@ -13,4 +13,4 @@
 {"/procedure_size":510,"/rva":282432,"/size":510,"/vaddr":6442733376,"@id":"RPC_INTERFACE::DispatchToStub"}
 {"/rva":954752,"/size":0,"/vaddr":6443405696,"@id":"__imp_EtwEventWriteTransfer"}
 {"/rva":955104,"/size":0,"/vaddr":6443406048,"@id":"__imp_NtAlertThreadByThreadId"}
-{"/procedure_size":58,"/rva":831801,"/size":58,"/vaddr":6443282745,"@id":"`NdrStubCall2Stack'::`1'::filt$2"}
+{"/procedure_size":58,"/rva":831705,"/size":58,"/vaddr":6443282649,"@id":"`NdrStubCall2Stack'::`1'::filt$2"}
