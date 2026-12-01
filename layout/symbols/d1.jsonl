@@ -7,7 +7,7 @@
 {"/rva":1080700,"/size":0,"/vaddr":6443531644,"@id":"?OsfLingeredAssociations@@3JA"}
 {"/rva":180224,"/size":0,"/vaddr":6442631168,"@id":"?PrepareBindingHandle@OSF_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/rva":344384,"/size":400,"/vaddr":6442795328,"@id":"?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ"}
-{"/rva":746096,"/size":192,"/vaddr":6443197040,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":746112,"/size":192,"/vaddr":6443197056,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":580416,"/size":16,"/vaddr":6443031360,"@id":"?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/procedure_size":46,"/rva":581936,"/size":46,"/vaddr":6443032880,"@id":"NDRCContextMarshall$filt$0"}
 {"/rva":979224,"/size":0,"/vaddr":6443430168,"@id":"RPC_EVENTLOG_ASYNC_HWND_USE_ERR"}

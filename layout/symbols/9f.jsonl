@@ -1,9 +1,9 @@
-{"/rva":772688,"/size":112,"/vaddr":6443223632,"@id":"??0LRPC_CCALL_AVRF@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
+{"/rva":772704,"/size":112,"/vaddr":6443223648,"@id":"??0LRPC_CCALL_AVRF@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
 {"/rva":113520,"/size":2116,"/vaddr":6442564464,"@id":"?DispatchToStubWorker@RPC_INTERFACE@@AEAAJPEAU_RPC_MESSAGE@@IHPEAJ@Z"}
-{"/rva":744956,"/size":124,"/vaddr":6443195900,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
+{"/rva":744972,"/size":124,"/vaddr":6443195916,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
 {"/rva":107968,"/size":16,"/vaddr":6442558912,"@id":"?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"}
 {"/rva":561664,"/size":0,"/vaddr":6443012608,"@id":"?LoadFirewallExtensionInternal@@YAJXZ"}
-{"/rva":813100,"/size":540,"/vaddr":6443264044,"@id":"?NdrpEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
+{"/rva":813116,"/size":540,"/vaddr":6443264060,"@id":"?NdrpEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
 {"/rva":52868,"/size":0,"/vaddr":6442503812,"@id":"?RegisterAuthInfoHelper@RPC_SERVER@@QEAAJPEAGKP6AXPEAX0KPEAPEAXPEAJ@Z1@Z"}
 {"/rva":273444,"/size":60,"/vaddr":6442724388,"@id":"?ResetLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
 {"/rva":1081800,"/size":0,"/vaddr":6443532744,"@id":"?pCachedCellSection@@3PEAVCellSection@@EA"}
@@ -14,9 +14,9 @@
 {"/procedure_size":134,"/rva":97716,"/size":134,"/vaddr":6442548660,"@id":"LRPC_SCALL::SaveClientToken"}
 {"/rva":1078776,"/size":0,"/vaddr":6443529720,"@id":"MgmtAuthorizationFn"}
 {"/procedure_size":89,"/rva":382612,"/size":89,"/vaddr":6442833556,"@id":"NDR_MINICOMPUTE_QUEUE::NewContext"}
-{"/rva":818960,"/size":128,"/vaddr":6443269904,"@id":"NdrDllRegisterProxy"}
+{"/rva":818976,"/size":128,"/vaddr":6443269920,"@id":"NdrDllRegisterProxy"}
 {"/procedure_size":68,"/rva":8080,"/size":68,"/vaddr":6442459024,"@id":"NdrLastAsyncReceive"}
-{"/rva":768064,"/size":96,"/vaddr":6443219008,"@id":"RpcMgmtEpEltInqNextW"}
+{"/rva":768080,"/size":96,"/vaddr":6443219024,"@id":"RpcMgmtEpEltInqNextW"}
 {"/rva":478160,"/size":132,"/vaddr":6442929104,"@id":"RpcSsContextLockExclusive"}
 {"/rva":980608,"/size":0,"/vaddr":6443431552,"@id":"RpcUnregisterEvent"}
 {"/procedure_size":22,"/rva":711421,"/size":22,"/vaddr":6443162365,"@id":"RpcpReportFatalError$filt$0"}

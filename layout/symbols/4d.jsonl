@@ -13,6 +13,6 @@
 {"/procedure_size":32,"/rva":8156,"/size":32,"/vaddr":6442459100,"@id":"NdrAsyncSend"}
 {"/procedure_size":1119,"/rva":412176,"/size":1119,"/vaddr":6442863120,"@id":"NdrUnmarshallHandle"}
 {"/procedure_size":547,"/rva":553244,"/size":547,"/vaddr":6443004188,"@id":"OSF_SCALL::FwFilter"}
-{"/rva":763808,"/size":176,"/vaddr":6443214752,"@id":"RpcBindingInqAuthInfoExA"}
+{"/rva":763824,"/size":176,"/vaddr":6443214768,"@id":"RpcBindingInqAuthInfoExA"}
 {"/rva":911832,"/size":0,"/vaddr":6443362776,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":575168,"/size":32,"/vaddr":6443026112,"@id":"__imp_load_getsockname"}

@@ -1,4 +1,4 @@
-{"/rva":830148,"/size":308,"/vaddr":6443281092,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":830164,"/size":308,"/vaddr":6443281108,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":694808,"/size":156,"/vaddr":6443145752,"@id":"?AbortQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
 {"/rva":328896,"/size":64,"/vaddr":6442779840,"@id":"?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"}
 {"/rva":149568,"/size":0,"/vaddr":6442600512,"@id":"?CO_AddressThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
@@ -11,11 +11,11 @@
 {"/rva":935584,"/size":0,"/vaddr":6443386528,"@id":"?Ndr64EmbeddedFreeRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
 {"/rva":445088,"/size":1456,"/vaddr":6442896032,"@id":"?Ndr64EmbeddedPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"?Ndr64pNoopFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":831936,"/size":112,"/vaddr":6443282880,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":831952,"/size":112,"/vaddr":6443282896,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":580576,"/size":0,"/vaddr":6443031520,"@id":"?PrepareBindingHandle@SVR_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
-{"/rva":782464,"/size":32,"/vaddr":6443233408,"@id":"?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"}
+{"/rva":782480,"/size":32,"/vaddr":6443233424,"@id":"?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"}
 {"/rva":580160,"/size":0,"/vaddr":6443031104,"@id":"?SendReceive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":771116,"/size":264,"/vaddr":6443222060,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
+{"/rva":771132,"/size":264,"/vaddr":6443222076,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
 {"/rva":871400,"/size":184,"/vaddr":6443322344,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
 {"/rva":1052841,"/size":0,"/vaddr":6443503785,"@id":"I_RpcNsBindingSetEntryName"}
 {"/rva":392128,"/size":1840,"/vaddr":6442843072,"@id":"NdrComplexStructBufferSize"}

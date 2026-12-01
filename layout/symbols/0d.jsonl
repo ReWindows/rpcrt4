@@ -11,8 +11,8 @@
 {"/rva":580624,"/size":0,"/vaddr":6443031568,"@id":"AcquireCredentialsHandleW"}
 {"/rva":201840,"/size":64,"/vaddr":6442652784,"@id":"I_RpcIfInqTransferSyntaxes"}
 {"/rva":893152,"/size":624,"/vaddr":6443344096,"@id":"Ndr64pClientMarshal"}
-{"/rva":819216,"/size":128,"/vaddr":6443270160,"@id":"NdrGetBaseInterfaceFromStub"}
-{"/rva":816464,"/size":48,"/vaddr":6443267408,"@id":"NdrPartialIgnoreServerUnmarshall"}
+{"/rva":819232,"/size":128,"/vaddr":6443270176,"@id":"NdrGetBaseInterfaceFromStub"}
+{"/rva":816480,"/size":48,"/vaddr":6443267424,"@id":"NdrPartialIgnoreServerUnmarshall"}
 {"/rva":370464,"/size":80,"/vaddr":6442821408,"@id":"NdrServerCallAll"}
 {"/rva":907808,"/size":80,"/vaddr":6443358752,"@id":"NdrServerSetupNDR64TransferSyntax"}
 {"/rva":264048,"/size":192,"/vaddr":6442714992,"@id":"RpcBindingCopy"}

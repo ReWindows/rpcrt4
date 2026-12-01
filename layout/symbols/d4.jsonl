@@ -12,12 +12,12 @@
 {"/rva":227480,"/size":112,"/vaddr":6442678424,"@id":"?RemoveFromFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
 {"/rva":712220,"/size":84,"/vaddr":6443163164,"@id":"?RpcpGetFileDeviceType@@YAJPEAXPEAK@Z"}
 {"/rva":145208,"/size":56,"/vaddr":6442596152,"@id":"?SetThreadSecurityContext@@YAJPEAVSECURITY_CONTEXT@@@Z"}
-{"/rva":747488,"/size":28,"/vaddr":6443198432,"@id":"?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"}
+{"/rva":747504,"/size":28,"/vaddr":6443198448,"@id":"?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"}
 {"/rva":20480,"/size":56,"/vaddr":6442471424,"@id":"?TCP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
 {"/rva":1080560,"/size":0,"/vaddr":6443531504,"@id":"?gBufferCache2@@3PEAVBCache2@@EA"}
 {"/rva":278952,"/size":712,"/vaddr":6442729896,"@id":"BindToEpMapper"}
 {"/rva":119584,"/size":112,"/vaddr":6442570528,"@id":"DispatchToStubInCNoAvrf"}
-{"/rva":761200,"/size":240,"/vaddr":6443212144,"@id":"I_RpcRecordCalloutFailure"}
+{"/rva":761216,"/size":240,"/vaddr":6443212160,"@id":"I_RpcRecordCalloutFailure"}
 {"/rva":717504,"/size":16,"/vaddr":6443168448,"@id":"I_RpcVerifierCorruptionExpected"}
 {"/procedure_size":369,"/rva":461488,"/size":369,"/vaddr":6442912432,"@id":"Ndr64TopLevelPointerBufferSize"}
 {"/rva":531568,"/size":144,"/vaddr":6442982512,"@id":"RpcServerInterfaceGroupCreateW"}

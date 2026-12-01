@@ -10,7 +10,7 @@
 {"/rva":15836,"/size":532,"/vaddr":6442466780,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"?ProcessResponse@CALL@@UEAAXH@Z"}
 {"/rva":697032,"/size":96,"/vaddr":6443147976,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":770704,"/size":64,"/vaddr":6443221648,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
+{"/rva":770720,"/size":64,"/vaddr":6443221664,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
 {"/procedure_size":633,"/rva":91732,"/size":633,"/vaddr":6442542676,"@id":"LRPC_SASSOCIATION::GetClientName"}
 {"/rva":542656,"/size":140,"/vaddr":6442993600,"@id":"NdrpGetProcFormatString"}
 {"/rva":580624,"/size":0,"/vaddr":6443031568,"@id":"SealMessage"}

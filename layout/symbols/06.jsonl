@@ -3,8 +3,8 @@
 {"/rva":286128,"/size":48,"/vaddr":6442737072,"@id":"?GetCallStatus@LRPC_FAST_BINDING_HANDLE@@UEAAJXZ"}
 {"/rva":418832,"/size":0,"/vaddr":6442869776,"@id":"?Ndr64EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/rva":865680,"/size":64,"/vaddr":6443316624,"@id":"?Ndr64SupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":820460,"/size":88,"/vaddr":6443271404,"@id":"?NdrpCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/rva":760060,"/size":132,"/vaddr":6443211004,"@id":"?StripComputerNameIfRedundant@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/rva":820476,"/size":88,"/vaddr":6443271420,"@id":"?NdrpCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":760076,"/size":132,"/vaddr":6443211020,"@id":"?StripComputerNameIfRedundant@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":258416,"/size":40,"/vaddr":6442709360,"@id":"?ThreadPoolInvokeCallback@LRPC_CLIENT_IO@@SAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":859792,"/size":208,"/vaddr":6443310736,"@id":"?WS_ServerAbortListen@@YAXPEAX@Z"}
 {"/procedure_size":209,"/rva":46400,"/size":209,"/vaddr":6442497344,"@id":"InitializeRpcProtocolLrpc"}

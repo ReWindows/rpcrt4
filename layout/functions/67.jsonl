@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":717504,"/size":16,"@id":"?I_RpcVerifierCorruptionExpected@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178784,"/size":14,"@id":"?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193612,"/size":52,"@id":"?IsNamedPipeTransport@DCE_BINDING@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776528,"/size":128,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776544,"/size":128,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":196880,"/size":74,"@id":"?ObjectUuidCompose@DCE_BINDING@@QEAAPEAGPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":64964,"/size":472,"@id":"?TestAndAddNotification@NotificationSubscriptionInformation@@QEAAXW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAVSCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68908,"/size":256,"@id":"?UnsubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@PEAK@Z"}

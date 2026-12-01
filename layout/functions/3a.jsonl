@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":712940,"/size":84,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32984,"/size":120,"@id":"??_H@YAXPEAX_KHP6APEAX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775808,"/size":48,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775824,"/size":48,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93204,"/size":173,"@id":"?DeleteCausalFlowEntry@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307604,"/size":68,"@id":"?GetShutdownError@LRPC_CASSOCIATION@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436480,"/size":1039,"@id":"?Ndr64ComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}

@@ -6,7 +6,7 @@
 {"/rva":208212,"/size":188,"/vaddr":6442659156,"@id":"?DereferenceToken@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z"}
 {"/rva":78264,"/size":0,"/vaddr":6442529208,"@id":"?EnumerateAndCallEachAssociation@LRPC_ADDRESS@@AEAAXW4AssociationCallbackType@1@PEAX@Z"}
 {"/rva":46280,"/size":0,"/vaddr":6442497224,"@id":"?Find@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@QEAAPEAVOBJECT_ENTRY@@AEAVRPC_UUID@@@Z"}
-{"/rva":795408,"/size":32,"/vaddr":6443246352,"@id":"?FwRtEnableUmFilteringForInterface@@YAXPEAU_GUID@@@Z"}
+{"/rva":795424,"/size":32,"/vaddr":6443246368,"@id":"?FwRtEnableUmFilteringForInterface@@YAXPEAU_GUID@@@Z"}
 {"/rva":221988,"/size":0,"/vaddr":6442672932,"@id":"?GetDefaultLevel@@YAHXZ"}
 {"/rva":546696,"/size":0,"/vaddr":6442997640,"@id":"?InitializeServerSideCellHeapIfNecessary@@YAJXZ"}
 {"/rva":1081208,"/size":0,"/vaddr":6443532152,"@id":"?NTLMCallsReceived@@3KA"}
@@ -16,9 +16,9 @@
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"?NotifyPreStateChange@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"?NullAddressChangeFn@@YAXPEAX@Z"}
 {"/rva":928016,"/size":0,"/vaddr":6443378960,"@id":"?NullContext@@3VWIRE_CONTEXT@@B"}
-{"/rva":793072,"/size":208,"/vaddr":6443244016,"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":793088,"/size":208,"/vaddr":6443244032,"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":268368,"/size":0,"/vaddr":6442719312,"@id":"?RpcpConvertToLongRunning@@YAJXZ"}
-{"/rva":857712,"/size":32,"/vaddr":6443308656,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
+{"/rva":857728,"/size":32,"/vaddr":6443308672,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
 {"/rva":740188,"/size":116,"/vaddr":6443191132,"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
 {"/procedure_size":171,"/rva":537496,"/size":171,"/vaddr":6442988440,"@id":"Ndr64pCommonTypeHeaderMarshall"}
 {"/procedure_size":522,"/rva":496304,"/size":522,"/vaddr":6442947248,"@id":"NdrComplexStructComputeConformanceSetup"}

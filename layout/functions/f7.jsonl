@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":310688,"/size":24,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":866176,"/size":32,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":131936,"/size":32,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747620,"/size":156,"@id":"?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747636,"/size":156,"@id":"?TurnOnOffKeepAlives@OSF_SCONNECTION@@QEAAJHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":560412,"/size":34,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475760,"/size":160,"@id":"MesDecodeIncrementalHandleCreate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406608,"/size":144,"@id":"NdrSimpleStructMemorySize"}

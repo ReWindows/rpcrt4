@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":263072,"/size":486,"@id":"?PerformGarbageCollection@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":545056,"/size":32,"@id":"?PnpNotify@OSF_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291352,"/size":24,"@id":"?ReferenceCredentials@CLIENT_AUTH_INFO@@QEBAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794008,"/size":208,"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794024,"/size":208,"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":110744,"/size":146,"@id":"?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819440,"/size":80,"@id":"NdrProxyFreeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819456,"/size":80,"@id":"NdrProxyFreeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397360,"/size":288,"@id":"NdrSimpleStructUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531264,"/size":132,"@id":"RpcBindingInqAuthClientExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756068,"/size":316,"@id":"Template_zzzqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756084,"/size":316,"@id":"Template_zzzqqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584078,"/size":85,"@id":"`Ndr64pEnquePointerBufferSize'::`1'::fin$0"}

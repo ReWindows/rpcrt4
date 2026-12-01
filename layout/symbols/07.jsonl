@@ -6,12 +6,12 @@
 {"/rva":580640,"/size":16,"/vaddr":6443031584,"@id":"?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
 {"/rva":706032,"/size":28,"/vaddr":6443156976,"@id":"?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":729732,"/size":92,"/vaddr":6443180676,"@id":"?KeepConnectionOnAccessDenied@OSF_CCONNECTION@@QEAAHXZ"}
-{"/rva":801696,"/size":112,"/vaddr":6443252640,"@id":"?LrpcRetryEpResolve@@YAXPEAX@Z"}
+{"/rva":801712,"/size":112,"/vaddr":6443252656,"@id":"?LrpcRetryEpResolve@@YAXPEAX@Z"}
 {"/rva":486288,"/size":0,"/vaddr":6442937232,"@id":"?NdrpConformantArrayMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/rva":852260,"/size":1042,"/vaddr":6443303204,"@id":"?NdrpReadPipeElementsFromBuffer@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAPEAEJPEAJ@Z"}
+{"/rva":852276,"/size":1042,"/vaddr":6443303220,"@id":"?NdrpReadPipeElementsFromBuffer@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAPEAEJPEAJ@Z"}
 {"/rva":57784,"/size":116,"/vaddr":6442508728,"@id":"?RegisterAuthInformation@RPC_SERVER@@QEAAJPEAGKP6AXPEAX0KPEAPEAXPEAJ@Z1@Z"}
 {"/rva":48212,"/size":44,"/vaddr":6442499156,"@id":"?RemoveAssociation@OSF_ADDRESS@@QEAAPEAVOSF_ASSOCIATION@@HPEAV2@@Z"}
-{"/rva":775044,"/size":196,"/vaddr":6443225988,"@id":"?SignalBrokenFlow@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BASE_CCALL@@@Z"}
+{"/rva":775060,"/size":196,"/vaddr":6443226004,"@id":"?SignalBrokenFlow@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BASE_CCALL@@@Z"}
 {"/rva":141728,"/size":316,"/vaddr":6442592672,"@id":"?TransFreeBuffer@OSF_SCONNECTION@@UEAAXPEAX@Z"}
 {"/rva":31948,"/size":104,"/vaddr":6442482892,"@id":"?UTIL_WaitForSyncIO@@YAKPEAU_OVERLAPPED@@HK@Z"}
 {"/rva":53356,"/size":276,"/vaddr":6442504300,"@id":"?WaitForStopServerListening@RPC_SERVER@@QEAAJXZ"}
@@ -23,4 +23,4 @@
 {"/rva":567536,"/size":96,"/vaddr":6443018480,"@id":"RpcServerUseProtseqEpA"}
 {"/rva":910768,"/size":0,"/vaddr":6443361712,"@id":"__imp_RtlValidSecurityDescriptor"}
 {"/rva":576288,"/size":144,"/vaddr":6443027232,"@id":"__tailMerge_api_ms_win_security_sddl_l1_1_0_dll"}
-{"/procedure_size":85,"/rva":809068,"/size":85,"/vaddr":6443260012,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/procedure_size":85,"/rva":809084,"/size":85,"/vaddr":6443260028,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

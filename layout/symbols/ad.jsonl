@@ -5,7 +5,7 @@
 {"/rva":1080544,"/size":0,"/vaddr":6443531488,"@id":"?gLoadableTransport@@3PEAVLOADABLE_TRANSPORT@@EA"}
 {"/rva":500336,"/size":160,"/vaddr":6442951280,"@id":"NdrFixedArrayMemorySize"}
 {"/procedure_size":104,"/rva":42964,"/size":104,"/vaddr":6442493908,"@id":"ReadPolicySettings"}
-{"/rva":842912,"/size":48,"/vaddr":6443293856,"@id":"RpcSmDisableAllocate"}
+{"/rva":842928,"/size":48,"/vaddr":6443293872,"@id":"RpcSmDisableAllocate"}
 {"/rva":1063988,"/size":0,"/vaddr":6443514932,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-2-0"}
 {"/rva":1134664,"/size":0,"/vaddr":6443585608,"@id":"__imp_SspiCopyAuthIdentity"}
 {"/rva":909808,"/size":0,"/vaddr":6443360752,"@id":"api-ms-win-core-processenvironment-l1-2-0_NULL_THUNK_DATA"}

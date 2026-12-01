@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176112,"/size":37,"@id":"?GetCallSecurityContext@OSF_CCALL@@QEAAPEAVCSECURITY_CONTEXT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34912,"/size":160,"@id":"?NMP_FreePipeInstance@@YAXPEAUNMP_ADDRESS@@PEAVNMP_PIPE_INSTANCE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233476,"/size":104,"@id":"?NdrpExprGetVar@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772384,"/size":48,"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772400,"/size":48,"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735156,"/size":572,"@id":"?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":860320,"/size":96,"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530704,"/size":128,"@id":"I_RpcBindingSetPrivateOption"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816512,"/size":336,"@id":"NdrServerContextNewUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816528,"/size":336,"@id":"NdrServerContextNewUnmarshall"}

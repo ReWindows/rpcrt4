@@ -1,4 +1,4 @@
-{"/rva":772532,"/size":156,"/vaddr":6443223476,"@id":"??1CellHeap@@QEAA@XZ"}
+{"/rva":772548,"/size":156,"/vaddr":6443223492,"@id":"??1CellHeap@@QEAA@XZ"}
 {"/rva":978024,"/size":0,"/vaddr":6443428968,"@id":"??_7NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":980088,"/size":0,"/vaddr":6443431032,"@id":"??_C@_0BL@HGKMGNIL@Server2003NegotiateDisable?$AA@"}
 {"/rva":981768,"/size":0,"/vaddr":6443432712,"@id":"??_C@_0BN@GIKGPADP@pMemory?3?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?$CFp?6?$AA@"}
@@ -15,9 +15,9 @@
 {"/procedure_size":333,"/rva":86700,"/size":333,"/vaddr":6442537644,"@id":"LRPC_SASSOCIATION::FindOrCreateCausalFlow"}
 {"/rva":459184,"/size":176,"/vaddr":6442910128,"@id":"MIDL_user_allocate"}
 {"/procedure_size":1707,"/rva":442256,"/size":1707,"/vaddr":6442893200,"@id":"Ndr64ComplexStructBufferSize"}
-{"/rva":814592,"/size":96,"/vaddr":6443265536,"@id":"NdrClientContextUnmarshall"}
+{"/rva":814608,"/size":96,"/vaddr":6443265552,"@id":"NdrClientContextUnmarshall"}
 {"/procedure_size":295,"/rva":118996,"/size":295,"/vaddr":6442569940,"@id":"RPC_INTERFACE::DoSyncSecurityCallback"}
-{"/rva":742304,"/size":144,"/vaddr":6443193248,"@id":"RpcBindingInqOption"}
+{"/rva":742320,"/size":144,"/vaddr":6443193264,"@id":"RpcBindingInqOption"}
 {"/rva":529760,"/size":116,"/vaddr":6442980704,"@id":"RpcServerUnregisterIfEx"}
 {"/rva":176496,"/size":468,"/vaddr":6442627440,"@id":"RpcStringBindingParseA"}
 {"/rva":910680,"/size":0,"/vaddr":6443361624,"@id":"__imp_wcstoul"}

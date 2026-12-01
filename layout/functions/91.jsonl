@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":703632,"/size":56,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS_AVRF@@EEAAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113164,"/size":338,"@id":"?InterfaceExported@RPC_INTERFACE@@QEAAJPEAU_UUID_VECTOR@@PEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456760,"/size":383,"@id":"?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792304,"/size":256,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792320,"/size":256,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":531116,"/size":79,"@id":"?SetStackSize@RPC_THREAD_POOL@@SAJ_K0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741744,"/size":128,"@id":"I_RpcBindingInqMarshalledTargetInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713520,"/size":48,"@id":"I_RpcMgmtEnableDedicatedThreadPool"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240304,"/size":80,"@id":"NdrVaryingArrayFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820192,"/size":144,"@id":"NdrpCreateProxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820208,"/size":144,"@id":"NdrpCreateProxy"}

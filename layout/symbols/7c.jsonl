@@ -1,7 +1,7 @@
 {"/rva":926592,"/size":0,"/vaddr":6443377536,"@id":"??_7LRPC_FAST_BINDING_HANDLE@@6B@"}
 {"/rva":982384,"/size":0,"/vaddr":6443433328,"@id":"??_C@_1BI@FCMLLAGN@?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd?$AA?4?$AA?$CF?$AAd?$AA?$AA@"}
 {"/rva":159540,"/size":0,"/vaddr":6442610484,"@id":"?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIPEAHK@Z"}
-{"/rva":779428,"/size":144,"/vaddr":6443230372,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
+{"/rva":779444,"/size":144,"/vaddr":6443230388,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
 {"/rva":718320,"/size":0,"/vaddr":6443169264,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
 {"/rva":186768,"/size":0,"/vaddr":6442637712,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/rva":199976,"/size":68,"/vaddr":6442650920,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}

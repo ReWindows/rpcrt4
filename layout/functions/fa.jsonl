@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":468432,"/size":1056,"@id":"?Ndr64ConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499680,"/size":172,"@id":"?Ndr64ContextHandleInitialize@@YAPEAU<unnamed-type-NDR_SCONTEXT>@@PEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73024,"/size":160,"@id":"?NdrFullPointerInsertRefId@@YAXPEAU_FULL_PTR_XLAT_TABLES@@KPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835296,"/size":256,"@id":"?NdrVaryingArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835312,"/size":256,"@id":"?NdrVaryingArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250592,"/size":111,"@id":"?NdrpInitUserMarshalCB@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEW4_USER_MARSHAL_CB_TYPE@@PEAU_USER_MARSHAL_CB@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514588,"/size":195,"@id":"?RpcpLookupAccountNameDirect@@YAJPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857744,"/size":48,"@id":"?RpcpTestThreadHoldsParentLock@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857760,"/size":48,"@id":"?RpcpTestThreadHoldsParentLock@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359840,"/size":768,"@id":"?SetAsyncHandle@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25200,"/size":1452,"@id":"?TCPOrHTTP_Open@@YAJPEAVWS_CONNECTION@@PEAGGIIIPEAVTCPResolverHint@@HKHP6AJ11K@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760192,"/size":112,"@id":"?TrimEEInfoToLength@@YAX_KPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":761120,"/size":80,"@id":"?UnpickleEEInfoFromBuffer@@YAXPEAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760208,"/size":112,"@id":"?TrimEEInfoToLength@@YAX_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761136,"/size":80,"@id":"?UnpickleEEInfoFromBuffer@@YAXPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258544,"/size":1424,"@id":"NdrpServerOutInit"}

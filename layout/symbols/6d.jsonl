@@ -4,7 +4,7 @@
 {"/rva":48624,"/size":0,"/vaddr":6442499568,"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ"}
 {"/rva":729244,"/size":40,"/vaddr":6443180188,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
 {"/rva":432672,"/size":2280,"/vaddr":6442883616,"@id":"?Ndr64SimpleStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":821380,"/size":284,"/vaddr":6443272324,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":821396,"/size":284,"/vaddr":6443272340,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":28004,"/size":0,"/vaddr":6442478948,"@id":"?NextAddress@IP_ADDRESS_RESOLVER@@QEAAJPEAUsockaddr_storage@@@Z"}
 {"/rva":346724,"/size":0,"/vaddr":6442797668,"@id":"?SetActivityIDFromThread@CALL@@QEAAXXZ"}
 {"/procedure_size":506,"/rva":196960,"/size":506,"/vaddr":6442647904,"@id":"DCE_BINDING::DCE_BINDING"}

@@ -5,14 +5,14 @@
 {"/rva":502888,"/size":136,"/vaddr":6442953832,"@id":"?AlpcInitializePortAttributesClient@@YAXW4_SECURITY_IMPERSONATION_LEVEL@@EEW4_LrpcWakePolicy@@PEAU_ALPC_PORT_ATTRIBUTES@@@Z"}
 {"/rva":700912,"/size":720,"/vaddr":6443151856,"@id":"?AsyncPipeSend@LRPC_SCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":580368,"/size":0,"/vaddr":6443031312,"@id":"?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"}
-{"/rva":809456,"/size":32,"/vaddr":6443260400,"@id":"?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":809472,"/size":32,"/vaddr":6443260416,"@id":"?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":17664,"/size":56,"/vaddr":6442468608,"@id":"?DuplicateAuthIdentity@@YAPEAXPEAX@Z"}
 {"/rva":712064,"/size":0,"/vaddr":6443163008,"@id":"?I_RpcFixTransferSyntax@@YAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":865168,"/size":80,"/vaddr":6443316112,"@id":"?Ndr64TopLevelPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":119696,"/size":1136,"/vaddr":6442570640,"@id":"?Ndr64UnmarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":854480,"/size":128,"/vaddr":6443305424,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":854496,"/size":128,"/vaddr":6443305440,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":709612,"/size":80,"/vaddr":6443160556,"@id":"?RecordCausalFlowOOMDispatchFailure@LRPC_SCAUSAL_FLOW@@QEAAHK@Z"}
-{"/rva":689984,"/size":244,"/vaddr":6443140928,"@id":"?SendDeferredReply@LRPC_SCALL@@QEAAXXZ"}
+{"/rva":689988,"/size":244,"/vaddr":6443140932,"@id":"?SendDeferredReply@LRPC_SCALL@@QEAAXXZ"}
 {"/rva":713568,"/size":16,"/vaddr":6443164512,"@id":"I_RpcServerInqAddressChangeFn"}
 {"/procedure_size":111,"/rva":505744,"/size":111,"/vaddr":6442956688,"@id":"NdrpConformantArrayBufferSize"}
 {"/procedure_size":235,"/rva":174316,"/size":235,"/vaddr":6442625260,"@id":"OSF_CCALL::ActivateCallWithoutConnection"}

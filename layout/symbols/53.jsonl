@@ -1,9 +1,9 @@
 {"/rva":218036,"/size":64,"/vaddr":6442668980,"@id":"??0SECURITY_CREDENTIALS@@QEAA@XZ"}
-{"/rva":689088,"/size":112,"/vaddr":6443140032,"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ"}
+{"/rva":689092,"/size":112,"/vaddr":6443140036,"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ"}
 {"/rva":713024,"/size":112,"/vaddr":6443163968,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
 {"/rva":219636,"/size":0,"/vaddr":6442670580,"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/rva":340784,"/size":944,"/vaddr":6442791728,"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":845024,"/size":208,"/vaddr":6443295968,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":845040,"/size":208,"/vaddr":6443295984,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":129680,"/size":0,"/vaddr":6442580624,"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/rva":717828,"/size":60,"/vaddr":6443168772,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
 {"/rva":1080904,"/size":0,"/vaddr":6443531848,"@id":"?ObjectTable@@3PEAV?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@EA"}
@@ -14,7 +14,7 @@
 {"/rva":1080368,"/size":0,"/vaddr":6443531312,"@id":"Microsoft_Windows_Networking_ProviderId"}
 {"/procedure_size":183,"/rva":153052,"/size":183,"/vaddr":6442603996,"@id":"NMP_FlushPipe"}
 {"/procedure_size":14,"/rva":167720,"/size":14,"/vaddr":6442618664,"@id":"QUEUE::~QUEUE"}
-{"/rva":762928,"/size":816,"/vaddr":6443213872,"@id":"RpcBindingCreateA"}
+{"/rva":762944,"/size":816,"/vaddr":6443213888,"@id":"RpcBindingCreateA"}
 {"/rva":1063768,"/size":0,"/vaddr":6443514712,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":911464,"/size":0,"/vaddr":6443362408,"@id":"__imp_NtQueryValueKey"}
 {"/rva":911672,"/size":0,"/vaddr":6443362616,"@id":"__imp_RtlUnicodeToMultiByteN"}

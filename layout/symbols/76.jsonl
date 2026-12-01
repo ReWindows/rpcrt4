@@ -1,9 +1,9 @@
 {"/rva":369200,"/size":0,"/vaddr":6442820144,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":921424,"/size":0,"/vaddr":6443372368,"@id":"??_C@_1BM@CIMLCBOE@?$AAR?$AAP?$AAC?$AA?5?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe?$AA?$AA@"}
-{"/rva":742624,"/size":0,"/vaddr":6443193568,"@id":"??_EOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":742640,"/size":0,"/vaddr":6443193584,"@id":"??_EOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":171236,"/size":1224,"/vaddr":6442622180,"@id":"?ActuallyProcessPDU@OSF_CCALL@@AEAAJPEAUrpcconn_common@@IPEAU_RPC_MESSAGE@@HPEAH@Z"}
-{"/rva":768832,"/size":416,"/vaddr":6443219776,"@id":"?ConvertAuthIdentity@@YAPEAU_SEC_WINNT_AUTH_IDENTITY_W@@PEAU_SEC_WINNT_AUTH_IDENTITY_A@@@Z"}
-{"/rva":757400,"/size":84,"/vaddr":6443208344,"@id":"?DuplicatePrivateString@@YAJPEAUtagEEAString@@0@Z"}
+{"/rva":768848,"/size":416,"/vaddr":6443219792,"@id":"?ConvertAuthIdentity@@YAPEAU_SEC_WINNT_AUTH_IDENTITY_W@@PEAU_SEC_WINNT_AUTH_IDENTITY_A@@@Z"}
+{"/rva":757416,"/size":84,"/vaddr":6443208360,"@id":"?DuplicatePrivateString@@YAJPEAUtagEEAString@@0@Z"}
 {"/rva":272944,"/size":500,"/vaddr":6442723888,"@id":"?FreeOldLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
 {"/rva":554384,"/size":0,"/vaddr":6443005328,"@id":"?GetAuthorizationContext@OSF_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"}
 {"/rva":130480,"/size":0,"/vaddr":6442581424,"@id":"?GetBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
@@ -14,7 +14,7 @@
 {"/rva":488528,"/size":96,"/vaddr":6442939472,"@id":"?NdrSupplementUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/rva":535908,"/size":0,"/vaddr":6442986852,"@id":"?NdrpWritePicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@PEAE_K@Z"}
 {"/rva":286320,"/size":1712,"/vaddr":6442737264,"@id":"?NegotiateTransferSyntax@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":746960,"/size":68,"/vaddr":6443197904,"@id":"?SendFault@OSF_SCALL@@QEAAXJH@Z"}
+{"/rva":746976,"/size":68,"/vaddr":6443197920,"@id":"?SendFault@OSF_SCALL@@QEAAXJH@Z"}
 {"/rva":30144,"/size":0,"/vaddr":6442481088,"@id":"?WS_Close@@YAJPEAXH@Z"}
 {"/rva":17120,"/size":464,"/vaddr":6442468064,"@id":"I_RpcBindingCreateNP"}
 {"/procedure_size":356,"/rva":328532,"/size":356,"/vaddr":6442779476,"@id":"LRPC_BINDING_HANDLE::FindOrCreateCausalFlow"}
