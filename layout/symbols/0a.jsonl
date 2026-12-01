@@ -1,16 +1,18 @@
-{"/rva":738976,"/size":0,"/vaddr":6443189920,"@id":"??_ELRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
-{"/rva":437056,"/size":32,"/vaddr":6442888000,"@id":"?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"}
-{"/rva":771640,"/size":196,"/vaddr":6443222584,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
-{"/rva":676564,"/size":32,"/vaddr":6443127508,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
-{"/rva":867840,"/size":80,"/vaddr":6443318784,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":391252,"/size":0,"/vaddr":6442842196,"@id":"?NdrpReadPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
-{"/rva":1085328,"/size":0,"/vaddr":6443536272,"@id":"?pNdrOleExtensionsTable@@3PEBU_NDROLE_EXTENSION_ROUTINES_TABLE@@EB"}
-{"/rva":430064,"/size":188,"/vaddr":6442881008,"@id":"I_RpcAsyncAbortCall"}
-{"/rva":308688,"/size":24,"/vaddr":6442759632,"@id":"I_RpcLogEvent"}
-{"/procedure_size":523,"/rva":235504,"/size":523,"/vaddr":6442686448,"@id":"LRPC_BINDING_HANDLE::PrepareBindingHandle"}
-{"/procedure_size":323,"/rva":248560,"/size":323,"/vaddr":6442699504,"@id":"LRPC_CCALL::`scalar deleting destructor'"}
-{"/procedure_size":461,"/rva":379924,"/size":461,"/vaddr":6442830868,"@id":"NdrSaveContextHandle"}
-{"/procedure_size":211,"/rva":443328,"/size":211,"/vaddr":6442894272,"@id":"OSF_SCONNECTION::TransAsyncSend"}
-{"/rva":302720,"/size":80,"/vaddr":6442753664,"@id":"RpcServerTestCancel"}
-{"/procedure_size":34,"/rva":425312,"/size":34,"/vaddr":6442876256,"@id":"WAITABLE_INTERLOCKED_INTEGER::Decrement"}
-{"/rva":955600,"/size":0,"/vaddr":6443406544,"@id":"__imp_NtCreateWnfStateName"}
+{"/rva":758496,"/size":0,"/vaddr":6443209440,"@id":"??_ELRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
+{"/rva":476536,"/size":72,"/vaddr":6442927480,"@id":"?EnsureCoalescedTimer_SetTimer@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@2@AEA_N_J@Z"}
+{"/rva":442480,"/size":32,"/vaddr":6442893424,"@id":"?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"}
+{"/rva":791244,"/size":196,"/vaddr":6443242188,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
+{"/rva":694492,"/size":32,"/vaddr":6443145436,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
+{"/rva":886880,"/size":80,"/vaddr":6443337824,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":386868,"/size":0,"/vaddr":6442837812,"@id":"?NdrpReadPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
+{"/rva":1109728,"/size":0,"/vaddr":6443560672,"@id":"?pNdrOleExtensionsTable@@3PEBU_NDROLE_EXTENSION_ROUTINES_TABLE@@EB"}
+{"/rva":427088,"/size":188,"/vaddr":6442878032,"@id":"I_RpcAsyncAbortCall"}
+{"/rva":225904,"/size":24,"/vaddr":6442676848,"@id":"I_RpcLogEvent"}
+{"/procedure_size":523,"/rva":263296,"/size":523,"/vaddr":6442714240,"@id":"LRPC_BINDING_HANDLE::PrepareBindingHandle"}
+{"/procedure_size":323,"/rva":276352,"/size":323,"/vaddr":6442727296,"@id":"LRPC_CCALL::`scalar deleting destructor'"}
+{"/procedure_size":745,"/rva":328480,"/size":745,"/vaddr":6442779424,"@id":"Ndr64SimpleStructMarshall"}
+{"/procedure_size":461,"/rva":375380,"/size":461,"/vaddr":6442826324,"@id":"NdrSaveContextHandle"}
+{"/procedure_size":211,"/rva":448752,"/size":211,"/vaddr":6442899696,"@id":"OSF_SCONNECTION::TransAsyncSend"}
+{"/rva":246816,"/size":80,"/vaddr":6442697760,"@id":"RpcServerTestCancel"}
+{"/procedure_size":34,"/rva":422384,"/size":34,"/vaddr":6442873328,"@id":"WAITABLE_INTERLOCKED_INTEGER::Decrement"}
+{"/rva":975472,"/size":0,"/vaddr":6443426416,"@id":"__imp_NtCreateWnfStateName"}

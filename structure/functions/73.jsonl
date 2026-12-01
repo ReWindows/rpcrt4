@@ -1,5 +1,6 @@
 {"@id":"??1LRPC_CASSOCIATION@@UEAA@XZ","symbol_ids":["??1LRPC_CASSOCIATION@@UEAA@XZ","LRPC_CASSOCIATION::~LRPC_CASSOCIATION"]}
 {"@id":"??_ELRPC_SCALL_AVRF@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_SCALL_AVRF@@UEAAPEAXI@Z","??_GLRPC_SCALL_AVRF@@UEAAPEAXI@Z"]}
+{"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","symbol_ids":["??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"]}
 {"@id":"??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z","symbol_ids":["??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z"]}
 {"@id":"??_GOsfCCallSequence@@QEAAPEAXI@Z","symbol_ids":["??_GOsfCCallSequence@@QEAAPEAXI@Z"]}
 {"@id":"?FindActiveCall@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCALL@@_KW4tagActiveCallTypes@@@Z","symbol_ids":["?FindActiveCall@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCALL@@_KW4tagActiveCallTypes@@@Z","LRPC_SASSOCIATION::FindActiveCall"]}
@@ -8,7 +9,7 @@
 {"@id":"?IssueCallStatusChangeNotification@SCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z","symbol_ids":["?IssueCallStatusChangeNotification@SCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z","SCALL::IssueCallStatusChangeNotification"]}
 {"@id":"?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?Ndr64UserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","symbol_ids":["?Ndr64UserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","Ndr64UserMarshalMarshall"]}
-{"@id":"?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z","symbol_ids":["?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"]}
+{"@id":"?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z","symbol_ids":["?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z","NdrpPointerUnmarshall"]}
 {"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","symbol_ids":["?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"]}
 {"@id":"?NdrpRangeMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpRangeMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z","symbol_ids":["?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"]}

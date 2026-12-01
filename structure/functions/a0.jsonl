@@ -1,4 +1,5 @@
-{"@id":"??1OSF_SCONNECTION@@UEAA@XZ","symbol_ids":["??1OSF_SCONNECTION@@UEAA@XZ"]}
+{"@id":"??1OSF_SCONNECTION@@UEAA@XZ","symbol_ids":["??1OSF_SCONNECTION@@UEAA@XZ","OSF_SCONNECTION::~OSF_SCONNECTION"]}
+{"@id":"?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ","symbol_ids":["?Destroy@SemaphoreValue@details_abi@wil@@QEAAXXZ"]}
 {"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z","symbol_ids":["?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"]}
 {"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z","symbol_ids":["?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z","OSF_CASSOCIATION::LockAssocGroupId"]}
 {"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z","symbol_ids":["?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"]}

@@ -1,4 +1,3 @@
-{"@id":"??_GSSECURITY_CONTEXT@@IEAAPEAXI@Z","symbol_ids":["??_GSSECURITY_CONTEXT@@IEAAPEAXI@Z"]}
 {"@id":"?Delete@SIMPLE_DICT@@QEAAPEAXI@Z","symbol_ids":["?Delete@SIMPLE_DICT@@QEAAPEAXI@Z"]}
 {"@id":"?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ","symbol_ids":["?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ"]}
 {"@id":"?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ","symbol_ids":["?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ"]}
@@ -7,6 +6,5 @@
 {"@id":"?IsEqual@RPC_HTTP_RDR_DATA@@QEAAHPEBV1@@Z","symbol_ids":["?IsEqual@RPC_HTTP_RDR_DATA@@QEAAHPEBV1@@Z"]}
 {"@id":"?Ndr64ConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","symbol_ids":["?Ndr64ConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"]}
 {"@id":"?NdrpValidateMesHandleReturnStatus@@YAJPEAU_MIDL_ES_MESSAGE_EX@@@Z","symbol_ids":["?NdrpValidateMesHandleReturnStatus@@YAJPEAU_MIDL_ES_MESSAGE_EX@@@Z"]}
-{"@id":"Feature_Servicing_RpcBufferAuditing__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_RpcBufferAuditing__private_IsEnabledDeviceUsage"]}
 {"@id":"NdrCStdStubBuffer2_Release","symbol_ids":["NdrCStdStubBuffer2_Release"]}
 {"@id":"`Ndr64MesTypeDecode'::`1'::fin$1","symbol_ids":["`Ndr64MesTypeDecode'::`1'::fin$1"]}

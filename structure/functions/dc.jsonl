@@ -8,4 +8,3 @@
 {"@id":"I_RpcBindingIsClientLocal","symbol_ids":["I_RpcBindingIsClientLocal"]}
 {"@id":"RpcSmEnableAllocate","symbol_ids":["RpcSmEnableAllocate"]}
 {"@id":"wcscmp","symbol_ids":["wcscmp"]}
-{"@id":"wil_details_StagingConfig_Load","symbol_ids":["wil_details_StagingConfig_Load"]}

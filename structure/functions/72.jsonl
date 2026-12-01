@@ -1,7 +1,7 @@
 {"@id":"??1CellHeap@@QEAA@XZ","symbol_ids":["??1CellHeap@@QEAA@XZ"]}
 {"@id":"?FixupFloorForMac@@YAJPEAE0@Z","symbol_ids":["?FixupFloorForMac@@YAJPEAE0@Z"]}
 {"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z","symbol_ids":["?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z"]}
-{"@id":"?Ndr64SimpleStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64SimpleStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?Ndr64SimpleStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64SimpleStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64SimpleStructMarshall"]}
 {"@id":"?Ndr64pCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","symbol_ids":["?Ndr64pCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","Ndr64pCommonTypeHeaderUnmarshall"]}
 {"@id":"?ProcessCausalFlowGapThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z","symbol_ids":["?ProcessCausalFlowGapThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"]}
 {"@id":"?ReleaseCacheEntry@LRPC_SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z","symbol_ids":["?ReleaseCacheEntry@LRPC_SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z","LRPC_SCALL::ReleaseCacheEntry"]}
