@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":439760,"/size":243,"@id":"?GenerateSectionName@@YAXPEAGHKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829216,"/size":156,"@id":"?NdrpPipeElementBufferSize@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456924,"/size":48,"@id":"?ReleasePartialReceiveReserveIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":405748,"/size":176,"@id":"?RemoveConnection@OSF_ASSOCIATION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":429352,"/size":72,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":460676,"/size":124,"@id":"NDRCCopyContextHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439920,"/size":243,"@id":"?GenerateSectionName@@YAXPEAGHKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829424,"/size":156,"@id":"?NdrpPipeElementBufferSize@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457084,"/size":48,"@id":"?ReleasePartialReceiveReserveIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405908,"/size":176,"@id":"?RemoveConnection@OSF_ASSOCIATION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429512,"/size":72,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460836,"/size":124,"@id":"NDRCCopyContextHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192352,"/size":160,"@id":"NdrUserMarshalFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":480674,"/size":18,"@id":"__imp_load_AuthzInitializeContextFromAuthzContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":480834,"/size":18,"@id":"__imp_load_AuthzInitializeContextFromAuthzContext"}
