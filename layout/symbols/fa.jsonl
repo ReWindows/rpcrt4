@@ -4,7 +4,7 @@
 {"/rva":977848,"/size":0,"/vaddr":6443428792,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AA?$AA@"}
 {"/rva":695632,"/size":204,"/vaddr":6443146576,"@id":"?AcquireCausalOrder@OSF_CCONNECTION@@QEAAHK@Z"}
 {"/rva":441676,"/size":0,"/vaddr":6442892620,"@id":"?FreeEmergencyOrNormalMessageWithCompletionList@@YAXPEAVLRPC_ADDRESS@@PEAX@Z"}
-{"/rva":504384,"/size":0,"/vaddr":6442955328,"@id":"?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
+{"/rva":504208,"/size":0,"/vaddr":6442955152,"@id":"?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
 {"/rva":69856,"/size":1472,"/vaddr":6442520800,"@id":"?Ndr64ComplexStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":40384,"/size":0,"/vaddr":6442491328,"@id":"?Ndr64ConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":345444,"/size":188,"/vaddr":6442796388,"@id":"?Ndr64ContextHandleInitialize@@YAPEAU<unnamed-type-NDR_SCONTEXT>@@PEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}

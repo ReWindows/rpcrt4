@@ -1,7 +1,7 @@
 {"/rva":262248,"/size":0,"/vaddr":6442713192,"@id":"??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z"}
 {"/rva":319136,"/size":0,"/vaddr":6442770080,"@id":"??1QUEUE@@QEAA@XZ"}
 {"/rva":177664,"/size":0,"/vaddr":6442628608,"@id":"?CallBound@LRPC_CCALL@@UEAAJH@Z"}
-{"/rva":504592,"/size":0,"/vaddr":6442955536,"@id":"?CancelAsyncCall@CALL@@UEAAJH@Z"}
+{"/rva":504720,"/size":0,"/vaddr":6442955664,"@id":"?CancelAsyncCall@CALL@@UEAAJH@Z"}
 {"/rva":162416,"/size":0,"/vaddr":6442613360,"@id":"?DispatchRequest@LRPC_SCALL@@QEAAJPEAH@Z"}
 {"/rva":315904,"/size":0,"/vaddr":6442766848,"@id":"?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z"}
 {"/rva":342336,"/size":0,"/vaddr":6442793280,"@id":"?NMP_ConnectionQueryClientAddress@@YAJPEAXPEAPEAG@Z"}

@@ -3,9 +3,9 @@
 {"/rva":718400,"/size":744,"/vaddr":6443169344,"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z"}
 {"/rva":471016,"/size":56,"/vaddr":6442921960,"@id":"?EnterBufApiPartial@@YAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":465940,"/size":0,"/vaddr":6442916884,"@id":"?GetDceInfo@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAK@Z"}
-{"/rva":504480,"/size":0,"/vaddr":6442955424,"@id":"?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"}
+{"/rva":504368,"/size":0,"/vaddr":6442955312,"@id":"?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"}
 {"/rva":472224,"/size":0,"/vaddr":6442923168,"@id":"?InitializeCellHeap@@YAJXZ"}
-{"/rva":504592,"/size":0,"/vaddr":6442955536,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
+{"/rva":504720,"/size":0,"/vaddr":6442955664,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/rva":433620,"/size":92,"/vaddr":6442884564,"@id":"?NDRSConvertUserContextToContextHandle@@YAPEAVServerContextHandle@@PEAVSCALL@@PEAX@Z"}
 {"/rva":33536,"/size":1040,"/vaddr":6442484480,"@id":"?Ndr64ConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":822864,"/size":224,"/vaddr":6443273808,"@id":"?NdrpDisableClientHarden@@YAHXZ"}

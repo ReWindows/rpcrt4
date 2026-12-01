@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":259472,"/size":52,"@id":"?AddEndpoint@DCE_BINDING@@QEAAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504272,"/size":16,"@id":"?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504304,"/size":16,"@id":"?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204864,"/size":48,"@id":"?GetCallStatus@LRPC_FAST_BINDING_HANDLE@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41664,"/size":323,"@id":"?Ndr64EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":854624,"/size":64,"@id":"?Ndr64SupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}

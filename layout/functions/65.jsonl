@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341776,"/size":16,"@id":"??1OSF_ASSOCIATION_DICT@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415936,"/size":189,"@id":"?AlpcAllocateSectionAndView@@YAJPEAX_KPEAPEAX2PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505168,"/size":96,"@id":"?HVSOCKET_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505136,"/size":96,"@id":"?HVSOCKET_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367768,"/size":150,"@id":"?InitializeRpcProtocolOfsClient@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":893460,"/size":556,"@id":"?Ndr64pCompleteAsyncServerCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65488,"/size":1110,"@id":"?Ndr64pMemoryIncrement@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXH@Z"}

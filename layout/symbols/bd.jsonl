@@ -2,7 +2,7 @@
 {"/rva":946432,"/size":0,"/vaddr":6443397376,"@id":"??_7NDR64_FREE_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":325148,"/size":0,"/vaddr":6442776092,"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z"}
 {"/rva":36016,"/size":160,"/vaddr":6442486960,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":504832,"/size":16,"/vaddr":6442955776,"@id":"?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"}
+{"/rva":504608,"/size":16,"/vaddr":6442955552,"@id":"?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"}
 {"/rva":1081240,"/size":0,"/vaddr":6443532184,"@id":"?LrpcEmergencyMessageMutex@@3PEAVMUTEX@@EA"}
 {"/rva":803088,"/size":60,"/vaddr":6443254032,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
 {"/rva":841632,"/size":252,"/vaddr":6443292576,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}

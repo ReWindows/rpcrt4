@@ -2,7 +2,7 @@
 {"/rva":724904,"/size":588,"/vaddr":6443175848,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
 {"/rva":336388,"/size":0,"/vaddr":6442787332,"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
 {"/rva":854516,"/size":108,"/vaddr":6443305460,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
-{"/rva":502152,"/size":36,"/vaddr":6442953096,"@id":"?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z"}
+{"/rva":502116,"/size":36,"/vaddr":6442953060,"@id":"?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z"}
 {"/rva":429312,"/size":256,"/vaddr":6442880256,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":980520,"/size":0,"/vaddr":6443431464,"@id":"?__MIDLFormatString@@3U_MIDL_FORMAT_STRING@@B"}
 {"/rva":1082448,"/size":0,"/vaddr":6443533392,"@id":"?fLoggedLegacyEventsError@@3PAHA"}
