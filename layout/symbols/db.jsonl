@@ -8,8 +8,8 @@
 {"/rva":802464,"/size":264,"/vaddr":6443253408,"@id":"?NdrpLogIIDMisMatchEvent@@YAXPEFAU_GUID@@PEAU1@@Z"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"}
 {"/rva":1069984,"/size":0,"/vaddr":6443520928,"@id":"?RpcVerifierFlags@@3KA"}
-{"/rva":719344,"/size":68,"/vaddr":6443170288,"@id":"?ShouldSkipLogging@@YAHK@Z"}
-{"/rva":708900,"/size":200,"/vaddr":6443159844,"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
+{"/rva":719424,"/size":68,"/vaddr":6443170368,"@id":"?ShouldSkipLogging@@YAHK@Z"}
+{"/rva":708980,"/size":200,"/vaddr":6443159924,"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
 {"/procedure_size":235,"/rva":255408,"/size":235,"/vaddr":6442706352,"@id":"CO_AddressThreadPoolCallback"}
 {"/procedure_size":584,"/rva":269164,"/size":584,"/vaddr":6442720108,"@id":"LRPC_ADDRESS::AlpcSend"}
 {"/procedure_size":1607,"/rva":264976,"/size":1607,"/vaddr":6442715920,"@id":"LRPC_ADDRESS::HandleRequest"}

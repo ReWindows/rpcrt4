@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":771352,"/size":400,"@id":"?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188412,"/size":37,"@id":"?EnableGCOnCounter@@YAJKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344264,"/size":104,"@id":"?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723132,"/size":216,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835136,"/size":12,"@id":"?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716016,"/size":80,"@id":"I_RpcReallocPipeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723212,"/size":216,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835104,"/size":12,"@id":"?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716096,"/size":80,"@id":"I_RpcReallocPipeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154144,"/size":496,"@id":"MesEncodeFixedBufferHandleCreate"}

@@ -1,4 +1,4 @@
-{"/rva":843376,"/size":64,"/vaddr":6443294320,"@id":"?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":843344,"/size":64,"/vaddr":6443294288,"@id":"?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":737120,"/size":28,"/vaddr":6443188064,"@id":"?FreeAuthIdentity@@YAXPEAX@Z"}
 {"/rva":445576,"/size":164,"/vaddr":6442896520,"@id":"?LoadableTransportInfo@@YAJPEAGPEAPEAVTRANS_INFO@@@Z"}
 {"/rva":848992,"/size":180,"/vaddr":6443299936,"@id":"?Ndr64XmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
@@ -8,7 +8,7 @@
 {"/procedure_size":94,"/rva":174660,"/size":94,"/vaddr":6442625604,"@id":"GenericTable<HashedSecurityCacheEntry,4,&HashedSecurityCacheEntry::CompareLuid>::Insert"}
 {"/rva":183968,"/size":28,"/vaddr":6442634912,"@id":"I_RpcFreeSystemHandle"}
 {"/procedure_size":133,"/rva":329664,"/size":133,"/vaddr":6442780608,"@id":"LRPC_SCALL::SetAsyncHandle"}
-{"/rva":502640,"/size":0,"/vaddr":6442953584,"@id":"NdrNsSendReceive"}
+{"/rva":502576,"/size":0,"/vaddr":6442953520,"@id":"NdrNsSendReceive"}
 {"/procedure_size":1230,"/rva":110624,"/size":1230,"/vaddr":6442561568,"@id":"NdrpConformantArrayUnmarshall"}
 {"/rva":818608,"/size":32,"/vaddr":6443269552,"@id":"NdrpPipeSendReceive"}
 {"/rva":1028824,"/size":0,"/vaddr":6443479768,"@id":"RegVulcanWorkaround"}

@@ -1,9 +1,9 @@
 {"/rva":166752,"/size":64,"/vaddr":6442617696,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
 {"/rva":773676,"/size":48,"/vaddr":6443224620,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
 {"/rva":393684,"/size":156,"/vaddr":6442844628,"@id":"?GetMaxRpcSize@@YAXXZ"}
-{"/rva":504496,"/size":0,"/vaddr":6442955440,"@id":"?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"}
+{"/rva":504192,"/size":0,"/vaddr":6442955136,"@id":"?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"}
 {"/rva":1068944,"/size":0,"/vaddr":6443519888,"@id":"?LrpcAsyncInitialized@@3HA"}
-{"/rva":713920,"/size":208,"/vaddr":6443164864,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
+{"/rva":714000,"/size":208,"/vaddr":6443164944,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
 {"/rva":183072,"/size":0,"/vaddr":6442634016,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
 {"/rva":774304,"/size":536,"/vaddr":6443225248,"@id":"?RpcpGenerateInboundRpcCallAudit@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXH@Z"}
 {"/rva":1068896,"/size":0,"/vaddr":6443519840,"@id":"?fBufferCacheInitialized@@3HA"}

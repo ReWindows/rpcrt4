@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":771752,"/size":144,"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725504,"/size":128,"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850800,"/size":112,"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823072,"/size":42,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823040,"/size":42,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279004,"/size":238,"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221848,"/size":76,"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473168,"/size":326,"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"}

@@ -4,7 +4,7 @@
 {"/rva":358672,"/size":112,"/vaddr":6442809616,"@id":"?FreeObject@REFERENCED_OBJECT@@UEAAXXZ"}
 {"/rva":374388,"/size":44,"/vaddr":6442825332,"@id":"?GetImpersonationLevel@BINDING_HANDLE@@QEAAKXZ"}
 {"/rva":951624,"/size":0,"/vaddr":6443402568,"@id":"?MgmtIf@@3U_GUID@@B"}
-{"/rva":843632,"/size":16,"/vaddr":6443294576,"@id":"?Ndr64EmbeddedXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/rva":843600,"/size":16,"/vaddr":6443294544,"@id":"?Ndr64EmbeddedXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":140080,"/size":516,"/vaddr":6442591024,"@id":"?Ndr64SimpleStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":274064,"/size":0,"/vaddr":6442725008,"@id":"?NdrMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":797612,"/size":236,"/vaddr":6443248556,"@id":"?NdrpProcHeaderMarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
@@ -14,7 +14,7 @@
 {"/procedure_size":208,"/rva":357252,"/size":208,"/vaddr":6442808196,"@id":"BCACHE::Free"}
 {"/rva":685888,"/size":128,"/vaddr":6443136832,"@id":"I_RpcCertFreeCertificateContext"}
 {"/procedure_size":1216,"/rva":368512,"/size":1216,"/vaddr":6442819456,"@id":"LRPC_BASE_BINDING_HANDLE::SetAuthInformation"}
-{"/rva":842752,"/size":368,"/vaddr":6443293696,"@id":"NdrMesSimpleTypeEncodeAll"}
+{"/rva":842720,"/size":368,"/vaddr":6443293664,"@id":"NdrMesSimpleTypeEncodeAll"}
 {"/procedure_size":296,"/rva":165264,"/size":296,"/vaddr":6442616208,"@id":"NdrpConformantStringMarshall"}
 {"/rva":4112,"/size":256,"/vaddr":6442455056,"@id":"RpcAsyncAbortCall"}
 {"/rva":315984,"/size":320,"/vaddr":6442766928,"@id":"RpcImpersonateClient"}

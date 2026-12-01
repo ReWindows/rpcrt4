@@ -9,7 +9,7 @@
 {"/rva":1068592,"/size":0,"/vaddr":6443519536,"@id":"?gProcessStartTime@@3KA"}
 {"/rva":496720,"/size":12,"/vaddr":6442947664,"@id":"ApiSetQueryApiSetPresence"}
 {"/procedure_size":268,"/rva":453476,"/size":268,"/vaddr":6442904420,"@id":"CSpinLock::_LockSpin"}
-{"/rva":715968,"/size":48,"/vaddr":6443166912,"@id":"I_RpcFreePipeBuffer"}
+{"/rva":716048,"/size":48,"/vaddr":6443166992,"@id":"I_RpcFreePipeBuffer"}
 {"/rva":1069916,"/size":0,"/vaddr":6443520860,"@id":"Microsoft_Windows_Networking_CorrelationTraceActivityPayload"}
 {"/procedure_size":619,"/rva":127744,"/size":619,"/vaddr":6442578688,"@id":"Ndr64ConformantVaryingArrayUnmarshall"}
 {"/rva":783344,"/size":48,"/vaddr":6443234288,"@id":"NdrInterfacePointerFree"}

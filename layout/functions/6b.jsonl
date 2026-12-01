@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":676268,"/size":260,"@id":"?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398160,"/size":132,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329664,"/size":133,"@id":"?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709664,"/size":112,"@id":"I_RpcBindingHandleToAsyncHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709744,"/size":112,"@id":"I_RpcBindingHandleToAsyncHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155536,"/size":112,"@id":"I_RpcSetNDRSlot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150752,"/size":448,"@id":"NdrConformantStructBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445224,"/size":232,"@id":"OsfTowerExplode"}
