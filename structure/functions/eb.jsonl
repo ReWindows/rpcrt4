@@ -1,4 +1,3 @@
-{"@id":"??0THREAD@@QEAA@PEAJ@Z","symbol_ids":["??0THREAD@@QEAA@PEAJ@Z"]}
 {"@id":"??_ELRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z","??_GLRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"]}
 {"@id":"?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z","symbol_ids":["?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z"]}
 {"@id":"?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ","symbol_ids":["?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"]}

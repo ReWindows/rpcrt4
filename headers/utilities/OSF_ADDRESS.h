@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 22 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 23 member(s).
 class OSF_ADDRESS {
 public:
     // Category: Method | Source: PDB Internal
