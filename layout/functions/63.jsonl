@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":86160,"/size":56,"@id":"??_EOSF_ASSOCIATION@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668612,"/size":700,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":629584,"/size":688,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":668724,"/size":700,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":629696,"/size":688,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":115328,"/size":32,"@id":"?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34668,"/size":72,"@id":"?FindInterfaceManager@RPC_INTERFACE@@QEAAPEAVRPC_INTERFACE_MANAGER@@PEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348808,"/size":128,"@id":"?HandleConnectionClose@LRPC_CASSOCIATION@@AEAAXKH@Z"}
@@ -12,8 +12,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4244,"/size":34,"@id":"?NdrpValidateAsyncHandle@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":130000,"/size":160,"@id":"I_RpcAsyncSetHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275376,"/size":352,"@id":"I_RpcNegotiateTransferSyntax"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773664,"/size":128,"@id":"NdrDllUnregisterProxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773776,"/size":128,"@id":"NdrDllUnregisterProxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368080,"/size":112,"@id":"NdrMapCommAndFaultStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765072,"/size":64,"@id":"NdrPartialIgnoreClientBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765184,"/size":64,"@id":"NdrPartialIgnoreClientBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374480,"/size":32,"@id":"NdrTypeMarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412368,"/size":12,"@id":"__chkstk"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412416,"/size":12,"@id":"__chkstk"}

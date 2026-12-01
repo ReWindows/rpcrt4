@@ -1,7 +1,7 @@
 {"/rva":138172,"/size":0,"/vaddr":6442589116,"@id":"??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z"}
-{"/rva":655680,"/size":48,"/vaddr":6443106624,"@id":"??1QUEUE@@QEAA@XZ"}
-{"/rva":962696,"/size":0,"/vaddr":6443413640,"@id":"??_C@_1DA@KGJNADBP@?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAD?$AAe?$AAl?$AAe?$AAg?$AAa?$AAt?$AAi?$AAo@"}
-{"/rva":964128,"/size":0,"/vaddr":6443415072,"@id":"??_C@_1O@DCILLBBA@?$AAm?$AAs?$AAw?$AAm?$AAs?$AAg@"}
+{"/rva":655792,"/size":48,"/vaddr":6443106736,"@id":"??1QUEUE@@QEAA@XZ"}
+{"/rva":966792,"/size":0,"/vaddr":6443417736,"@id":"??_C@_1DA@KGJNADBP@?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAD?$AAe?$AAl?$AAe?$AAg?$AAa?$AAt?$AAi?$AAo@"}
+{"/rva":968224,"/size":0,"/vaddr":6443419168,"@id":"??_C@_1O@DCILLBBA@?$AAm?$AAs?$AAw?$AAm?$AAs?$AAg@"}
 {"/rva":363840,"/size":0,"/vaddr":6442814784,"@id":"?CallBound@LRPC_CCALL@@UEAAJH@Z"}
 {"/rva":377120,"/size":16,"/vaddr":6442828064,"@id":"?CancelAsyncCall@CALL@@UEAAJH@Z"}
 {"/rva":171120,"/size":0,"/vaddr":6442622064,"@id":"?DispatchRequest@LRPC_SCALL@@QEAAJPEAH@Z"}
@@ -10,10 +10,10 @@
 {"/rva":397088,"/size":0,"/vaddr":6442848032,"@id":"?NMP_FlushPipe@@YAJPEAVNMP_PIPE_INSTANCE@@PEAUNMP_ADDRESS@@@Z"}
 {"/rva":338052,"/size":0,"/vaddr":6442788996,"@id":"?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z"}
 {"/rva":55344,"/size":0,"/vaddr":6442506288,"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"}
-{"/rva":822080,"/size":128,"/vaddr":6443273024,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/rva":822192,"/size":128,"/vaddr":6443273136,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/procedure_size":227,"/rva":133648,"/size":227,"/vaddr":6442584592,"@id":"LRPC_BIND_CCALL::BaseBind"}
-{"/rva":950600,"/size":0,"/vaddr":6443401544,"@id":"Microsoft_Windows_RPC_AuditKeywords"}
-{"/rva":615904,"/size":1024,"/vaddr":6443066848,"@id":"RpcServerInterfaceGroupCreateA"}
-{"/rva":1032601,"/size":0,"/vaddr":6443483545,"@id":"RpcSsDontSerializeContext"}
-{"/rva":930848,"/size":0,"/vaddr":6443381792,"@id":"__imp_RtlSetAllBits"}
-{"/rva":930632,"/size":0,"/vaddr":6443381576,"@id":"__imp_TpCallbackSendPendingAlpcMessage"}
+{"/rva":954696,"/size":0,"/vaddr":6443405640,"@id":"Microsoft_Windows_RPC_AuditKeywords"}
+{"/rva":616016,"/size":1024,"/vaddr":6443066960,"@id":"RpcServerInterfaceGroupCreateA"}
+{"/rva":1036745,"/size":0,"/vaddr":6443487689,"@id":"RpcSsDontSerializeContext"}
+{"/rva":934944,"/size":0,"/vaddr":6443385888,"@id":"__imp_RtlSetAllBits"}
+{"/rva":934728,"/size":0,"/vaddr":6443385672,"@id":"__imp_TpCallbackSendPendingAlpcMessage"}
