@@ -4,7 +4,7 @@
 {"/rva":373364,"/size":92,"/vaddr":6442824308,"@id":"?GetCachedCall@LRPC_BASE_BINDING_HANDLE@@IEAAPEAVLRPC_BASE_CCALL@@W4_LrpcCachedCallTypes@@@Z"}
 {"/rva":239632,"/size":48,"/vaddr":6442690576,"@id":"?GetEffectiveTimeoutForBind@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@PEAH@Z"}
 {"/rva":435112,"/size":104,"/vaddr":6442886056,"@id":"?ImpersonateClient@OSF_SCONNECTION@@QEAAJXZ"}
-{"/rva":813540,"/size":684,"/vaddr":6443264484,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
+{"/rva":813476,"/size":684,"/vaddr":6443264420,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
 {"/rva":1069144,"/size":0,"/vaddr":6443520088,"@id":"?PoolStarted@RPC_THREAD_POOL@@0HA"}
 {"/rva":685376,"/size":384,"/vaddr":6443136320,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
 {"/rva":235448,"/size":196,"/vaddr":6442686392,"@id":"?ProcessReceivedPDU@OSF_CCALL@@AEAAHPEAXH@Z"}
@@ -13,7 +13,7 @@
 {"/rva":1069988,"/size":0,"/vaddr":6443520932,"@id":"?g_fIgnoreDelegationFailure@@3HA"}
 {"/procedure_size":130,"/rva":280308,"/size":130,"/vaddr":6442731252,"@id":"LRPC_SASSOCIATION::MessageReceivedWithClosePending"}
 {"/rva":960528,"/size":0,"/vaddr":6443411472,"@id":"Microsoft_Windows_RPC_EventsKeywords"}
-{"/rva":710176,"/size":16,"/vaddr":6443161120,"@id":"RestoreTokenFromTransportIfNecessary"}
+{"/rva":710272,"/size":16,"/vaddr":6443161216,"@id":"RestoreTokenFromTransportIfNecessary"}
 {"/procedure_size":179,"/rva":462612,"/size":179,"/vaddr":6442913556,"@id":"SECURITY_CONTEXT::GetWireIdForSnego"}
 {"/rva":943088,"/size":0,"/vaddr":6443394032,"@id":"__imp_RtlCreateAcl"}
 {"/rva":941808,"/size":0,"/vaddr":6443392752,"@id":"__imp_SetSecurityDescriptorDacl"}
