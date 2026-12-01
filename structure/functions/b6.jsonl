@@ -1,4 +1,5 @@
 {"@id":"?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z","symbol_ids":["?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z","RPC_SERVER::DeactivateInterfaceGroupEndpoints"]}
+{"@id":"?Decrement@WAITABLE_INTERLOCKED_INTEGER@@QEAAJXZ","symbol_ids":["?Decrement@WAITABLE_INTERLOCKED_INTEGER@@QEAAJXZ","WAITABLE_INTERLOCKED_INTEGER::Decrement"]}
 {"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ","symbol_ids":["?FreeObject@OSF_CCALL@@UEAAXXZ"]}
 {"@id":"?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z","symbol_ids":["?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z","Ndr64pCompleteAsyncCall"]}
 {"@id":"?Ndr64pMesProcEncodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KW4MIDL_ES_CODE@@PEAU_NDR_PROC_CONTEXT@@PEAE@Z","symbol_ids":["?Ndr64pMesProcEncodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KW4MIDL_ES_CODE@@PEAU_NDR_PROC_CONTEXT@@PEAE@Z","Ndr64pMesProcEncodeInit"]}

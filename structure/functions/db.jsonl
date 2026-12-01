@@ -1,7 +1,7 @@
-{"@id":"?AsyncSend@LRPC_FAST_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@LRPC_FAST_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?AsyncSend@LRPC_FAST_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@LRPC_FAST_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","LRPC_FAST_CCALL::AsyncSend"]}
 {"@id":"?FwRtEpDelete@@YAXPEAT_FwCommandData@@@Z","symbol_ids":["?FwRtEpDelete@@YAXPEAT_FwCommandData@@@Z"]}
 {"@id":"?GlobalMutexClear@@YAXXZ","symbol_ids":["?GlobalMutexClear@@YAXXZ","GlobalMutexClearExternal"]}
 {"@id":"?Ndr64pMesTypeInit@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PROC_CONTEXT@@PEBU_MIDL_STUB_DESC@@@Z","symbol_ids":["?Ndr64pMesTypeInit@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PROC_CONTEXT@@PEBU_MIDL_STUB_DESC@@@Z"]}
 {"@id":"?NdrpLogIIDMisMatchEvent@@YAXPEFAU_GUID@@PEAU1@@Z","symbol_ids":["?NdrpLogIIDMisMatchEvent@@YAXPEFAU_GUID@@PEAU1@@Z"]}
 {"@id":"?ShouldSkipLogging@@YAHK@Z","symbol_ids":["?ShouldSkipLogging@@YAHK@Z"]}
-{"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","symbol_ids":["?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","OSF_CCONNECTION::TransQueryServerIpAddress"]}
+{"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","symbol_ids":["?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"]}

@@ -1,5 +1,4 @@
 {"@id":"?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
-{"@id":"?CallFailed@OSF_CCALL@@AEAAXJHH@Z","symbol_ids":["?CallFailed@OSF_CCALL@@AEAAXJHH@Z"]}
 {"@id":"?Cancel@OSF_CCALL@@UEAAJPEAX@Z","symbol_ids":["?Cancel@OSF_CCALL@@UEAAJPEAX@Z"]}
 {"@id":"?FreeWrapper@@YAXPEAX@Z","symbol_ids":["?FreeWrapper@@YAXPEAX@Z","FreeWrapper"]}
 {"@id":"?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z","symbol_ids":["?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"]}

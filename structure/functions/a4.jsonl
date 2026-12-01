@@ -1,9 +1,10 @@
+{"@id":"??_G?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAPEAXI@Z","symbol_ids":["??_G?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAPEAXI@Z","??_G?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAPEAXI@Z"]}
 {"@id":"?ActivateCall@OSF_SCALL@@QEAAXXZ","symbol_ids":["?ActivateCall@OSF_SCALL@@QEAAXXZ","OSF_SCALL::ActivateCall"]}
 {"@id":"?AllocBlock@BCACHE@@AEAAPEAX_K@Z","symbol_ids":["?AllocBlock@BCACHE@@AEAAPEAX_K@Z","BCACHE::AllocBlock"]}
 {"@id":"?GetImpersonationLevel@BINDING_HANDLE@@QEAAKXZ","symbol_ids":["?GetImpersonationLevel@BINDING_HANDLE@@QEAAKXZ"]}
-{"@id":"?LrpcCreateBindingHandle@@YAJPEAPEAVBINDING_HANDLE@@@Z","symbol_ids":["?LrpcCreateBindingHandle@@YAJPEAPEAVBINDING_HANDLE@@@Z","LrpcCreateBindingHandle"]}
+{"@id":"?LrpcCreateBindingHandle@@YAJPEAPEAVBINDING_HANDLE@@@Z","symbol_ids":["?LrpcCreateBindingHandle@@YAJPEAPEAVBINDING_HANDLE@@@Z"]}
 {"@id":"?Ndr64EmbeddedXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64EmbeddedXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
-{"@id":"?Ndr64SimpleStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64SimpleStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
+{"@id":"?Ndr64SimpleStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64SimpleStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","Ndr64SimpleStructMemorySize"]}
 {"@id":"?NdrMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrMarshallHandle"]}
 {"@id":"?NdrpProcHeaderMarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","symbol_ids":["?NdrpProcHeaderMarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"]}
 {"@id":"?RpcpDuplicateTokenEx@@YAJPEAXW4_SECURITY_IMPERSONATION_LEVEL@@EHPEAPEAX@Z","symbol_ids":["?RpcpDuplicateTokenEx@@YAJPEAXW4_SECURITY_IMPERSONATION_LEVEL@@EHPEAPEAX@Z","RpcpDuplicateTokenEx"]}

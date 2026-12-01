@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 51 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 52 member(s).
 class LRPC_ADDRESS {
 public:
     // Category: Method | Source: PDB Internal
@@ -49,6 +49,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z
     void HandleFailureNoAssociation(long, _PORT_MESSAGE *, int, int, int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsBufferInCompletionList@LRPC_ADDRESS@@QEAAHPEAX@Z
+    int IsBufferInCompletionList(void *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0LRPC_ADDRESS@@QEAA@PEAJ@Z
     LRPC_ADDRESS(long *);

@@ -13,3 +13,4 @@
 {"@id":"NdrTypeSize","symbol_ids":["NdrTypeSize"]}
 {"@id":"RpcServerUseProtseqEpW","symbol_ids":["RpcServerUseProtseqEpW"]}
 {"@id":"__GSHandlerCheck_SEH","symbol_ids":["__GSHandlerCheck_SEH"]}
+{"@id":"_guard_check_icall_nop","symbol_ids":["_guard_check_icall_nop"]}

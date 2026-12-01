@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 80 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 79 member(s).
 class OSF_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -79,9 +79,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z
     long GetActualAuthService(unsigned long *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ
-    unsigned int GetAdditionalSpaceForSecurity();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z
     virtual long GetAssociationContextCollection(ContextCollection * *);

@@ -9,6 +9,7 @@
 {"@id":"DceErrorInqTextA","symbol_ids":["DceErrorInqTextA"]}
 {"@id":"IUnknown_QueryInterface_Proxy","symbol_ids":["IUnknown_QueryInterface_Proxy"]}
 {"@id":"I_RpcBCacheAllocate","symbol_ids":["I_RpcBCacheAllocate"]}
+{"@id":"McTemplateU0zzjd_EtwEventWriteTransfer","symbol_ids":["McTemplateU0zzjd_EtwEventWriteTransfer"]}
 {"@id":"RpcMgmtInqComTimeout","symbol_ids":["RpcMgmtInqComTimeout"]}
 {"@id":"__imp_load_SspiLocalFree","symbol_ids":["__imp_load_SspiLocalFree"]}
 {"@id":"__imp_load_setsockopt","symbol_ids":["__imp_load_setsockopt"]}

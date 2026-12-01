@@ -5,11 +5,11 @@
 class EP_LOOKUP_DATA {
 public:
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0EP_LOOKUP_DATA@@QEAA@PEAV0@PEAVMUTEX@@PEAJ@Z
-    EP_LOOKUP_DATA(EP_LOOKUP_DATA *, MUTEX *, long *);
-    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0EP_LOOKUP_DATA@@QEAA@P6AXPEAVEP_LOOKUP@@@ZPEAXPEAUCLIENT_AUTH_INFO@@HPEAU_GUID@@PEAG5PEAU_RPC_CLIENT_INTERFACE@@PEAVMUTEX@@@Z
     EP_LOOKUP_DATA(void ( *)(EP_LOOKUP *), void *, CLIENT_AUTH_INFO *, int, _GUID *, unsigned short *, unsigned short *, _RPC_CLIENT_INTERFACE *, MUTEX *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0EP_LOOKUP_DATA@@QEAA@PEAV0@PEAVMUTEX@@PEAJ@Z
+    EP_LOOKUP_DATA(EP_LOOKUP_DATA *, MUTEX *, long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FatalLookupErrorEncountered@EP_LOOKUP_DATA@@QEAAJXZ
     long FatalLookupErrorEncountered();

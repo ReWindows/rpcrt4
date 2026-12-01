@@ -10,7 +10,7 @@
 {"@id":"?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z","symbol_ids":["?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z"]}
 {"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z","LRPC_BASE_CCALL::UnpackResponse"]}
 {"@id":"?ValidateSubscribeArguments@@YAJPEAXW4_RPC_NOTIFICATIONS@@PEAPEAVSCALL@@@Z","symbol_ids":["?ValidateSubscribeArguments@@YAJPEAXW4_RPC_NOTIFICATIONS@@PEAPEAVSCALL@@@Z","ValidateSubscribeArguments"]}
-{"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z","symbol_ids":["?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z","SECURITY_CONTEXT::VerifyOrUnseal"]}
+{"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z","symbol_ids":["?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"]}
 {"@id":"I_RpcGetExtendedError","symbol_ids":["I_RpcGetExtendedError"]}
 {"@id":"MesBufferHandleReset","symbol_ids":["MesBufferHandleReset"]}
 {"@id":"RpcBindingFromStringBindingA","symbol_ids":["RpcBindingFromStringBindingA"]}

@@ -9,7 +9,6 @@
 {"@id":"I_RpcGetBuffer","symbol_ids":["I_RpcGetBuffer"]}
 {"@id":"I_RpcGetCurrentCallHandle","symbol_ids":["I_RpcGetCurrentCallHandle"]}
 {"@id":"I_RpcServerRegisterForwardFunction","symbol_ids":["I_RpcServerRegisterForwardFunction"]}
-{"@id":"McGenEventRegister","symbol_ids":["McGenEventRegister"]}
 {"@id":"Ndr64pClientUnMarshal","symbol_ids":["Ndr64pClientUnMarshal"]}
 {"@id":"Ndr64pPicklingClientFinally","symbol_ids":["Ndr64pPicklingClientFinally"]}
 {"@id":"__imp_load_WSAStartup","symbol_ids":["__imp_load_WSAStartup"]}

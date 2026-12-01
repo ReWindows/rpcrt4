@@ -10,9 +10,9 @@ public:
     // Category: Method | Source: PE Export
     // Symbol: ?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ
     virtual void CompleteConnectionRelocation();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?Initialize@BASE_CONNECTION@@QEAAXXZ
-    void Initialize();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsIoStarting@BASE_CONNECTION@@QEAAHXZ
+    int IsIoStarting();
     // Category: Method | Source: PE Export
     // Symbol: ?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ
     virtual void PrepareConnectionRelocation();

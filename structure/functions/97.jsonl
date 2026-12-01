@@ -12,4 +12,5 @@
 {"@id":"?RpcpConvertToLongRunning@@YAJXZ","symbol_ids":["?RpcpConvertToLongRunning@@YAJXZ","RpcpConvertToLongRunning"]}
 {"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ","symbol_ids":["?RpcpSetThreadHoldsParentLock@@YAXXZ"]}
 {"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z","symbol_ids":["?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"]}
+{"@id":"McTemplateU0uuxxx_EtwEventWriteTransfer","symbol_ids":["McTemplateU0uuxxx_EtwEventWriteTransfer"]}
 {"@id":"UuidToStringA","symbol_ids":["UuidToStringA"]}

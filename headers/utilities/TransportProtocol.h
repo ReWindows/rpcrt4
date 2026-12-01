@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 21 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 20 member(s).
 class TransportProtocol {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,9 +19,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitNewAddresses@TransportProtocol@@QEAAXH@Z
     void InitNewAddresses(int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RemoveObjectFromList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z
-    void RemoveObjectFromList(BASE_ASYNC_OBJECT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ResubmitQueriesIfNecessary@TransportProtocol@@SAHXZ
     static int ResubmitQueriesIfNecessary();

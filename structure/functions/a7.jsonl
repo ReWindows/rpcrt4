@@ -8,6 +8,6 @@
 {"@id":"?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z","symbol_ids":["?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z","TransportProtocol::HandleProtocolChange"]}
 {"@id":"?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ","symbol_ids":["?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ","LRPC_SASSOCIATION::MessageReceivedWithClosePending"]}
 {"@id":"?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64ConformantVaryingArrayFree"]}
-{"@id":"?WS_Abort@@YAJPEAX@Z","symbol_ids":["?WS_Abort@@YAJPEAX@Z"]}
+{"@id":"?WS_Abort@@YAJPEAX@Z","symbol_ids":["?WS_Abort@@YAJPEAX@Z","?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"]}
 {"@id":"NdrXmitOrRepAsUnmarshall$fin$1","symbol_ids":["NdrXmitOrRepAsUnmarshall$fin$1"]}
 {"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0","symbol_ids":["`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"]}

@@ -5,6 +5,7 @@
 {"@id":"?Ndr64CalculateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR64_EXPR_OPERATOR@@PEAPEBX@Z","symbol_ids":["?Ndr64CalculateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR64_EXPR_OPERATOR@@PEAPEBX@Z","Ndr64CalculateExpr"]}
 {"@id":"?Ndr64pEnquePointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64pEnquePointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64pEnquePointerBufferSize"]}
 {"@id":"?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z","symbol_ids":["?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?SetThreadPoolCallbackInstance@THREAD@@QEAAXPEAU_TP_CALLBACK_INSTANCE@@@Z","symbol_ids":["?SetThreadPoolCallbackInstance@THREAD@@QEAAXPEAU_TP_CALLBACK_INSTANCE@@@Z","THREAD::SetThreadPoolCallbackInstance"]}
 {"@id":"?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z","symbol_ids":["?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z","SWMRLock::Wake"]}
 {"@id":"NDRSContextMarshall2","symbol_ids":["NDRSContextMarshall2"]}
 {"@id":"NdrComplexStructFree","symbol_ids":["NdrComplexStructFree"]}

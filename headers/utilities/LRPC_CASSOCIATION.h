@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 53 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 54 member(s).
 class LRPC_CASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z
     void AckCallsWithPendingBrokenFlowAck(_LRPC_BROKEN_FLOWS_MESSAGE *, int *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_FAST_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@PEAPEAVLRPC_FAST_CCALL@@@Z
+    long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_FAST_BINDING_HANDLE *, LRPC_FAST_CAUSAL_FLOW *, LRPC_FAST_CCALL * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z
     long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_BINDING_HANDLE *, LRPC_CAUSAL_FLOW *, LRPC_CCALL * *);
@@ -28,9 +31,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcFreeView@LRPC_CASSOCIATION@@QEAAXPEAX@Z
     void AlpcFreeView(void *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AlpcGetDirectMessageStatus@LRPC_CASSOCIATION@@QEAAJPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z
-    long AlpcGetDirectMessageStatus(RPCP_ALPC_CONTEXT_ATTR *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z
     void AlpcSendCancelMessage(unsigned long);
@@ -125,6 +125,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ
     long AlpcCreateReservedMessage();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CleanupBindingsUsedForBind@LRPC_CASSOCIATION@@AEAAXHPEAPEAVLRPC_BINDING@@@Z
+    void CleanupBindingsUsedForBind(int, LRPC_BINDING * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnableAsync@LRPC_CASSOCIATION@@AEAAJXZ
     long EnableAsync();

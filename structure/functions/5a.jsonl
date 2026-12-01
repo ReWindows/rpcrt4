@@ -1,3 +1,4 @@
+{"@id":"?GetProtseqAndEndpointFromFloor3@@YAJPEFAU_FLOOR_234@@PEAEKPEAPEAD22@Z","symbol_ids":["?GetProtseqAndEndpointFromFloor3@@YAJPEFAU_FLOOR_234@@PEAEKPEAPEAD22@Z"]}
 {"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z","symbol_ids":["?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z","?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"]}
 {"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z","symbol_ids":["?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"]}
 {"@id":"?LrpcIoComplete@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_ALPC@@1@Z","symbol_ids":["?LrpcIoComplete@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_ALPC@@1@Z","LrpcIoComplete"]}

@@ -2,7 +2,6 @@
 {"@id":"??0LRPC_C_IN_OUT_PIPE@@QEAA@PEAJ@Z","symbol_ids":["??0LRPC_C_IN_OUT_PIPE@@QEAA@PEAJ@Z"]}
 {"@id":"??_EOSF_CCALL_AVRF@@UEAAPEAXI@Z","symbol_ids":["??_EOSF_CCALL_AVRF@@UEAAPEAXI@Z","??_GOSF_CCALL_AVRF@@UEAAPEAXI@Z"]}
 {"@id":"?AddSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXEKPEAK@Z","symbol_ids":["?AddSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXEKPEAK@Z","LRPC_SYSTEM_HANDLE_DATA::AddSystemHandle"]}
-{"@id":"?AddToActiveContextHandles@SCALL@@QEAAJPEAVServerContextHandle@@@Z","symbol_ids":["?AddToActiveContextHandles@SCALL@@QEAAJPEAVServerContextHandle@@@Z","SCALL::AddToActiveContextHandles"]}
 {"@id":"?Insert@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAXPEAVHashedSecurityCacheEntry@@@Z","symbol_ids":["?Insert@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAXPEAVHashedSecurityCacheEntry@@@Z","GenericTable<HashedSecurityCacheEntry,4,&HashedSecurityCacheEntry::CompareLuid>::Insert"]}
 {"@id":"?NMP_SyncSendRecv@@YAJPEAXIPEAEPEAIPEAPEAE@Z","symbol_ids":["?NMP_SyncSendRecv@@YAJPEAXIPEAEPEAIPEAPEAE@Z","NMP_SyncSendRecv"]}
 {"@id":"?Ndr64TopLevelXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64TopLevelXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}

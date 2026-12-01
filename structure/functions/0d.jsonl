@@ -2,7 +2,7 @@
 {"@id":"??0RPC_ADDRESS@@IEAA@XZ","symbol_ids":["??0RPC_ADDRESS@@IEAA@XZ"]}
 {"@id":"??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z","??_GLRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"]}
 {"@id":"?GetCallStatus@CALL@@UEAAJXZ","symbol_ids":["?GetCallStatus@CALL@@UEAAJXZ"]}
-{"@id":"?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z","symbol_ids":["?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z","LRPC_SCALL::InquireObjectUuid"]}
+{"@id":"?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z","symbol_ids":["?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"]}
 {"@id":"?Ndr64XmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z","symbol_ids":["?Ndr64XmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"]}
 {"@id":"?SetState@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCallStates@@@Z","symbol_ids":["?SetState@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCallStates@@@Z","LRPC_BASE_CCALL::SetState"]}
 {"@id":"?ValidatePacket@@YAJPEAUrpcconn_common@@I@Z","symbol_ids":["?ValidatePacket@@YAJPEAUrpcconn_common@@I@Z","ValidatePacket"]}

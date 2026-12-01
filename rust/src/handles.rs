@@ -71,6 +71,9 @@ pub struct CellHeap { _opaque: [u8; 0] }
 pub struct CellSection { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct CompositeFlags { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct DCE_BINDING { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -201,9 +204,6 @@ pub struct LRPC_FAST_CCALL { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct LRPC_FAST_CCALL_AVRF { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct LRPC_PIPE_CHUNK_SEND_CONTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct LRPC_PIPE_ERROR_INFO { _opaque: [u8; 0] }
@@ -519,6 +519,9 @@ pub struct THREAD { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct TransportProtocol { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct WAITABLE_INTERLOCKED_INTEGER { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct WS_ADDRESS { _opaque: [u8; 0] }

@@ -9,6 +9,5 @@
 {"@id":"?SingleThreadedAddReference@REFERENCED_OBJECT@@QEAAXXZ","symbol_ids":["?SingleThreadedAddReference@REFERENCED_OBJECT@@QEAAXXZ","REFERENCED_OBJECT::SingleThreadedAddReference"]}
 {"@id":"?StringCopyEscapeCharacters@@YAPEAGPEAG0@Z","symbol_ids":["?StringCopyEscapeCharacters@@YAPEAGPEAG0@Z"]}
 {"@id":"AcceptSecurityContext","symbol_ids":["AcceptSecurityContext","AcquireCredentialsHandleW","AddCredentialsW","ApplyControlToken","CompleteAuthToken","DecryptMessage","DeleteSecurityContext","EncryptMessage","EnumerateSecurityPackagesW","ExportSecurityContext","FreeContextBuffer","FreeCredentialsHandle","ImpersonateSecurityContext","ImportSecurityContextW","InitializeSecurityContextW","MakeSignature","QueryContextAttributesW","QueryCredentialsAttributesW","QuerySecurityContextToken","QuerySecurityPackageInfoW","RevertSecurityContext","SealMessage","UnsealMessage","VerifySignature"]}
-{"@id":"McGenEventWrite","symbol_ids":["McGenEventWrite"]}
 {"@id":"SwapTokenFromTransportIfNecessary","symbol_ids":["SwapTokenFromTransportIfNecessary"]}
 {"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0","symbol_ids":["`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"]}
