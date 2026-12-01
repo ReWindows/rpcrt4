@@ -1,5 +1,5 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":710932,"/size":236,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841108,"/size":44,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710916,"/size":236,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841188,"/size":44,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":439168,"/size":128,"@id":"?FreeObject@OSF_SCONNECTION@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184028,"/size":160,"@id":"?InitializeProcCount@SecurityCacheEntry@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697584,"/size":180,"@id":"?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"}
@@ -7,10 +7,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":160336,"/size":69,"@id":"?NdrExprComputeExpr@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112448,"/size":2336,"@id":"?NdrpComplexArrayMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482688,"/size":879,"@id":"?WS_NewConnection@@YAJPEAUCO_ADDRESS@@PEAPEAVBASE_CONNECTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787568,"/size":112,"@id":"NdrInterfacePointerBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787632,"/size":112,"@id":"NdrInterfacePointerBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479520,"/size":96,"@id":"RpcServerInqDefaultPrincNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498768,"/size":32,"@id":"__imp_load_GetBestRoute2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497744,"/size":32,"@id":"__imp_load_SspiIsAuthIdentityEncrypted"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497584,"/size":32,"@id":"__imp_load_SspiZeroAuthIdentity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508501,"/size":85,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725758,"/size":52,"@id":"`PickleEEInfo'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725742,"/size":52,"@id":"`PickleEEInfo'::`1'::filt$0"}

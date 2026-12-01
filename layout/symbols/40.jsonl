@@ -13,7 +13,7 @@
 {"/rva":184832,"/size":320,"/vaddr":6442635776,"@id":"NdrByteCountPointerUnmarshall"}
 {"/rva":263072,"/size":196,"/vaddr":6442714016,"@id":"NdrServerContextNewMarshall"}
 {"/procedure_size":139,"/rva":19724,"/size":139,"/vaddr":6442470668,"@id":"NdrpReadPicklingBuffer"}
-{"/rva":735808,"/size":32,"/vaddr":6443186752,"@id":"RpcMgmtSetAuthorizationFn"}
+{"/rva":735792,"/size":32,"/vaddr":6443186736,"@id":"RpcMgmtSetAuthorizationFn"}
 {"/procedure_size":89,"/rva":465280,"/size":89,"/vaddr":6442916224,"@id":"SSECURITY_CONTEXT::SSECURITY_CONTEXT"}
 {"/rva":1028892,"/size":0,"/vaddr":6443479836,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_1_dll"}
 {"/procedure_size":65,"/rva":884539,"/size":65,"/vaddr":6443335483,"@id":"`Ndr64StubWorker'::`1'::fin$1"}
