@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":386304,"/size":203,"@id":"??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":659516,"/size":128,"@id":"?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685008,"/size":208,"@id":"?IsCurrentUserAdmin@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386320,"/size":203,"@id":"??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659532,"/size":128,"@id":"?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685040,"/size":208,"@id":"?IsCurrentUserAdmin@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":881320,"/size":232,"@id":"?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":129700,"/size":2092,"@id":"?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148480,"/size":48,"@id":"NdrFixedArrayFree"}
