@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":278232,"/size":454,"@id":"?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":275168,"/size":492,"@id":"NDRSContextMarshall2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145968,"/size":1284,"@id":"NdrComplexStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807744,"/size":254,"@id":"NdrXmitOrRepAsMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819436,"/size":210,"@id":"NdrpDisableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807664,"/size":254,"@id":"NdrXmitOrRepAsMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819356,"/size":210,"@id":"NdrpDisableAllocate"}

@@ -5,7 +5,7 @@
 {"/rva":107920,"/size":32,"/vaddr":6442558864,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
 {"/rva":329216,"/size":0,"/vaddr":6442780160,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
 {"/rva":664268,"/size":1992,"/vaddr":6443115212,"@id":"?InitializeRpcVerifier@@YAXXZ"}
-{"/rva":802348,"/size":196,"/vaddr":6443253292,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":802268,"/size":196,"/vaddr":6443253212,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/procedure_size":733,"/rva":370416,"/size":733,"/vaddr":6442821360,"@id":"LRPC_BASE_BINDING_HANDLE::PickAssociation"}
 {"/rva":1069760,"/size":0,"/vaddr":6443520704,"@id":"Microsoft_Windows_RPC_EventsEnableBits"}
 {"/procedure_size":1150,"/rva":879712,"/size":1150,"/vaddr":6443330656,"@id":"Ndr64AsyncServerWorker"}

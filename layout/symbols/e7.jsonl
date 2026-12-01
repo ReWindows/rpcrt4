@@ -7,9 +7,9 @@
 {"/rva":753692,"/size":132,"/vaddr":6443204636,"@id":"?HandleReply@LRPC_CASSOCIATION@@QEAAHJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":697120,"/size":32,"/vaddr":6443148064,"@id":"?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z"}
 {"/rva":382496,"/size":0,"/vaddr":6442833440,"@id":"?LookupNextChunk@EP_LOOKUP_DATA@@QEAAJXZ"}
-{"/rva":789740,"/size":96,"/vaddr":6443240684,"@id":"?NdrpAreFullPointerFormatsEquivalent@@YAEPEBE0@Z"}
+{"/rva":789660,"/size":96,"/vaddr":6443240604,"@id":"?NdrpAreFullPointerFormatsEquivalent@@YAEPEBE0@Z"}
 {"/rva":311024,"/size":48,"/vaddr":6442761968,"@id":"?PrepareForRetry@LRPC_FAST_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"}
-{"/rva":503856,"/size":0,"/vaddr":6442954800,"@id":"?RevertContainerImpersonation@SCALL@@UEAAJXZ"}
+{"/rva":503984,"/size":0,"/vaddr":6442954928,"@id":"?RevertContainerImpersonation@SCALL@@UEAAJXZ"}
 {"/rva":680336,"/size":48,"/vaddr":6443131280,"@id":"I_RpcGetNDRSlot"}
 {"/procedure_size":148,"/rva":286316,"/size":148,"/vaddr":6442737260,"@id":"LrpcCreateFastBindingHandle"}
 {"/rva":135136,"/size":256,"/vaddr":6442586080,"@id":"NdrConformantVaryingArrayUnmarshall"}

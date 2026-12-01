@@ -8,7 +8,7 @@
 {"/rva":348736,"/size":0,"/vaddr":6442799680,"@id":"?GetSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJKEKPEAPEAX@Z"}
 {"/rva":772784,"/size":68,"/vaddr":6443223728,"@id":"?InquireTransportType@SVR_BINDING_HANDLE@@UEAAJPEAI@Z"}
 {"/rva":175788,"/size":0,"/vaddr":6442626732,"@id":"?LookupUser@LRPC_SCONTEXT@@CAJPEAU_SID@@PEAPEAG@Z"}
-{"/rva":806320,"/size":208,"/vaddr":6443257264,"@id":"?NdrpEmbeddedRepeatPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEBE@Z"}
+{"/rva":806240,"/size":208,"/vaddr":6443257184,"@id":"?NdrpEmbeddedRepeatPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEBE@Z"}
 {"/rva":479616,"/size":80,"/vaddr":6442930560,"@id":"?TCP_CompareResolverHint@@YAHPEAX0@Z"}
 {"/rva":723348,"/size":44,"/vaddr":6443174292,"@id":"?UnLink@MTMLinkSymmetric@@QEAAXPEAV1@@Z"}
 {"/rva":1068576,"/size":0,"/vaddr":6443519520,"@id":"?gLocalComputerNameLength@@3KA"}
