@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":63456,"/size":328,"@id":"?EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763552,"/size":96,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234016,"/size":191,"@id":"?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835712,"/size":144,"@id":"?HVSOCKET_ResolveVmId@@YAJPEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835728,"/size":144,"@id":"?HVSOCKET_ResolveVmId@@YAJPEAGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159772,"/size":133,"@id":"?Ndr64UserMarshallPointeeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823296,"/size":42,"@id":"?NdrAsyncPipePush@@YAJPEADPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236432,"/size":24,"@id":"?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}

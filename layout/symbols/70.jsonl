@@ -1,13 +1,13 @@
 {"/rva":783492,"/size":319,"/vaddr":6443234436,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/rva":504192,"/size":0,"/vaddr":6442955136,"@id":"?Cancel@CALL@@UEAAJPEAX@Z"}
+{"/rva":504352,"/size":0,"/vaddr":6442955296,"@id":"?Cancel@CALL@@UEAAJPEAX@Z"}
 {"/rva":770432,"/size":208,"/vaddr":6443221376,"@id":"?FwRtUpdateIfDictCopy@@YAXXZ"}
 {"/rva":375536,"/size":92,"/vaddr":6442826480,"@id":"?GetAuthenticationService@BINDING_HANDLE@@QEAAKXZ"}
-{"/rva":504192,"/size":0,"/vaddr":6442955136,"@id":"?GetBindingOptions@SVR_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/rva":504352,"/size":0,"/vaddr":6442955296,"@id":"?GetBindingOptions@SVR_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/rva":194576,"/size":0,"/vaddr":6442645520,"@id":"?GlobalMutexRequest@@YAXXZ"}
 {"/rva":659376,"/size":16,"/vaddr":6443110320,"@id":"?IsSyncCall@OSF_SCALL@@UEAAHXZ"}
 {"/rva":273936,"/size":128,"/vaddr":6442724880,"@id":"?RpcpAlpcpGetHeaderSize@@YAKK@Z"}
 {"/rva":349364,"/size":92,"/vaddr":6442800308,"@id":"?ToAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAXPEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
-{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"EncryptMessage"}
+{"/rva":504432,"/size":0,"/vaddr":6442955376,"@id":"EncryptMessage"}
 {"/rva":200272,"/size":28,"/vaddr":6442651216,"@id":"I_RpcSetDCOMAppId"}
 {"/procedure_size":60,"/rva":505968,"/size":60,"/vaddr":6442956912,"@id":"NdrMesTypeEncode2$fin$0"}
 {"/procedure_size":33,"/rva":507408,"/size":33,"/vaddr":6442958352,"@id":"NdrpClientUnMarshal$fin$0"}

@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":177760,"/size":128,"@id":"I_RpcBindingIsClientLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":820736,"/size":48,"@id":"RpcSmEnableAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679460,"/size":172,"@id":"Template_ccxxx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503612,"/size":36,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503624,"/size":24,"@id":"wcscmp"}

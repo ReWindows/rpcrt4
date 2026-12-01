@@ -7,7 +7,7 @@
 {"/rva":404724,"/size":0,"/vaddr":6442855668,"@id":"?RegisterAuthInfoHelper@RPC_SERVER@@QEAAJPEAGKP6AXPEAX0KPEAPEAXPEAJ@Z1@Z"}
 {"/rva":381436,"/size":60,"/vaddr":6442832380,"@id":"?ResetLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
 {"/rva":1069960,"/size":0,"/vaddr":6443520904,"@id":"?pCachedCellSection@@3PEAVCellSection@@EA"}
-{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"DeleteSecurityContext"}
+{"/rva":504432,"/size":0,"/vaddr":6442955376,"@id":"DeleteSecurityContext"}
 {"/procedure_size":104,"/rva":285852,"/size":104,"/vaddr":6442736796,"@id":"GenericTable<LRPC_SCAUSAL_FLOW,4,&LRPC_SCAUSAL_FLOW::CompareFlowId>::Insert"}
 {"/procedure_size":243,"/rva":355264,"/size":243,"/vaddr":6442806208,"@id":"LRPC_CCALL::HandleSendReceiveFailure"}
 {"/rva":1066760,"/size":0,"/vaddr":6443517704,"@id":"MgmtAuthorizationFn"}

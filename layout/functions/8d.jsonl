@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":743792,"/size":144,"@id":"?AllocateSentPipeChunkInfo@LRPC_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479424,"/size":48,"@id":"?CO_NmpDirectConnectThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785904,"/size":320,"@id":"?Dispatch@NDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835524,"/size":188,"@id":"?HVSOCKET_ResolveAddress@@YAJPEAGPEATWS_SOCKADDR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835540,"/size":188,"@id":"?HVSOCKET_ResolveAddress@@YAJPEAGPEATWS_SOCKADDR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181504,"/size":133,"@id":"?InsureSecuritySupportLoaded@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":776960,"/size":160,"@id":"?LrpcRetryEpResolveFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200156,"/size":68,"@id":"?MatchSyntaxIdentifiers@@YAIPEAU_RPC_SYNTAX_IDENTIFIER@@0@Z"}

@@ -13,9 +13,9 @@
 {"/rva":158384,"/size":64,"/vaddr":6442609328,"@id":"IUnknown_Release_Proxy"}
 {"/rva":492240,"/size":48,"/vaddr":6442943184,"@id":"I_RpcServerCheckClientRestriction"}
 {"/rva":710128,"/size":64,"/vaddr":6443161072,"@id":"I_RpcTransIoCancelled"}
-{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"InitializeSecurityContextW"}
+{"/rva":504432,"/size":0,"/vaddr":6442955376,"@id":"InitializeSecurityContextW"}
 {"/procedure_size":345,"/rva":28592,"/size":345,"/vaddr":6442479536,"@id":"Ndr64ConformantArrayFree"}
 {"/procedure_size":390,"/rva":233428,"/size":390,"/vaddr":6442684372,"@id":"OSF_CCALL::FreeCCall"}
 {"/procedure_size":304,"/rva":278692,"/size":304,"/vaddr":6442729636,"@id":"SWMRLock::Wait"}
 {"/rva":498288,"/size":32,"/vaddr":6442949232,"@id":"__imp_load_bind"}
-{"/procedure_size":85,"/rva":503179,"/size":85,"/vaddr":6442954123,"@id":"`Ndr64pEnquePointerMemorySize'::`1'::fin$0"}
+{"/procedure_size":85,"/rva":503191,"/size":85,"/vaddr":6442954135,"@id":"`Ndr64pEnquePointerMemorySize'::`1'::fin$0"}

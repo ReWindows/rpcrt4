@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":843776,"/size":112,"@id":"?Ndr64TopLevelPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316304,"/size":1152,"@id":"?Ndr64UnmarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":831760,"/size":128,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":677540,"/size":80,"@id":"?RecordCausalFlowOOMDispatchFailure@LRPC_SCAUSAL_FLOW@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":677388,"/size":80,"@id":"?RecordCausalFlowOOMDispatchFailure@LRPC_SCAUSAL_FLOW@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658668,"/size":208,"@id":"?SendDeferredReply@LRPC_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681104,"/size":16,"@id":"I_RpcServerInqAddressChangeFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":681504,"/size":112,"@id":"RpcIfIdVectorFree"}

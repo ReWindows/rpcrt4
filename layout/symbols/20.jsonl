@@ -9,12 +9,12 @@
 {"/rva":1069928,"/size":0,"/vaddr":6443520872,"@id":"?CommitStackSize@RPC_THREAD_POOL@@0_KA"}
 {"/rva":185744,"/size":0,"/vaddr":6442636688,"@id":"?ConvertPrivateEEInfoToPublicEEInfo@@YAJPEAUtagExtendedErrorInfo@@HPEAUtagRPC_EXTENDED_ERROR_INFO@@@Z"}
 {"/rva":403644,"/size":0,"/vaddr":6442854588,"@id":"?EnumerateAndCallEachInterface@RPC_SERVER@@QEAAJW4InterfaceCallbackType@1@@Z"}
-{"/rva":503872,"/size":16,"/vaddr":6442954816,"@id":"?GetInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
-{"/rva":504160,"/size":0,"/vaddr":6442955104,"@id":"?IsServerLocal@BINDING_HANDLE@@UEAAJPEAI@Z"}
+{"/rva":504080,"/size":16,"/vaddr":6442955024,"@id":"?GetInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
+{"/rva":503872,"/size":0,"/vaddr":6442954816,"@id":"?IsServerLocal@BINDING_HANDLE@@UEAAJPEAI@Z"}
 {"/rva":1070016,"/size":0,"/vaddr":6443520960,"@id":"?LastEventStackTrace@@3PAPEAXA"}
 {"/rva":67276,"/size":372,"/vaddr":6442518220,"@id":"?Ndr64pEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
 {"/rva":152416,"/size":32,"/vaddr":6442603360,"@id":"?NdrUDTSimpleTypeUnmarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
-{"/rva":504176,"/size":0,"/vaddr":6442955120,"@id":"?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":504160,"/size":0,"/vaddr":6442955104,"@id":"?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":715036,"/size":372,"/vaddr":6443165980,"@id":"?SendFault@OSF_SCONNECTION@@QEAAXJHKG@Z"}
 {"/rva":738012,"/size":104,"/vaddr":6443188956,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
 {"/rva":837184,"/size":320,"/vaddr":6443288128,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
