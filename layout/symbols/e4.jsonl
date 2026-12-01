@@ -1,7 +1,7 @@
 {"/rva":63948,"/size":192,"/vaddr":6442514892,"@id":"??0BINDING_HANDLE@@QEAA@XZ"}
 {"/rva":117292,"/size":0,"/vaddr":6442568236,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
 {"/rva":933680,"/size":0,"/vaddr":6443384624,"@id":"??_7LRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@6B@"}
-{"/rva":702516,"/size":44,"/vaddr":6443153460,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
+{"/rva":702596,"/size":44,"/vaddr":6443153540,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
 {"/rva":1106140,"/size":0,"/vaddr":6443557084,"@id":"?AsyncPipeCallsReceived@@3KA"}
 {"/rva":173136,"/size":0,"/vaddr":6442624080,"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z"}
 {"/rva":780136,"/size":88,"/vaddr":6443231080,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
@@ -10,11 +10,11 @@
 {"/rva":777012,"/size":756,"/vaddr":6443227956,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
 {"/rva":45584,"/size":96,"/vaddr":6442496528,"@id":"?MinPacketLength@@YAIPEAUrpcconn_common@@@Z"}
 {"/rva":415744,"/size":0,"/vaddr":6442866688,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":433244,"/size":0,"/vaddr":6442884188,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
+{"/rva":433116,"/size":0,"/vaddr":6442884060,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/rva":39988,"/size":0,"/vaddr":6442490932,"@id":"?RpcpCopyUuidVector@@YAJPEAPEAU_UUID_VECTOR@@PEBU1@@Z"}
-{"/rva":881652,"/size":108,"/vaddr":6443332596,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
+{"/rva":881700,"/size":108,"/vaddr":6443332644,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
 {"/procedure_size":225,"/rva":94864,"/size":225,"/vaddr":6442545808,"@id":"LRPC_CASSOCIATION::AllocateCall"}
-{"/procedure_size":79,"/rva":423364,"/size":79,"/vaddr":6442874308,"@id":"LrpcCreateRpcAddress"}
+{"/procedure_size":79,"/rva":423204,"/size":79,"/vaddr":6442874148,"@id":"LrpcCreateRpcAddress"}
 {"/procedure_size":95,"/rva":377344,"/size":95,"/vaddr":6442828288,"@id":"Ndr64pCheckCorrelation"}
 {"/rva":290624,"/size":1872,"/vaddr":6442741568,"@id":"NdrComplexStructMemorySize"}
 {"/rva":44080,"/size":96,"/vaddr":6442495024,"@id":"RpcBindingToStringBindingA"}

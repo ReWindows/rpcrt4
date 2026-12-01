@@ -1,9 +1,9 @@
 {"/rva":1001640,"/size":0,"/vaddr":6443452584,"@id":"??_C@_0BN@GNBLHFHD@pfnFree?3?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?$CFp?6?$AA@"}
-{"/rva":680400,"/size":372,"/vaddr":6443131344,"@id":"?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z"}
-{"/rva":888032,"/size":32,"/vaddr":6443338976,"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":674056,"/size":364,"/vaddr":6443125000,"@id":"?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z"}
+{"/rva":680432,"/size":372,"/vaddr":6443131376,"@id":"?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z"}
+{"/rva":888048,"/size":32,"/vaddr":6443338992,"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":674088,"/size":364,"/vaddr":6443125032,"@id":"?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z"}
 {"/rva":214416,"/size":20,"/vaddr":6442665360,"@id":"?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"}
-{"/rva":676336,"/size":100,"/vaddr":6443127280,"@id":"?LookupBinding@LRPC_SASSOCIATION@@QEAAPEAVLRPC_SBINDING@@K@Z"}
+{"/rva":676368,"/size":100,"/vaddr":6443127312,"@id":"?LookupBinding@LRPC_SASSOCIATION@@QEAAPEAVLRPC_SBINDING@@K@Z"}
 {"/rva":830736,"/size":160,"/vaddr":6443281680,"@id":"?NdrpCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":68224,"/size":96,"/vaddr":6442519168,"@id":"?PrepareSectionForUse@LRPC_SECTION_CACHE@@AEAAHPEAVLRPC_CACHED_SECTION@@PEAVSectionReadyForUseInfo@@PEAPEAX@Z"}
 {"/rva":784272,"/size":1392,"/vaddr":6443235216,"@id":"?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
@@ -12,8 +12,8 @@
 {"/procedure_size":118,"/rva":145376,"/size":118,"/vaddr":6442596320,"@id":"LrpcBHDriveStateForwardRoutine"}
 {"/procedure_size":632,"/rva":371392,"/size":632,"/vaddr":6442822336,"@id":"NdrpUnionBufferSize"}
 {"/procedure_size":279,"/rva":31124,"/size":279,"/vaddr":6442482068,"@id":"ObjectSetType"}
-{"/rva":696064,"/size":320,"/vaddr":6443147008,"@id":"RpcMgmtInqStats"}
-{"/rva":436688,"/size":160,"/vaddr":6442887632,"@id":"RpcServerRegisterIf2"}
+{"/rva":696144,"/size":320,"/vaddr":6443147088,"@id":"RpcMgmtInqStats"}
+{"/rva":436560,"/size":160,"/vaddr":6442887504,"@id":"RpcServerRegisterIf2"}
 {"/rva":39328,"/size":28,"/vaddr":6442490272,"@id":"RpcThreadPoolLegacyBranch"}
-{"/procedure_size":32,"/rva":476671,"/size":32,"/vaddr":6442927615,"@id":"VerifyStackAvailable$filt$0"}
+{"/procedure_size":32,"/rva":476703,"/size":32,"/vaddr":6442927647,"@id":"VerifyStackAvailable$filt$0"}
 {"/rva":1003624,"/size":0,"/vaddr":6443454568,"@id":"__pfnDliFailureHook2"}

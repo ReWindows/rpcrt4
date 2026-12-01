@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":26264,"/size":60,"@id":"??0SECURITY_CREDENTIALS@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672568,"/size":76,"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":694636,"/size":52,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672588,"/size":76,"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694716,"/size":52,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26324,"/size":551,"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244976,"/size":1727,"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857248,"/size":192,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857312,"/size":192,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189936,"/size":381,"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699316,"/size":60,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699396,"/size":60,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58544,"/size":184,"@id":"?UpdateMaxFragLength@OSF_CCALL@@AEAAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":877180,"/size":68,"@id":"?WS_Initialize_Internal@@YAJPEAVWS_CLIENT_CONNECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877228,"/size":68,"@id":"?WS_Initialize_Internal@@YAJPEAVWS_CLIENT_CONNECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756336,"/size":816,"@id":"RpcBindingCreateA"}

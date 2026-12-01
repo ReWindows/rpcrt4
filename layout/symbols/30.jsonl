@@ -3,10 +3,10 @@
 {"/rva":72316,"/size":0,"/vaddr":6442523260,"@id":"?CommonInit@EP_LOOKUP_DATA@@AEAAXXZ"}
 {"/rva":234112,"/size":8,"/vaddr":6442685056,"@id":"?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"}
 {"/rva":772128,"/size":16,"/vaddr":6443223072,"@id":"?LrpcClientHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
-{"/rva":432192,"/size":16,"/vaddr":6442883136,"@id":"?LrpcServerHandleDeleteFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_DELETE_FLOWS_MESSAGE@@@Z"}
-{"/rva":857712,"/size":101,"/vaddr":6443308656,"@id":"?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z"}
+{"/rva":432064,"/size":16,"/vaddr":6442883008,"@id":"?LrpcServerHandleDeleteFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_DELETE_FLOWS_MESSAGE@@@Z"}
+{"/rva":857776,"/size":101,"/vaddr":6443308720,"@id":"?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z"}
 {"/rva":799772,"/size":164,"/vaddr":6443250716,"@id":"?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z"}
-{"/rva":434880,"/size":16,"/vaddr":6442885824,"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"}
+{"/rva":434752,"/size":16,"/vaddr":6442885696,"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"}
 {"/rva":1106792,"/size":0,"/vaddr":6443557736,"@id":"?g_fAuthenticatedEpResolution@@3HA"}
 {"/procedure_size":116,"/rva":165676,"/size":116,"/vaddr":6442616620,"@id":"CALL::IssueNotificationMain"}
 {"/rva":164832,"/size":80,"/vaddr":6442615776,"@id":"RpcServerUnregisterIf"}

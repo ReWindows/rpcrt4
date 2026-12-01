@@ -1,7 +1,7 @@
-{"/rva":702644,"/size":88,"/vaddr":6443153588,"@id":"??_GRPC_HTTP_RDR_DATA@@QEAAPEAXI@Z"}
+{"/rva":702724,"/size":88,"/vaddr":6443153668,"@id":"??_GRPC_HTTP_RDR_DATA@@QEAAPEAXI@Z"}
 {"/rva":25864,"/size":80,"/vaddr":6442476808,"@id":"??_GSECURITY_CREDENTIALS@@QEAAPEAXI@Z"}
 {"/rva":1106344,"/size":0,"/vaddr":6443557288,"@id":"?AddressListLock@@3U_RTL_CRITICAL_SECTION@@A"}
-{"/rva":703896,"/size":344,"/vaddr":6443154840,"@id":"?AdvanceToNextCall@OSF_CCONNECTION@@QEAAXXZ"}
+{"/rva":703976,"/size":344,"/vaddr":6443154920,"@id":"?AdvanceToNextCall@OSF_CCONNECTION@@QEAAXXZ"}
 {"/rva":363072,"/size":32,"/vaddr":6442814016,"@id":"?Dispatch@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":185632,"/size":0,"/vaddr":6442636576,"@id":"?DoSecurityCallbackAndAccessCheck@OSF_SCALL@@QEAAJPEAUrpcconn_request@@@Z"}
 {"/rva":59236,"/size":40,"/vaddr":6442510180,"@id":"?GetCallSecurityContext@OSF_CCALL@@QEAAPEAVCSECURITY_CONTEXT@@XZ"}
@@ -9,11 +9,11 @@
 {"/rva":402484,"/size":96,"/vaddr":6442853428,"@id":"?NdrpExprGetVar@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"}
 {"/rva":769584,"/size":48,"/vaddr":6443220528,"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":52012,"/size":0,"/vaddr":6442502956,"@id":"?SameSecurityDescriptor@RPC_ADDRESS@@QEAAHPEAX@Z"}
-{"/rva":721448,"/size":568,"/vaddr":6443172392,"@id":"?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z"}
-{"/rva":881296,"/size":72,"/vaddr":6443332240,"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"}
-{"/rva":426992,"/size":112,"/vaddr":6442877936,"@id":"I_RpcBindingSetPrivateOption"}
-{"/procedure_size":171,"/rva":447040,"/size":171,"/vaddr":6442897984,"@id":"LRPC_ADDRESS::GetCurrentModifiedId"}
+{"/rva":721528,"/size":568,"/vaddr":6443172472,"@id":"?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z"}
+{"/rva":881344,"/size":72,"/vaddr":6443332288,"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"}
+{"/rva":426864,"/size":112,"/vaddr":6442877808,"@id":"I_RpcBindingSetPrivateOption"}
+{"/procedure_size":171,"/rva":446912,"/size":171,"/vaddr":6442897856,"@id":"LRPC_ADDRESS::GetCurrentModifiedId"}
 {"/procedure_size":202,"/rva":92104,"/size":202,"/vaddr":6442543048,"@id":"LRPC_CASSOCIATION::DropMsgAttributes"}
 {"/procedure_size":337,"/rva":362384,"/size":337,"/vaddr":6442813328,"@id":"NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch"}
 {"/rva":826832,"/size":320,"/vaddr":6443277776,"@id":"NdrServerContextNewUnmarshall"}
-{"/procedure_size":136,"/rva":419472,"/size":136,"/vaddr":6442870416,"@id":"NdrpRangeMemorySize"}
+{"/procedure_size":136,"/rva":419312,"/size":136,"/vaddr":6442870256,"@id":"NdrpRangeMemorySize"}
