@@ -2,4 +2,4 @@
 {"/rva":527488,"/size":0,"/vaddr":6442978432,"@id":"??_ELRPC_FAST_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":605316,"/size":60,"/vaddr":6443056260,"@id":"?AsyncCliCallStateTransitionCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":1065688,"/size":0,"/vaddr":6443516632,"@id":"?gGarbageCollectionTimer@@3PEAVRPC_THREAD_POOL_TIMER@@EA"}
-{"/rva":802336,"/size":32,"/vaddr":6443253280,"@id":"I_RpcNDRSContextEmergencyCleanup"}
+{"/rva":802368,"/size":32,"/vaddr":6443253312,"@id":"I_RpcNDRSContextEmergencyCleanup"}

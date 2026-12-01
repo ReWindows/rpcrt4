@@ -1,10 +1,10 @@
 {"/rva":555696,"/size":16,"/vaddr":6443006640,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/rva":834416,"/size":0,"/vaddr":6443285360,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
-{"/rva":750976,"/size":32,"/vaddr":6443201920,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
+{"/rva":834656,"/size":0,"/vaddr":6443285600,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/rva":751008,"/size":32,"/vaddr":6443201952,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
 {"/rva":566616,"/size":76,"/vaddr":6443017560,"@id":"?RpcpSetThreadContext@@YAXPEAX@Z"}
-{"/rva":754500,"/size":44,"/vaddr":6443205444,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":754532,"/size":44,"/vaddr":6443205476,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1064920,"/size":0,"/vaddr":6443515864,"@id":"?pNdrOleExportForwardTable@@3PEBU_NDR_FWD_ROUTINES@@EB"}
-{"/rva":712016,"/size":0,"/vaddr":6443162960,"@id":"I_RpcNsBindingSetEntryNameA"}
+{"/rva":712048,"/size":0,"/vaddr":6443162992,"@id":"I_RpcNsBindingSetEntryNameA"}
 {"/rva":395584,"/size":256,"/vaddr":6442846528,"@id":"MesDecodeIncrementalHandleCreate"}
 {"/rva":80144,"/size":176,"/vaddr":6442531088,"@id":"NdrSimpleStructMemorySize"}
 {"/rva":398304,"/size":188,"/vaddr":6442849248,"@id":"RpcBindingInqAuthClientExW"}
