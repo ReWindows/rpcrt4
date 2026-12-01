@@ -3,13 +3,13 @@
 {"/rva":737004,"/size":128,"/vaddr":6443187948,"@id":"?FreeSecurityQOSThunk@@YAXPEAU_RPC_SECURITY_QOS_V5_W@@@Z"}
 {"/rva":764832,"/size":200,"/vaddr":6443215776,"@id":"?HandleCallbackReply@LRPC_CALLBACK@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":401816,"/size":104,"/vaddr":6442852760,"@id":"?LrpcMapRpcStatus@@YAJJ@Z"}
-{"/rva":884704,"/size":80,"/vaddr":6443335648,"@id":"?MarshallChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
-{"/rva":885728,"/size":288,"/vaddr":6443336672,"@id":"?Ndr64XmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
+{"/rva":884720,"/size":80,"/vaddr":6443335664,"@id":"?MarshallChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":885744,"/size":288,"/vaddr":6443336688,"@id":"?Ndr64XmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
 {"/rva":431360,"/size":16,"/vaddr":6442882304,"@id":"?PrepareBindingHandle@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/rva":784880,"/size":0,"/vaddr":6443235824,"@id":"?Send@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":707616,"/size":88,"/vaddr":6443158560,"@id":"?SendReceive@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":450368,"/size":0,"/vaddr":6442901312,"@id":"?TCP_QueryLocalAddress@@YAJPEAX0PEAK1@Z"}
-{"/rva":876028,"/size":276,"/vaddr":6443326972,"@id":"?WS_TurnOnOffKeepAlivesOpt@@YAJPEAXW4KAWorkerOption@@HHKK@Z"}
+{"/rva":876044,"/size":276,"/vaddr":6443326988,"@id":"?WS_TurnOnOffKeepAlivesOpt@@YAJPEAXW4KAWorkerOption@@HHKK@Z"}
 {"/procedure_size":231,"/rva":377680,"/size":231,"/vaddr":6442828624,"@id":"BASE_CONNECTION::ProcessRead"}
 {"/procedure_size":210,"/rva":383300,"/size":210,"/vaddr":6442834244,"@id":"BCache2::Free"}
 {"/rva":108496,"/size":336,"/vaddr":6442559440,"@id":"FreeEEInfoChain"}
@@ -17,7 +17,7 @@
 {"/procedure_size":70,"/rva":321396,"/size":70,"/vaddr":6442772340,"@id":"LRPC_ADDRESS::AlpcFreeSection"}
 {"/procedure_size":258,"/rva":391680,"/size":258,"/vaddr":6442842624,"@id":"LRPC_CCALL::HandleReinitSecurityAttributes"}
 {"/procedure_size":135,"/rva":295544,"/size":135,"/vaddr":6442746488,"@id":"NDRHash<_REFID_TO_FULLPTR_ELEMENT>::Init"}
-{"/rva":848256,"/size":112,"/vaddr":6443299200,"@id":"RpcSsSetClientAllocFree"}
+{"/rva":848272,"/size":112,"/vaddr":6443299216,"@id":"RpcSsSetClientAllocFree"}
 {"/procedure_size":159,"/rva":358540,"/size":159,"/vaddr":6442809484,"@id":"RpcpSystemHandleTypeSpecificWork"}
 {"/procedure_size":89,"/rva":444888,"/size":89,"/vaddr":6442895832,"@id":"SECURITY_CONTEXT::ImpersonateClient"}
 {"/rva":1053460,"/size":0,"/vaddr":6443504404,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}

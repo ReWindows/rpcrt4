@@ -11,7 +11,7 @@
 {"/rva":65048,"/size":56,"/vaddr":6442515992,"@id":"?SwapToken@OSF_BINDING_HANDLE@@QEAAHPEAPEAX@Z"}
 {"/rva":787800,"/size":260,"/vaddr":6443238744,"@id":"?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ"}
 {"/procedure_size":52,"/rva":471766,"/size":52,"/vaddr":6442922710,"@id":"I_RpcServerUnsubscribeForDisconnectNotification$filt$0"}
-{"/rva":844256,"/size":32,"/vaddr":6443295200,"@id":"NdrGetSimpleTypeBufferSize"}
+{"/rva":844272,"/size":32,"/vaddr":6443295216,"@id":"NdrGetSimpleTypeBufferSize"}
 {"/procedure_size":29,"/rva":315244,"/size":29,"/vaddr":6442766188,"@id":"NdrpRaisePipeException"}
 {"/rva":90304,"/size":880,"/vaddr":6442541248,"@id":"RpcStringBindingParseW"}
 {"/rva":971656,"/size":0,"/vaddr":6443422600,"@id":"__imp_EtwEventWrite"}

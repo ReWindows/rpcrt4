@@ -7,7 +7,7 @@
 {"/rva":56448,"/size":0,"/vaddr":6442507392,"@id":"?FreeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":761228,"/size":104,"/vaddr":6443212172,"@id":"?LogEEInfoToEtw@@YAXXZ"}
 {"/rva":429632,"/size":16,"/vaddr":6442880576,"@id":"?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"}
-{"/rva":883072,"/size":128,"/vaddr":6443334016,"@id":"?Ndr64ContextHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/rva":883088,"/size":128,"/vaddr":6443334032,"@id":"?Ndr64ContextHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":354228,"/size":0,"/vaddr":6442805172,"@id":"?Ndr64UserMarshallMarshallInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
 {"/rva":375968,"/size":0,"/vaddr":6442826912,"@id":"?NdrpSimpleTypeEnum16Marshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":445772,"/size":0,"/vaddr":6442896716,"@id":"?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ"}
@@ -16,7 +16,7 @@
 {"/rva":711696,"/size":48,"/vaddr":6443162640,"@id":"FreeTokenFromTransportIfNecessary"}
 {"/rva":910768,"/size":896,"/vaddr":6443361712,"@id":"Ndr64AsyncClientCall"}
 {"/rva":739664,"/size":48,"/vaddr":6443190608,"@id":"RpcServerUseProtseqExA"}
-{"/rva":848368,"/size":224,"/vaddr":6443299312,"@id":"RpcSsSetThreadHandle"}
+{"/rva":848384,"/size":224,"/vaddr":6443299328,"@id":"RpcSsSetThreadHandle"}
 {"/rva":971696,"/size":0,"/vaddr":6443422640,"@id":"__imp_NtAlpcCreateSecurityContext"}
 {"/rva":971864,"/size":0,"/vaddr":6443422808,"@id":"__imp_atoi"}
 {"/rva":1054424,"/size":0,"/vaddr":6443505368,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLN"}

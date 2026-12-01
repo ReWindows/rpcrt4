@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":402424,"/size":42,"@id":"?IncrementCount@OSF_CASSOCIATION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429600,"/size":16,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389968,"/size":128,"@id":"?NMP_Initialize@@YAJPEAXPEAG1H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887248,"/size":560,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887264,"/size":560,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241824,"/size":238,"@id":"?Ndr64ConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851600,"/size":311,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851616,"/size":311,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402880,"/size":114,"@id":"?OsfDeleteIdleConnections@OSF_CCONNECTION@@SAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453552,"/size":96,"@id":"?RPC_WSAStartup@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719392,"/size":528,"@id":"?SendRequestOrResponse@OSF_SCALL@@QEAAJPEAU_RPC_MESSAGE@@E@Z"}
@@ -16,6 +16,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":399200,"/size":32,"@id":"?TransSecondarySize@OSF_ADDRESS@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370000,"/size":64,"@id":"CStdStubBuffer_Disconnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326704,"/size":144,"@id":"MesEncodeDynBufferHandleCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818784,"/size":144,"@id":"Ndr64DcomAsyncClientCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818800,"/size":144,"@id":"Ndr64DcomAsyncClientCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738592,"/size":240,"@id":"RpcBindingSetAuthInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847408,"/size":80,"@id":"RpcSmAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847424,"/size":80,"@id":"RpcSmAllocate"}

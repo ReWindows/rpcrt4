@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":429840,"/size":16,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393732,"/size":108,"@id":"?NDRSConvertUserContextToContextHandle@@YAPEAVServerContextHandle@@PEAVSCALL@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287136,"/size":832,"@id":"?Ndr64ConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843772,"/size":244,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843788,"/size":244,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703876,"/size":332,"@id":"?SendAlterContextPDU@OSF_CCALL@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":297744,"/size":80,"@id":"I_RpcServerGetAssociationID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712160,"/size":96,"@id":"I_RpcTransGetRdrData"}

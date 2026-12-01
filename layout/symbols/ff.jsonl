@@ -2,7 +2,7 @@
 {"/rva":753192,"/size":540,"/vaddr":6443204136,"@id":"?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z"}
 {"/rva":72912,"/size":0,"/vaddr":6442523856,"@id":"?AddReference@OSF_BINDING@@QEAAXXZ"}
 {"/rva":70840,"/size":0,"/vaddr":6442521784,"@id":"?AllocateCCall@OSF_BINDING_HANDLE@@QEAAJPEAPEAVOSF_CCALL@@PEAU_RPC_MESSAGE@@PEAH@Z"}
-{"/rva":886288,"/size":32,"/vaddr":6443337232,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":886304,"/size":32,"/vaddr":6443337248,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":691136,"/size":612,"/vaddr":6443142080,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
 {"/rva":40496,"/size":108,"/vaddr":6442491440,"@id":"?GetRpcIdleTimerWindow@@YAKXZ"}
 {"/rva":58248,"/size":28,"/vaddr":6442509192,"@id":"?IsAuthenticationOn@@YAHPEAUCLIENT_AUTH_INFO@@@Z"}

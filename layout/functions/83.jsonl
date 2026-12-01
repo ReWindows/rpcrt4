@@ -10,9 +10,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":315360,"/size":62,"@id":"?NdrUDTSimpleTypeMarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737132,"/size":324,"@id":"?ThunkSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@PEAU_RPC_SECURITY_QOS_V5_W@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470288,"/size":57,"@id":"NdrMesTypeDecode2$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820048,"/size":96,"@id":"NdrProxyGetBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820064,"/size":96,"@id":"NdrProxyGetBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381040,"/size":16,"@id":"NdrpClientExceptionHandling"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741611,"/size":52,"@id":"RpcMgmtEpEltInqDone$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81392,"/size":64,"@id":"RpcServerUnsubscribeForNotification"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471642,"/size":52,"@id":"`NDRSRundownContextHandle'::`1'::filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881603,"/size":46,"@id":"`NdrMesProcDecode3'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881619,"/size":46,"@id":"`NdrMesProcDecode3'::`1'::fin$0"}

@@ -12,7 +12,7 @@
 {"/procedure_size":1086,"/rva":419328,"/size":1086,"/vaddr":6442870272,"@id":"NMP_Open"}
 {"/rva":217600,"/size":1456,"/vaddr":6442668544,"@id":"NdrComplexArrayMarshall"}
 {"/rva":311712,"/size":80,"/vaddr":6442762656,"@id":"NdrConformantArrayMemorySize"}
-{"/rva":847232,"/size":16,"/vaddr":6443298176,"@id":"NdrRpcSsDefaultAllocate"}
+{"/rva":847248,"/size":16,"/vaddr":6443298192,"@id":"NdrRpcSsDefaultAllocate"}
 {"/procedure_size":196,"/rva":379084,"/size":196,"/vaddr":6442830028,"@id":"ParseReservedMessage"}
 {"/rva":740304,"/size":16,"/vaddr":6443191248,"@id":"RpcAsyncRegisterInfo"}
 {"/rva":676512,"/size":96,"/vaddr":6443127456,"@id":"RpcServerInqIf"}

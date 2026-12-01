@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":393888,"/size":96,"@id":"?GetCachedCall@LRPC_BASE_BINDING_HANDLE@@IEAAPEAVLRPC_BASE_CCALL@@W4_LrpcCachedCallTypes@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65552,"/size":92,"@id":"?GetEffectiveTimeoutForBind@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371364,"/size":85,"@id":"?ImpersonateClient@OSF_SCONNECTION@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839368,"/size":664,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839384,"/size":664,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678992,"/size":416,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698264,"/size":208,"@id":"?ProcessReceivedPDU@OSF_CCALL@@AEAAHPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":712320,"/size":16,"@id":"RestoreTokenFromTransportIfNecessary"}

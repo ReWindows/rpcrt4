@@ -1,5 +1,5 @@
 {"/rva":427888,"/size":0,"/vaddr":6442878832,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
-{"/rva":880832,"/size":60,"/vaddr":6443331776,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":880848,"/size":60,"/vaddr":6443331792,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":59476,"/size":56,"/vaddr":6442510420,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
 {"/rva":335200,"/size":0,"/vaddr":6442786144,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":1093880,"/size":0,"/vaddr":6443544824,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}

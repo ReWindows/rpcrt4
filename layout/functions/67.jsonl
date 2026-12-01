@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":175360,"/size":451,"@id":"??_ELRPC_FAST_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427904,"/size":32,"@id":"?Allocate@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378528,"/size":314,"@id":"?AskForReservedMessage@LRPC_CASSOCIATION@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884160,"/size":32,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884176,"/size":32,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427212,"/size":174,"@id":"?CreateAlpc@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@0PEAU_TP_ALPC@@0@Z0PEAPEAVRPC_THREAD_POOL_ALPC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678608,"/size":16,"@id":"?I_RpcVerifierCorruptionExpected@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76160,"/size":14,"@id":"?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430560,"/size":16,"@id":"DecryptMessage"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414128,"/size":112,"@id":"I_RpcSNCHOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303968,"/size":272,"@id":"NdrConformantStructMarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":880409,"/size":28,"@id":"`Ndr64MesTypeEncode'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":880425,"/size":28,"@id":"`Ndr64MesTypeEncode'::`1'::fin$0"}

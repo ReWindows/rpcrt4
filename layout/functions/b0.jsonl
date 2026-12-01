@@ -14,7 +14,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":456756,"/size":297,"@id":"?WS_Bind@@YAJ_KPEATWS_SOCKADDR@@HK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32032,"/size":180,"@id":"I_RpcServerUseProtseqEp2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188304,"/size":816,"@id":"NdrConformantStructUnmarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846928,"/size":128,"@id":"NdrRpcSmClientAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846944,"/size":128,"@id":"NdrRpcSmClientAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396912,"/size":100,"@id":"RpcServerListen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108132,"/size":52,"@id":"RpcpfAttachListToEmptyHead"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463885,"/size":18,"@id":"__imp_load_GetLocalVmAliasName"}

@@ -7,7 +7,7 @@
 {"/rva":309288,"/size":0,"/vaddr":6442760232,"@id":"?NdrpComputeVariance@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":667824,"/size":148,"/vaddr":6443118768,"@id":"?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"}
 {"/rva":670372,"/size":164,"/vaddr":6443121316,"@id":"?RecordSuccessfulPipeSend@LRPC_SCALL@@AEAAXH@Z"}
-{"/rva":888684,"/size":172,"/vaddr":6443339628,"@id":"?SetSelectiveBindingBuffer@@YAKKPEAX@Z"}
+{"/rva":888700,"/size":172,"/vaddr":6443339644,"@id":"?SetSelectiveBindingBuffer@@YAKKPEAX@Z"}
 {"/procedure_size":384,"/rva":187088,"/size":384,"/vaddr":6442638032,"@id":"DCE_BINDING::~DCE_BINDING"}
 {"/rva":233680,"/size":1744,"/vaddr":6442684624,"@id":"NdrpClientUnMarshal"}
 {"/rva":379920,"/size":64,"/vaddr":6442830864,"@id":"NdrpProxyGetBuffer"}

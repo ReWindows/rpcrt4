@@ -13,7 +13,7 @@
 {"/rva":380372,"/size":0,"/vaddr":6442831316,"@id":"?Ndr64pConvertTo2GB@@YAI_K@Z"}
 {"/rva":304912,"/size":0,"/vaddr":6442755856,"@id":"?NdrpConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":705028,"/size":224,"/vaddr":6443155972,"@id":"?SendFault@OSF_CCALL@@AEAAXJH@Z"}
-{"/rva":846864,"/size":64,"/vaddr":6443297808,"@id":"?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z"}
+{"/rva":846880,"/size":64,"/vaddr":6443297824,"@id":"?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z"}
 {"/procedure_size":238,"/rva":241824,"/size":238,"/vaddr":6442692768,"@id":"Ndr64ConformantStringUnmarshall"}
 {"/procedure_size":231,"/rva":469520,"/size":231,"/vaddr":6442920464,"@id":"NdrComplexArrayMarshall$fin$0"}
 {"/procedure_size":130,"/rva":104336,"/size":130,"/vaddr":6442555280,"@id":"RPC_INTERFACE::WaitForCalls"}

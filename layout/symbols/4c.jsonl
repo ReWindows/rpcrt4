@@ -1,4 +1,4 @@
-{"/rva":801368,"/size":244,"/vaddr":6443252312,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
+{"/rva":801384,"/size":244,"/vaddr":6443252328,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
 {"/rva":22640,"/size":40,"/vaddr":6442473584,"@id":"??_GLRPC_SCONTEXT@@QEAAPEAXI@Z"}
 {"/rva":404172,"/size":0,"/vaddr":6442855116,"@id":"?DoAbortStateTransitions@LRPC_BASE_CCALL@@IEAAHJ@Z"}
 {"/rva":290568,"/size":72,"/vaddr":6442741512,"@id":"?EndContextIfNecessary@NDR_MINICOMPUTE_QUEUE@@QEAAXXZ"}

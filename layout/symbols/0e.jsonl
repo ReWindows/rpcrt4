@@ -4,8 +4,8 @@
 {"/rva":765124,"/size":132,"/vaddr":6443216068,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":428240,"/size":16,"/vaddr":6442879184,"@id":"?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"}
 {"/rva":371120,"/size":48,"/vaddr":6442822064,"@id":"?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
-{"/rva":867040,"/size":48,"/vaddr":6443317984,"@id":"?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":868944,"/size":192,"/vaddr":6443319888,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/rva":867056,"/size":48,"/vaddr":6443318000,"@id":"?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":868960,"/size":192,"/vaddr":6443319904,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
 {"/rva":760208,"/size":88,"/vaddr":6443211152,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
 {"/procedure_size":105,"/rva":397616,"/size":105,"/vaddr":6442848560,"@id":"CLIENT_IO_PROVIDER::SyncWait"}
 {"/procedure_size":34,"/rva":403648,"/size":34,"/vaddr":6442854592,"@id":"FwManInstalledStateChangeNotification"}
@@ -22,5 +22,5 @@
 {"/rva":971632,"/size":0,"/vaddr":6443422576,"@id":"__imp_NtQuerySystemTime"}
 {"/rva":970504,"/size":0,"/vaddr":6443421448,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":984400,"/size":0,"/vaddr":6443435344,"@id":"__sz_ext_ms_win_authz_context_l1_1_0_dll"}
-{"/procedure_size":66,"/rva":857378,"/size":66,"/vaddr":6443308322,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
+{"/procedure_size":66,"/rva":857394,"/size":66,"/vaddr":6443308338,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
 {"/rva":1054216,"/size":0,"/vaddr":6443505160,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLN"}

@@ -20,4 +20,4 @@
 {"/rva":1091544,"/size":0,"/vaddr":6443542488,"@id":"__hmod__IPHLPAPI_DLL"}
 {"/rva":972008,"/size":0,"/vaddr":6443422952,"@id":"__imp_wcsncpy_s"}
 {"/rva":984304,"/size":0,"/vaddr":6443435248,"@id":"__sz_api_ms_win_security_lsalookup_l1_1_0_dll"}
-{"/procedure_size":57,"/rva":850459,"/size":57,"/vaddr":6443301403,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":850475,"/size":57,"/vaddr":6443301419,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

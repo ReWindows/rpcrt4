@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":429552,"/size":16,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80032,"/size":90,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663376,"/size":1136,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789972,"/size":1128,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789972,"/size":1132,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402544,"/size":76,"@id":"?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10000,"/size":501,"@id":"?NdrpCompleteAsyncServerCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428416,"/size":16,"@id":"?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"}

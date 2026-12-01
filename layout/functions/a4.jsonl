@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":105356,"/size":278,"@id":"?ActivateCall@OSF_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375248,"/size":121,"@id":"?AllocBlock@BCACHE@@AEAAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480586,"/size":56,"@id":"?GetImpersonationLevel@BINDING_HANDLE@@QEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":883200,"/size":16,"@id":"?Ndr64EmbeddedXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883216,"/size":16,"@id":"?Ndr64EmbeddedXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298016,"/size":354,"@id":"?Ndr64SimpleStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282704,"/size":525,"@id":"?NdrMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":821456,"/size":236,"@id":"?NdrpProcHeaderMarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821472,"/size":236,"@id":"?NdrpProcHeaderMarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394036,"/size":156,"@id":"?RpcpDuplicateTokenEx@@YAJPEAXW4_SECURITY_IMPERSONATION_LEVEL@@EHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376236,"/size":145,"@id":"?UTIL_ReadFile@@YAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":679552,"/size":128,"@id":"I_RpcCertFreeCertificateContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":882336,"/size":368,"@id":"NdrMesSimpleTypeEncodeAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":882352,"/size":368,"@id":"NdrMesSimpleTypeEncodeAll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10944,"/size":248,"@id":"RpcAsyncAbortCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336880,"/size":400,"@id":"RpcImpersonateClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466849,"/size":18,"@id":"__imp_load_htonl"}

@@ -11,7 +11,7 @@
 {"/procedure_size":230,"/rva":175820,"/size":230,"/vaddr":6442626764,"@id":"CLIENT_AUTH_INFO::~CLIENT_AUTH_INFO"}
 {"/rva":346752,"/size":48,"/vaddr":6442797696,"@id":"I_RpcFreeSystemHandleCollection"}
 {"/procedure_size":104,"/rva":293712,"/size":104,"/vaddr":6442744656,"@id":"Ndr64UserMarshalBufferSize"}
-{"/rva":827552,"/size":176,"/vaddr":6443278496,"@id":"NdrServerInitializeNew"}
+{"/rva":827568,"/size":176,"/vaddr":6443278512,"@id":"NdrServerInitializeNew"}
 {"/rva":313184,"/size":496,"/vaddr":6442764128,"@id":"NdrVaryingArrayUnmarshall"}
 {"/procedure_size":252,"/rva":380404,"/size":252,"/vaddr":6442831348,"@id":"OSF_ASSOCIATION::OSF_ASSOCIATION"}
 {"/procedure_size":182,"/rva":422628,"/size":182,"/vaddr":6442873572,"@id":"RtlStringCchCatW"}

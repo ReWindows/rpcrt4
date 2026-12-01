@@ -8,7 +8,7 @@
 {"/rva":97632,"/size":0,"/vaddr":6442548576,"@id":"?GetBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":429936,"/size":16,"/vaddr":6442880880,"@id":"?IsClientSender@LRPC_SERVER_PIPE_SENDER@@EEAAHXZ"}
 {"/rva":99484,"/size":32,"/vaddr":6442550428,"@id":"?IsSecure@RPC_INTERFACE@@QEAAHXZ"}
-{"/rva":885712,"/size":16,"/vaddr":6443336656,"@id":"?Ndr64TopLevelXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":885728,"/size":16,"/vaddr":6443336672,"@id":"?Ndr64TopLevelXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":360560,"/size":0,"/vaddr":6442811504,"@id":"?Ndr64VaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":290640,"/size":112,"/vaddr":6442741584,"@id":"?NdrSupplementUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/rva":15316,"/size":0,"/vaddr":6442466260,"@id":"?NdrpWritePicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@PEAE_K@Z"}
