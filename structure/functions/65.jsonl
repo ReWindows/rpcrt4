@@ -1,3 +1,4 @@
+{"@id":"??$EnsureCoalescedTimerSRUM@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVFeatureStateManager@01@@Z","symbol_ids":["??$EnsureCoalescedTimerSRUM@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVFeatureStateManager@01@@Z"]}
 {"@id":"??1OSF_ASSOCIATION_DICT@@QEAA@XZ","symbol_ids":["??1OSF_ASSOCIATION_DICT@@QEAA@XZ","OSF_ASSOCIATION_DICT::~OSF_ASSOCIATION_DICT"]}
 {"@id":"?AlpcAllocateSectionAndView@@YAJPEAX_KPEAPEAX2PEA_K@Z","symbol_ids":["?AlpcAllocateSectionAndView@@YAJPEAX_KPEAPEAX2PEA_K@Z","AlpcAllocateSectionAndView"]}
 {"@id":"?HVSOCKET_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z","symbol_ids":["?HVSOCKET_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"]}
@@ -7,5 +8,6 @@
 {"@id":"?NdrpPointerMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpPointerMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?SetAsyncHandle@CALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?SetAsyncHandle@CALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"]}
 {"@id":"?SetSecurityContext@OSF_SCALL@@QEAAXPEAVSSECURITY_CONTEXT@@@Z","symbol_ids":["?SetSecurityContext@OSF_SCALL@@QEAAXPEAVSSECURITY_CONTEXT@@@Z"]}
+{"@id":"Feature_Servicing_71389RegressionFix__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_71389RegressionFix__private_IsEnabledFallback"]}
 {"@id":"I_RpcTransValidateRpcHttpBindOrAlterContext","symbol_ids":["I_RpcTransValidateRpcHttpBindOrAlterContext"]}
 {"@id":"RpcMgmtEpEltInqDone","symbol_ids":["RpcMgmtEpEltInqDone"]}

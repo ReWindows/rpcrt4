@@ -8,3 +8,4 @@
 {"@id":"NDRCCopyContextHandle","symbol_ids":["NDRCCopyContextHandle"]}
 {"@id":"NdrUserMarshalFree","symbol_ids":["NdrUserMarshalFree"]}
 {"@id":"__imp_load_AuthzInitializeContextFromAuthzContext","symbol_ids":["__imp_load_AuthzInitializeContextFromAuthzContext"]}
+{"@id":"wil_details_NtUpdateWnfStateData","symbol_ids":["wil_details_NtUpdateWnfStateData"]}

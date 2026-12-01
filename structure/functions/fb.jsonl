@@ -12,3 +12,4 @@
 {"@id":"NdrStubForwardingFunction","symbol_ids":["NdrStubForwardingFunction"]}
 {"@id":"RpcRaiseException","symbol_ids":["RpcRaiseException"]}
 {"@id":"`Ndr64MesTypeDecode'::`1'::filt$0","symbol_ids":["`Ndr64MesTypeDecode'::`1'::filt$0"]}
+{"@id":"wil_details_GetCurrentFeatureEnabledState","symbol_ids":["wil_details_GetCurrentFeatureEnabledState"]}

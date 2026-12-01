@@ -14,3 +14,4 @@
 {"@id":"I_RpcSNCHOption","symbol_ids":["I_RpcSNCHOption"]}
 {"@id":"NdrConformantStructMarshall","symbol_ids":["NdrConformantStructMarshall"]}
 {"@id":"`Ndr64MesTypeEncode'::`1'::fin$0","symbol_ids":["`Ndr64MesTypeEncode'::`1'::fin$0"]}
+{"@id":"wil_details_StagingConfig_QueryFeatureState","symbol_ids":["wil_details_StagingConfig_QueryFeatureState"]}

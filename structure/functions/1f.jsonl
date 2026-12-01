@@ -12,3 +12,4 @@
 {"@id":"?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z","symbol_ids":["?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z","OSF_SCONNECTION::TransQueryClientProcess"]}
 {"@id":"__imp_load_SspiValidateAuthIdentity","symbol_ids":["__imp_load_SspiValidateAuthIdentity"]}
 {"@id":"`NdrpFreeAsyncMsg'::`1'::filt$0","symbol_ids":["`NdrpFreeAsyncMsg'::`1'::filt$0"]}
+{"@id":"wil_QueryFeatureState","symbol_ids":["wil_QueryFeatureState"]}
