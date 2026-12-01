@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":699036,"/size":160,"@id":"?DoesBindingForInterfaceExist@OSF_CASSOCIATION@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698988,"/size":160,"@id":"?DoesBindingForInterfaceExist@OSF_CASSOCIATION@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":163264,"/size":52,"@id":"?FreeBufferDo@OSF_CCALL@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":598208,"/size":32,"@id":"?IsSyncCall@LRPC_SCALL@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672652,"/size":228,"@id":"?KillPipe@LRPC_S_OUT_PIPE@@QEAAXJHPEAVLRPC_S_KILL_PIPE_OUTPUT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855088,"/size":232,"@id":"?Ndr64MesTypeFree@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766556,"/size":92,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813856,"/size":96,"@id":"NdrGetDcomProtocolVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702423,"/size":18,"@id":"__imp_load_SeciFreeCallContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":871634,"/size":67,"@id":"`NdrpReadPipeElementsFromBuffer'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":598160,"/size":32,"@id":"?IsSyncCall@LRPC_SCALL@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672604,"/size":228,"@id":"?KillPipe@LRPC_S_OUT_PIPE@@QEAAXJHPEAVLRPC_S_KILL_PIPE_OUTPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855120,"/size":232,"@id":"?Ndr64MesTypeFree@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766588,"/size":92,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813888,"/size":96,"@id":"NdrGetDcomProtocolVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702375,"/size":18,"@id":"__imp_load_SeciFreeCallContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871666,"/size":67,"@id":"`NdrpReadPipeElementsFromBuffer'::`1'::fin$0"}
