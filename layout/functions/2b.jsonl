@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":409308,"/size":333,"@id":"??1THREAD@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766564,"/size":32,"@id":"??_GLRPC_SCALLBACK@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":79024,"/size":8,"@id":"?Abort@NMP_CONNECTION@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112036,"/size":829,"@id":"?ActuallyDoBinding@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@HKPEAPEAVOSF_BINDING@@PEAHPEAW4FAILURE_COUNT_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435168,"/size":182,"@id":"?AllocateAndGetComputerName@@YAPEAGW4tagComputerNameAllocators@@W4_COMPUTER_NAME_FORMAT@@_KKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470104,"/size":466,"@id":"?FindIdleConnection@OSF_CASSOCIATION@@QEAAPEAVOSF_CCONNECTION@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":280912,"/size":389,"@id":"?Ndr64UnionMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719376,"/size":112,"@id":"?ResolveEndpointWithEpMapper@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785408,"/size":80,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724544,"/size":48,"@id":"?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":112,"@id":"RpcServerRegisterAuthInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14284,"/size":36,"@id":"RpcpBaseFormatTimeOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478101,"/size":12,"@id":"__imp_load_SeciAllocateAndSetIPAddress"}

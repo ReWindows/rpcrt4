@@ -1,0 +1,11 @@
+{"@id":"??_GEP_LOOKUP_DATA@@QEAAPEAXI@Z","symbol_ids":["??_GEP_LOOKUP_DATA@@QEAAPEAXI@Z"]}
+{"@id":"?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?FreeAuthIdentity@@YAXPEAX@Z","symbol_ids":["?FreeAuthIdentity@@YAXPEAX@Z"]}
+{"@id":"?LoadableTransportInfo@@YAJPEAGPEAPEAVTRANS_INFO@@@Z","symbol_ids":["?LoadableTransportInfo@@YAJPEAGPEAPEAVTRANS_INFO@@@Z"]}
+{"@id":"?Ndr64XmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","symbol_ids":["?Ndr64XmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"]}
+{"@id":"?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z","symbol_ids":["?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z","OSF_SCALL::ToStringBinding"]}
+{"@id":"?TransCheckForShutdown@OSF_CCONNECTION@@QEAAJXZ","symbol_ids":["?TransCheckForShutdown@OSF_CCONNECTION@@QEAAJXZ"]}
+{"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject"]}
+{"@id":"I_RpcFreeSystemHandle","symbol_ids":["I_RpcFreeSystemHandle"]}
+{"@id":"NdrpPipeSendReceive","symbol_ids":["NdrpPipeSendReceive"]}
+{"@id":"RpcMgmtEpEltInqNextA","symbol_ids":["RpcMgmtEpEltInqNextA"]}

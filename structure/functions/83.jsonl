@@ -1,0 +1,17 @@
+{"@id":"??_ELRPC_FAST_CCALL@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_FAST_CCALL@@UEAAPEAXI@Z","??_GLRPC_FAST_CCALL@@UEAAPEAXI@Z"]}
+{"@id":"?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z","symbol_ids":["?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"]}
+{"@id":"?AlpcSendReply@@YAJPEAXPEAU_PORT_MESSAGE@@H00_K@Z","symbol_ids":["?AlpcSendReply@@YAJPEAXPEAU_PORT_MESSAGE@@H00_K@Z"]}
+{"@id":"?AsyncCliCallStartVerify@@YAHPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?AsyncCliCallStartVerify@@YAHPEAU_RPC_ASYNC_STATE@@@Z","AsyncCliCallStartVerify"]}
+{"@id":"?DeletePContext@OSF_CCONNECTION@@QEAAXPEAVOSF_BINDING@@@Z","symbol_ids":["?DeletePContext@OSF_CCONNECTION@@QEAAXPEAVOSF_BINDING@@@Z"]}
+{"@id":"?FreeCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","symbol_ids":["?FreeCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"]}
+{"@id":"?Ndr64ConformantArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64ConformantArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64ConformantArrayFree"]}
+{"@id":"?NdrTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
+{"@id":"?NdrUDTSimpleTypeMarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrUDTSimpleTypeMarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
+{"@id":"?ThunkSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@PEAU_RPC_SECURITY_QOS_V5_W@@@Z","symbol_ids":["?ThunkSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@PEAU_RPC_SECURITY_QOS_V5_W@@@Z"]}
+{"@id":"NdrMesTypeDecode2$filt$0","symbol_ids":["NdrMesTypeDecode2$filt$0"]}
+{"@id":"NdrProxyGetBuffer","symbol_ids":["NdrProxyGetBuffer"]}
+{"@id":"NdrpClientExceptionHandling","symbol_ids":["NdrpClientExceptionHandling"]}
+{"@id":"RpcMgmtEpEltInqDone$filt$0","symbol_ids":["RpcMgmtEpEltInqDone$filt$0"]}
+{"@id":"RpcServerUnsubscribeForNotification","symbol_ids":["RpcServerUnsubscribeForNotification"]}
+{"@id":"`NDRSRundownContextHandle'::`1'::filt$0","symbol_ids":["`NDRSRundownContextHandle'::`1'::filt$0"]}
+{"@id":"`NdrMesProcDecode3'::`1'::fin$0","symbol_ids":["`NdrMesProcDecode3'::`1'::fin$0"]}

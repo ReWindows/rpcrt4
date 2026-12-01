@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":709144,"/size":140,"@id":"?DoesBindingForInterfaceExist@OSF_CASSOCIATION@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465308,"/size":56,"@id":"?FreeBufferDo@OSF_CCALL@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675568,"/size":12,"@id":"?IsSyncCall@LRPC_SCALL@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689744,"/size":192,"@id":"?KillPipe@LRPC_S_OUT_PIPE@@QEAAXJHPEAVLRPC_S_KILL_PIPE_OUTPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855552,"/size":157,"@id":"?Ndr64MesTypeFree@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259680,"/size":225,"@id":"?NdrFullPointerQueryRefId@@YAHPEAU_FULL_PTR_XLAT_TABLES@@KEPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743392,"/size":88,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810224,"/size":80,"@id":"NdrGetDcomProtocolVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478089,"/size":12,"@id":"__imp_load_SeciFreeCallContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845008,"/size":67,"@id":"`NdrpReadPipeElementsFromBuffer'::`1'::fin$0"}

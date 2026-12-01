@@ -1,0 +1,12 @@
+{"/rva":71168,"/size":0,"/vaddr":6442522112,"@id":"??_ENORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
+{"/rva":220896,"/size":0,"/vaddr":6442671840,"@id":"?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
+{"/rva":212516,"/size":0,"/vaddr":6442663460,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
+{"/rva":120832,"/size":0,"/vaddr":6442571776,"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"}
+{"/rva":79372,"/size":68,"/vaddr":6442530316,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
+{"/rva":700464,"/size":32,"/vaddr":6443151408,"@id":"I_RpcEnableWmiTrace"}
+{"/procedure_size":399,"/rva":182632,"/size":399,"/vaddr":6442633576,"@id":"LRPC_ADDRESS::ShutdownAddress"}
+{"/rva":323632,"/size":720,"/vaddr":6442774576,"@id":"MulNdrpInitializeContextFromProc"}
+{"/procedure_size":167,"/rva":274176,"/size":167,"/vaddr":6442725120,"@id":"Ndr64EmbeddedPointerMemorySize"}
+{"/rva":35904,"/size":208,"/vaddr":6442486848,"@id":"NdrGetUserMarshalInfo"}
+{"/procedure_size":211,"/rva":126680,"/size":211,"/vaddr":6442577624,"@id":"OSF_CCALL::ActivateCallWithConnection"}
+{"/rva":954920,"/size":0,"/vaddr":6443405864,"@id":"__imp_NtAlpcCreateSectionView"}

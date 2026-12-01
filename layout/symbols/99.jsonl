@@ -1,0 +1,10 @@
+{"/rva":965608,"/size":0,"/vaddr":6443416552,"@id":"??_C@_1BG@KFDMGMPH@?$AAl?$AAs?$AAa?$AAs?$AAr?$AAv?$AA?4?$AAd?$AAl?$AAl?$AA?$AA@"}
+{"/rva":965632,"/size":0,"/vaddr":6443416576,"@id":"??_C@_1CC@HNLFBNKF@?$AAR?$AAe?$AAm?$AAo?$AAt?$AAe?$AAR?$AAp?$AAc?$AAH?$AAt?$AAt?$AAp?$AAD?$AAl?$AAl?$AA?$AA@"}
+{"/rva":185888,"/size":32,"/vaddr":6442636832,"@id":"?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
+{"/rva":74864,"/size":0,"/vaddr":6442525808,"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
+{"/rva":170016,"/size":0,"/vaddr":6442620960,"@id":"?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z"}
+{"/rva":388212,"/size":124,"/vaddr":6442839156,"@id":"?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z"}
+{"/rva":696128,"/size":144,"/vaddr":6443147072,"@id":"I_RpcServerIsClientDisconnected"}
+{"/procedure_size":781,"/rva":439400,"/size":781,"/vaddr":6442890344,"@id":"NMP_BuildDefaultDaclForPipe"}
+{"/rva":385520,"/size":704,"/vaddr":6442836464,"@id":"NdrUserMarshalUnmarshall"}
+{"/rva":973392,"/size":0,"/vaddr":6443424336,"@id":"WNF_RPCF_FWMAN_RUNNING"}

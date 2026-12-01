@@ -1,0 +1,16 @@
+{"/rva":102952,"/size":144,"/vaddr":6442553896,"@id":"??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
+{"/rva":905704,"/size":0,"/vaddr":6443356648,"@id":"??_7LRPC_CCALL@@6B@"}
+{"/rva":126892,"/size":0,"/vaddr":6442577836,"@id":"?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z"}
+{"/rva":322944,"/size":0,"/vaddr":6442773888,"@id":"?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"}
+{"/rva":430800,"/size":0,"/vaddr":6442881744,"@id":"?Free@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
+{"/rva":433920,"/size":112,"/vaddr":6442884864,"@id":"?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"}
+{"/rva":412656,"/size":16,"/vaddr":6442863600,"@id":"?LrpcCAssociationConnectIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
+{"/rva":86160,"/size":48,"/vaddr":6442537104,"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/rva":132484,"/size":0,"/vaddr":6442583428,"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"}
+{"/rva":68624,"/size":0,"/vaddr":6442519568,"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"}
+{"/rva":1086208,"/size":0,"/vaddr":6443537152,"@id":"?gfRpcVerifierCorruptionExpected@@3HA"}
+{"/procedure_size":53,"/rva":473440,"/size":53,"/vaddr":6442924384,"@id":"DispatchIOHelper"}
+{"/procedure_size":119,"/rva":451264,"/size":119,"/vaddr":6442902208,"@id":"IsUserModeSocket"}
+{"/procedure_size":243,"/rva":258576,"/size":243,"/vaddr":6442709520,"@id":"LrpcTowerExplode"}
+{"/procedure_size":93,"/rva":408944,"/size":93,"/vaddr":6442859888,"@id":"THREAD::UnregisterLrpcCallForCancels"}
+{"/rva":1069364,"/size":0,"/vaddr":6443520308,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}

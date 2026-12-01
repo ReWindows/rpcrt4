@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":430784,"/size":16,"@id":"?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453904,"/size":88,"@id":"?InitializeNewPage@CellSection@@AEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739068,"/size":232,"@id":"?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":182576,"/size":16,"@id":"?LrpcServerIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828416,"/size":176,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431248,"/size":16,"@id":"?ServerStoppedListening@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":62256,"/size":192,"@id":"NdrContextHandleInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21392,"/size":288,"@id":"NdrUserMarshalMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369392,"/size":848,"@id":"NdrpFreeParams"}

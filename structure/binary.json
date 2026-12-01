@@ -1,0 +1,13 @@
+{
+  "dependencies": [
+    "KERNELBASE.dll",
+    "ntdll.dll"
+  ],
+  "file": "rpcrt4.dll",
+  "machine": "0x8664",
+  "pdb_age": 1,
+  "pdb_guid": "D482277CFB65F39B575948C47DA9727D",
+  "pdb_name": "rpcrt4.pdb",
+  "sha256": "f2634fc292ee3e9d14f66888f0771ccb05d61b6e9c0e4a9172d1527ab4b138e6",
+  "timestamp": "2672518201"
+}

@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":707808,"/size":448,"@id":"?ConnectionAborted@OSF_CCONNECTION@@QEAAXJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788312,"/size":80,"@id":"?DeletePac@SECURITY_CONTEXT@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":282992,"/size":344,"@id":"?EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779616,"/size":96,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123280,"/size":177,"@id":"?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850416,"/size":144,"@id":"?HVSOCKET_ResolveVmId@@YAJPEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41520,"/size":127,"@id":"?Ndr64UserMarshallPointeeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837552,"/size":42,"@id":"?NdrAsyncPipePush@@YAJPEADPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":125440,"/size":20,"@id":"?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220496,"/size":16,"@id":"?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205728,"/size":747,"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64860,"/size":70,"@id":"?ValidateSubscribeArguments@@YAJPEAXW4_RPC_NOTIFICATIONS@@PEAPEAVSCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462976,"/size":309,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734112,"/size":64,"@id":"I_RpcGetExtendedError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":16704,"/size":364,"@id":"MesBufferHandleReset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80768,"/size":144,"@id":"RpcBindingFromStringBindingA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478582,"/size":12,"@id":"__imp_load_WSAEnumProtocolsW"}

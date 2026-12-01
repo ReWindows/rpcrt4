@@ -1,0 +1,11 @@
+{"/rva":976248,"/size":0,"/vaddr":6443427192,"@id":"??_C@_1CK@MJKJCGIC@?$AAP?$AAa?$AAg?$AAe?$AAH?$AAe?$AAa?$AAp?$AAF?$AAa?$AAu?$AAl?$AAt?$AAT?$AAi?$AAm?$AAe?$AAO?$AAu?$AAt?$AA?$AA@"}
+{"/rva":459116,"/size":36,"/vaddr":6442910060,"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"}
+{"/rva":38644,"/size":0,"/vaddr":6442489588,"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"}
+{"/rva":717616,"/size":240,"/vaddr":6443168560,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":1084992,"/size":0,"/vaddr":6443535936,"@id":"?gLoadableTransport@@3PEAVLOADABLE_TRANSPORT@@EA"}
+{"/procedure_size":43,"/rva":185840,"/size":43,"/vaddr":6442636784,"@id":"LRPC_ADDRESS::CleanupIdleSContexts"}
+{"/rva":765684,"/size":168,"/vaddr":6443216628,"@id":"McTemplateU0jjqqqb"}
+{"/rva":51040,"/size":160,"/vaddr":6442501984,"@id":"NdrFixedArrayMemorySize"}
+{"/procedure_size":108,"/rva":419368,"/size":108,"/vaddr":6442870312,"@id":"ReadPolicySettings"}
+{"/rva":834816,"/size":48,"/vaddr":6443285760,"@id":"RpcSmDisableAllocate"}
+{"/rva":1142856,"/size":0,"/vaddr":6443593800,"@id":"__imp_SspiCopyAuthIdentity"}

@@ -1,0 +1,15 @@
+{"@id":"??1SCALL@@UEAA@XZ","symbol_ids":["??1SCALL@@UEAA@XZ"]}
+{"@id":"?Abort@WS_CONNECTION@@UEAAJXZ","symbol_ids":["?Abort@WS_CONNECTION@@UEAAJXZ","WS_CONNECTION::Abort"]}
+{"@id":"?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z","symbol_ids":["?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"]}
+{"@id":"?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z","symbol_ids":["?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z","LRPC_CASSOCIATION::AlpcSendCancelMessage"]}
+{"@id":"?DCEEvaluateExpr@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z","symbol_ids":["?DCEEvaluateExpr@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z","DCEEvaluateExpr"]}
+{"@id":"?HandleCallbackRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z","symbol_ids":["?HandleCallbackRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"]}
+{"@id":"?KillPipe@LRPC_BASE_CCALL@@QEAAXJH@Z","symbol_ids":["?KillPipe@LRPC_BASE_CCALL@@QEAAXJH@Z"]}
+{"@id":"?NdrLastAsyncReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?NdrLastAsyncReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","NdrLastAsyncReceive"]}
+{"@id":"?NdrpSetTracingActivityIDIfEnabled@@YAHAEAU_GUID@@0@Z","symbol_ids":["?NdrpSetTracingActivityIDIfEnabled@@YAHAEAU_GUID@@0@Z","NdrpSetTracingActivityIDIfEnabled"]}
+{"@id":"?RpcpSystemHandleTypeSpecificWork@@YAJPEAPEAXEEW4_LRPC_SYSTEM_HANDLE_MARSHAL_DIRECTION@@@Z","symbol_ids":["?RpcpSystemHandleTypeSpecificWork@@YAJPEAPEAXEEW4_LRPC_SYSTEM_HANDLE_MARSHAL_DIRECTION@@@Z","RpcpSystemHandleTypeSpecificWork"]}
+{"@id":"?TransSendReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIPEAPEAXPEAIK@Z","symbol_ids":["?TransSendReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIPEAPEAXPEAIK@Z","OSF_CCONNECTION::TransSendReceive"]}
+{"@id":"?UnlockCompletionListZone@LRPC_ADDRESS@@AEAAXXZ","symbol_ids":["?UnlockCompletionListZone@LRPC_ADDRESS@@AEAAXXZ","LRPC_ADDRESS::UnlockCompletionListZone"]}
+{"@id":"I_RpcExceptionFilter","symbol_ids":["I_RpcExceptionFilter","RpcExceptionFilter"]}
+{"@id":"RpcSmDestroyClientContext","symbol_ids":["RpcSmDestroyClientContext"]}
+{"@id":"_InitializeDLL","symbol_ids":["_InitializeDLL"]}

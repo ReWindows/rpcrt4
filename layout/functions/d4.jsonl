@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":412280,"/size":76,"@id":"??0EVENT@@QEAA@PEAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132048,"/size":39,"@id":"?CheckOsfBindingForDestruction@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":134952,"/size":254,"@id":"?FindOrCreateToken@OSF_CASSOCIATION@@QEAAJPEAXPEAU_LUID@@PEAPEAVRPC_TOKEN@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106120,"/size":365,"@id":"?NMP_CreatePipeInstance@@YAJPEAUNMP_ADDRESS@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":315104,"/size":1333,"@id":"?Ndr64ComplexArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":76960,"/size":80,"@id":"?NdrSystemHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":63460,"/size":45,"@id":"?NdrpCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717856,"/size":404,"@id":"?Receive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412888,"/size":104,"@id":"?RemoveFromFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":67732,"/size":35,"@id":"?SetThreadSecurityContext@@YAJPEAVSECURITY_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732048,"/size":24,"@id":"?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434928,"/size":48,"@id":"?TCP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261516,"/size":692,"@id":"BindToEpMapper"}
+{"/cfg_edges":[],"/instructions":[],"/rva":160656,"/size":80,"@id":"DispatchToStubInCNoAvrf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745360,"/size":240,"@id":"I_RpcRecordCalloutFailure"}
+{"/cfg_edges":[],"/instructions":[],"/rva":82704,"/size":144,"@id":"RpcServerInterfaceGroupCreateW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855485,"/size":52,"@id":"UnpickleEEInfo$filt$0"}

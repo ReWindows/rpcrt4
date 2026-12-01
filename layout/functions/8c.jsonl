@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":435856,"/size":44,"@id":"?COMMON_ServerCompleteListen@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434848,"/size":80,"@id":"?EndpointToPortNumber@@YAJPEAGAEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":425224,"/size":968,"@id":"?FindSecurityPackage@@YAJKKPEAI0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56216,"/size":106,"@id":"?FixWireRepForDComVerGTE54@@YAKPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787056,"/size":16,"@id":"?FwRtSyncInterfaceFiltering@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434784,"/size":64,"@id":"?NMP_ServerAbortListen@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846268,"/size":84,"@id":"?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754480,"/size":384,"@id":"?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467232,"/size":125,"@id":"?RemoveRecursiveCall@OSF_BINDING_HANDLE@@QEAAXPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":65912,"/size":72,"@id":"?RpcpAlpcInitializeMessageAttribute@@YAJKPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@_KPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96704,"/size":60,"@id":"?ToStringBinding@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858944,"/size":96,"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385296,"/size":224,"@id":"I_RpcBindingInqClientTokenAttributes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11316,"/size":77,"@id":"NdrAsyncClientCall$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":83296,"/size":192,"@id":"NdrpDcomClientExceptionHandling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488656,"/size":94,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":895905,"/size":92,"@id":"`Ndr64pCompleteAsyncClientCall'::`1'::filt$0"}
