@@ -15,12 +15,12 @@
 {"/rva":664952,"/size":120,"/vaddr":6443115896,"@id":"?RemoveObjectFromList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":273680,"/size":64,"/vaddr":6442724624,"@id":"?SetCallState@OSF_CCALL@@IEAAXW4OSF_CCALL_STATE@@@Z"}
 {"/rva":235484,"/size":76,"/vaddr":6442686428,"@id":"?ThreadSelfHelper@@YAPEAVTHREAD@@XZ"}
-{"/rva":734204,"/size":72,"/vaddr":6443185148,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
+{"/rva":734220,"/size":72,"/vaddr":6443185164,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
 {"/rva":662940,"/size":564,"/vaddr":6443113884,"@id":"?WS_Bind@@YAJ_KPEATWS_SOCKADDR@@HK@Z"}
 {"/rva":1053880,"/size":0,"/vaddr":6443504824,"@id":"?g_NotifyRt@@3JA"}
 {"/rva":476000,"/size":168,"/vaddr":6442926944,"@id":"I_RpcServerUseProtseqEp2W"}
 {"/rva":88416,"/size":1568,"/vaddr":6442539360,"@id":"NdrConformantStructUnmarshall"}
-{"/rva":821968,"/size":112,"/vaddr":6443272912,"@id":"NdrRpcSmClientAllocate"}
+{"/rva":821984,"/size":112,"/vaddr":6443272928,"@id":"NdrRpcSmClientAllocate"}
 {"/rva":636112,"/size":96,"/vaddr":6443087056,"@id":"RpcServerListen"}
 {"/rva":96116,"/size":52,"/vaddr":6442547060,"@id":"RpcpfAttachListToEmptyHead"}
 {"/rva":947464,"/size":0,"/vaddr":6443398408,"@id":"__imp_RtlCaptureStackBackTrace"}

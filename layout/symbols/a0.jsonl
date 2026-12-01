@@ -1,11 +1,11 @@
 {"/rva":245368,"/size":552,"/vaddr":6442696312,"@id":"??1OSF_SCONNECTION@@UEAA@XZ"}
-{"/rva":750688,"/size":548,"/vaddr":6443201632,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
-{"/rva":845472,"/size":104,"/vaddr":6443296416,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
+{"/rva":750704,"/size":548,"/vaddr":6443201648,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
+{"/rva":845488,"/size":104,"/vaddr":6443296432,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
 {"/rva":599584,"/size":196,"/vaddr":6443050528,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":970912,"/size":0,"/vaddr":6443421856,"@id":"?__MIDLFormatString@@3U_MIDL_FORMAT_STRING@@B"}
 {"/rva":1053184,"/size":0,"/vaddr":6443504128,"@id":"?fLoggedLegacyEventsError@@3PAHA"}
-{"/procedure_size":81,"/rva":857599,"/size":81,"/vaddr":6443308543,"@id":"RegisterEntries$filt$1"}
-{"/rva":822608,"/size":32,"/vaddr":6443273552,"@id":"RpcSmSetThreadHandle"}
+{"/procedure_size":81,"/rva":857615,"/size":81,"/vaddr":6443308559,"@id":"RegisterEntries$filt$1"}
+{"/rva":822624,"/size":32,"/vaddr":6443273568,"@id":"RpcSmSetThreadHandle"}
 {"/rva":971328,"/size":0,"/vaddr":6443422272,"@id":"SimpleTypeBufferSize"}
 {"/rva":946088,"/size":0,"/vaddr":6443397032,"@id":"__imp_ReleaseSRWLockExclusive"}
 {"/rva":947704,"/size":0,"/vaddr":6443398648,"@id":"__imp_RtlReleaseRelativeName"}

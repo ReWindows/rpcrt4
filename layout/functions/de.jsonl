@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217888,"/size":2216,"@id":"?SetAuthInformation@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":540388,"/size":156,"@id":"?ShiftRecordBy@LRPC_SCROLLING_RECORD@@IEAAHKH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":615264,"/size":128,"@id":"?TransAsyncReceive@OSF_SCONNECTION@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807184,"/size":112,"@id":"NdrStubInitializeMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807200,"/size":112,"@id":"NdrStubInitializeMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700850,"/size":18,"@id":"__imp_load_SspiGetComputerNameForSPN"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860149,"/size":71,"@id":"`NdrReadPipeElements'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860165,"/size":71,"@id":"`NdrReadPipeElements'::`1'::filt$0"}

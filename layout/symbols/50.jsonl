@@ -1,11 +1,11 @@
 {"/rva":960256,"/size":0,"/vaddr":6443411200,"@id":"??_C@_0CO@FFNGBNK@System?2CurrentControlSet?2Service@"}
 {"/rva":969792,"/size":0,"/vaddr":6443420736,"@id":"??_C@_1FA@HIBKBPFO@?$AAF?$AAa?$AAi?$AAl?$AAe?$AAd?$AA?5?$AAT?$AAo?$AA?5?$AAS?$AAt?$AAr?$AAi?$AAn?$AAg@"}
-{"/rva":738116,"/size":840,"/vaddr":6443189060,"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z"}
+{"/rva":738132,"/size":840,"/vaddr":6443189076,"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z"}
 {"/rva":1052960,"/size":0,"/vaddr":6443503904,"@id":"?GlobalRpcServer@@3PEAVRPC_SERVER@@EA"}
 {"/rva":422552,"/size":56,"/vaddr":6442873496,"@id":"?IsIdle@OSF_CCONNECTION@@QEAAHXZ"}
-{"/rva":779296,"/size":32,"/vaddr":6443230240,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
+{"/rva":779312,"/size":32,"/vaddr":6443230256,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
 {"/rva":414700,"/size":900,"/vaddr":6442865644,"@id":"?LookForExistingConnection@OSF_CASSOCIATION@@AEAAJHHKPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@PEAHHPEAPEAVOSF_CCONNECTION@@2PEAW4OSF_CCALL_STATE@@PEAPEAVCSECURITY_CONTEXT@@@Z"}
-{"/rva":838544,"/size":32,"/vaddr":6443289488,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/rva":838560,"/size":32,"/vaddr":6443289504,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
 {"/rva":959096,"/size":0,"/vaddr":6443410040,"@id":"?NetworkService@@3U_SID@@B"}
 {"/rva":421556,"/size":152,"/vaddr":6442872500,"@id":"?NewConnection@OSF_ADDRESS@@QEAAPEAVOSF_SCONNECTION@@XZ"}
 {"/rva":698640,"/size":0,"/vaddr":6443149584,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
@@ -13,7 +13,7 @@
 {"/rva":595188,"/size":168,"/vaddr":6443046132,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
 {"/rva":394952,"/size":116,"/vaddr":6442845896,"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"}
 {"/rva":705936,"/size":0,"/vaddr":6443156880,"@id":"I_RpcTransDatagramAllocate2"}
-{"/procedure_size":403,"/rva":854727,"/size":403,"/vaddr":6443305671,"@id":"NdrStubCall2$fin$3"}
+{"/procedure_size":403,"/rva":854743,"/size":403,"/vaddr":6443305687,"@id":"NdrStubCall2$fin$3"}
 {"/rva":348048,"/size":28,"/vaddr":6442798992,"@id":"UuidIsNil"}
 {"/rva":946760,"/size":0,"/vaddr":6443397704,"@id":"__imp_RtlReportException"}
-{"/procedure_size":28,"/rva":855521,"/size":28,"/vaddr":6443306465,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}
+{"/procedure_size":28,"/rva":855537,"/size":28,"/vaddr":6443306481,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}

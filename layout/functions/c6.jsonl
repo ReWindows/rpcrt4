@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":558896,"/size":60,"@id":"?CleanupIdleSContexts@LRPC_ADDRESS@@EEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500016,"/size":512,"@id":"?GetView@LRPC_VIEW_CACHE@@QEAAH_KPEAPEAX1PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":596064,"/size":80,"@id":"?Ndr64SupplementMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822480,"/size":32,"@id":"RpcSmFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822496,"/size":32,"@id":"RpcSmFree"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15120,"/size":176,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U2@U2@U2@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBX1IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteAgg@@YAJ011I2@ZPEBX@@SAJPEBU_tlgProvider_t@@PEBX1AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@3332@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":217568,"/size":320,"@id":"??0BINDING_HANDLE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245920,"/size":56,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719992,"/size":48,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720008,"/size":48,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480532,"/size":420,"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":647512,"/size":104,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438992,"/size":716,"@id":"?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}

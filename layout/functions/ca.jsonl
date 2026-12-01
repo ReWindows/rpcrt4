@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":852868,"/size":52,"@id":"??1DLL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852884,"/size":52,"@id":"??1DLL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703832,"/size":72,"@id":"??1LRPC_SASSOCIATION_AVRF@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640012,"/size":68,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739368,"/size":376,"@id":"?AuditRemoteRpcCallBlocked@OSF_SCALL@@QEAAXJPEAU_RPC_AUDIT_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739384,"/size":376,"@id":"?AuditRemoteRpcCallBlocked@OSF_SCALL@@QEAAXJPEAU_RPC_AUDIT_DATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":603616,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717476,"/size":76,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717492,"/size":76,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91904,"/size":448,"@id":"NdrNonEncapsulatedUnionMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471064,"/size":256,"@id":"RegisterRpcEndpointsA"}

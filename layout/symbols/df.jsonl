@@ -3,7 +3,7 @@
 {"/rva":961696,"/size":0,"/vaddr":6443412640,"@id":"??_C@_17KDPFNGJO@?$AA?2?$AA?2?$AA?4@"}
 {"/rva":705936,"/size":0,"/vaddr":6443156880,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
 {"/rva":159600,"/size":2304,"/vaddr":6442610544,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
-{"/rva":852740,"/size":128,"/vaddr":6443303684,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
+{"/rva":852756,"/size":128,"/vaddr":6443303700,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
 {"/rva":1053708,"/size":0,"/vaddr":6443504652,"@id":"?LoadedProviders@@3KA"}
 {"/rva":878600,"/size":48,"/vaddr":6443329544,"@id":"?Ndr64ServerInitializePartial@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@K@Z"}
 {"/rva":572160,"/size":320,"/vaddr":6443023104,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -11,9 +11,9 @@
 {"/rva":425460,"/size":1156,"/vaddr":6442876404,"@id":"?ProcessBindAckOrNak@OSF_CASSOCIATION@@AEAAJPEAUrpcconn_common@@IPEAVOSF_CCONNECTION@@PEAVOSF_CCALL@@PEAPEAVOSF_BINDING@@PEAW4FAILURE_COUNT_STATE@@@Z"}
 {"/rva":250768,"/size":272,"/vaddr":6442701712,"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/rva":254716,"/size":208,"/vaddr":6442705660,"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ"}
-{"/rva":719344,"/size":96,"/vaddr":6443170288,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
+{"/rva":719360,"/size":96,"/vaddr":6443170304,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
 {"/procedure_size":79,"/rva":13891,"/size":79,"/vaddr":6442464835,"@id":"NdrAsyncServerCall$filt$1"}
 {"/rva":601904,"/size":36,"/vaddr":6443052848,"@id":"NdrpProxySendReceive"}
 {"/rva":946336,"/size":0,"/vaddr":6443397280,"@id":"__imp_CloseThreadpoolWork"}
 {"/rva":965568,"/size":0,"/vaddr":6443416512,"@id":"__sz_bcryptPrimitives_dll"}
-{"/procedure_size":32,"/rva":858381,"/size":32,"/vaddr":6443309325,"@id":"`CreateTlgAggregateSession'::`1'::filt$0"}
+{"/procedure_size":32,"/rva":858397,"/size":32,"/vaddr":6443309341,"@id":"`CreateTlgAggregateSession'::`1'::filt$0"}

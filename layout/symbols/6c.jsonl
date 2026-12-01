@@ -8,8 +8,8 @@
 {"/rva":565632,"/size":400,"/vaddr":6443016576,"@id":"?Ndr64ConformantStringMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":508144,"/size":240,"/vaddr":6442959088,"@id":"?NdrContextHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":108672,"/size":160,"/vaddr":6442559616,"@id":"?NotifyPreStateChange@LRPC_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
-{"/rva":758496,"/size":136,"/vaddr":6443209440,"@id":"?PickleEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEAE_K@Z"}
+{"/rva":758512,"/size":136,"/vaddr":6443209456,"@id":"?PickleEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEAE_K@Z"}
 {"/rva":1020249,"/size":0,"/vaddr":6443471193,"@id":"I_RpcBindingInqDynamicEndpoint"}
 {"/rva":300144,"/size":512,"/vaddr":6442751088,"@id":"NdrConformantStringUnmarshall"}
-{"/rva":797872,"/size":320,"/vaddr":6443248816,"@id":"NdrConformantVaryingStructMarshall"}
+{"/rva":797888,"/size":320,"/vaddr":6443248832,"@id":"NdrConformantVaryingStructMarshall"}
 {"/rva":281280,"/size":336,"/vaddr":6442732224,"@id":"NdrMesTypeEncode3"}

@@ -3,10 +3,10 @@
 {"/rva":965040,"/size":0,"/vaddr":6443415984,"@id":"??_C@_1EI@BHOEKOEP@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb?$AAS@"}
 {"/rva":705356,"/size":276,"/vaddr":6443156300,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
 {"/rva":864288,"/size":304,"/vaddr":6443315232,"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"}
-{"/rva":814400,"/size":144,"/vaddr":6443265344,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":816160,"/size":208,"/vaddr":6443267104,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":814416,"/size":144,"/vaddr":6443265360,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":816176,"/size":208,"/vaddr":6443267120,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":528932,"/size":172,"/vaddr":6442979876,"@id":"?NdrMesTypeFree@@YAXPEAXPEBU_MIDL_STUB_DESC@@PEBE0@Z"}
-{"/rva":816832,"/size":48,"/vaddr":6443267776,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":816848,"/size":48,"/vaddr":6443267792,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":683264,"/size":88,"/vaddr":6443134208,"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":398904,"/size":580,"/vaddr":6442849848,"@id":"?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":502532,"/size":140,"/vaddr":6442953476,"@id":"?RestoreOldThreadToken@@YAXPEAX@Z"}
@@ -17,4 +17,4 @@
 {"/rva":978623,"/size":0,"/vaddr":6443429567,"@id":"_TraceLoggingMetadataEnd"}
 {"/rva":945584,"/size":0,"/vaddr":6443396528,"@id":"__imp_FormatMessageW"}
 {"/rva":947072,"/size":0,"/vaddr":6443398016,"@id":"__imp_RtlCheckForOrphanedCriticalSections"}
-{"/procedure_size":94,"/rva":856290,"/size":94,"/vaddr":6443307234,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}
+{"/procedure_size":94,"/rva":856306,"/size":94,"/vaddr":6443307250,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}

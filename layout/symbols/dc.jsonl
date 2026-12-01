@@ -11,6 +11,6 @@
 {"/rva":698640,"/size":0,"/vaddr":6443149584,"@id":"?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":636208,"/size":324,"/vaddr":6443087152,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
 {"/rva":575376,"/size":128,"/vaddr":6443026320,"@id":"I_RpcBindingIsClientLocal"}
-{"/rva":822432,"/size":48,"/vaddr":6443273376,"@id":"RpcSmEnableAllocate"}
-{"/rva":853589,"/size":12,"/vaddr":6443304533,"@id":"wcscmp"}
+{"/rva":822448,"/size":48,"/vaddr":6443273392,"@id":"RpcSmEnableAllocate"}
+{"/rva":853605,"/size":12,"/vaddr":6443304549,"@id":"wcscmp"}
 {"/rva":946456,"/size":0,"/vaddr":6443397400,"@id":"api-ms-win-downlevel-shlwapi-l1-1-0_NULL_THUNK_DATA"}

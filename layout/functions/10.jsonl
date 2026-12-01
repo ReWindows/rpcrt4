@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":100152,"/size":412,"@id":"?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847168,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847184,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370024,"/size":404,"@id":"?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606320,"/size":32,"@id":"?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":511824,"/size":192,"@id":"?LookupBinding@LRPC_SASSOCIATION@@QEAAPEAVLRPC_SBINDING@@K@Z"}
@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":527432,"/size":328,"@id":"?NdrpCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494208,"/size":1592,"@id":"?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351424,"/size":64,"@id":"?SetTransportOption@LRPC_FAST_BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853248,"/size":16,"@id":"?_HandleError@_GsFailureOnError@__gshandler_internal@@SAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714064,"/size":336,"@id":"RpcMgmtInqStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853264,"/size":16,"@id":"?_HandleError@_GsFailureOnError@__gshandler_internal@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714080,"/size":336,"@id":"RpcMgmtInqStats"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653328,"/size":160,"@id":"RpcServerRegisterIf2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":648304,"/size":32,"@id":"RpcThreadPoolLegacyBranch"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857480,"/size":32,"@id":"VerifyStackAvailable$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857496,"/size":32,"@id":"VerifyStackAvailable$filt$0"}

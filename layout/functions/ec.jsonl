@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":724296,"/size":104,"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724312,"/size":104,"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105168,"/size":496,"@id":"?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":718736,"/size":140,"@id":"DceErrorInqTextW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849896,"/size":53,"@id":"DestroyEventEntry"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718752,"/size":140,"@id":"DceErrorInqTextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849912,"/size":53,"@id":"DestroyEventEntry"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292240,"/size":1104,"@id":"NdrMesTypeEncode"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813328,"/size":80,"@id":"NdrPointerMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813344,"/size":80,"@id":"NdrPointerMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":341744,"/size":120,"@id":"RpcBindingFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856609,"/size":94,"@id":"`Ndr64EnquePointeeFree'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856625,"/size":94,"@id":"`Ndr64EnquePointeeFree'::`1'::fin$0"}

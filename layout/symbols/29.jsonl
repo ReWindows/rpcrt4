@@ -1,4 +1,4 @@
-{"/rva":736836,"/size":204,"/vaddr":6443187780,"@id":"??1OSF_ADDRESS@@UEAA@XZ"}
+{"/rva":736852,"/size":204,"/vaddr":6443187796,"@id":"??1OSF_ADDRESS@@UEAA@XZ"}
 {"/rva":205744,"/size":284,"/vaddr":6442656688,"@id":"?AddReference@REFERENCED_OBJECT@@QEAAHXZ"}
 {"/rva":599216,"/size":192,"/vaddr":6443050160,"@id":"?CopyLargeDataIfNecessary@LRPC_CCALL@@UEAAJXZ"}
 {"/rva":196240,"/size":3084,"/vaddr":6442647184,"@id":"?DriveStateForward@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@@Z"}
@@ -6,11 +6,11 @@
 {"/rva":443120,"/size":60,"/vaddr":6442894064,"@id":"?NMP_Close@@YAJPEAXH@Z"}
 {"/rva":10012,"/size":80,"/vaddr":6442460956,"@id":"?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":695292,"/size":32,"/vaddr":6443146236,"@id":"?RemoveObjectFromProtocolList@TransportProtocol@@SAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/rva":759480,"/size":88,"/vaddr":6443210424,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
-{"/rva":832864,"/size":16,"/vaddr":6443283808,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/procedure_size":57,"/rva":858772,"/size":57,"/vaddr":6443309716,"@id":"I_RpcCompleteAndFree$filt$0"}
+{"/rva":759496,"/size":88,"/vaddr":6443210440,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
+{"/rva":832880,"/size":16,"/vaddr":6443283824,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/procedure_size":57,"/rva":858788,"/size":57,"/vaddr":6443309732,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/rva":378592,"/size":192,"/vaddr":6442829536,"@id":"RpcServerRegisterAuthInfoA"}
 {"/rva":946816,"/size":0,"/vaddr":6443397760,"@id":"__imp_NtWriteFile"}
 {"/rva":947848,"/size":0,"/vaddr":6443398792,"@id":"__imp_RtlEnumerateGenericTableAvl"}
 {"/rva":701987,"/size":18,"/vaddr":6443152931,"@id":"__imp_load_AuthzInitializeResourceManager"}
-{"/rva":711060,"/size":264,"/vaddr":6443162004,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}
+{"/rva":711060,"/size":268,"/vaddr":6443162004,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

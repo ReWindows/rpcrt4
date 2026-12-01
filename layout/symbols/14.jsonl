@@ -2,12 +2,12 @@
 {"/rva":901488,"/size":0,"/vaddr":6443352432,"@id":"??_7LRPC_SCALL_AVRF@@6B@"}
 {"/rva":486124,"/size":404,"/vaddr":6442937068,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
 {"/rva":368592,"/size":64,"/vaddr":6442819536,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
-{"/rva":740256,"/size":64,"/vaddr":6443191200,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
+{"/rva":740272,"/size":64,"/vaddr":6443191216,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":637776,"/size":16,"/vaddr":6443088720,"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/rva":119108,"/size":188,"/vaddr":6442570052,"@id":"?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":169360,"/size":420,"/vaddr":6442620304,"@id":"?NdrpHandleAllocate@@YAJPEAPEAX@Z"}
-{"/rva":783732,"/size":188,"/vaddr":6443234676,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
-{"/rva":780280,"/size":136,"/vaddr":6443231224,"@id":"?RpcpDuplicateAuthzContext@@YAJPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAU1@@Z"}
+{"/rva":783748,"/size":188,"/vaddr":6443234692,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
+{"/rva":780296,"/size":136,"/vaddr":6443231240,"@id":"?RpcpDuplicateAuthzContext@@YAJPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAU1@@Z"}
 {"/rva":393148,"/size":40,"/vaddr":6442844092,"@id":"?Size@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAKXZ"}
 {"/rva":590432,"/size":512,"/vaddr":6443041376,"@id":"?WS_CheckForShutdowns@@YAJPEAX@Z"}
 {"/rva":1052320,"/size":0,"/vaddr":6443503264,"@id":"?gDefaultSecurityDescriptor@@3PEAXEA"}
@@ -15,7 +15,7 @@
 {"/rva":4112,"/size":64,"/vaddr":6442455056,"@id":"NdrClientCall2"}
 {"/rva":550512,"/size":48,"/vaddr":6443001456,"@id":"NdrCorrelationFree"}
 {"/rva":510880,"/size":544,"/vaddr":6442961824,"@id":"RpcServerInqCallAttributesW"}
-{"/rva":716848,"/size":304,"/vaddr":6443167792,"@id":"RpcServerUseProtseqIfExW"}
+{"/rva":716864,"/size":304,"/vaddr":6443167808,"@id":"RpcServerUseProtseqIfExW"}
 {"/rva":946520,"/size":0,"/vaddr":6443397464,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":946136,"/size":0,"/vaddr":6443397080,"@id":"__imp_ReleaseSemaphore"}
 {"/rva":947512,"/size":0,"/vaddr":6443398456,"@id":"__imp_RtlNumberGenericTableElementsAvl"}

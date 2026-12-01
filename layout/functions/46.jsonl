@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":115728,"/size":196,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":631628,"/size":276,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639696,"/size":112,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770732,"/size":228,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770748,"/size":228,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13088,"/size":192,"@id":"NdrClearOutParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":543008,"/size":288,"@id":"NdrClientInitializeNew"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857967,"/size":63,"@id":"NdrMesTypeFree2$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857983,"/size":63,"@id":"NdrMesTypeFree2$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702342,"/size":34,"@id":"__imp_load_ConvertSecurityDescriptorToStringSecurityDescriptorW"}

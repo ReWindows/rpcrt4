@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241280,"/size":240,"@id":"??0LRPC_FAST_CCALL@@QEAA@PEAJPEAVLRPC_FAST_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103824,"/size":120,"@id":"?CancelAndWaitToDisappear@CLIENT_IO_PROVIDER@@IEAAXPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794432,"/size":16,"@id":"?InquireTransportType@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794448,"/size":16,"@id":"?InquireTransportType@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25552,"/size":268,"@id":"?NdrpAddCorrelationData@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE_JH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707660,"/size":164,"@id":"?NewPipeCallIdSeen@LRPC_PIPE_HISTORY_INFORMATION@@QEAAH_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355776,"/size":80,"@id":"?RpcpPurgeAndSetEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773988,"/size":240,"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774004,"/size":240,"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":639496,"/size":120,"@id":"?SqmCallRecvNdr@@YAXHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682800,"/size":156,"@id":"ComputeFlushPeriod"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21424,"/size":128,"@id":"NdrDllGetClassObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569440,"/size":48,"@id":"NdrServerCall2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510336,"/size":128,"@id":"NdrpInitArrayInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714656,"/size":80,"@id":"RpcRevertContainerImpersonation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714672,"/size":80,"@id":"RpcRevertContainerImpersonation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703814,"/size":18,"@id":"__imp_load_FreeAddrInfoW"}

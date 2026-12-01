@@ -5,8 +5,8 @@
 {"/rva":624336,"/size":60,"/vaddr":6443075280,"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ"}
 {"/rva":1053384,"/size":0,"/vaddr":6443504328,"@id":"?SChannelCallsMade@@3KA"}
 {"/rva":587608,"/size":184,"/vaddr":6443038552,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
-{"/rva":735344,"/size":1492,"/vaddr":6443186288,"@id":"I_RpcGetPortAllocationData"}
-{"/rva":719440,"/size":0,"/vaddr":6443170384,"@id":"I_RpcNsBindingSetEntryNameW"}
+{"/rva":735360,"/size":1492,"/vaddr":6443186304,"@id":"I_RpcGetPortAllocationData"}
+{"/rva":719456,"/size":0,"/vaddr":6443170400,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/rva":596848,"/size":112,"/vaddr":6443047792,"@id":"RpcEpResolveBinding"}
 {"/rva":971520,"/size":0,"/vaddr":6443422464,"@id":"SimpleTypeAlignment"}
 {"/rva":946632,"/size":0,"/vaddr":6443397576,"@id":"__imp_CheckTokenMembership"}
