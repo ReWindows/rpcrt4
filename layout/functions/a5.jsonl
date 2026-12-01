@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":97936,"/size":84,"@id":"??_ESVR_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86520,"/size":44,"@id":"?BeginNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261632,"/size":628,"@id":"?Dispatch@NDR_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":788356,"/size":92,"@id":"?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788420,"/size":92,"@id":"?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105600,"/size":238,"@id":"?HandleReply@LRPC_BIND_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809976,"/size":160,"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770240,"/size":128,"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":883680,"/size":112,"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":859856,"/size":42,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810040,"/size":160,"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770304,"/size":128,"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883744,"/size":112,"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859920,"/size":42,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371524,"/size":238,"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386472,"/size":76,"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":404816,"/size":350,"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"}

@@ -14,11 +14,11 @@
 {"/procedure_size":111,"/rva":164888,"/size":111,"/vaddr":6442615832,"@id":"LRPC_SCALL::PostDispatchCleanup"}
 {"/procedure_size":1173,"/rva":403488,"/size":1173,"/vaddr":6442854432,"@id":"NMP_Open"}
 {"/rva":233360,"/size":1680,"/vaddr":6442684304,"@id":"NdrComplexArrayMarshall"}
-{"/rva":462928,"/size":80,"/vaddr":6442913872,"@id":"NdrConformantArrayMemorySize"}
-{"/rva":856992,"/size":16,"/vaddr":6443307936,"@id":"NdrRpcSsDefaultAllocate"}
-{"/procedure_size":205,"/rva":484564,"/size":205,"/vaddr":6442935508,"@id":"ParseReservedMessage"}
-{"/rva":506640,"/size":16,"/vaddr":6442957584,"@id":"RpcAsyncRegisterInfo"}
-{"/rva":721040,"/size":80,"/vaddr":6443171984,"@id":"RpcServerInqIf"}
+{"/rva":462992,"/size":80,"/vaddr":6442913936,"@id":"NdrConformantArrayMemorySize"}
+{"/rva":857056,"/size":16,"/vaddr":6443308000,"@id":"NdrRpcSsDefaultAllocate"}
+{"/procedure_size":205,"/rva":484628,"/size":205,"/vaddr":6442935572,"@id":"ParseReservedMessage"}
+{"/rva":506704,"/size":16,"/vaddr":6442957648,"@id":"RpcAsyncRegisterInfo"}
+{"/rva":721104,"/size":80,"/vaddr":6443172048,"@id":"RpcServerInqIf"}
 {"/rva":936168,"/size":0,"/vaddr":6443387112,"@id":"__imp_TpSetDefaultPoolStackInformation"}
-{"/rva":781072,"/size":112,"/vaddr":6443232016,"@id":"rpc_mgmt_inq_if_ids"}
+{"/rva":781136,"/size":112,"/vaddr":6443232080,"@id":"rpc_mgmt_inq_if_ids"}
 {"/rva":934208,"/size":0,"/vaddr":6443385152,"@id":"api-ms-win-core-localization-l1-2-1_NULL_THUNK_DATA"}

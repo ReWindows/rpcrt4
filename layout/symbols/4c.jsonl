@@ -1,4 +1,4 @@
-{"/rva":701164,"/size":244,"/vaddr":6443152108,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
+{"/rva":701228,"/size":244,"/vaddr":6443152172,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
 {"/rva":1005312,"/size":0,"/vaddr":6443456256,"@id":"??_C@_0GC@BNGCDJMF@Possible?5security?5threat?3?5Server@"}
 {"/rva":371016,"/size":0,"/vaddr":6442821960,"@id":"??_GLRPC_SCONTEXT@@QEAAPEAXI@Z"}
 {"/rva":178048,"/size":0,"/vaddr":6442628992,"@id":"?DoAbortStateTransitions@LRPC_BASE_CCALL@@IEAAHJ@Z"}
@@ -8,13 +8,13 @@
 {"/rva":371236,"/size":76,"/vaddr":6442822180,"@id":"?IssueNotification@CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":1110464,"/size":0,"/vaddr":6443561408,"@id":"?NMP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
 {"/rva":18012,"/size":532,"/vaddr":6442468956,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
-{"/rva":498304,"/size":0,"/vaddr":6442949248,"@id":"?ProcessResponse@CALL@@UEAAXH@Z"}
-{"/rva":701552,"/size":96,"/vaddr":6443152496,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":784752,"/size":64,"/vaddr":6443235696,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
+{"/rva":498368,"/size":0,"/vaddr":6442949312,"@id":"?ProcessResponse@CALL@@UEAAXH@Z"}
+{"/rva":701616,"/size":96,"/vaddr":6443152560,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":784816,"/size":64,"/vaddr":6443235760,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
 {"/procedure_size":1132,"/rva":188064,"/size":1132,"/vaddr":6442639008,"@id":"LRPC_BINDING_HANDLE::Unbind"}
 {"/procedure_size":633,"/rva":362296,"/size":633,"/vaddr":6442813240,"@id":"LRPC_SASSOCIATION::GetClientName"}
-{"/rva":483680,"/size":144,"/vaddr":6442934624,"@id":"NdrpGetProcFormatString"}
+{"/rva":483744,"/size":144,"/vaddr":6442934688,"@id":"NdrpGetProcFormatString"}
 {"/procedure_size":1532,"/rva":375564,"/size":1532,"/vaddr":6442826508,"@id":"OSF_CASSOCIATION::AllocateOrInitCCall"}
 {"/procedure_size":28,"/rva":347076,"/size":28,"/vaddr":6442798020,"@id":"SWMRWaiter::FreeWaiterData"}
-{"/rva":506624,"/size":0,"/vaddr":6442957568,"@id":"SealMessage"}
-{"/rva":497968,"/size":336,"/vaddr":6442948912,"@id":"__report_gsfailure"}
+{"/rva":506688,"/size":0,"/vaddr":6442957632,"@id":"SealMessage"}
+{"/rva":498032,"/size":336,"/vaddr":6442948976,"@id":"__report_gsfailure"}

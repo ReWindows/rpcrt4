@@ -1,12 +1,12 @@
 {"/rva":409740,"/size":0,"/vaddr":6442860684,"@id":"??0CellSection@@AEAA@PEAJPEAXPEAVCellHeap@@PEAK@Z"}
-{"/rva":468100,"/size":104,"/vaddr":6442919044,"@id":"??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z"}
+{"/rva":468164,"/size":104,"/vaddr":6442919108,"@id":"??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z"}
 {"/rva":946568,"/size":0,"/vaddr":6443397512,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2?$AA?$AA@"}
 {"/rva":70832,"/size":32,"/vaddr":6442521776,"@id":"?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
 {"/rva":163644,"/size":0,"/vaddr":6442614588,"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ"}
 {"/procedure_size":187,"/rva":109500,"/size":187,"/vaddr":6442560444,"@id":"CLIENT_AUTH_INFO::IsSupportedAuthInfo"}
 {"/rva":245952,"/size":576,"/vaddr":6442696896,"@id":"NdrComplexArrayUnmarshall"}
-{"/rva":477312,"/size":340,"/vaddr":6442928256,"@id":"NdrVaryingArrayMemorySize"}
-{"/procedure_size":111,"/rva":453824,"/size":111,"/vaddr":6442904768,"@id":"NdrpInitUserMarshalCB"}
+{"/rva":477376,"/size":340,"/vaddr":6442928320,"@id":"NdrVaryingArrayMemorySize"}
+{"/procedure_size":111,"/rva":453888,"/size":111,"/vaddr":6442904832,"@id":"NdrpInitUserMarshalCB"}
 {"/procedure_size":358,"/rva":99600,"/size":358,"/vaddr":6442550544,"@id":"OSF_ADDRESS::CompleteListen"}
 {"/procedure_size":86,"/rva":97664,"/size":86,"/vaddr":6442548608,"@id":"SVR_BINDING_HANDLE::BindingFree"}
 {"/rva":935024,"/size":0,"/vaddr":6443385968,"@id":"__imp_RevertToSelf"}
