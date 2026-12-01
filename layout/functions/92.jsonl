@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":35384,"/size":869,"@id":"?EnforceInterfaceSecurityDescriptor@RPC_INTERFACE@@QEAAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":442080,"/size":16,"@id":"?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":448528,"/size":257,"@id":"?SetDebugClientCallInformation@CCALL@@IEAAJPEAPEAUtagDebugClientCallInfo@@PEAHPEAPEAUtagDebugCallTargetInfo@@1PEAU_RPC_MESSAGE@@PEAUtagDebugThreadInfo@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":398804,"/size":76,"@id":"?SetObjectUuid@BINDING_HANDLE@@QEAAXPEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728640,"/size":212,"@id":"?SetPrivateOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":442048,"/size":16,"@id":"?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448496,"/size":257,"@id":"?SetDebugClientCallInformation@CCALL@@IEAAJPEAPEAUtagDebugClientCallInfo@@PEAHPEAPEAUtagDebugCallTargetInfo@@1PEAU_RPC_MESSAGE@@PEAUtagDebugThreadInfo@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398772,"/size":76,"@id":"?SetObjectUuid@BINDING_HANDLE@@QEAAXPEAVRPC_UUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723760,"/size":212,"@id":"?SetPrivateOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51456,"/size":897,"@id":"?StringBindingCompose@DCE_BINDING@@QEAAPEAGPEAVRPC_UUID@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702032,"/size":20,"@id":"I_RpcTurnOnEEInfoPropagation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865632,"/size":36,"@id":"NdrPartialIgnoreServerInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868640,"/size":32,"@id":"RpcSmSetClientAllocFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697248,"/size":20,"@id":"I_RpcTurnOnEEInfoPropagation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860752,"/size":36,"@id":"NdrPartialIgnoreServerInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863760,"/size":32,"@id":"RpcSmSetClientAllocFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358800,"/size":80,"@id":"UuidCreate"}
