@@ -8,6 +8,7 @@
 {"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"]}
 {"@id":"?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z","symbol_ids":["?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"]}
 {"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z","symbol_ids":["?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"]}
+{"@id":"Feature_3437726011__private_IsEnabledFallback","symbol_ids":["Feature_3437726011__private_IsEnabledFallback"]}
 {"@id":"I_RpcDeleteMutex","symbol_ids":["I_RpcDeleteMutex"]}
 {"@id":"InitializeEPMapperClient","symbol_ids":["InitializeEPMapperClient"]}
 {"@id":"Ndr64pPointerLayoutUnmarshallCallback","symbol_ids":["Ndr64pPointerLayoutUnmarshallCallback"]}
