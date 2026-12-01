@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341224,"/size":120,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204800,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692112,"/size":100,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692096,"/size":100,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30432,"/size":104,"@id":"NdrNonEncapsulatedUnionMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434304,"/size":240,"@id":"RegisterRpcEndpointsA"}

@@ -1,6 +1,6 @@
 {"/rva":750516,"/size":60,"/vaddr":6443201460,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
 {"/rva":727984,"/size":240,"/vaddr":6443178928,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
-{"/rva":702112,"/size":1276,"/vaddr":6443153056,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":702096,"/size":1276,"/vaddr":6443153040,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":724724,"/size":164,"/vaddr":6443175668,"@id":"?GetSaveSlotFixState@@YAXXZ"}
 {"/rva":209312,"/size":0,"/vaddr":6442660256,"@id":"?IsSupportedAuthInfo@CLIENT_AUTH_INFO@@QEBAJPEBU1@W4tagNamedPipeType@@HPEAH@Z"}
 {"/rva":499504,"/size":0,"/vaddr":6442950448,"@id":"?LockUnlockMachineAccountProvider@@YAXHPEAX@Z"}

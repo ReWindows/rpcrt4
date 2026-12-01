@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":826160,"/size":96,"@id":"NdrRpcSsEnableAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437584,"/size":112,"@id":"NdrStubForwardingFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342672,"/size":28,"@id":"RpcRaiseException"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686528,"/size":136,"@id":"Template_qqxx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686512,"/size":136,"@id":"Template_qqxx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505414,"/size":57,"@id":"`Ndr64MesTypeDecode'::`1'::filt$0"}

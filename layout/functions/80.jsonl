@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257952,"/size":73,"@id":"?ThreadSelf@@YAPEAVTHREAD@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":841344,"/size":144,"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":844480,"/size":696,"@id":"?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851280,"/size":40,"@id":"FreeEEInfoPrivateParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851264,"/size":40,"@id":"FreeEEInfoPrivateParam"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801328,"/size":128,"@id":"NdrDcomAsyncStubCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491552,"/size":64,"@id":"NdrpGetTypeGenCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508058,"/size":37,"@id":"`NdrpGetAllocateAllNodesContext'::`1'::fin$0"}

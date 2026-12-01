@@ -1,7 +1,7 @@
 {"/rva":178448,"/size":0,"/vaddr":6442629392,"@id":"??_ELRPC_CCALL@@UEAAPEAXI@Z"}
 {"/rva":357152,"/size":0,"/vaddr":6442808096,"@id":"?BindingAndIfToTower@@YAJPEAX0PEAPEAU_twr_t@@@Z"}
 {"/rva":448968,"/size":0,"/vaddr":6442899912,"@id":"?CaptureModifiedId@@YAJPEAU_LUID@@@Z"}
-{"/rva":849740,"/size":284,"/vaddr":6443300684,"@id":"?ConvertAndSaveHelper@@YAHPEAUVER_INDICES_SETTINGS@@PEAU_MIB_IPADDRTABLE@@@Z"}
+{"/rva":849724,"/size":284,"/vaddr":6443300668,"@id":"?ConvertAndSaveHelper@@YAHPEAUVER_INDICES_SETTINGS@@PEAU_MIB_IPADDRTABLE@@@Z"}
 {"/rva":330412,"/size":0,"/vaddr":6442781356,"@id":"?DestroyBinding@OSF_CASSOCIATION@@QEAAXPEAVOSF_BINDING@@@Z"}
 {"/rva":975140,"/size":0,"/vaddr":6443426084,"@id":"?EtwEventSubjectFilter@?1??LogEventToEtw@@YAXEE_J00@Z@4QBEB"}
 {"/rva":286416,"/size":0,"/vaddr":6442737360,"@id":"?ImpersonateClient@OSF_SCALL@@UEAAJK@Z"}
@@ -12,7 +12,7 @@
 {"/rva":504592,"/size":16,"/vaddr":6442955536,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
 {"/rva":1081608,"/size":0,"/vaddr":6443532552,"@id":"?TCPCallsMade@@3KA"}
 {"/procedure_size":29,"/rva":191032,"/size":29,"/vaddr":6442641976,"@id":"CALL::SetActivityIDFromThread"}
-{"/rva":686912,"/size":160,"/vaddr":6443137856,"@id":"I_RpcFixTransferSyntax"}
+{"/rva":686896,"/size":160,"/vaddr":6443137840,"@id":"I_RpcFixTransferSyntax"}
 {"/rva":391264,"/size":352,"/vaddr":6442842208,"@id":"I_RpcServerAllocateIpPort"}
 {"/rva":496108,"/size":0,"/vaddr":6442947052,"@id":"IsMatchPrincipalNamePresent"}
 {"/procedure_size":196,"/rva":204480,"/size":196,"/vaddr":6442655424,"@id":"LRPC_FAST_BINDING_HANDLE::SetAuthInformation"}
@@ -21,6 +21,6 @@
 {"/rva":20816,"/size":272,"/vaddr":6442471760,"@id":"NdrVaryingArrayMarshall"}
 {"/procedure_size":137,"/rva":489456,"/size":137,"/vaddr":6442940400,"@id":"RPC_SERVER::InquirePrincipalName"}
 {"/rva":9424,"/size":108,"/vaddr":6442460368,"@id":"RpcAsyncInitializeHandle"}
-{"/rva":689392,"/size":48,"/vaddr":6443140336,"@id":"RpcObjectSetInqFn"}
+{"/rva":689376,"/size":48,"/vaddr":6443140320,"@id":"RpcObjectSetInqFn"}
 {"/rva":1139208,"/size":0,"/vaddr":6443590152,"@id":"__imp_AuthzFreeContext"}
 {"/rva":953408,"/size":0,"/vaddr":6443404352,"@id":"__imp_GetCurrentThreadId"}

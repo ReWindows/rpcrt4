@@ -3,7 +3,7 @@
 {"/rva":226064,"/size":0,"/vaddr":6442677008,"@id":"?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":499504,"/size":0,"/vaddr":6442950448,"@id":"?CleanupCachedSections@RPC_ADDRESS@@UEAAXXZ"}
 {"/rva":1082116,"/size":0,"/vaddr":6443533060,"@id":"?DefaultProviderRead@@3HA"}
-{"/rva":770372,"/size":60,"/vaddr":6443221316,"@id":"?FreeSendContextFromReceive@LRPC_BASE_CCALL@@IEAAXPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/rva":770436,"/size":60,"/vaddr":6443221380,"@id":"?FreeSendContextFromReceive@LRPC_BASE_CCALL@@IEAAXPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/rva":719872,"/size":92,"/vaddr":6443170816,"@id":"?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":462752,"/size":0,"/vaddr":6442913696,"@id":"?ProcessVerificationTrailer@OSF_SCALL@@QEAAHPEAUrpc_sec_verification_trailer_command@@PEAEPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1079216,"/size":0,"/vaddr":6443530160,"@id":"?UuidCacheValid@@3EC"}

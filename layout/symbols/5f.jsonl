@@ -5,9 +5,9 @@
 {"/rva":242072,"/size":108,"/vaddr":6442693016,"@id":"?FreeAllCausalFlows@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/rva":974904,"/size":0,"/vaddr":6443425848,"@id":"?HexDigits@@3QBGB"}
 {"/rva":336532,"/size":0,"/vaddr":6442787476,"@id":"?IncrementCount@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/rva":504528,"/size":16,"/vaddr":6442955472,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":504544,"/size":16,"/vaddr":6442955488,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":378672,"/size":84,"/vaddr":6442829616,"@id":"?NMP_Initialize@@YAJPEAXPEAG1H@Z"}
-{"/rva":860672,"/size":528,"/vaddr":6443311616,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/rva":860656,"/size":528,"/vaddr":6443311600,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":80624,"/size":0,"/vaddr":6442531568,"@id":"?Ndr64ConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":834880,"/size":171,"/vaddr":6443285824,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
 {"/rva":378756,"/size":0,"/vaddr":6442829700,"@id":"?OsfDeleteIdleConnections@OSF_CCONNECTION@@SAXXZ"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":422944,"/size":112,"@id":"?CheckForRobust@@YAJPEAU_RPC_SERVER_INTERFACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864380,"/size":145,"@id":"?CompRpcpErrorAddRecord@@YAXKKGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864364,"/size":145,"@id":"?CompRpcpErrorAddRecord@@YAXKKGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":345632,"/size":16,"@id":"?EpLookupNotifyRoutine@@YAXPEAU_RPC_ASYNC_STATE@@PEAXW4_RPC_ASYNC_EVENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":174192,"/size":347,"@id":"?FreeObject@LRPC_BASE_CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785536,"/size":160,"@id":"?LockUnlockMachineAccountParameters@@YAXHPEAX@Z"}

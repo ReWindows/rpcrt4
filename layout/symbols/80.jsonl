@@ -11,7 +11,7 @@
 {"/rva":257952,"/size":0,"/vaddr":6442708896,"@id":"?ThreadSelf@@YAPEAVTHREAD@@XZ"}
 {"/rva":841344,"/size":144,"/vaddr":6443292288,"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"}
 {"/rva":844480,"/size":696,"/vaddr":6443295424,"@id":"?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z"}
-{"/rva":851280,"/size":40,"/vaddr":6443302224,"@id":"FreeEEInfoPrivateParam"}
+{"/rva":851264,"/size":40,"/vaddr":6443302208,"@id":"FreeEEInfoPrivateParam"}
 {"/procedure_size":571,"/rva":236304,"/size":571,"/vaddr":6442687248,"@id":"Ndr64MarshallHandle"}
 {"/rva":801328,"/size":128,"/vaddr":6443252272,"@id":"NdrDcomAsyncStubCall"}
 {"/rva":491552,"/size":64,"/vaddr":6442942496,"@id":"NdrpGetTypeGenCookie"}

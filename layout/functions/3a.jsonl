@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":687396,"/size":84,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687380,"/size":84,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":750960,"/size":48,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":676456,"/size":56,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":245644,"/size":155,"@id":"?DeleteCausalFlowEntry@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@H@Z"}

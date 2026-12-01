@@ -2,7 +2,7 @@
 {"/rva":776632,"/size":392,"/vaddr":6443227576,"@id":"?FwRtDoForAllInterfaces@@YAJW4FwRtDoForAllInterfacesAction@@PEAU_GUID@@PEAT_FwCommandData@@@Z"}
 {"/rva":479072,"/size":0,"/vaddr":6442930016,"@id":"?GetSelectedTransferSyntaxAndDispatchTable@RPC_INTERFACE@@QEAAXHPEAPEAU_RPC_SYNTAX_IDENTIFIER@@PEAPEAURPC_DISPATCH_TABLE@@@Z"}
 {"/rva":448928,"/size":0,"/vaddr":6442899872,"@id":"?I_RpcInitImports@@YAXPEAU_RPC_HELPER_FUNCTION_TABLE@@@Z"}
-{"/rva":772580,"/size":548,"/vaddr":6443223524,"@id":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z"}
+{"/rva":772644,"/size":548,"/vaddr":6443223588,"@id":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z"}
 {"/rva":486144,"/size":0,"/vaddr":6442937088,"@id":"?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
 {"/rva":940256,"/size":0,"/vaddr":6443391200,"@id":"?Ndr64EmbeddedUnmarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@ZB"}
 {"/rva":178032,"/size":0,"/vaddr":6442628976,"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}

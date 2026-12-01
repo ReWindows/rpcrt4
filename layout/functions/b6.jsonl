@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268328,"/size":304,"@id":"?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701984,"/size":32,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701968,"/size":32,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9720,"/size":270,"@id":"?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15636,"/size":241,"@id":"?Ndr64pMesProcEncodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KW4MIDL_ES_CODE@@PEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":87200,"/size":639,"@id":"?NdrpConformantVaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}

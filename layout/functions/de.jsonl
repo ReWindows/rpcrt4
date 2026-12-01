@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":729208,"/size":136,"@id":"?InquireManagerEpv@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377872,"/size":48,"@id":"?NDRSRundownContextHandle@@YAXPEAVServerContextHandle@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83616,"/size":16,"@id":"?Ndr64pRangeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709884,"/size":176,"@id":"?ReleaseCausalOrder@OSF_CCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709868,"/size":176,"@id":"?ReleaseCausalOrder@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730052,"/size":40,"@id":"?RemoveInterface@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197392,"/size":1216,"@id":"?SetAuthInformation@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429008,"/size":60,"@id":"?ShiftRecordBy@LRPC_SCROLLING_RECORD@@IEAAHKH@Z"}

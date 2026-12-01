@@ -5,7 +5,7 @@
 {"/rva":747840,"/size":64,"/vaddr":6443198784,"@id":"??_GLRPC_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":466436,"/size":0,"/vaddr":6442917380,"@id":"?AcceptFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAU_SecBufferDesc@@1KKK@Z"}
 {"/rva":669744,"/size":140,"/vaddr":6443120688,"@id":"?DispatchQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
-{"/rva":678216,"/size":120,"/vaddr":6443129160,"@id":"?HandleCommonFailure@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@HHH@Z"}
+{"/rva":678208,"/size":120,"/vaddr":6443129152,"@id":"?HandleCommonFailure@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@HHH@Z"}
 {"/rva":499504,"/size":0,"/vaddr":6442950448,"@id":"?Ndr64NoopComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":371808,"/size":0,"/vaddr":6442822752,"@id":"?PerformGarbageCollection@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/rva":492672,"/size":24,"/vaddr":6442943616,"@id":"?PnpNotify@OSF_ADDRESS@@UEAAXXZ"}

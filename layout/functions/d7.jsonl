@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":669120,"/size":456,"@id":"?ConnectionAborted@OSF_CCONNECTION@@QEAAXJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74960,"/size":328,"@id":"?EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770432,"/size":96,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770496,"/size":96,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":320864,"/size":191,"@id":"?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846176,"/size":144,"@id":"?HVSOCKET_ResolveVmId@@YAJPEAGPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846144,"/size":144,"@id":"?HVSOCKET_ResolveVmId@@YAJPEAGPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400044,"/size":133,"@id":"?Ndr64UserMarshallPointeeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":833728,"/size":42,"@id":"?NdrAsyncPipePush@@YAJPEADPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":323280,"/size":24,"@id":"?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}

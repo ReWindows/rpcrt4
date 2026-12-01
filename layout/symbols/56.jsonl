@@ -16,7 +16,7 @@
 {"/procedure_size":33,"/rva":9680,"/size":33,"/vaddr":6442460624,"@id":"NdrpValidateAsyncHandle"}
 {"/rva":736624,"/size":32,"/vaddr":6443187568,"@id":"RpcErrorResetEnumeration"}
 {"/rva":432768,"/size":48,"/vaddr":6442883712,"@id":"RpcServerUseProtseqEpExW"}
-{"/rva":695144,"/size":160,"/vaddr":6443146088,"@id":"Template_zq"}
+{"/rva":695128,"/size":160,"/vaddr":6443146072,"@id":"Template_zq"}
 {"/rva":263952,"/size":64,"/vaddr":6442714896,"@id":"UuidFromStringW"}
 {"/rva":1079368,"/size":0,"/vaddr":6443530312,"@id":"__hmod__SspiCli_dll"}
 {"/rva":954816,"/size":0,"/vaddr":6443405760,"@id":"__imp_NtCreateSection"}

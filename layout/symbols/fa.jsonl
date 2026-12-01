@@ -2,7 +2,7 @@
 {"/rva":907072,"/size":0,"/vaddr":6443358016,"@id":"??_7LRPC_SASSOCIATION@@6B@"}
 {"/rva":963416,"/size":0,"/vaddr":6443414360,"@id":"??_C@_1BK@GHHIOFLL@?$AAN?$AAd?$AAr?$AAO?$AAl?$AAe?$AAE?$AAx?$AAt?$AAD?$AAL?$AAL?$AA?$AA@"}
 {"/rva":977848,"/size":0,"/vaddr":6443428792,"@id":"??_C@_1O@PGAGHCON@?$AA?2?$AAP?$AAI?$AAP?$AAE?$AA?2?$AA?$AA@"}
-{"/rva":695632,"/size":204,"/vaddr":6443146576,"@id":"?AcquireCausalOrder@OSF_CCONNECTION@@QEAAHK@Z"}
+{"/rva":695616,"/size":204,"/vaddr":6443146560,"@id":"?AcquireCausalOrder@OSF_CCONNECTION@@QEAAHK@Z"}
 {"/rva":441676,"/size":0,"/vaddr":6442892620,"@id":"?FreeEmergencyOrNormalMessageWithCompletionList@@YAXPEAVLRPC_ADDRESS@@PEAX@Z"}
 {"/rva":504224,"/size":0,"/vaddr":6442955168,"@id":"?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
 {"/rva":69856,"/size":1472,"/vaddr":6442520800,"@id":"?Ndr64ComplexStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}

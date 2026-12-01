@@ -9,7 +9,7 @@
 {"/procedure_size":181,"/rva":868368,"/size":181,"/vaddr":6443319312,"@id":"Ndr64ClearOutParameters"}
 {"/procedure_size":156,"/rva":896100,"/size":156,"/vaddr":6443347044,"@id":"Ndr64pAsyncAbortCall"}
 {"/rva":793168,"/size":96,"/vaddr":6443244112,"@id":"NdrContextHandleSize"}
-{"/rva":853536,"/size":80,"/vaddr":6443304480,"@id":"NdrServerCallNdr64"}
+{"/rva":853520,"/size":80,"/vaddr":6443304464,"@id":"NdrServerCallNdr64"}
 {"/rva":405440,"/size":176,"/vaddr":6442856384,"@id":"NdrUserMarshalMemorySize"}
 {"/procedure_size":187,"/rva":404844,"/size":187,"/vaddr":6442855788,"@id":"NdrpValidateComputeConformanceValue"}
 {"/rva":954016,"/size":0,"/vaddr":6443404960,"@id":"__imp_AccessCheck"}

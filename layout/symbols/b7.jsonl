@@ -8,7 +8,7 @@
 {"/rva":440224,"/size":32,"/vaddr":6442891168,"@id":"DefaultMgmtAuthorizationFn"}
 {"/procedure_size":127,"/rva":346608,"/size":127,"/vaddr":6442797552,"@id":"ExplicitBindHandleMgr"}
 {"/procedure_size":490,"/rva":219416,"/size":490,"/vaddr":6442670360,"@id":"LRPC_CASSOCIATION::~LRPC_CASSOCIATION"}
-{"/rva":688512,"/size":144,"/vaddr":6443139456,"@id":"RpcImpersonateClientContainer"}
+{"/rva":688496,"/size":144,"/vaddr":6443139440,"@id":"RpcImpersonateClientContainer"}
 {"/rva":826672,"/size":144,"/vaddr":6443277616,"@id":"RpcSsAllocate"}
 {"/rva":826864,"/size":96,"/vaddr":6443277808,"@id":"RpcSsGetThreadHandle"}
 {"/rva":827232,"/size":116,"/vaddr":6443278176,"@id":"RpcSsSwapClientAllocFree"}

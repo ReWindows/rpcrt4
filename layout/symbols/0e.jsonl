@@ -9,7 +9,7 @@
 {"/procedure_size":53,"/rva":477816,"/size":53,"/vaddr":6442928760,"@id":"CLIENT_AUTH_INFO::IsSupportedHttpTransAuthInfo"}
 {"/procedure_size":102,"/rva":249976,"/size":102,"/vaddr":6442700920,"@id":"CLIENT_IO_PROVIDER::SyncWait"}
 {"/procedure_size":33,"/rva":441968,"/size":33,"/vaddr":6442892912,"@id":"FwManInstalledStateChangeNotification"}
-{"/rva":687776,"/size":112,"/vaddr":6443138720,"@id":"I_RpcBindingIsServerLocal"}
+{"/rva":687760,"/size":112,"/vaddr":6443138704,"@id":"I_RpcBindingIsServerLocal"}
 {"/procedure_size":168,"/rva":14416,"/size":168,"/vaddr":6442465360,"@id":"LRPC_BASE_BINDING_HANDLE::SetPrivateOption"}
 {"/procedure_size":227,"/rva":248408,"/size":227,"/vaddr":6442699352,"@id":"NDRHash<_CONTEXT_HANDLE_ELEMENT>::Init"}
 {"/procedure_size":159,"/rva":423440,"/size":159,"/vaddr":6442874384,"@id":"Ndr64NonConformantStringMarshall"}

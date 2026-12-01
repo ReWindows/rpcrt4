@@ -11,7 +11,7 @@
 {"/rva":821164,"/size":516,"/vaddr":6443272108,"@id":"?NdrpStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE1E@Z"}
 {"/rva":342776,"/size":104,"/vaddr":6442793720,"@id":"?NukeStaleEEInfoIfNecessary@@YAXJ@Z"}
 {"/rva":841312,"/size":32,"/vaddr":6443292256,"@id":"?ResetToDispatchBuffer@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":685376,"/size":48,"/vaddr":6443136320,"@id":"?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"}
+{"/rva":685360,"/size":48,"/vaddr":6443136304,"@id":"?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":781720,"/size":420,"/vaddr":6443232664,"@id":"?RpcpGenerateIntegrityViolationAudit@@YAXPEAG0JH@Z"}
 {"/rva":980672,"/size":0,"/vaddr":6443431616,"@id":"?ieee_t@@3QBKB"}
 {"/rva":409520,"/size":64,"/vaddr":6442860464,"@id":"CStdStubBuffer_AddRef"}

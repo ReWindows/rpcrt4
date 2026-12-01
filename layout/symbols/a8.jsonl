@@ -4,9 +4,9 @@
 {"/rva":432368,"/size":48,"/vaddr":6442883312,"@id":"?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ"}
 {"/rva":294464,"/size":0,"/vaddr":6442745408,"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ"}
 {"/rva":1081588,"/size":0,"/vaddr":6443532532,"@id":"?SChannelCallsMade@@3KA"}
-{"/rva":847484,"/size":148,"/vaddr":6443298428,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
+{"/rva":847468,"/size":148,"/vaddr":6443298412,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
 {"/rva":492192,"/size":176,"/vaddr":6442943136,"@id":"I_RpcGetPortAllocationData"}
-{"/rva":694816,"/size":0,"/vaddr":6443145760,"@id":"I_RpcNsBindingSetEntryNameW"}
+{"/rva":694800,"/size":0,"/vaddr":6443145744,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/procedure_size":418,"/rva":18320,"/size":418,"/vaddr":6442469264,"@id":"Ndr64MesTypeEncode"}
 {"/rva":437488,"/size":96,"/vaddr":6442888432,"@id":"RpcEpResolveBinding"}
 {"/rva":973968,"/size":0,"/vaddr":6443424912,"@id":"SimpleTypeAlignment"}

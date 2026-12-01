@@ -8,8 +8,8 @@
 {"/rva":404336,"/size":0,"/vaddr":6442855280,"@id":"?NdrConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":820500,"/size":180,"/vaddr":6443271444,"@id":"?NdrpEmbeddedPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":151184,"/size":0,"/vaddr":6442602128,"@id":"?NegotiateTransferSyntax@LRPC_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":684948,"/size":208,"/vaddr":6443135892,"@id":"?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/rva":845504,"/size":16,"/vaddr":6443296448,"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"}
+{"/rva":684932,"/size":208,"/vaddr":6443135876,"@id":"?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/rva":845472,"/size":16,"/vaddr":6443296416,"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"}
 {"/procedure_size":38,"/rva":824336,"/size":38,"/vaddr":6443275280,"@id":"DefaultAllocate"}
 {"/procedure_size":328,"/rva":74960,"/size":328,"/vaddr":6442525904,"@id":"EvaluateExpr"}
 {"/rva":354016,"/size":132,"/vaddr":6442804960,"@id":"I_RpcAllocate"}
