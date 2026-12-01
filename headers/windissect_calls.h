@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1519978161U || rva >= image_size) return nullptr;
+if (live_timestamp != 1520312928U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "ec2e70081f0b327743527d375008deb8d8c81dda7191c4bf03296d81f10b3029"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "a4a2ad6d996247e5a851e1365c2d171a57ac767f104d77cb4d42cb4773ca6012"; }
 
 // RVA 0x14D0; ?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_NdrValidateBoth(void* p0) {
