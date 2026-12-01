@@ -11,5 +11,6 @@
 {"@id":"?SafeFreeNormalizedIo@LRPC_BASE_BINDING_HANDLE@@IEAAXXZ","symbol_ids":["?SafeFreeNormalizedIo@LRPC_BASE_BINDING_HANDLE@@IEAAXXZ"]}
 {"@id":"?SendFragment@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@PEAVOSF_CCALL@@IIIIIPEAEHPEAXKPEAPEAXPEAI@Z","symbol_ids":["?SendFragment@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@PEAVOSF_CCALL@@IIIIIPEAEHPEAXKPEAPEAXPEAI@Z"]}
 {"@id":"CStdStubBuffer_QueryInterface","symbol_ids":["CStdStubBuffer_QueryInterface"]}
+{"@id":"Feature_4202405177__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_4202405177__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"NdrSimpleTypeMarshall","symbol_ids":["NdrSimpleTypeMarshall"]}
 {"@id":"`Ndr64pEnquePointerUnmarshall'::`1'::fin$0","symbol_ids":["`Ndr64pEnquePointerUnmarshall'::`1'::fin$0"]}

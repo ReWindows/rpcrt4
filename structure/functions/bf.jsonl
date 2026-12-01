@@ -10,6 +10,7 @@
 {"@id":"?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
 {"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z","symbol_ids":["?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"]}
 {"@id":"DefaultAllocate","symbol_ids":["DefaultAllocate"]}
+{"@id":"Feature_4202405177__private_IsEnabledFallback","symbol_ids":["Feature_4202405177__private_IsEnabledFallback"]}
 {"@id":"I_RpcAllocate","symbol_ids":["I_RpcAllocate"]}
 {"@id":"NdrAllocate","symbol_ids":["NdrAllocate"]}
 {"@id":"ResolveEndpointWithoutEpMapper","symbol_ids":["ResolveEndpointWithoutEpMapper"]}
