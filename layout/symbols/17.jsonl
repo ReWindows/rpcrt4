@@ -3,8 +3,8 @@
 {"/rva":442272,"/size":0,"/vaddr":6442893216,"@id":"?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":425684,"/size":0,"/vaddr":6442876628,"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z"}
 {"/rva":444800,"/size":160,"/vaddr":6442895744,"@id":"?Ndr64UserMarshallBufferSizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":851188,"/size":128,"/vaddr":6443302132,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
-{"/rva":736196,"/size":144,"/vaddr":6443187140,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
+{"/rva":851284,"/size":128,"/vaddr":6443302228,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
+{"/rva":736292,"/size":144,"/vaddr":6443187236,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
 {"/rva":319204,"/size":0,"/vaddr":6442770148,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
 {"/procedure_size":354,"/rva":249460,"/size":354,"/vaddr":6442700404,"@id":"CLIENT_IO_PROVIDER::SignalAllIos"}
 {"/procedure_size":54,"/rva":469152,"/size":54,"/vaddr":6442920096,"@id":"COMMON_AddressChangeThreadPoolCallback"}
@@ -16,4 +16,4 @@
 {"/procedure_size":36,"/rva":315940,"/size":36,"/vaddr":6442766884,"@id":"SetThreadSecurityContext"}
 {"/rva":975208,"/size":0,"/vaddr":6443426152,"@id":"__imp_NtWaitForAlertByThreadId"}
 {"/rva":973984,"/size":0,"/vaddr":6443424928,"@id":"__imp_VirtualProtect"}
-{"/procedure_size":37,"/rva":497428,"/size":37,"/vaddr":6442948372,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}
+{"/procedure_size":37,"/rva":497524,"/size":37,"/vaddr":6442948468,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}

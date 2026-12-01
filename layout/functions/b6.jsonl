@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":196836,"/size":301,"@id":"?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422672,"/size":34,"@id":"?Decrement@WAITABLE_INTERLOCKED_INTEGER@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691888,"/size":32,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691984,"/size":32,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9132,"/size":267,"@id":"?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14848,"/size":242,"@id":"?Ndr64pMesProcEncodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KW4MIDL_ES_CODE@@PEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":367104,"/size":550,"@id":"?NdrpConformantVaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443072,"/size":16,"@id":"?TestCancel@OSF_SCALL@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710196,"/size":336,"@id":"?TransSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIHHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710292,"/size":336,"@id":"?TransSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206868,"/size":84,"@id":"?UnlockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726320,"/size":80,"@id":"RpcCancelThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739520,"/size":48,"@id":"RpcErrorGetNumberOfRecords"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850347,"/size":57,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726416,"/size":80,"@id":"RpcCancelThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739616,"/size":48,"@id":"RpcErrorGetNumberOfRecords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850443,"/size":57,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

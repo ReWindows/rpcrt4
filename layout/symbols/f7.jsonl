@@ -1,7 +1,7 @@
 {"/rva":360480,"/size":16,"/vaddr":6442811424,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/rva":849600,"/size":0,"/vaddr":6443300544,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/rva":849696,"/size":0,"/vaddr":6443300640,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/rva":442928,"/size":32,"/vaddr":6442893872,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
-{"/rva":481780,"/size":64,"/vaddr":6442932724,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
+{"/rva":481940,"/size":64,"/vaddr":6442932884,"@id":"?ProcessShutdownInProgress@wil@@YA_NXZ"}
 {"/rva":455088,"/size":0,"/vaddr":6442906032,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1109720,"/size":0,"/vaddr":6443560664,"@id":"?pNdrOleExportForwardTable@@3PEBU_NDR_FWD_ROUTINES@@EB"}
 {"/procedure_size":270,"/rva":391296,"/size":270,"/vaddr":6442842240,"@id":"EP_LOOKUP_DATA::LookupNotifyRoutine"}

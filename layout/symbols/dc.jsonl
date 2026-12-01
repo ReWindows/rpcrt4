@@ -1,13 +1,13 @@
 {"/rva":970784,"/size":0,"/vaddr":6443421728,"@id":"??_7LRPC_SCALLBACK@@6B@"}
 {"/rva":971024,"/size":0,"/vaddr":6443421968,"@id":"??_7NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":1002200,"/size":0,"/vaddr":6443453144,"@id":"??_C@_1BI@KJLMFBNF@?$AAs?$AAs?$AAp?$AAi?$AAc?$AAl?$AAi?$AA?4?$AAd?$AAl?$AAl@"}
-{"/rva":894044,"/size":184,"/vaddr":6443344988,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK_K@Z"}
+{"/rva":894140,"/size":184,"/vaddr":6443345084,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK_K@Z"}
 {"/rva":193088,"/size":0,"/vaddr":6442644032,"@id":"?DecrementPeriodicGarbageCollectItems@@YAXXZ"}
-{"/rva":779904,"/size":112,"/vaddr":6443230848,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
+{"/rva":780000,"/size":112,"/vaddr":6443230944,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
 {"/rva":401088,"/size":96,"/vaddr":6442852032,"@id":"?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
 {"/rva":323140,"/size":0,"/vaddr":6442774084,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z"}
 {"/rva":351692,"/size":132,"/vaddr":6442802636,"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"}
-{"/rva":865232,"/size":0,"/vaddr":6443316176,"@id":"?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":865328,"/size":0,"/vaddr":6443316272,"@id":"?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":418496,"/size":0,"/vaddr":6442869440,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
 {"/rva":1111880,"/size":0,"/vaddr":6443562824,"@id":"?g_pfnIsDebuggerPresent@wil@@3P6A_NXZEA"}
 {"/rva":1111824,"/size":0,"/vaddr":6443562768,"@id":"?g_pfnThrowResultException@details@wil@@3P6AXAEBUFailureInfo@2@@ZEA"}
@@ -16,5 +16,5 @@
 {"/procedure_size":289,"/rva":249164,"/size":289,"/vaddr":6442700108,"@id":"LRPC_BASE_BINDING_HANDLE::CompleteOnePart"}
 {"/procedure_size":336,"/rva":435308,"/size":336,"/vaddr":6442886252,"@id":"NMP_CreateDisconnectPipe"}
 {"/procedure_size":119,"/rva":194592,"/size":119,"/vaddr":6442645536,"@id":"RPCP_INTERFACE_GROUP::EndActivity"}
-{"/rva":847648,"/size":48,"/vaddr":6443298592,"@id":"RpcSmEnableAllocate"}
-{"/rva":496935,"/size":25,"/vaddr":6442947879,"@id":"wcscmp"}
+{"/rva":847744,"/size":48,"/vaddr":6443298688,"@id":"RpcSmEnableAllocate"}
+{"/rva":497031,"/size":25,"/vaddr":6442947975,"@id":"wcscmp"}

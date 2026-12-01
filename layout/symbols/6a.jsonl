@@ -1,10 +1,11 @@
+{"/rva":474496,"/size":220,"/vaddr":6442925440,"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ"}
 {"/rva":926584,"/size":0,"/vaddr":6443377528,"@id":"??_7LRPC_ADDRESS@@6B@"}
 {"/rva":1004024,"/size":0,"/vaddr":6443454968,"@id":"??_C@_0BN@GNBLHFHD@pfnFree?3?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?$CFp?6@"}
 {"/rva":1001984,"/size":0,"/vaddr":6443452928,"@id":"??_C@_1CC@MDEIIGAJ@?$AAU?$AAs?$AAe?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AAP?$AAo?$AAr?$AAt@"}
 {"/rva":224240,"/size":0,"/vaddr":6442675184,"@id":"??_EOSF_SCALL@@UEAAPEAXI@Z"}
 {"/rva":227624,"/size":0,"/vaddr":6442678568,"@id":"?AcquireCredentialsForTokenIfNecessary@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z"}
 {"/rva":424136,"/size":0,"/vaddr":6442875080,"@id":"?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ"}
-{"/rva":756432,"/size":432,"/vaddr":6443207376,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/rva":756528,"/size":432,"/vaddr":6443207472,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/rva":20720,"/size":0,"/vaddr":6442471664,"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z"}
 {"/rva":343344,"/size":0,"/vaddr":6442794288,"@id":"?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
 {"/rva":381696,"/size":0,"/vaddr":6442832640,"@id":"?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}

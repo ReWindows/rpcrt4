@@ -1,12 +1,12 @@
-{"/rva":474392,"/size":40,"/vaddr":6442925336,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
-{"/rva":475008,"/size":104,"/vaddr":6442925952,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
+{"/rva":474400,"/size":40,"/vaddr":6442925344,"@id":"??1?$function@$$A6A_NPEAX_K01I@Z@wistd@@QEAA@XZ"}
+{"/rva":475232,"/size":104,"/vaddr":6442926176,"@id":"??R?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAA_N$$QEAPEAX$$QEA_K01$$QEAI@Z"}
 {"/rva":999216,"/size":0,"/vaddr":6443450160,"@id":"??_C@_1EG@IEJHNGKI@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
 {"/rva":442224,"/size":0,"/vaddr":6442893168,"@id":"?DoNothing@BASE_ASYNC_OBJECT@@UEAAXXZ"}
 {"/rva":435784,"/size":0,"/vaddr":6442886728,"@id":"?GetClientName@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAKPEAPEAG@Z"}
 {"/rva":393120,"/size":0,"/vaddr":6442844064,"@id":"?Ndr64SystemHandleUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":391040,"/size":240,"/vaddr":6442841984,"@id":"?Ndr64VaryingArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/rva":836880,"/size":192,"/vaddr":6443287824,"@id":"?NdrFixedArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":485224,"/size":168,"/vaddr":6442936168,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
+{"/rva":836976,"/size":192,"/vaddr":6443287920,"@id":"?NdrFixedArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":484824,"/size":168,"/vaddr":6442935768,"@id":"?Release@?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAAXXZ"}
 {"/rva":249460,"/size":0,"/vaddr":6442700404,"@id":"?SignalAllIos@CLIENT_IO_PROVIDER@@QEAAXJPEAVMUTEX@@H@Z"}
 {"/procedure_size":193,"/rva":257384,"/size":193,"/vaddr":6442708328,"@id":"LRPC_ADDRESS::HandleBindRequest"}
 {"/procedure_size":417,"/rva":314928,"/size":417,"/vaddr":6442765872,"@id":"LRPC_BASE_CCALL::FreeObject"}

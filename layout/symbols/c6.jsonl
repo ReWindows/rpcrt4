@@ -8,5 +8,5 @@
 {"/rva":1109424,"/size":0,"/vaddr":6443560368,"@id":"HotPatchSpareGlobal2"}
 {"/procedure_size":203,"/rva":378708,"/size":203,"/vaddr":6442829652,"@id":"LRPC_SCALL::AsyncSendFailure"}
 {"/procedure_size":111,"/rva":240336,"/size":111,"/vaddr":6442691280,"@id":"OSF_SCALL::GetBuffer"}
-{"/rva":847696,"/size":32,"/vaddr":6443298640,"@id":"RpcSmFree"}
+{"/rva":847792,"/size":32,"/vaddr":6443298736,"@id":"RpcSmFree"}
 {"/procedure_size":644,"/rva":62072,"/size":644,"/vaddr":6442513016,"@id":"RpcpNormalizeSecurityDescriptor"}
