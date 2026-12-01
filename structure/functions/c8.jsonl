@@ -7,7 +7,6 @@
 {"@id":"?Ndr64SupplementUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64SupplementUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}
 {"@id":"?Query@SID_CACHE@@QEAAJPEBGPEAPEAX@Z","symbol_ids":["?Query@SID_CACHE@@QEAAJPEBGPEAPEAX@Z","SID_CACHE::Query"]}
 {"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ","symbol_ids":["?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"]}
-{"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z","symbol_ids":["?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z","NdrNsGetBuffer","NdrNsSendReceive","NdrpNsSendReceive"]}
 {"@id":"NdrConformantStructMemorySize","symbol_ids":["NdrConformantStructMemorySize"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
 {"@id":"__imp_load_AuthziLogAuditEvent","symbol_ids":["__imp_load_AuthziLogAuditEvent"]}
