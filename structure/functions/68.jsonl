@@ -4,7 +4,6 @@
 {"@id":"?InitializeThirdLeg@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@KPEAU_SecBufferDesc@@1@Z","symbol_ids":["?InitializeThirdLeg@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@KPEAU_SecBufferDesc@@1@Z"]}
 {"@id":"?Ndr64UnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64UnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?Ndr64pEarlyCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z","symbol_ids":["?Ndr64pEarlyCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z","Ndr64pEarlyCheckCorrelation"]}
-{"@id":"?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z","symbol_ids":["?QueueBackgroundUsageReporting@EnabledStateManager@details@wil@@QEAAXIPEAUwil_details_FeatureReportingCache@@@Z"]}
 {"@id":"?RemoveReference@OSF_BINDING@@QEAAHXZ","symbol_ids":["?RemoveReference@OSF_BINDING@@QEAAHXZ","OSF_BINDING::RemoveReference"]}
 {"@id":"?SignalSync@LRPC_CLIENT_IO@@QEAAXJ@Z","symbol_ids":["?SignalSync@LRPC_CLIENT_IO@@QEAAXJ@Z"]}
 {"@id":"McTemplateU0zdzj_EtwEventWriteTransfer","symbol_ids":["McTemplateU0zdzj_EtwEventWriteTransfer"]}

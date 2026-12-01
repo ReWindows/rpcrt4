@@ -1,4 +1,3 @@
-{"@id":"<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>","symbol_ids":["<lambda_5035b992506f4af81a770c5842624510>::<lambda_invoker_cdecl>"]}
 {"@id":"?CO_RecvInlineCompletion@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z","symbol_ids":["?CO_RecvInlineCompletion@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"]}
 {"@id":"?CaptureModifiedIdEx@@YAJPEAU_LUID@@@Z","symbol_ids":["?CaptureModifiedIdEx@@YAJPEAU_LUID@@@Z","CaptureModifiedIdEx"]}
 {"@id":"?FwRtBindToFwMan@@YAJPEAPEAX@Z","symbol_ids":["?FwRtBindToFwMan@@YAJPEAPEAX@Z"]}
@@ -7,7 +6,6 @@
 {"@id":"?IsUserModeSocket@@YAH_KPEAJ@Z","symbol_ids":["?IsUserModeSocket@@YAH_KPEAJ@Z"]}
 {"@id":"?Ndr64pFindUnionArm@@YAPEBXPEAU_MIDL_STUB_MESSAGE@@PEBU_NDR64_UNION_ARM_SELECTOR@@_J@Z","symbol_ids":["?Ndr64pFindUnionArm@@YAPEBXPEAU_MIDL_STUB_MESSAGE@@PEBU_NDR64_UNION_ARM_SELECTOR@@_J@Z","Ndr64pFindUnionArm"]}
 {"@id":"?NdrUDTSimpleTypeMemsize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z","symbol_ids":["?NdrUDTSimpleTypeMemsize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"]}
-{"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z","symbol_ids":["?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"]}
 {"@id":"?StringCopyWithEscape@@YAXPEAG0@Z","symbol_ids":["?StringCopyWithEscape@@YAXPEAG0@Z"]}
 {"@id":"?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z","symbol_ids":["?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z"]}
 {"@id":"__imp_load_WSAGetOverlappedResult","symbol_ids":["__imp_load_WSAGetOverlappedResult"]}

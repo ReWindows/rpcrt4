@@ -1,4 +1,3 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_aa194dc0bf891154933407eb98fb868a>@@CAXPEAX@Z"]}
 {"@id":"?DoesBindingForInterfaceExist@OSF_CASSOCIATION@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z","symbol_ids":["?DoesBindingForInterfaceExist@OSF_CASSOCIATION@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"]}
 {"@id":"?FreeBufferDo@OSF_CCALL@@QEAAXPEAX@Z","symbol_ids":["?FreeBufferDo@OSF_CCALL@@QEAAXPEAX@Z","OSF_CCALL::FreeBufferDo"]}
 {"@id":"?IsSyncCall@LRPC_SCALL@@UEAAHXZ","symbol_ids":["?IsSyncCall@LRPC_SCALL@@UEAAHXZ","?IsSyncCall@OSF_SCALL@@UEAAHXZ"]}
