@@ -1,4 +1,4 @@
-{"/rva":982808,"/size":0,"/vaddr":6443433752,"@id":"??_C@_1DA@EKENACG@?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3@"}
+{"/rva":982840,"/size":0,"/vaddr":6443433784,"@id":"??_C@_1DA@EKENACG@?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3@"}
 {"/rva":757792,"/size":256,"/vaddr":6443208736,"@id":"?ActualCancelCall@LRPC_FAST_BIND_CCALL@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/rva":745532,"/size":128,"/vaddr":6443196476,"@id":"?AlpcFreeCallbackSection@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
 {"/rva":437840,"/size":32,"/vaddr":6442888784,"@id":"?GetEndpointUnsafe@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}

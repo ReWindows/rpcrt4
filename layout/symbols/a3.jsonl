@@ -13,7 +13,7 @@
 {"/procedure_size":201,"/rva":203456,"/size":201,"/vaddr":6442654400,"@id":"CLIENT_AUTH_INFO::CLIENT_AUTH_INFO"}
 {"/rva":800016,"/size":96,"/vaddr":6443250960,"@id":"CStdStubBuffer_DebugServerQueryInterface"}
 {"/rva":1082640,"/size":0,"/vaddr":6443533584,"@id":"DispatchToStubInC"}
-{"/rva":982992,"/size":0,"/vaddr":6443433936,"@id":"HV_GUID_CHILDREN"}
+{"/rva":983008,"/size":0,"/vaddr":6443433952,"@id":"HV_GUID_CHILDREN"}
 {"/procedure_size":169,"/rva":403520,"/size":169,"/vaddr":6442854464,"@id":"LRPC_CASSOCIATION::HandleReservedMessageReply"}
 {"/procedure_size":805,"/rva":231952,"/size":805,"/vaddr":6442682896,"@id":"LRPC_FAST_BINDING_HANDLE::Bind"}
 {"/procedure_size":308,"/rva":378700,"/size":308,"/vaddr":6442829644,"@id":"Ndr64UserMarshallMarshallInternal"}

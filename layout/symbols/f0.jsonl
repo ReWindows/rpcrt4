@@ -13,7 +13,7 @@
 {"/rva":436384,"/size":0,"/vaddr":6442887328,"@id":"?TransportProtocol__AssertProtocolListIntegrity@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":234144,"/size":80,"/vaddr":6442685088,"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"}
 {"/rva":1086896,"/size":0,"/vaddr":6443537840,"@id":"?gHttpExtensionState@@3W4HttpExtensionState@@A"}
-{"/rva":983008,"/size":0,"/vaddr":6443433952,"@id":"HV_GUID_PARENT"}
+{"/rva":982992,"/size":0,"/vaddr":6443433936,"@id":"HV_GUID_PARENT"}
 {"/rva":706944,"/size":32,"/vaddr":6443157888,"@id":"I_RpcTransGetThreadEvent"}
 {"/procedure_size":345,"/rva":153652,"/size":345,"/vaddr":6442604596,"@id":"LRPC_BASE_BINDING_HANDLE::SubmitResolveEndpointRequest"}
 {"/rva":411776,"/size":208,"/vaddr":6442862720,"@id":"McGenControlCallbackV2"}

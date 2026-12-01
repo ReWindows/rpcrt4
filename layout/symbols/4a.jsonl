@@ -9,7 +9,7 @@
 {"/rva":872064,"/size":164,"/vaddr":6443323008,"@id":"?Ndr64ConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":359456,"/size":76,"/vaddr":6442810400,"@id":"?NdrpValidateMesHandleReturnStatus@@YAJPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
 {"/rva":436384,"/size":0,"/vaddr":6442887328,"@id":"?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"}
-{"/rva":1082304,"/size":0,"/vaddr":6443533248,"@id":"?TCP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
+{"/rva":1081968,"/size":0,"/vaddr":6443532912,"@id":"?TCP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
 {"/rva":467544,"/size":40,"/vaddr":6442918488,"@id":"Feature_Servicing_RpcBufferAuditing__private_IsEnabledDeviceUsage"}
 {"/procedure_size":91,"/rva":395456,"/size":91,"/vaddr":6442846400,"@id":"LRPC_FAST_BINDING_HANDLE::CallStateChangeNotify"}
 {"/procedure_size":67,"/rva":405664,"/size":67,"/vaddr":6442856608,"@id":"Ndr64VaryingArrayFree"}

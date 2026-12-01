@@ -1,5 +1,5 @@
 {"/rva":22796,"/size":0,"/vaddr":6442473740,"@id":"??0?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":982856,"/size":0,"/vaddr":6443433800,"@id":"??_C@_1BK@LKCLEPIG@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAA?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs@"}
+{"/rva":982808,"/size":0,"/vaddr":6443433752,"@id":"??_C@_1BK@LKCLEPIG@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAA?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs@"}
 {"/rva":404060,"/size":0,"/vaddr":6442855004,"@id":"?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ"}
 {"/rva":215984,"/size":0,"/vaddr":6442666928,"@id":"?DispatchToStubWithObject@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@PEAVRPC_UUID@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/rva":729600,"/size":48,"/vaddr":6443180544,"@id":"?EncryptAuthIdentity@@YAJPEAX@Z"}

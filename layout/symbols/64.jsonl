@@ -6,7 +6,7 @@
 {"/rva":673952,"/size":208,"/vaddr":6443124896,"@id":"?ForceIdleLeastEfficientConnection@OSF_CASSOCIATION@@AEAAXXZ"}
 {"/rva":425472,"/size":0,"/vaddr":6442876416,"@id":"?FwManInstalledStateChangeNotification@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
 {"/rva":1085236,"/size":0,"/vaddr":6443536180,"@id":"?GroupIdCounter@@3JA"}
-{"/rva":1081968,"/size":0,"/vaddr":6443532912,"@id":"?HVSOCKET_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
+{"/rva":1082304,"/size":0,"/vaddr":6443533248,"@id":"?HVSOCKET_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
 {"/rva":281900,"/size":0,"/vaddr":6442732844,"@id":"?MessageReceived@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/rva":451252,"/size":0,"/vaddr":6442902196,"@id":"?NMP_BuildDefaultDaclForPipe@@YAJPEAXPEAPEAU_ACL@@@Z"}
 {"/rva":914656,"/size":0,"/vaddr":6443365600,"@id":"?Ndr64EmbeddedFreeRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
