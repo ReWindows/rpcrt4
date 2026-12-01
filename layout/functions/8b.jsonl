@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":447388,"/size":152,"@id":"?ResubmitQueriesIfNecessary@TransportProtocol@@SAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197532,"/size":193,"@id":"?RpcpCreateAndSaveAuthzContextFromToken@@YAJPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAXPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@K10@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686900,"/size":228,"@id":"?ValidateHttpCredentialsCommon@@YAJPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_W@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783376,"/size":32,"@id":"NdrSimpleStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787792,"/size":327,"@id":"NdrXmitOrRepAsBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783392,"/size":32,"@id":"NdrSimpleStructFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787808,"/size":327,"@id":"NdrXmitOrRepAsBufferSize"}

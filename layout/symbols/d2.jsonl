@@ -1,6 +1,6 @@
 {"/rva":935488,"/size":0,"/vaddr":6443386432,"@id":"??_7LRPC_SASSOCIATION_AVRF@@6B@"}
 {"/rva":962968,"/size":0,"/vaddr":6443413912,"@id":"??_C@_1CC@FEGBCKDH@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":710836,"/size":236,"/vaddr":6443161780,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
+{"/rva":710852,"/size":236,"/vaddr":6443161796,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
 {"/rva":841156,"/size":44,"/vaddr":6443292100,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
 {"/rva":439168,"/size":128,"/vaddr":6442890112,"@id":"?FreeObject@OSF_SCONNECTION@@UEAAXXZ"}
 {"/rva":184028,"/size":160,"/vaddr":6442634972,"@id":"?InitializeProcCount@SecurityCacheEntry@@QEAAJK@Z"}
@@ -12,7 +12,7 @@
 {"/procedure_size":352,"/rva":341244,"/size":352,"/vaddr":6442792188,"@id":"LRPC_BASE_CCALL::AlpcSend"}
 {"/procedure_size":374,"/rva":346352,"/size":374,"/vaddr":6442797296,"@id":"LRPC_BASE_CCALL::SetAsyncHandle"}
 {"/procedure_size":196,"/rva":443728,"/size":196,"/vaddr":6442894672,"@id":"NMP_ConnectionQueryClientAddress"}
-{"/rva":787632,"/size":112,"/vaddr":6443238576,"@id":"NdrInterfacePointerBufferSize"}
+{"/rva":787648,"/size":112,"/vaddr":6443238592,"@id":"NdrInterfacePointerBufferSize"}
 {"/rva":479520,"/size":96,"/vaddr":6442930464,"@id":"RpcServerInqDefaultPrincNameA"}
 {"/rva":941024,"/size":0,"/vaddr":6443391968,"@id":"__imp_CreateNamedPipeW"}
 {"/rva":942904,"/size":0,"/vaddr":6443393848,"@id":"__imp_NtSetInformationFile"}
@@ -22,4 +22,4 @@
 {"/rva":497744,"/size":32,"/vaddr":6442948688,"@id":"__imp_load_SspiIsAuthIdentityEncrypted"}
 {"/rva":497584,"/size":32,"/vaddr":6442948528,"@id":"__imp_load_SspiZeroAuthIdentity"}
 {"/procedure_size":85,"/rva":508501,"/size":85,"/vaddr":6442959445,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
-{"/procedure_size":52,"/rva":725742,"/size":52,"/vaddr":6443176686,"@id":"`PickleEEInfo'::`1'::filt$0"}
+{"/procedure_size":52,"/rva":725758,"/size":52,"/vaddr":6443176702,"@id":"`PickleEEInfo'::`1'::filt$0"}

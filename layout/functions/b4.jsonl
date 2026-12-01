@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":846192,"/size":48,"@id":"?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269760,"/size":2912,"@id":"?ProcessIO@LRPC_ADDRESS@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329936,"/size":224,"@id":"?ReplyWithLargeData@LRPC_SCALL@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779376,"/size":96,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779392,"/size":96,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166816,"/size":80,"@id":"RpcErrorStartEnumeration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188256,"/size":64,"@id":"RpcMgmtSetCancelTimeout"}

@@ -11,7 +11,7 @@
 {"/rva":836592,"/size":48,"/vaddr":6443287536,"@id":"?TurnOnKeepAlivesTemp@WS_CONNECTION@@UEAAJPEAXHKK@Z"}
 {"/rva":244048,"/size":0,"/vaddr":6442694992,"@id":"?UnBind@OSF_CASSOCIATION@@QEAAXXZ"}
 {"/procedure_size":37,"/rva":264880,"/size":37,"/vaddr":6442715824,"@id":"LRPC_ADDRESS::UnlockCompletionListZone"}
-{"/rva":780944,"/size":512,"/vaddr":6443231888,"@id":"NdrFullPointerQueryPointer"}
+{"/rva":780960,"/size":512,"/vaddr":6443231904,"@id":"NdrFullPointerQueryPointer"}
 {"/rva":161488,"/size":372,"/vaddr":6442612432,"@id":"NdrOutInit"}
 {"/procedure_size":103,"/rva":459216,"/size":103,"/vaddr":6442910160,"@id":"OSF_SCALL::SetAsyncHandle"}
 {"/rva":196624,"/size":60,"/vaddr":6442647568,"@id":"RpcObjectSetType"}

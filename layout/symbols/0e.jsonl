@@ -1,10 +1,10 @@
 {"/rva":168204,"/size":148,"/vaddr":6442619148,"@id":"??0LRPC_CAUSAL_FLOW@@QEAA@PEAVLRPC_BINDING_HANDLE@@@Z"}
-{"/rva":751880,"/size":120,"/vaddr":6443202824,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/rva":503936,"/size":0,"/vaddr":6442954880,"@id":"?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"}
+{"/rva":751896,"/size":120,"/vaddr":6443202840,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/rva":503856,"/size":0,"/vaddr":6442954800,"@id":"?InqSecurityContextKeyInfo@CALL@@UEAAJPEAX@Z"}
 {"/rva":373760,"/size":32,"/vaddr":6442824704,"@id":"?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
 {"/rva":484784,"/size":0,"/vaddr":6442935728,"@id":"?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":479696,"/size":224,"/vaddr":6442930640,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
-{"/rva":747736,"/size":88,"/vaddr":6443198680,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
+{"/rva":747752,"/size":88,"/vaddr":6443198696,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
 {"/procedure_size":405,"/rva":375088,"/size":405,"/vaddr":6442826032,"@id":"BINDING_HANDLE::ReAcquireCredentialsIfNecessary"}
 {"/procedure_size":53,"/rva":472536,"/size":53,"/vaddr":6442923480,"@id":"CLIENT_AUTH_INFO::IsSupportedHttpTransAuthInfo"}
 {"/procedure_size":102,"/rva":258808,"/size":102,"/vaddr":6442709752,"@id":"CLIENT_IO_PROVIDER::SyncWait"}
@@ -21,5 +21,5 @@
 {"/rva":942432,"/size":0,"/vaddr":6443393376,"@id":"__imp_NtQuerySystemTime"}
 {"/rva":941432,"/size":0,"/vaddr":6443392376,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":952352,"/size":0,"/vaddr":6443403296,"@id":"__sz_ext_ms_win_authz_context_l1_1_0_dll"}
-{"/procedure_size":22,"/rva":829620,"/size":22,"/vaddr":6443280564,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
+{"/procedure_size":22,"/rva":829636,"/size":22,"/vaddr":6443280580,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
 {"/rva":1029584,"/size":0,"/vaddr":6443480528,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLN"}

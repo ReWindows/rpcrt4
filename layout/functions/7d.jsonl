@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":743620,"/size":60,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721008,"/size":240,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743636,"/size":60,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721024,"/size":240,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695136,"/size":1276,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717748,"/size":164,"@id":"?GetSaveSlotFixState@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717764,"/size":164,"@id":"?GetSaveSlotFixState@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376000,"/size":194,"@id":"?IsSupportedAuthInfo@CLIENT_AUTH_INFO@@QEBAJPEBU1@W4tagNamedPipeType@@HPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806072,"/size":232,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806088,"/size":232,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475936,"/size":143,"@id":"?PrepareDeactivateAddress@OSF_ADDRESS@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95056,"/size":3856,"@id":"NdrComplexStructUnmarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723560,"/size":140,"@id":"Template_jjqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723576,"/size":140,"@id":"Template_jjqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496432,"/size":128,"@id":"__tailMerge_ext_ms_win_core_winrt_remote_l1_1_0_dll"}

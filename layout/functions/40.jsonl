@@ -5,5 +5,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":12397,"/size":212,"@id":"NdrAsyncServerCall$fin$2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184832,"/size":320,"@id":"NdrByteCountPointerUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263072,"/size":196,"@id":"NdrServerContextNewMarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735792,"/size":32,"@id":"RpcMgmtSetAuthorizationFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735808,"/size":32,"@id":"RpcMgmtSetAuthorizationFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":884539,"/size":65,"@id":"`Ndr64StubWorker'::`1'::fin$1"}
