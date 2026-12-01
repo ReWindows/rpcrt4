@@ -6,6 +6,7 @@
 {"@id":"?KillPipe@LRPC_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z","symbol_ids":["?KillPipe@LRPC_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"]}
 {"@id":"?Ndr64ComplexStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64ComplexStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}
 {"@id":"?SendReceive@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?ThreadSelf@@YAPEAVTHREAD@@XZ","symbol_ids":["?ThreadSelf@@YAPEAVTHREAD@@XZ","ThreadSelf"]}
 {"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z","symbol_ids":["?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"]}
 {"@id":"?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z","symbol_ids":["?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z"]}
 {"@id":"FreeEEInfoPrivateParam","symbol_ids":["FreeEEInfoPrivateParam"]}

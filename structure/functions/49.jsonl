@@ -10,3 +10,4 @@
 {"@id":"NdrMesProcEncodeDecode","symbol_ids":["NdrMesProcEncodeDecode"]}
 {"@id":"RpcAsyncCompleteCall","symbol_ids":["RpcAsyncCompleteCall"]}
 {"@id":"__imp_load_AuthziFreeAuditEventType","symbol_ids":["__imp_load_AuthziFreeAuditEventType"]}
+{"@id":"`NdrStubCall2Stack'::`1'::fin$3","symbol_ids":["`NdrStubCall2Stack'::`1'::fin$3"]}
