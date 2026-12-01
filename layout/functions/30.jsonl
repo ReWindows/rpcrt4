@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":326660,"/size":168,"@id":"?AutoRegisterAuthSvc@RPC_SERVER@@QEAAJPEAGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":211324,"/size":196,"@id":"?CommonInit@EP_LOOKUP_DATA@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434608,"/size":16,"@id":"?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326612,"/size":168,"@id":"?AutoRegisterAuthSvc@RPC_SERVER@@QEAAJPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211276,"/size":196,"@id":"?CommonInit@EP_LOOKUP_DATA@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434560,"/size":16,"@id":"?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15872,"/size":24,"@id":"?LrpcClientHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":410800,"/size":24,"@id":"?LrpcServerHandleDeleteFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_DELETE_FLOWS_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842624,"/size":101,"@id":"?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785388,"/size":196,"@id":"?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435152,"/size":32,"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":312976,"/size":88,"@id":"RpcServerUnregisterIf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410752,"/size":24,"@id":"?LrpcServerHandleDeleteFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_DELETE_FLOWS_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842576,"/size":101,"@id":"?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785340,"/size":196,"@id":"?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435104,"/size":32,"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":312928,"/size":88,"@id":"RpcServerUnregisterIf"}
