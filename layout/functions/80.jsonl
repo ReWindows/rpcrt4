@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":311856,"/size":32,"@id":"?CopyBindingHandleWithoutFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":249836,"/size":645,"@id":"?FindOrCreateBinding@MTSyntaxBinding@@SAJPEAU_RPC_CLIENT_INTERFACE@@PEAVSIMPLE_DICT@@P6APEAV1@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@ZP6AHPEAV1@PEAX@Z6PEAHQEAPEAV1@QEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178892,"/size":186,"@id":"?GetMachineAccountSid@@YAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744912,"/size":320,"@id":"?KillPipe@LRPC_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744944,"/size":320,"@id":"?KillPipe@LRPC_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":48256,"/size":2432,"@id":"?Ndr64ComplexStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768640,"/size":72,"@id":"?SendReceive@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768672,"/size":72,"@id":"?SendReceive@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307672,"/size":66,"@id":"?ThreadSelf@@YAPEAVTHREAD@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":831008,"/size":144,"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834144,"/size":696,"@id":"?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840944,"/size":40,"@id":"FreeEEInfoPrivateParam"}
-{"/cfg_edges":[],"/instructions":[],"/rva":795872,"/size":128,"@id":"NdrDcomAsyncStubCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840928,"/size":40,"@id":"FreeEEInfoPrivateParam"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795904,"/size":128,"@id":"NdrDcomAsyncStubCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492176,"/size":64,"@id":"NdrpGetTypeGenCookie"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507542,"/size":37,"@id":"`NdrpGetAllocateAllNodesContext'::`1'::fin$0"}
