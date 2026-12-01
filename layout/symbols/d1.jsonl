@@ -10,11 +10,10 @@
 {"/rva":528064,"/size":204,"/vaddr":6442979008,"@id":"?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ"}
 {"/rva":753584,"/size":192,"/vaddr":6443204528,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":775744,"/size":16,"/vaddr":6443226688,"@id":"?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/rva":1066504,"/size":0,"/vaddr":6443517448,"@id":"Feature_PerfImpTest__private_featureState"}
 {"/procedure_size":44,"/rva":868413,"/size":44,"/vaddr":6443319357,"@id":"NDRCContextMarshall$filt$0"}
-{"/rva":964720,"/size":0,"/vaddr":6443415664,"@id":"RPC_EVENTLOG_ASYNC_HWND_USE_ERR"}
+{"/rva":964688,"/size":0,"/vaddr":6443415632,"@id":"RPC_EVENTLOG_ASYNC_HWND_USE_ERR"}
 {"/rva":772512,"/size":144,"/vaddr":6443223456,"@id":"RpcNetworkInqProtseqsA"}
 {"/rva":410752,"/size":60,"/vaddr":6442861696,"@id":"RpcServerInterfaceGroupActivate"}
 {"/rva":676480,"/size":128,"/vaddr":6443127424,"@id":"RpcServerRegisterIf"}
-{"/rva":954240,"/size":0,"/vaddr":6443405184,"@id":"__imp_InitializeCriticalSection"}
-{"/rva":956008,"/size":0,"/vaddr":6443406952,"@id":"__imp_RtlNotifyFeatureUsage"}
+{"/rva":954208,"/size":0,"/vaddr":6443405152,"@id":"__imp_InitializeCriticalSection"}
+{"/rva":955976,"/size":0,"/vaddr":6443406920,"@id":"__imp_RtlNotifyFeatureUsage"}

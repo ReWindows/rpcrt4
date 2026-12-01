@@ -2,7 +2,7 @@
 {"/rva":127544,"/size":984,"/vaddr":6442578488,"@id":"??0OSF_CCONNECTION@@QEAA@PEAVOSF_CASSOCIATION@@PEAURPC_CONNECTION_TRANSPORT@@IPEAUCLIENT_AUTH_INFO@@HHPEAVOSF_CCALL@@PEAJ@Z"}
 {"/rva":687496,"/size":104,"/vaddr":6443138440,"@id":"??0SSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
 {"/rva":932352,"/size":0,"/vaddr":6443383296,"@id":"??_7LRPC_PIPE_CHUNK_SEND_CONTEXT@@6B@"}
-{"/rva":973488,"/size":0,"/vaddr":6443424432,"@id":"??_C@_1EI@BHOEKOEP@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
+{"/rva":973456,"/size":0,"/vaddr":6443424400,"@id":"??_C@_1EI@BHOEKOEP@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
 {"/rva":589648,"/size":0,"/vaddr":6443040592,"@id":"??_EREFERENCED_CLIENT_IO@@UEAAPEAXI@Z"}
 {"/rva":288912,"/size":188,"/vaddr":6442739856,"@id":"?EnableAsyncIfNecessary@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
 {"/rva":717856,"/size":0,"/vaddr":6443168800,"@id":"?I_RpcFwThisIsTheManager@@YAXXZ"}
@@ -16,8 +16,8 @@
 {"/rva":691184,"/size":72,"/vaddr":6443142128,"@id":"NdrConformantVaryingArrayMemorySize"}
 {"/rva":657840,"/size":272,"/vaddr":6443108784,"@id":"NdrNonConformantStringBufferSize"}
 {"/rva":815680,"/size":84,"/vaddr":6443266624,"@id":"NdrpReleaseTypeGenCookie"}
-{"/rva":971664,"/size":0,"/vaddr":6443422608,"@id":"RpcRegisterEvent"}
-{"/rva":1049128,"/size":0,"/vaddr":6443500072,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":971632,"/size":0,"/vaddr":6443422576,"@id":"RpcRegisterEvent"}
+{"/rva":1048888,"/size":0,"/vaddr":6443499832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":1066312,"/size":0,"/vaddr":6443517256,"@id":"g_ulAdditionalProbeSize"}
-{"/rva":1026736,"/size":0,"/vaddr":6443477680,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
-{"/rva":1026952,"/size":0,"/vaddr":6443477896,"@id":"WS2_32_NULL_THUNK_DATA_DLN"}
+{"/rva":1026496,"/size":0,"/vaddr":6443477440,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
+{"/rva":1026712,"/size":0,"/vaddr":6443477656,"@id":"WS2_32_NULL_THUNK_DATA_DLN"}

@@ -13,4 +13,4 @@
 {"/procedure_size":159,"/rva":13704,"/size":159,"/vaddr":6442464648,"@id":"NdrAsyncClientCall$fin$1"}
 {"/rva":822768,"/size":144,"/vaddr":6443273712,"@id":"NdrInterfacePointerMemorySize"}
 {"/rva":814896,"/size":128,"/vaddr":6443265840,"@id":"NdrProxyInitialize"}
-{"/rva":955456,"/size":0,"/vaddr":6443406400,"@id":"__imp_NtPrivilegeCheck"}
+{"/rva":955424,"/size":0,"/vaddr":6443406368,"@id":"__imp_NtPrivilegeCheck"}

@@ -16,6 +16,6 @@
 {"/rva":1064952,"/size":0,"/vaddr":6443515896,"@id":"?gPartialReceiveQuotaKeepaliveThreshold@@3_KA"}
 {"/rva":697888,"/size":80,"/vaddr":6443148832,"@id":"I_RpcReallocPipeBuffer"}
 {"/rva":392112,"/size":832,"/vaddr":6442843056,"@id":"MesEncodeFixedBufferHandleCreate"}
-{"/rva":963968,"/size":0,"/vaddr":6443414912,"@id":"__guard_iat_table"}
-{"/rva":953832,"/size":0,"/vaddr":6443404776,"@id":"__imp_MapViewOfFileEx"}
+{"/rva":963936,"/size":0,"/vaddr":6443414880,"@id":"__guard_iat_table"}
+{"/rva":953800,"/size":0,"/vaddr":6443404744,"@id":"__imp_MapViewOfFileEx"}
 {"/rva":1110112,"/size":0,"/vaddr":6443561056,"@id":"__imp_SspiEncryptAuthIdentity"}

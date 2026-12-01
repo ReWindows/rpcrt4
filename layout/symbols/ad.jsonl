@@ -1,6 +1,6 @@
 {"/rva":220804,"/size":20,"/vaddr":6442671748,"@id":"??2OSF_SCONNECTION@@SAPEAX_KI@Z"}
-{"/rva":975984,"/size":0,"/vaddr":6443426928,"@id":"??_C@_0DG@DOLCCMDA@RPC?3?5Protocol?3?5?$CFS?5NetworkAddres@"}
-{"/rva":966880,"/size":0,"/vaddr":6443417824,"@id":"??_C@_1DA@OIHKLOBK@?$AAN?$AAo?$AA?5?$AAM?$AAo?$AAd?$AAu?$AAl?$AAe?$AA?5?$AAP?$AAo?$AAi?$AAn?$AAt@"}
+{"/rva":975952,"/size":0,"/vaddr":6443426896,"@id":"??_C@_0DG@DOLCCMDA@RPC?3?5Protocol?3?5?$CFS?5NetworkAddres@"}
+{"/rva":966848,"/size":0,"/vaddr":6443417792,"@id":"??_C@_1DA@OIHKLOBK@?$AAN?$AAo?$AA?5?$AAM?$AAo?$AAd?$AAu?$AAl?$AAe?$AA?5?$AAP?$AAo?$AAi?$AAn?$AAt@"}
 {"/rva":676744,"/size":40,"/vaddr":6443127688,"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"}
 {"/rva":695900,"/size":180,"/vaddr":6443146844,"@id":"?InqRemoteConnAddress@OSF_SCONNECTION@@QEAAJPEAXPEAK1@Z"}
 {"/rva":472480,"/size":304,"/vaddr":6442923424,"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"}

@@ -11,10 +11,10 @@
 {"/rva":367996,"/size":76,"/vaddr":6442818940,"@id":"?ReinitCommon@LRPC_CLIENT_IO@@QEAAXXZ"}
 {"/rva":138572,"/size":236,"/vaddr":6442589516,"@id":"?ResetBindState@LRPC_FAST_BINDING_HANDLE@@QEAAXH@Z"}
 {"/rva":848580,"/size":124,"/vaddr":6443299524,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
-{"/rva":945128,"/size":0,"/vaddr":6443396072,"@id":"?pfnSizeRoutines@@3QEBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
+{"/rva":945104,"/size":0,"/vaddr":6443396048,"@id":"?pfnSizeRoutines@@3QEBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
 {"/rva":523392,"/size":768,"/vaddr":6442974336,"@id":"NdrSimpleTypeUnmarshall"}
 {"/rva":395088,"/size":1320,"/vaddr":6442846032,"@id":"RpcBindingSetAuthInfoExW"}
 {"/rva":720208,"/size":96,"/vaddr":6443171152,"@id":"RpcServerCompleteSecurityCallback"}
 {"/rva":646272,"/size":64,"/vaddr":6443097216,"@id":"RpcSsGetContextBinding"}
-{"/rva":991192,"/size":0,"/vaddr":6443442136,"@id":"_TraceLoggingMetadata"}
-{"/rva":956032,"/size":0,"/vaddr":6443406976,"@id":"__imp_AlpcRegisterCompletionListWorkerThread"}
+{"/rva":991064,"/size":0,"/vaddr":6443442008,"@id":"_TraceLoggingMetadata"}
+{"/rva":956000,"/size":0,"/vaddr":6443406944,"@id":"__imp_AlpcRegisterCompletionListWorkerThread"}

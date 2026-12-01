@@ -9,7 +9,6 @@
 {"/rva":379408,"/size":272,"/vaddr":6442830352,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"}
 {"/rva":768868,"/size":508,"/vaddr":6443219812,"@id":"?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
 {"/rva":843988,"/size":140,"/vaddr":6443294932,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
-{"/rva":974892,"/size":0,"/vaddr":6443425836,"@id":"Feature_Standalone_25_03_NonSec_logged_traits"}
 {"/rva":738640,"/size":32,"/vaddr":6443189584,"@id":"I_RpcDeleteMutex"}
 {"/rva":718128,"/size":40,"/vaddr":6443169072,"@id":"I_RpcInitImports"}
 {"/rva":638420,"/size":88,"/vaddr":6443089364,"@id":"InitializeEPMapperClient"}

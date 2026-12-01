@@ -1,4 +1,4 @@
-{"/rva":969336,"/size":0,"/vaddr":6443420280,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2@"}
+{"/rva":969304,"/size":0,"/vaddr":6443420248,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2@"}
 {"/rva":642016,"/size":232,"/vaddr":6443092960,"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"}
 {"/rva":732368,"/size":28,"/vaddr":6443183312,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
 {"/rva":632836,"/size":224,"/vaddr":6443083780,"@id":"?Insert@BITSET@@QEAAHK@Z"}
@@ -6,7 +6,7 @@
 {"/rva":25424,"/size":784,"/vaddr":6442476368,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":781024,"/size":32,"/vaddr":6443231968,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/rva":737588,"/size":48,"/vaddr":6443188532,"@id":"Feature_Servicing_WfpRpcFiltersAuthIssue__private_IsEnabledDeviceUsageNoInline"}
-{"/rva":974892,"/size":0,"/vaddr":6443425836,"@id":"Feature_Standalone_25_05_NonSec_logged_traits"}
+{"/rva":974860,"/size":0,"/vaddr":6443425804,"@id":"Feature_Standalone_25_05_NonSec_logged_traits"}
 {"/rva":719040,"/size":64,"/vaddr":6443169984,"@id":"I_RpcSessionStrictContextHandle"}
 {"/rva":329752,"/size":96,"/vaddr":6442780696,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
 {"/rva":605504,"/size":120,"/vaddr":6443056448,"@id":"NdrConformantVaryingArrayFree"}
