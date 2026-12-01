@@ -10,11 +10,10 @@
 {"/rva":1064888,"/size":0,"/vaddr":6443515832,"@id":"?gBufferCache@@3PEAVBCACHE@@EA"}
 {"/rva":1062520,"/size":0,"/vaddr":6443513464,"@id":"?pRpcSsDefaults@@3PEAU_MALLOC_FREE_STRUCT@@EA"}
 {"/rva":708864,"/size":20,"/vaddr":6443159808,"@id":"Feature_Servicing_RpcBufferAuditing__private_IsEnabledFallback"}
-{"/rva":1065304,"/size":0,"/vaddr":6443516248,"@id":"Feature_TestConfNum__private_reporting"}
 {"/rva":724720,"/size":144,"/vaddr":6443175664,"@id":"I_RpcBindingInqSecurityContextKeyInfo"}
 {"/rva":403648,"/size":240,"/vaddr":6442854592,"@id":"I_RpcOpenClientThread"}
 {"/rva":693296,"/size":160,"/vaddr":6443144240,"@id":"NdrEncapsulatedUnionBufferSize"}
 {"/rva":805888,"/size":160,"/vaddr":6443256832,"@id":"NdrEncapsulatedUnionFree"}
 {"/rva":833520,"/size":32,"/vaddr":6443284464,"@id":"RpcSmSwapClientAllocFree"}
-{"/rva":955560,"/size":0,"/vaddr":6443406504,"@id":"__imp_RtlGetCurrentProcessorNumber"}
+{"/rva":955544,"/size":0,"/vaddr":6443406488,"@id":"__imp_RtlGetCurrentProcessorNumber"}
 {"/procedure_size":53,"/rva":871092,"/size":53,"/vaddr":6443322036,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}

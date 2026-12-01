@@ -8,9 +8,9 @@
 {"/rva":687072,"/size":212,"/vaddr":6443138016,"@id":"?NdrpPipesInitialize32@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
 {"/rva":478660,"/size":160,"/vaddr":6442929604,"@id":"?PrepareForCallbackIfNecessary@LRPC_CASSOCIATION@@QEAAJXZ"}
 {"/rva":621368,"/size":152,"/vaddr":6443072312,"@id":"?RpcpErrorAddRecord@@YAXKJGKFKK@Z"}
-{"/rva":1066000,"/size":0,"/vaddr":6443516944,"@id":"?SecuritySupportLoaded@@3HA"}
-{"/rva":1066128,"/size":0,"/vaddr":6443517072,"@id":"?g_NotificationHandle@@3PEAXEA"}
+{"/rva":1065936,"/size":0,"/vaddr":6443516880,"@id":"?SecuritySupportLoaded@@3HA"}
+{"/rva":1066064,"/size":0,"/vaddr":6443517008,"@id":"?g_NotificationHandle@@3PEAXEA"}
 {"/rva":546352,"/size":256,"/vaddr":6442997296,"@id":"NdrConformantArrayMarshall"}
 {"/rva":815024,"/size":80,"/vaddr":6443265968,"@id":"NdrProxySendReceive"}
-{"/rva":954432,"/size":0,"/vaddr":6443405376,"@id":"__imp_GetTickCount64"}
-{"/rva":1028968,"/size":0,"/vaddr":6443479912,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
+{"/rva":954416,"/size":0,"/vaddr":6443405360,"@id":"__imp_GetTickCount64"}
+{"/rva":1028856,"/size":0,"/vaddr":6443479800,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

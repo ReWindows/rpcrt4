@@ -3,7 +3,6 @@
 {"/rva":607616,"/size":256,"/vaddr":6443058560,"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"}
 {"/rva":776028,"/size":196,"/vaddr":6443226972,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
 {"/rva":652248,"/size":344,"/vaddr":6443103192,"@id":"?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ"}
-{"/rva":1065312,"/size":0,"/vaddr":6443516256,"@id":"Feature_Standalone_25_02_NonSec__private_reporting"}
-{"/rva":955520,"/size":0,"/vaddr":6443406464,"@id":"__imp_NtAlpcConnectPort"}
-{"/rva":955712,"/size":0,"/vaddr":6443406656,"@id":"__imp_NtAlpcDeletePortSection"}
-{"/rva":956216,"/size":0,"/vaddr":6443407160,"@id":"__imp_RtlAllocateHeap"}
+{"/rva":955504,"/size":0,"/vaddr":6443406448,"@id":"__imp_NtAlpcConnectPort"}
+{"/rva":955696,"/size":0,"/vaddr":6443406640,"@id":"__imp_NtAlpcDeletePortSection"}
+{"/rva":956200,"/size":0,"/vaddr":6443407144,"@id":"__imp_RtlAllocateHeap"}

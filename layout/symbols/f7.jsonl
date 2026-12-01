@@ -10,7 +10,7 @@
 {"/rva":401232,"/size":188,"/vaddr":6442852176,"@id":"RpcBindingInqAuthClientExW"}
 {"/rva":391008,"/size":144,"/vaddr":6442841952,"@id":"RpcBindingInqObject"}
 {"/rva":402384,"/size":128,"/vaddr":6442853328,"@id":"RpcBindingToStringBindingW"}
-{"/rva":954856,"/size":0,"/vaddr":6443405800,"@id":"__imp_GetLengthSid"}
-{"/rva":956136,"/size":0,"/vaddr":6443407080,"@id":"__imp_RtlSetDaclSecurityDescriptor"}
+{"/rva":954840,"/size":0,"/vaddr":6443405784,"@id":"__imp_GetLengthSid"}
+{"/rva":956120,"/size":0,"/vaddr":6443407064,"@id":"__imp_RtlSetDaclSecurityDescriptor"}
 {"/rva":1110320,"/size":0,"/vaddr":6443561264,"@id":"__imp_WSAGetLastError"}
 {"/procedure_size":52,"/rva":899084,"/size":52,"/vaddr":6443350028,"@id":"`Ndr64pCompleteAsyncServerCall'::`1'::filt$0"}

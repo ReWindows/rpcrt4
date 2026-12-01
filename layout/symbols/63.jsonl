@@ -11,7 +11,7 @@
 {"/rva":20720,"/size":320,"/vaddr":6442471664,"@id":"?Ndr64SimpleStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?NdrpSimpleTypeIgnoreMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":8848,"/size":48,"/vaddr":6442459792,"@id":"?NdrpValidateAsyncHandle@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":1066148,"/size":0,"/vaddr":6443517092,"@id":"?gdwComputerNameLength@@3KA"}
+{"/rva":1066084,"/size":0,"/vaddr":6443517028,"@id":"?gdwComputerNameLength@@3KA"}
 {"/rva":136896,"/size":528,"/vaddr":6442587840,"@id":"I_RpcAsyncSetHandle"}
 {"/rva":344976,"/size":912,"/vaddr":6442795920,"@id":"I_RpcNegotiateTransferSyntax"}
 {"/rva":814416,"/size":112,"/vaddr":6443265360,"@id":"NdrDllUnregisterProxy"}

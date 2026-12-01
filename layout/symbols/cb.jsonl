@@ -1,6 +1,6 @@
 {"/rva":641280,"/size":48,"/vaddr":6443092224,"@id":"??1CHeapUnicode@@QEAA@XZ"}
 {"/rva":244328,"/size":264,"/vaddr":6442695272,"@id":"??1OSF_BINDING_HANDLE@@UEAA@XZ"}
-{"/rva":974800,"/size":0,"/vaddr":6443425744,"@id":"??_C@_1BE@MGBOFOPD@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAH?$AAo?$AAs?$AAt@"}
+{"/rva":974784,"/size":0,"/vaddr":6443425728,"@id":"??_C@_1BE@MGBOFOPD@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAH?$AAo?$AAs?$AAt@"}
 {"/rva":481976,"/size":104,"/vaddr":6442932920,"@id":"?AddRecursiveCall@LRPC_BINDING_HANDLE@@QEAAHPEAVLRPC_CCALL@@@Z"}
 {"/rva":592616,"/size":768,"/vaddr":6443043560,"@id":"?FindOrCreateAssociation@OSF_BINDING_HANDLE@@QEAAPEAVOSF_CASSOCIATION@@PEAVDCE_BINDING@@PEAVTRANS_INFO@@PEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":224112,"/size":160,"/vaddr":6442675056,"@id":"?Flush@BCACHE@@QEAAXXZ"}
@@ -14,11 +14,11 @@
 {"/rva":643212,"/size":68,"/vaddr":6443094156,"@id":"?RestartIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":500744,"/size":860,"/vaddr":6442951688,"@id":"?SendNextFragment@OSF_SCALL@@QEAAJXZ"}
 {"/rva":645848,"/size":40,"/vaddr":6443096792,"@id":"?TransQueryClientNetworkAddress@OSF_SCONNECTION@@QEAAJPEAPEAG@Z"}
-{"/rva":1065708,"/size":0,"/vaddr":6443516652,"@id":"?UnsecureCallsReceived@@3KA"}
-{"/rva":1066224,"/size":0,"/vaddr":6443517168,"@id":"?g_ExtensionPoints@@3PAU_RPC_EXTENSION_POINT_ENTRY@@A"}
+{"/rva":1065644,"/size":0,"/vaddr":6443516588,"@id":"?UnsecureCallsReceived@@3KA"}
+{"/rva":1066160,"/size":0,"/vaddr":6443517104,"@id":"?g_ExtensionPoints@@3PAU_RPC_EXTENSION_POINT_ENTRY@@A"}
 {"/rva":708884,"/size":52,"/vaddr":6443159828,"@id":"McGenEventUnregister_EtwEventUnregister"}
 {"/rva":765596,"/size":116,"/vaddr":6443216540,"@id":"McTemplateU0d_EtwEventWriteTransfer"}
 {"/procedure_size":34,"/rva":867766,"/size":34,"/vaddr":6443318710,"@id":"NdrStubCall2$filt$1"}
 {"/rva":773872,"/size":32,"/vaddr":6443224816,"@id":"RpcEpRegisterA"}
 {"/rva":1062976,"/size":0,"/vaddr":6443513920,"@id":"__hmod__ext_ms_win_authz_context_l1_1_0_dll"}
-{"/rva":1029328,"/size":0,"/vaddr":6443480272,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1029216,"/size":0,"/vaddr":6443480160,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}

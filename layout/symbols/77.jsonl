@@ -1,5 +1,5 @@
-{"/rva":976056,"/size":0,"/vaddr":6443427000,"@id":"??_C@_01EEMJAFIK@?6@"}
-{"/rva":976992,"/size":0,"/vaddr":6443427936,"@id":"??_C@_0GC@BNGCDJMF@Possible?5security?5threat?3?5Serve@"}
+{"/rva":976040,"/size":0,"/vaddr":6443426984,"@id":"??_C@_01EEMJAFIK@?6@"}
+{"/rva":976976,"/size":0,"/vaddr":6443427920,"@id":"??_C@_0GC@BNGCDJMF@Possible?5security?5threat?3?5Serve@"}
 {"/rva":678144,"/size":0,"/vaddr":6443129088,"@id":"??_ENORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
 {"/rva":305152,"/size":160,"/vaddr":6442756096,"@id":"?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
 {"/rva":595024,"/size":448,"/vaddr":6443045968,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
@@ -11,5 +11,5 @@
 {"/rva":723472,"/size":32,"/vaddr":6443174416,"@id":"I_RpcEnableWmiTrace"}
 {"/rva":99744,"/size":784,"/vaddr":6442550688,"@id":"MulNdrpInitializeContextFromProc"}
 {"/rva":550000,"/size":224,"/vaddr":6443000944,"@id":"NdrGetUserMarshalInfo"}
-{"/rva":955592,"/size":0,"/vaddr":6443406536,"@id":"__imp_NtAlpcCreateSectionView"}
+{"/rva":955576,"/size":0,"/vaddr":6443406520,"@id":"__imp_NtAlpcCreateSectionView"}
 {"/rva":703666,"/size":0,"/vaddr":6443154610,"@id":"__tailMerge_sspicli_dll"}

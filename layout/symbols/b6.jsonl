@@ -3,7 +3,7 @@
 {"/rva":683904,"/size":32,"/vaddr":6443134848,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
 {"/rva":634288,"/size":0,"/vaddr":6443085232,"@id":"?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/rva":653952,"/size":0,"/vaddr":6443104896,"@id":"?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
-{"/rva":1065784,"/size":0,"/vaddr":6443516728,"@id":"?LrpcAssociations@@3PEAVHANDLE_TABLE@@EA"}
+{"/rva":1065720,"/size":0,"/vaddr":6443516664,"@id":"?LrpcAssociations@@3PEAVHANDLE_TABLE@@EA"}
 {"/rva":9260,"/size":368,"/vaddr":6442460204,"@id":"?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/rva":682416,"/size":340,"/vaddr":6443133360,"@id":"?Ndr64pMesProcEncodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KW4MIDL_ES_CODE@@PEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
 {"/rva":436096,"/size":768,"/vaddr":6442887040,"@id":"?NdrpConformantVaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
@@ -14,6 +14,6 @@
 {"/rva":758416,"/size":80,"/vaddr":6443209360,"@id":"RpcCancelThread"}
 {"/rva":702272,"/size":48,"/vaddr":6443153216,"@id":"RpcErrorGetNumberOfRecords"}
 {"/rva":1062968,"/size":0,"/vaddr":6443513912,"@id":"__hmod__IPHLPAPI_DLL"}
-{"/rva":954904,"/size":0,"/vaddr":6443405848,"@id":"__imp_wcsncpy_s"}
-{"/rva":972496,"/size":0,"/vaddr":6443423440,"@id":"__sz_api_ms_win_security_lsalookup_l1_1_0_dll"}
+{"/rva":954888,"/size":0,"/vaddr":6443405832,"@id":"__imp_wcsncpy_s"}
+{"/rva":972480,"/size":0,"/vaddr":6443423424,"@id":"__sz_api_ms_win_security_lsalookup_l1_1_0_dll"}
 {"/procedure_size":57,"/rva":871645,"/size":57,"/vaddr":6443322589,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

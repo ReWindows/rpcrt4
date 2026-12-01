@@ -1,4 +1,4 @@
-{"/rva":978368,"/size":0,"/vaddr":6443429312,"@id":"??_C@_1BC@KMGNOGD@?$AAe?$AAn?$AAd?$AAp?$AAo?$AAi?$AAn?$AAt@"}
+{"/rva":978352,"/size":0,"/vaddr":6443429296,"@id":"??_C@_1BC@KMGNOGD@?$AAe?$AAn?$AAd?$AAp?$AAo?$AAi?$AAn?$AAt@"}
 {"/rva":589648,"/size":56,"/vaddr":6443040592,"@id":"??_GREFERENCED_CLIENT_IO@@UEAAPEAXI@Z"}
 {"/rva":501604,"/size":36,"/vaddr":6442952548,"@id":"?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ"}
 {"/rva":180420,"/size":40,"/vaddr":6442631364,"@id":"?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ"}
@@ -15,14 +15,14 @@
 {"/rva":737072,"/size":0,"/vaddr":6443188016,"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"}
 {"/rva":1064612,"/size":0,"/vaddr":6443515556,"@id":"?gFwExtensionState@@3W4FwExtensionState@@A"}
 {"/rva":1064600,"/size":0,"/vaddr":6443515544,"@id":"?gPageSize@@3KA"}
-{"/rva":1066560,"/size":0,"/vaddr":6443517504,"@id":"Feature_TestLabVal__private_featureState"}
+{"/rva":1066496,"/size":0,"/vaddr":6443517440,"@id":"Feature_TestLabVal__private_featureState"}
 {"/rva":1065288,"/size":0,"/vaddr":6443516232,"@id":"Feature_TestLabVal__private_reporting"}
 {"/rva":589616,"/size":32,"/vaddr":6443040560,"@id":"GlobalMutexRequestExternal"}
 {"/rva":761168,"/size":324,"/vaddr":6443212112,"@id":"McTemplateU0zdzzjd_EtwEventWriteTransfer"}
 {"/rva":436864,"/size":372,"/vaddr":6442887808,"@id":"NdrConformantStructMemorySize"}
-{"/rva":971272,"/size":0,"/vaddr":6443422216,"@id":"RpcEtwGuid"}
+{"/rva":971256,"/size":0,"/vaddr":6443422200,"@id":"RpcEtwGuid"}
 {"/rva":865384,"/size":36,"/vaddr":6443316328,"@id":"__GSHandlerCheck"}
-{"/rva":956104,"/size":0,"/vaddr":6443407048,"@id":"__imp_NtOpenThreadToken"}
+{"/rva":956088,"/size":0,"/vaddr":6443407032,"@id":"__imp_NtOpenThreadToken"}
 {"/rva":1110240,"/size":0,"/vaddr":6443561184,"@id":"__imp_inet_ntoa"}
 {"/rva":705074,"/size":18,"/vaddr":6443156018,"@id":"__imp_load_AuthziLogAuditEvent"}
-{"/rva":953888,"/size":0,"/vaddr":6443404832,"@id":"__imp_lstrlenW"}
+{"/rva":953872,"/size":0,"/vaddr":6443404816,"@id":"__imp_lstrlenW"}

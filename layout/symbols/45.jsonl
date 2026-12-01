@@ -1,6 +1,6 @@
 {"/rva":130500,"/size":144,"/vaddr":6442581444,"@id":"??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
 {"/rva":920136,"/size":0,"/vaddr":6443371080,"@id":"??_7LRPC_CCALL@@6B@"}
-{"/rva":964512,"/size":0,"/vaddr":6443415456,"@id":"??_C@_0BH@OPFKINPM@Software?2Microsoft?2Rpc@"}
+{"/rva":964496,"/size":0,"/vaddr":6443415440,"@id":"??_C@_0BH@OPFKINPM@Software?2Microsoft?2Rpc@"}
 {"/rva":608568,"/size":296,"/vaddr":6443059512,"@id":"?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z"}
 {"/rva":550224,"/size":176,"/vaddr":6443001168,"@id":"?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?Free@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
@@ -10,5 +10,5 @@
 {"/rva":615892,"/size":348,"/vaddr":6443066836,"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"}
 {"/rva":159432,"/size":144,"/vaddr":6442610376,"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"}
 {"/rva":1064532,"/size":0,"/vaddr":6443515476,"@id":"?gfRpcVerifierCorruptionExpected@@3HA"}
-{"/rva":1049000,"/size":0,"/vaddr":6443499944,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
+{"/rva":1048888,"/size":0,"/vaddr":6443499832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
 {"/rva":1065232,"/size":0,"/vaddr":6443516176,"@id":"g_wil_details_pfnFeatureLoggingHook"}
