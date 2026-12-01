@@ -4,9 +4,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":316064,"/size":145,"@id":"?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171384,"/size":182,"@id":"?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50800,"/size":360,"@id":"?Ndr64UnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":381332,"/size":52,"@id":"?Next@SIMPLE_DICT@@QEAAPEAXAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770544,"/size":352,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381348,"/size":52,"@id":"?Next@SIMPLE_DICT@@QEAAPEAXAEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770560,"/size":352,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17884,"/size":148,"@id":"?QueueIOCompletion@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268504,"/size":39,"@id":"?SetSendBufferSizeIfNecessary@OSF_CCALL@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719968,"/size":92,"@id":"RpcBindingReset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488112,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719984,"/size":92,"@id":"RpcBindingReset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488128,"/size":32,"@id":"_DllMainCRTStartupForGS2"}
