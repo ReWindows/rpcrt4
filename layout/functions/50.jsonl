@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":770400,"/size":20,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769664,"/size":20,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136944,"/size":692,"@id":"?LookForExistingConnection@OSF_CASSOCIATION@@AEAAJHHKPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@PEAHHPEAPEAVOSF_CCONNECTION@@2PEAW4OSF_CCALL_STATE@@PEAPEAVCSECURITY_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853824,"/size":16,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851248,"/size":16,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853088,"/size":16,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849104,"/size":16,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171472,"/size":1108,"@id":"?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388004,"/size":140,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387540,"/size":140,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182536,"/size":38,"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489768,"/size":422,"@id":"NdrStubCall2$fin$3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489686,"/size":87,"@id":"NdrStubCall2$fin$3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":138096,"/size":32,"@id":"UuidIsNil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488088,"/size":28,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487624,"/size":28,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}

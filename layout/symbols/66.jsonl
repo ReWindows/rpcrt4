@@ -1,13 +1,13 @@
-{"/rva":757888,"/size":48,"/vaddr":6443208832,"@id":"??_GLRPC_FAST_CCALL_AVRF@@UEAAPEAXI@Z"}
-{"/rva":431248,"/size":0,"/vaddr":6442882192,"@id":"?AbortAsyncCall@CALL@@UEAAJK@Z"}
+{"/rva":757152,"/size":48,"/vaddr":6443208096,"@id":"??_GLRPC_FAST_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":430784,"/size":0,"/vaddr":6442881728,"@id":"?AbortAsyncCall@CALL@@UEAAJK@Z"}
 {"/rva":142232,"/size":0,"/vaddr":6442593176,"@id":"?FindOrCreateInterfaceInternal@RPC_SERVER@@AEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAJPEAHPEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":836408,"/size":136,"/vaddr":6443287352,"@id":"?NdrpStringStructLen@@YAJPEAEJ@Z"}
+{"/rva":835672,"/size":136,"/vaddr":6443286616,"@id":"?NdrpStringStructLen@@YAJPEAEJ@Z"}
 {"/rva":65460,"/size":0,"/vaddr":6442516404,"@id":"?UuidGetValues@@YAJPEAU_UUID_CACHED_VALUES_STRUCT@@PECE@Z"}
 {"/rva":1084916,"/size":0,"/vaddr":6443535860,"@id":"?gNumberOfProcessors@@3IA"}
-{"/rva":795520,"/size":112,"/vaddr":6443246464,"@id":"NDRSContextMarshall"}
+{"/rva":794784,"/size":112,"/vaddr":6443245728,"@id":"NDRSContextMarshall"}
 {"/procedure_size":181,"/rva":864256,"/size":181,"/vaddr":6443315200,"@id":"Ndr64ClearOutParameters"}
 {"/procedure_size":156,"/rva":864536,"/size":156,"/vaddr":6443315480,"@id":"Ndr64pAsyncAbortCall"}
-{"/rva":801632,"/size":64,"/vaddr":6443252576,"@id":"NdrContextHandleSize"}
+{"/rva":800896,"/size":64,"/vaddr":6443251840,"@id":"NdrContextHandleSize"}
 {"/rva":14048,"/size":64,"/vaddr":6442464992,"@id":"NdrServerCallNdr64"}
 {"/rva":40368,"/size":160,"/vaddr":6442491312,"@id":"NdrUserMarshalMemorySize"}
 {"/procedure_size":150,"/rva":69500,"/size":150,"/vaddr":6442520444,"@id":"NdrpValidateComputeConformanceValue"}
@@ -15,4 +15,4 @@
 {"/rva":954136,"/size":0,"/vaddr":6443405080,"@id":"__imp_InitializeSecurityDescriptor"}
 {"/rva":955440,"/size":0,"/vaddr":6443406384,"@id":"__imp_RtlCreateSecurityDescriptor"}
 {"/rva":955360,"/size":0,"/vaddr":6443406304,"@id":"__imp_RtlSetBits"}
-{"/rva":479200,"/size":12,"/vaddr":6442930144,"@id":"__imp_load_AuthziInitializeAuditEventType"}
+{"/rva":478736,"/size":12,"/vaddr":6442929680,"@id":"__imp_load_AuthziInitializeAuditEventType"}

@@ -10,10 +10,10 @@
 {"/rva":1084872,"/size":0,"/vaddr":6443535816,"@id":"?pBaseNameUnicodeString@@3PEAU_UNICODE_STRING@@EA"}
 {"/procedure_size":281,"/rva":77788,"/size":281,"/vaddr":6442528732,"@id":"GetCurrentUserSid"}
 {"/rva":30848,"/size":584,"/vaddr":6442481792,"@id":"I_RpcSendReceive"}
-{"/rva":431248,"/size":0,"/vaddr":6442882192,"@id":"I_RpcTransDatagramAllocate"}
-{"/rva":814768,"/size":224,"/vaddr":6443265712,"@id":"NdrMesSimpleTypeEncode"}
+{"/rva":430784,"/size":0,"/vaddr":6442881728,"@id":"I_RpcTransDatagramAllocate"}
+{"/rva":814032,"/size":224,"/vaddr":6443264976,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":63296,"/size":228,"/vaddr":6442514240,"@id":"NdrMesTypeAlignSize"}
 {"/procedure_size":2302,"/rva":172688,"/size":2302,"/vaddr":6442623632,"@id":"OSF_SCONNECTION::ProcessReceiveComplete"}
 {"/rva":1142784,"/size":0,"/vaddr":6443593728,"@id":"__imp_GetUnicastIpAddressTable"}
 {"/rva":953120,"/size":0,"/vaddr":6443404064,"@id":"__imp_InterlockedPushEntrySList"}
-{"/rva":486691,"/size":6,"/vaddr":6442937635,"@id":"memcpy"}
+{"/rva":486227,"/size":6,"/vaddr":6442937171,"@id":"memcpy"}
