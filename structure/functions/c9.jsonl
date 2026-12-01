@@ -7,6 +7,7 @@
 {"@id":"?ResolveBindingWorker@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@KK@Z","symbol_ids":["?ResolveBindingWorker@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@KK@Z"]}
 {"@id":"?RpcpCopyInterfaceTemplate@@YAJPEAURPC_INTERFACE_TEMPLATEW@@PEBU1@@Z","symbol_ids":["?RpcpCopyInterfaceTemplate@@YAJPEAURPC_INTERFACE_TEMPLATEW@@PEBU1@@Z","RpcpCopyInterfaceTemplate"]}
 {"@id":"?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ","symbol_ids":["?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ"]}
+{"@id":"Feature_Servicing_RpcBufferAuditing__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_RpcBufferAuditing__private_IsEnabledFallback"]}
 {"@id":"I_RpcBindingInqSecurityContextKeyInfo","symbol_ids":["I_RpcBindingInqSecurityContextKeyInfo"]}
 {"@id":"NdrEncapsulatedUnionBufferSize","symbol_ids":["NdrEncapsulatedUnionBufferSize"]}
 {"@id":"NdrEncapsulatedUnionFree","symbol_ids":["NdrEncapsulatedUnionFree"]}

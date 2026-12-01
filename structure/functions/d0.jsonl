@@ -2,7 +2,6 @@
 {"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z","symbol_ids":["?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"]}
 {"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"]}
 {"@id":"?IntLogBase2@@YAII@Z","symbol_ids":["?IntLogBase2@@YAII@Z"]}
-{"@id":"?Ndr64EmbeddedTypeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedTypeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z","symbol_ids":["?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z","Ndr64SimpleTypeUnmarshall"]}
 {"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpConformantVaryingArrayBufferSize"]}
 {"@id":"?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z","symbol_ids":["?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z","OSF_CCONNECTION::OpenConnectionAndBind"]}

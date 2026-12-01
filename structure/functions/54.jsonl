@@ -1,3 +1,4 @@
+{"@id":"?ConvertProtocolIdToString@@YAPEAGK@Z","symbol_ids":["?ConvertProtocolIdToString@@YAPEAGK@Z"]}
 {"@id":"?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z","symbol_ids":["?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z"]}
 {"@id":"?InitializeServerDLL@@YAHXZ","symbol_ids":["?InitializeServerDLL@@YAHXZ"]}
 {"@id":"?LoadRpcShim@@YAJXZ","symbol_ids":["?LoadRpcShim@@YAJXZ"]}
