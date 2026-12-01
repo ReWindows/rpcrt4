@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":258176,"/size":108,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748536,"/size":76,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259344,"/size":108,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748152,"/size":76,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197768,"/size":68,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23484,"/size":24,"@id":"?IntLogBase2@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":310040,"/size":332,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400672,"/size":304,"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":311208,"/size":332,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401840,"/size":304,"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34604,"/size":1123,"@id":"?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167660,"/size":119,"@id":"?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":181640,"/size":83,"@id":"?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80712,"/size":238,"@id":"?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":339536,"/size":192,"@id":"NdrSimpleStructMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":340704,"/size":192,"@id":"NdrSimpleStructMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187776,"/size":300,"@id":"RpcBindingCreateW"}

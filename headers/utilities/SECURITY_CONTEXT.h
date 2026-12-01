@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 25 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 24 member(s).
 class SECURITY_CONTEXT {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z
     long CompleteSecurityToken(_SecBufferDesc *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DeletePac@SECURITY_CONTEXT@@QEAAXPEAX@Z
-    void DeletePac(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteSecurityContext@SECURITY_CONTEXT@@QEAAXXZ
     void DeleteSecurityContext();
