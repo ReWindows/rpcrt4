@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260272,"/size":370,"@id":"?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIPEAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":313408,"/size":116,"@id":"?Init@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867488,"/size":1760,"@id":"?Ndr64pPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":758104,"/size":116,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687856,"/size":96,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323440,"/size":158,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":388032,"/size":96,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488220,"/size":18,"@id":"__imp_load_AuthzInitializeContextFromSid"}
-{"/cfg_edges":[],"/instructions":[],"/rva":488560,"/size":36,"@id":"__security_check_cookie"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314320,"/size":116,"@id":"?Init@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867328,"/size":1760,"@id":"?Ndr64pPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":757944,"/size":116,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":687696,"/size":96,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324352,"/size":158,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388944,"/size":96,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489036,"/size":18,"@id":"__imp_load_AuthzInitializeContextFromSid"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489376,"/size":36,"@id":"__security_check_cookie"}
