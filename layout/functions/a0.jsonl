@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":87848,"/size":454,"@id":"??1OSF_SCONNECTION@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725564,"/size":568,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725868,"/size":568,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60864,"/size":77,"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885072,"/size":100,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394064,"/size":167,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481684,"/size":70,"@id":"RegisterEntries$filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849648,"/size":48,"@id":"RpcSmSetThreadHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469371,"/size":18,"@id":"__imp_load_GetEndPointMapperCrossVmPipeNamespace"}
-{"/cfg_edges":[],"/instructions":[],"/rva":915202,"/size":77,"@id":"`Ndr64AsyncServerWorker'::`1'::filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885376,"/size":100,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394208,"/size":167,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481988,"/size":70,"@id":"RegisterEntries$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849952,"/size":48,"@id":"RpcSmSetThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":469515,"/size":18,"@id":"__imp_load_GetEndPointMapperCrossVmPipeNamespace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":919298,"/size":77,"@id":"`Ndr64AsyncServerWorker'::`1'::filt$1"}
