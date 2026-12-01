@@ -7,6 +7,7 @@
 {"@id":"?PnpNotify@OSF_ADDRESS@@UEAAXXZ","symbol_ids":["?PnpNotify@OSF_ADDRESS@@UEAAXXZ"]}
 {"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z","symbol_ids":["?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"]}
 {"@id":"?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z","symbol_ids":["?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z","RPC_INTERFACE::WaitForCalls"]}
+{"@id":"Feature_4240149816__private_IsEnabledDeviceUsage","symbol_ids":["Feature_4240149816__private_IsEnabledDeviceUsage"]}
 {"@id":"NdrProxyFreeBuffer","symbol_ids":["NdrProxyFreeBuffer"]}
 {"@id":"NdrSimpleStructUnmarshall","symbol_ids":["NdrSimpleStructUnmarshall"]}
 {"@id":"RpcBindingInqAuthClientExA","symbol_ids":["RpcBindingInqAuthClientExA"]}
