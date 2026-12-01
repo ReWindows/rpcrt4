@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 3608576134U || rva >= image_size) return nullptr;
+if (live_timestamp != 2066856325U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "1ac36b3f40daef8787401734e303d7c8849a024c8a8bdc4cb7af55b27df958f6"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "d3bbb7287669d83bcd1f8279fc7d33993597e5a8c581396f5b4ceb7cc80aa19c"; }
 
 // RVA 0x15B0; ?NdrpInitializeAsyncMsg@@YAJPEAXPEAU_NDR_ASYNC_MESSAGE@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_NdrpInitializeAsyncMsg(void* p0, void* p1) {
@@ -8877,8 +8877,8 @@ inline void global_NdrpCleanupClientOrphaning(void* p0, void* p1, const void* p2
     target(p0, p1, p2);
 }
 
-// RVA 0x65EF8; ?Feature_MSRC71389_RpcEncapsulatedUnionCorrFlags__private_IsEnabled@@YAHXZ; PDB internal.
-[[nodiscard]] inline std::int32_t global_Feature_MSRC71389_RpcEncapsulatedUnionCorrFlags__private_IsEnabled() {
+// RVA 0x65EF8; ?Feature_1775978813__private_IsEnabled@@YAHXZ; PDB internal.
+[[nodiscard]] inline std::int32_t global_Feature_1775978813__private_IsEnabled() {
     using Fn = std::int32_t (*)();
     auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x65EF8U)));
     return target();

@@ -8,5 +8,6 @@
 {"/rva":363168,"/size":0,"/vaddr":6442814112,"@id":"?NdrpUnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
 {"/rva":85996,"/size":148,"/vaddr":6442536940,"@id":"?RemoveCredentialsFromCache@@YAJK@Z"}
 {"/rva":681868,"/size":276,"/vaddr":6443132812,"@id":"?TrimEEInfoToLengthByRemovingStrings@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
+{"/rva":1057256,"/size":0,"/vaddr":6443508200,"@id":"Feature_1775978813__private_featureState"}
 {"/rva":689280,"/size":48,"/vaddr":6443140224,"@id":"I_UuidCreate"}
 {"/rva":1110432,"/size":0,"/vaddr":6443561376,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLA"}

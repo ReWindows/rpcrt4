@@ -8,6 +8,7 @@
 {"/rva":1057180,"/size":0,"/vaddr":6443508124,"@id":"?NMPCallsReceived@@3KA"}
 {"/rva":899872,"/size":0,"/vaddr":6443350816,"@id":"?Ndr64SimpleTypeMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAE@ZB"}
 {"/rva":674096,"/size":156,"/vaddr":6443125040,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
+{"/rva":1015240,"/size":0,"/vaddr":6443466184,"@id":"Feature_1775978813__private_descriptor"}
 {"/rva":49784,"/size":184,"/vaddr":6442500728,"@id":"FreeEEInfoRecord"}
 {"/procedure_size":77,"/rva":66384,"/size":77,"/vaddr":6442517328,"@id":"Ndr64SystemHandleUnmarshall"}
 {"/rva":376288,"/size":80,"/vaddr":6442827232,"@id":"NdrConformantStringBufferSize"}
