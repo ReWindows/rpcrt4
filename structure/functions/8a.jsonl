@@ -7,7 +7,7 @@
 {"@id":"?Ndr64EmbeddedPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64EmbeddedPointerBufferSize"]}
 {"@id":"?Print@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXXZ","symbol_ids":["?Print@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXXZ"]}
 {"@id":"?SendReceive@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
-{"@id":"?SupportedAuthInfo@OSF_CCONNECTION@@QEAAJPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@HPEAPEAVCSECURITY_CONTEXT@@PEAHPEAK@Z","symbol_ids":["?SupportedAuthInfo@OSF_CCONNECTION@@QEAAJPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@HPEAPEAVCSECURITY_CONTEXT@@PEAHPEAK@Z","OSF_CCONNECTION::SupportedAuthInfo"]}
+{"@id":"?SupportedAuthInfo@OSF_CCONNECTION@@QEAAJPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@HPEAPEAVCSECURITY_CONTEXT@@PEAHPEAK@Z","symbol_ids":["?SupportedAuthInfo@OSF_CCONNECTION@@QEAAJPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@HPEAPEAVCSECURITY_CONTEXT@@PEAHPEAK@Z"]}
 {"@id":"?UpdateAdditionalSpaceForSecurity@SECURITY_CONTEXT@@QEAAXH@Z","symbol_ids":["?UpdateAdditionalSpaceForSecurity@SECURITY_CONTEXT@@QEAAXH@Z","SECURITY_CONTEXT::UpdateAdditionalSpaceForSecurity"]}
 {"@id":"?WipeOutAuthIdentity@@YAXPEAX@Z","symbol_ids":["?WipeOutAuthIdentity@@YAXPEAX@Z"]}
 {"@id":"ExtractStringFromUntrustedPacket","symbol_ids":["ExtractStringFromUntrustedPacket"]}
