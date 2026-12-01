@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":494384,"/size":416,"@id":"?Ndr64pPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253664,"/size":738,"@id":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315152,"/size":80,"@id":"NdrConformantVaryingArrayBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727504,"/size":443,"@id":"RpcErrorSaveErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828272,"/size":16,"@id":"RpcSsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727552,"/size":443,"@id":"RpcErrorSaveErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828320,"/size":16,"@id":"RpcSsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474368,"/size":176,"@id":"rpc_mgmt_inq_princ_name"}

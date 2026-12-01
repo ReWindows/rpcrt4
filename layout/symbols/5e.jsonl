@@ -1,8 +1,8 @@
 {"/rva":66272,"/size":24,"/vaddr":6442517216,"@id":"?LrpcEpResolveCompleteRoutine@@YAXPEAVEP_LOOKUP@@@Z"}
 {"/rva":435200,"/size":1040,"/vaddr":6442886144,"@id":"?Ndr64pPointerLayoutBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
-{"/rva":834492,"/size":499,"/vaddr":6443285436,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
+{"/rva":834540,"/size":499,"/vaddr":6443285484,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
 {"/rva":309072,"/size":352,"/vaddr":6442760016,"@id":"?NdrpConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":855980,"/size":212,"/vaddr":6443306924,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
+{"/rva":856028,"/size":212,"/vaddr":6443306972,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
 {"/rva":224672,"/size":0,"/vaddr":6442675616,"@id":"?RpcpGetThreadPointer@@YAPEAVTHREAD@@XZ"}
 {"/rva":213168,"/size":0,"/vaddr":6442664112,"@id":"?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/rva":443200,"/size":16,"/vaddr":6442894144,"@id":"?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"}
@@ -14,7 +14,7 @@
 {"/procedure_size":360,"/rva":375136,"/size":360,"/vaddr":6442826080,"@id":"NdrMarshallHandle"}
 {"/procedure_size":856,"/rva":160292,"/size":856,"/vaddr":6442611236,"@id":"OSF_CCONNECTION::SupportedAuthInfo"}
 {"/procedure_size":43,"/rva":99588,"/size":43,"/vaddr":6442550532,"@id":"REFERENCED_OBJECT::SingleThreadedAddMultipleReferences"}
-{"/rva":734256,"/size":32,"/vaddr":6443185200,"@id":"RpcMgmtEpUnregister"}
+{"/rva":734304,"/size":32,"/vaddr":6443185248,"@id":"RpcMgmtEpUnregister"}
 {"/rva":674464,"/size":80,"/vaddr":6443125408,"@id":"RpcServerInterfaceGroupInqBindings"}
 {"/rva":946088,"/size":0,"/vaddr":6443397032,"@id":"__imp_RtlInitializeBitMap"}
 {"/rva":947104,"/size":0,"/vaddr":6443398048,"@id":"__imp_TpAlpcRegisterCompletionList"}

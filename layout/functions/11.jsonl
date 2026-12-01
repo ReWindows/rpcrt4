@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162648,"/size":268,"@id":"?BindCompleteNotify@OSF_CCALL@@QEAAJPEAUp_result_t@@HPEAPEAVOSF_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74176,"/size":197,"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857552,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857600,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871088,"/size":1199,"@id":"?Ndr64AsyncServerWorker@@YAXPEAU_RPC_MESSAGE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830800,"/size":32,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830848,"/size":32,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":5160,"/size":56,"@id":"?NdrpFreeAsyncHandleAndMessage@@YAXPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34028,"/size":104,"@id":"?PostDispatchCleanup@LRPC_SCALL@@AEAAXJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114752,"/size":96,"@id":"?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133024,"/size":341,"@id":"?UnregisterManagerEpv@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":856416,"/size":120,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856464,"/size":120,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496554,"/size":44,"@id":"NDRCContextBinding$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826628,"/size":355,"@id":"NdrpEnableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826676,"/size":355,"@id":"NdrpEnableAllocate"}

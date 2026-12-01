@@ -5,13 +5,13 @@
 {"/rva":199140,"/size":128,"/vaddr":6442650084,"@id":"?AlpcInitializePortAttributesClient@@YAXW4_SECURITY_IMPERSONATION_LEVEL@@EEW4_LrpcWakePolicy@@PEAU_ALPC_PORT_ATTRIBUTES@@@Z"}
 {"/rva":656764,"/size":708,"/vaddr":6443107708,"@id":"?AsyncPipeSend@LRPC_SCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":441776,"/size":0,"/vaddr":6442892720,"@id":"?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"}
-{"/rva":790144,"/size":32,"/vaddr":6443241088,"@id":"?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":736032,"/size":64,"/vaddr":6443186976,"@id":"?DuplicateAuthIdentity@@YAPEAXPEAX@Z"}
+{"/rva":790192,"/size":32,"/vaddr":6443241136,"@id":"?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":736080,"/size":64,"/vaddr":6443187024,"@id":"?DuplicateAuthIdentity@@YAPEAXPEAX@Z"}
 {"/rva":670128,"/size":0,"/vaddr":6443121072,"@id":"?I_RpcFixTransferSyntax@@YAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":663264,"/size":20,"/vaddr":6443114208,"@id":"?IsSystemHandleSet@LRPC_SCALL@@UEAAHXZ"}
-{"/rva":854416,"/size":112,"/vaddr":6443305360,"@id":"?Ndr64TopLevelPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/rva":854464,"/size":112,"/vaddr":6443305408,"@id":"?Ndr64TopLevelPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":421072,"/size":0,"/vaddr":6442872016,"@id":"?Ndr64UnmarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":840560,"/size":128,"/vaddr":6443291504,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":840608,"/size":128,"/vaddr":6443291552,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":666704,"/size":88,"/vaddr":6443117648,"@id":"?RecordCausalFlowOOMDispatchFailure@LRPC_SCAUSAL_FLOW@@QEAAHK@Z"}
 {"/rva":99324,"/size":116,"/vaddr":6442550268,"@id":"?RememberCall@SecurityCacheEntry@@QEAAXKK@Z"}
 {"/rva":667912,"/size":216,"/vaddr":6443118856,"@id":"?SendDeferredReply@LRPC_SCALL@@QEAAXXZ"}

@@ -7,7 +7,7 @@
 {"/rva":153472,"/size":64,"/vaddr":6442604416,"@id":"?NMP_Close@@YAJPEAXH@Z"}
 {"/rva":4536,"/size":72,"/vaddr":6442455480,"@id":"?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":470772,"/size":124,"/vaddr":6442921716,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
-{"/rva":845376,"/size":16,"/vaddr":6443296320,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/rva":845424,"/size":16,"/vaddr":6443296368,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/procedure_size":52,"/rva":670453,"/size":52,"/vaddr":6443121397,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/procedure_size":76,"/rva":110004,"/size":76,"/vaddr":6442560948,"@id":"RPC_INTERFACE::BeginAutoListenCall"}
 {"/procedure_size":340,"/rva":124656,"/size":340,"/vaddr":6442575600,"@id":"RPC_THREAD_POOL::InitializeCallbackEnvironmentIfNecessary"}

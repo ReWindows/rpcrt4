@@ -1,8 +1,8 @@
-{"/rva":774064,"/size":52,"/vaddr":6443225008,"@id":"??_GDLL@@QEAAPEAXI@Z"}
+{"/rva":774112,"/size":52,"/vaddr":6443225056,"@id":"??_GDLL@@QEAAPEAXI@Z"}
 {"/rva":288848,"/size":56,"/vaddr":6442739792,"@id":"??_GLRPC_SASSOCIATION@@UEAAPEAXI@Z"}
-{"/rva":721936,"/size":80,"/vaddr":6443172880,"@id":"?AddComputerNameToChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
-{"/rva":750104,"/size":128,"/vaddr":6443201048,"@id":"?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
-{"/rva":843696,"/size":16,"/vaddr":6443294640,"@id":"?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z"}
+{"/rva":721984,"/size":80,"/vaddr":6443172928,"@id":"?AddComputerNameToChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/rva":750152,"/size":128,"/vaddr":6443201096,"@id":"?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
+{"/rva":843744,"/size":16,"/vaddr":6443294688,"@id":"?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z"}
 {"/rva":455392,"/size":0,"/vaddr":6442906336,"@id":"?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z"}
 {"/rva":170448,"/size":0,"/vaddr":6442621392,"@id":"?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
 {"/rva":315920,"/size":0,"/vaddr":6442766864,"@id":"?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
@@ -13,9 +13,9 @@
 {"/procedure_size":73,"/rva":112224,"/size":73,"/vaddr":6442563168,"@id":"LRPC_SASSOCIATION::FindActiveCall"}
 {"/procedure_size":337,"/rva":247440,"/size":337,"/vaddr":6442698384,"@id":"LRPC_SCALL::AsyncSend"}
 {"/procedure_size":314,"/rva":32784,"/size":314,"/vaddr":6442483728,"@id":"LRPC_SCALL::ImpersonateClient"}
-{"/rva":782400,"/size":36,"/vaddr":6443233344,"@id":"NDRCContextUnmarshall"}
+{"/rva":782448,"/size":36,"/vaddr":6443233392,"@id":"NDRCContextUnmarshall"}
 {"/procedure_size":110,"/rva":420952,"/size":110,"/vaddr":6442871896,"@id":"Ndr64pSimpleTypeToExprValue"}
-{"/rva":827584,"/size":96,"/vaddr":6443278528,"@id":"NdrRpcSsEnableAllocate"}
+{"/rva":827632,"/size":96,"/vaddr":6443278576,"@id":"NdrRpcSsEnableAllocate"}
 {"/rva":114144,"/size":112,"/vaddr":6442565088,"@id":"NdrStubForwardingFunction"}
 {"/procedure_size":1737,"/rva":449908,"/size":1737,"/vaddr":6442900852,"@id":"OSF_SCONNECTION::AlterContextRequested"}
 {"/procedure_size":797,"/rva":281200,"/size":797,"/vaddr":6442732144,"@id":"OSF_SCONNECTION::SendFragment"}

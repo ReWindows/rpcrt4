@@ -3,7 +3,7 @@
 {"/rva":956520,"/size":0,"/vaddr":6443407464,"@id":"??_C@_17KDPFNGJO@?$AA?2?$AA?2?$AA?4@"}
 {"/rva":441776,"/size":0,"/vaddr":6442892720,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
 {"/rva":244800,"/size":0,"/vaddr":6442695744,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
-{"/rva":863880,"/size":160,"/vaddr":6443314824,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
+{"/rva":863928,"/size":160,"/vaddr":6443314872,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
 {"/rva":1073052,"/size":0,"/vaddr":6443523996,"@id":"?LoadedProviders@@3KA"}
 {"/rva":84256,"/size":0,"/vaddr":6442535200,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":42828,"/size":0,"/vaddr":6442493772,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}

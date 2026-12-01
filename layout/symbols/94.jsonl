@@ -1,6 +1,6 @@
 {"/rva":898336,"/size":0,"/vaddr":6443349280,"@id":"??_7NMP_ADDRESS@@6B@"}
 {"/rva":972912,"/size":0,"/vaddr":6443423856,"@id":"??_C@_0BB@BAELBLNO@LsaIAllocateHeap@"}
-{"/rva":735664,"/size":40,"/vaddr":6443186608,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
+{"/rva":735712,"/size":40,"/vaddr":6443186656,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
 {"/rva":1074176,"/size":0,"/vaddr":6443525120,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/procedure_size":155,"/rva":18684,"/size":155,"/vaddr":6442469628,"@id":"BCache2Stats::UpdateStatsIfNecessary"}
 {"/procedure_size":283,"/rva":209764,"/size":283,"/vaddr":6442660708,"@id":"CaptureModifiedIdEx"}

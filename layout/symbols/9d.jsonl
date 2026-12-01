@@ -1,11 +1,11 @@
 {"/rva":957428,"/size":0,"/vaddr":6443408372,"@id":"??_C@_11LOCGONAA@@"}
 {"/rva":954904,"/size":0,"/vaddr":6443405848,"@id":"??_C@_1BO@FPPLIEBI@?$AAi?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":969312,"/size":0,"/vaddr":6443420256,"@id":"??_C@_1EA@GDFDKEGN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
-{"/rva":722508,"/size":212,"/vaddr":6443173452,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
+{"/rva":722556,"/size":212,"/vaddr":6443173500,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
 {"/rva":441760,"/size":0,"/vaddr":6442892704,"@id":"?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"}
-{"/rva":751844,"/size":160,"/vaddr":6443202788,"@id":"?HandleAckOrNackCallback@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
-{"/rva":843728,"/size":0,"/vaddr":6443294672,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
-{"/rva":862184,"/size":88,"/vaddr":6443313128,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
+{"/rva":751892,"/size":160,"/vaddr":6443202836,"@id":"?HandleAckOrNackCallback@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
+{"/rva":843776,"/size":0,"/vaddr":6443294720,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
+{"/rva":862232,"/size":88,"/vaddr":6443313176,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
 {"/rva":1072672,"/size":0,"/vaddr":6443523616,"@id":"?UuidCachedValues@@3U_UUID_CACHED_VALUES_STRUCT@@A"}
 {"/procedure_size":178,"/rva":212776,"/size":178,"/vaddr":6442663720,"@id":"BINDING_HANDLE::BaseClone"}
 {"/rva":489180,"/size":0,"/vaddr":6442940124,"@id":"IsGetEndPointMapperCrossVmPipeNamespacePresent"}
@@ -17,4 +17,4 @@
 {"/rva":946928,"/size":0,"/vaddr":6443397872,"@id":"__imp_RtlDosPathNameToNtPathName_U"}
 {"/rva":947072,"/size":0,"/vaddr":6443398016,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":490125,"/size":18,"/vaddr":6442941069,"@id":"__imp_load_SeciAllocateAndSetCallTarget"}
-{"/procedure_size":52,"/rva":723359,"/size":52,"/vaddr":6443174303,"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0"}
+{"/procedure_size":52,"/rva":723407,"/size":52,"/vaddr":6443174351,"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0"}

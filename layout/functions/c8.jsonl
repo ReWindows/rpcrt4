@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":282084,"/size":32,"@id":"?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304000,"/size":36,"@id":"?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314764,"/size":52,"@id":"?GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845904,"/size":336,"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845952,"/size":336,"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299792,"/size":32,"@id":"?IsNullEndpoint@DCE_BINDING@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303504,"/size":52,"@id":"?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56800,"/size":16,"@id":"?Ndr64EmbeddedUserMarshallBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}

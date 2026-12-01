@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27188,"/size":144,"@id":"??0LRPC_CAUSAL_FLOW@@QEAA@PEAVLRPC_BINDING_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846260,"/size":216,"@id":"?HVSOCKET_ResolveServerEndpoint@@YAJPEAGPEATWS_SOCKADDR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752444,"/size":120,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846308,"/size":216,"@id":"?HVSOCKET_ResolveServerEndpoint@@YAJPEAGPEATWS_SOCKADDR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752492,"/size":120,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":76112,"/size":32,"@id":"?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464192,"/size":48,"@id":"?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464288,"/size":192,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747532,"/size":88,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747580,"/size":88,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":671376,"/size":112,"@id":"I_RpcBindingIsServerLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":874176,"/size":508,"@id":"Ndr64pClientFinally"}
 {"/cfg_edges":[],"/instructions":[],"/rva":314816,"/size":48,"@id":"NdrConformantVaryingArrayMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351744,"/size":1072,"@id":"NdrpServerUnMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837159,"/size":22,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837207,"/size":22,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
