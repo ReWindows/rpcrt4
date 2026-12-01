@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":671752,"/size":200,"@id":"?HandleBrokenPipeMessage@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_PIPE_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":269888,"/size":115,"@id":"?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":698128,"/size":80,"@id":"?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723220,"/size":80,"@id":"?Link@MTMLinkSymmetric@@QEAAHPEAV1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503812,"/size":232,"@id":"?NdrpEmbeddedPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":450960,"/size":648,"@id":"?NdrpUnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":181736,"/size":136,"@id":"?RemoveCredentialsFromCache@@YAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671736,"/size":200,"@id":"?HandleBrokenPipeMessage@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_PIPE_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269648,"/size":115,"@id":"?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698032,"/size":80,"@id":"?IsServerLocal@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723140,"/size":80,"@id":"?Link@MTMLinkSymmetric@@QEAAHPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503284,"/size":232,"@id":"?NdrpEmbeddedPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450432,"/size":648,"@id":"?NdrpUnionBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":180168,"/size":136,"@id":"?RemoveCredentialsFromCache@@YAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729304,"/size":264,"@id":"?TrimEEInfoToLengthByRemovingStrings@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733952,"/size":32,"@id":"I_UuidCreate"}
