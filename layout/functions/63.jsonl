@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":297008,"/size":56,"@id":"??_EOSF_ASSOCIATION@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723956,"/size":700,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683104,"/size":688,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724372,"/size":700,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683520,"/size":688,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355344,"/size":337,"@id":"?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412352,"/size":80,"@id":"?FindInterfaceManager@RPC_INTERFACE@@QEAAPEAVRPC_INTERFACE_MANAGER@@PEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":393880,"/size":128,"@id":"?HandleConnectionClose@LRPC_CASSOCIATION@@AEAAXKH@Z"}
@@ -8,11 +8,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":242752,"/size":500,"@id":"?Ndr64ConformantVaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36800,"/size":472,"@id":"?Ndr64SimpleStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6756,"/size":34,"@id":"?NdrpValidateAsyncHandle@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":477912,"/size":36,"@id":"?OnStateChange@FeatureStateManager@details@wil@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478424,"/size":36,"@id":"?OnStateChange@FeatureStateManager@details@wil@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240256,"/size":160,"@id":"I_RpcAsyncSetHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250752,"/size":308,"@id":"I_RpcNegotiateTransferSyntax"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815760,"/size":112,"@id":"NdrDllUnregisterProxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816176,"/size":112,"@id":"NdrDllUnregisterProxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352800,"/size":128,"@id":"NdrMapCommAndFaultStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807360,"/size":48,"@id":"NdrPartialIgnoreClientBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807776,"/size":48,"@id":"NdrPartialIgnoreClientBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261776,"/size":48,"@id":"NdrTypeMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466048,"/size":12,"@id":"__chkstk"}

@@ -5,3 +5,4 @@
 {"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ","symbol_ids":["?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ"]}
 {"@id":"NdrComplexArrayUnmarshall","symbol_ids":["NdrComplexArrayUnmarshall"]}
 {"@id":"NdrVaryingArrayMemorySize","symbol_ids":["NdrVaryingArrayMemorySize"]}
+{"@id":"wil_details_NtQueryWnfStateData","symbol_ids":["wil_details_NtQueryWnfStateData"]}

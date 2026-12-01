@@ -2,11 +2,11 @@
 {"/rva":399288,"/size":0,"/vaddr":6442850232,"@id":"?ActuallySetupAddress@LRPC_ADDRESS@@AEAAJPEAGPEAX@Z"}
 {"/rva":223472,"/size":0,"/vaddr":6442674416,"@id":"?AllocWrapper@@YAPEAX_K@Z"}
 {"/rva":1099740,"/size":0,"/vaddr":6443550684,"@id":"?DefaultAuthLevel@@3KA"}
-{"/rva":880896,"/size":80,"/vaddr":6443331840,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":881312,"/size":80,"/vaddr":6443332256,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":62096,"/size":1792,"/vaddr":6442513040,"@id":"?Ndr64pPointerUnmarshallInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
 {"/rva":146500,"/size":0,"/vaddr":6442597444,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
 {"/rva":369872,"/size":32,"/vaddr":6442820816,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
-{"/rva":1104144,"/size":0,"/vaddr":6443555088,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
+{"/rva":1104160,"/size":0,"/vaddr":6443555104,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
 {"/rva":1102216,"/size":0,"/vaddr":6443553160,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
 {"/procedure_size":303,"/rva":209536,"/size":303,"/vaddr":6442660480,"@id":"LRPC_ADDRESS::EnumerateAndCallEachAssociation"}
 {"/rva":348816,"/size":96,"/vaddr":6442799760,"@id":"MesHandleFree"}

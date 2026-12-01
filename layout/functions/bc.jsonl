@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":340628,"/size":44,"@id":"??1LRPC_CLIENT_IO@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447304,"/size":532,"@id":"?AcceptFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAU_SecBufferDesc@@1KKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711860,"/size":156,"@id":"?DispatchQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657868,"/size":108,"@id":"?HandleCommonFailure@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@HHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712276,"/size":156,"@id":"?DispatchQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658284,"/size":108,"@id":"?HandleCommonFailure@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@HHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":317152,"/size":452,"@id":"?PerformGarbageCollection@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465968,"/size":32,"@id":"?PnpNotify@OSF_ADDRESS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780920,"/size":228,"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781336,"/size":228,"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252576,"/size":148,"@id":"?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816080,"/size":80,"@id":"NdrProxyFreeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816496,"/size":80,"@id":"NdrProxyFreeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":112992,"/size":304,"@id":"NdrSimpleStructUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442928,"/size":144,"@id":"RpcBindingInqAuthClientExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":498688,"/size":94,"@id":"`Ndr64pEnquePointerBufferSize'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499104,"/size":94,"@id":"`Ndr64pEnquePointerBufferSize'::`1'::fin$0"}

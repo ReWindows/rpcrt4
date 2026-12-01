@@ -18,3 +18,4 @@
 {"@id":"RpcMgmtSetComTimeout","symbol_ids":["RpcMgmtSetComTimeout"]}
 {"@id":"RpcpEpUnregister$filt$0","symbol_ids":["RpcpEpUnregister$filt$0"]}
 {"@id":"__imp_load_FreeCertificate","symbol_ids":["__imp_load_FreeCertificate"]}
+{"@id":"wil_details_RtlSubscribeWnfStateChangeNotification","symbol_ids":["wil_details_RtlSubscribeWnfStateChangeNotification"]}

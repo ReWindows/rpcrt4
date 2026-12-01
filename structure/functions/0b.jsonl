@@ -11,7 +11,6 @@
 {"@id":"?NdrpEmbeddedRepeatPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEBE@Z","symbol_ids":["?NdrpEmbeddedRepeatPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEBE@Z"]}
 {"@id":"?TCP_CompareResolverHint@@YAHPEAX0@Z","symbol_ids":["?TCP_CompareResolverHint@@YAHPEAX0@Z"]}
 {"@id":"?UnLink@MTMLinkSymmetric@@QEAAXPEAV1@@Z","symbol_ids":["?UnLink@MTMLinkSymmetric@@QEAAXPEAV1@@Z"]}
-{"@id":"?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z","symbol_ids":["?wil_RtlStagingConfig_RecordFeatureUsage@@YAJIIH@Z"]}
 {"@id":"NdrXmitOrRepAsFree","symbol_ids":["NdrXmitOrRepAsFree"]}
 {"@id":"RpcBindingInqAuthClientA","symbol_ids":["RpcBindingInqAuthClientA"]}
 {"@id":"RpcBindingSetOption","symbol_ids":["RpcBindingSetOption"]}

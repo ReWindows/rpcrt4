@@ -1,12 +1,12 @@
-{"/rva":996936,"/size":0,"/vaddr":6443447880,"@id":"??_C@_0CK@NDGPAFGH@?7Out?5of?5memory?5?9?5can?8t?5print?5st@"}
-{"/rva":668488,"/size":116,"/vaddr":6443119432,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
-{"/rva":753232,"/size":48,"/vaddr":6443204176,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
+{"/rva":996920,"/size":0,"/vaddr":6443447864,"@id":"??_C@_0CK@NDGPAFGH@?7Out?5of?5memory?5?9?5can?8t?5print?5st@"}
+{"/rva":668904,"/size":116,"/vaddr":6443119848,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
+{"/rva":753648,"/size":48,"/vaddr":6443204592,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
 {"/rva":424576,"/size":0,"/vaddr":6442875520,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
 {"/rva":282928,"/size":144,"/vaddr":6442733872,"@id":"?DeleteCausalFlowEntry@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@H@Z"}
 {"/rva":392856,"/size":72,"/vaddr":6442843800,"@id":"?GetShutdownError@LRPC_CASSOCIATION@@QEAAJXZ"}
 {"/rva":63888,"/size":1184,"/vaddr":6442514832,"@id":"?Ndr64ComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":437984,"/size":0,"/vaddr":6442888928,"@id":"?NdrNoopComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":764940,"/size":100,"/vaddr":6443215884,"@id":"?RemoveRecursiveCall@LRPC_BINDING_HANDLE@@QEAAXH@Z"}
+{"/rva":765356,"/size":100,"/vaddr":6443216300,"@id":"?RemoveRecursiveCall@LRPC_BINDING_HANDLE@@QEAAXH@Z"}
 {"/rva":967712,"/size":0,"/vaddr":6443418656,"@id":"?pfnMarshallRoutines@@3QEBQ6APEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
 {"/procedure_size":310,"/rva":190032,"/size":310,"/vaddr":6442640976,"@id":"LRPC_SYSTEM_HANDLE_DATA::CleanupSystemHandles"}
 {"/procedure_size":337,"/rva":355344,"/size":337,"/vaddr":6442806288,"@id":"NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch"}
@@ -18,4 +18,5 @@
 {"/procedure_size":438,"/rva":328356,"/size":438,"/vaddr":6442779300,"@id":"RPC_SERVER::EnumerateAndCallEachInterface"}
 {"/rva":427152,"/size":128,"/vaddr":6442878096,"@id":"RpcProtseqVectorFreeW"}
 {"/rva":970408,"/size":0,"/vaddr":6443421352,"@id":"__imp_ResetEvent"}
-{"/rva":1104180,"/size":0,"/vaddr":6443555124,"@id":"fFirewallTableFullyInitialized"}
+{"/rva":1104196,"/size":0,"/vaddr":6443555140,"@id":"fFirewallTableFullyInitialized"}
+{"/rva":1103752,"/size":0,"/vaddr":6443554696,"@id":"g_wil_details_apiSubscribeFeatureStateChangeNotification"}

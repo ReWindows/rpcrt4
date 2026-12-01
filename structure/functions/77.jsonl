@@ -8,3 +8,4 @@
 {"@id":"MulNdrpInitializeContextFromProc","symbol_ids":["MulNdrpInitializeContextFromProc"]}
 {"@id":"NdrGetUserMarshalInfo","symbol_ids":["NdrGetUserMarshalInfo"]}
 {"@id":"NdrStubCall2$fin$1","symbol_ids":["NdrStubCall2$fin$1"]}
+{"@id":"wil_details_StagingConfig_Free","symbol_ids":["wil_details_StagingConfig_Free"]}
