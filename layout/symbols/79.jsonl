@@ -3,9 +3,9 @@
 {"/rva":88684,"/size":216,"/vaddr":6442539628,"@id":"?DeleteFlowsFromRequest@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_DELETE_FLOW_INFO@@K@Z"}
 {"/rva":232092,"/size":0,"/vaddr":6442683036,"@id":"?GetPackageLegCount@@YA?AW4PACKAGE_LEG_COUNT@@K@Z"}
 {"/rva":70048,"/size":0,"/vaddr":6442520992,"@id":"?InitializeEventIfNecessary@SWMRWaiter@@QEAAJXZ"}
-{"/rva":579120,"/size":0,"/vaddr":6443030064,"@id":"?InquireTransportType@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}
-{"/rva":579120,"/size":0,"/vaddr":6443030064,"@id":"?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"}
-{"/rva":850080,"/size":208,"/vaddr":6443301024,"@id":"?NdrpPipesInitialize32@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
+{"/rva":578976,"/size":0,"/vaddr":6443029920,"@id":"?InquireTransportType@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}
+{"/rva":578976,"/size":0,"/vaddr":6443029920,"@id":"?IsClientLocal@LRPC_SCALL@@UEAAJPEAI@Z"}
+{"/rva":850112,"/size":208,"/vaddr":6443301056,"@id":"?NdrpPipesInitialize32@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
 {"/rva":292252,"/size":164,"/vaddr":6442743196,"@id":"?PrepareForCallbackIfNecessary@LRPC_CASSOCIATION@@QEAAJXZ"}
 {"/rva":520992,"/size":144,"/vaddr":6442971936,"@id":"?RpcpErrorAddRecord@@YAXKJGKFKK@Z"}
 {"/rva":1076832,"/size":0,"/vaddr":6443527776,"@id":"?SecuritySupportLoaded@@3HA"}
@@ -14,7 +14,7 @@
 {"/procedure_size":187,"/rva":503844,"/size":187,"/vaddr":6442954788,"@id":"LRPC_BIND_CCALL::AttemptRetry"}
 {"/procedure_size":1056,"/rva":468560,"/size":1056,"/vaddr":6442919504,"@id":"Ndr64ConformantArrayMarshall"}
 {"/rva":407376,"/size":272,"/vaddr":6442858320,"@id":"NdrConformantArrayMarshall"}
-{"/rva":819152,"/size":80,"/vaddr":6443270096,"@id":"NdrProxySendReceive"}
+{"/rva":819184,"/size":80,"/vaddr":6443270128,"@id":"NdrProxySendReceive"}
 {"/rva":571816,"/size":104,"/vaddr":6443022760,"@id":"Template_q"}
 {"/rva":906096,"/size":0,"/vaddr":6443357040,"@id":"__imp_GetTickCount64"}
-{"/rva":1040464,"/size":0,"/vaddr":6443491408,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}
+{"/rva":1040504,"/size":0,"/vaddr":6443491448,"@id":"SspiCli_NULL_THUNK_DATA_DLB"}

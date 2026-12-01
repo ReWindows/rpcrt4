@@ -2,11 +2,11 @@
 {"/rva":943568,"/size":0,"/vaddr":6443394512,"@id":"??_C@_1CI@DMDKHNIO@?$AAA?$AAl?$AAg?$AAo?$AAr?$AAi?$AAt?$AAh?$AAm?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":547856,"/size":0,"/vaddr":6442998800,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
 {"/rva":568512,"/size":112,"/vaddr":6443019456,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
-{"/rva":743872,"/size":80,"/vaddr":6443194816,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
+{"/rva":743968,"/size":80,"/vaddr":6443194912,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":229536,"/size":16,"/vaddr":6442680480,"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/rva":505360,"/size":184,"/vaddr":6442956304,"@id":"?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":478172,"/size":68,"/vaddr":6442929116,"@id":"?NdrpHandleAllocate@@YAJPEAPEAX@Z"}
-{"/rva":792608,"/size":240,"/vaddr":6443243552,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
+{"/rva":792640,"/size":240,"/vaddr":6443243584,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
 {"/rva":563548,"/size":0,"/vaddr":6443014492,"@id":"?RpcpDuplicateAuthzContext@@YAJPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAU1@@Z"}
 {"/rva":501536,"/size":32,"/vaddr":6442952480,"@id":"?Size@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAKXZ"}
 {"/rva":30768,"/size":0,"/vaddr":6442481712,"@id":"?WS_CheckForShutdowns@@YAJPEAX@Z"}
@@ -21,7 +21,7 @@
 {"/procedure_size":631,"/rva":487520,"/size":631,"/vaddr":6442938464,"@id":"NdrpConformantVaryingArrayUnmarshall"}
 {"/procedure_size":379,"/rva":111120,"/size":379,"/vaddr":6442562064,"@id":"RPC_INTERFACE::DoSecurityCallbackHelper"}
 {"/rva":110496,"/size":472,"/vaddr":6442561440,"@id":"RpcServerInqCallAttributesW"}
-{"/rva":716736,"/size":320,"/vaddr":6443167680,"@id":"RpcServerUseProtseqIfExW"}
+{"/rva":716752,"/size":320,"/vaddr":6443167696,"@id":"RpcServerUseProtseqIfExW"}
 {"/procedure_size":350,"/rva":31696,"/size":350,"/vaddr":6442482640,"@id":"WS_SyncRecv"}
 {"/rva":906472,"/size":0,"/vaddr":6443357416,"@id":"__imp_GetSidSubAuthorityCount"}
 {"/rva":906040,"/size":0,"/vaddr":6443356984,"@id":"__imp_ReleaseSemaphore"}

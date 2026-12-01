@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":116044,"/size":392,"@id":"??0RPC_INTERFACE@@QEAA@PEAU_RPC_SERVER_INTERFACE@@PEAVRPC_SERVER@@IIIP6AJPEAX2@Z2PEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79512,"/size":456,"@id":"?ActuallySetupAddress@LRPC_ADDRESS@@AEAAJPEAGPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482544,"/size":176,"@id":"?AllocWrapper@@YAPEAX_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865152,"/size":96,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865184,"/size":96,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266044,"/size":316,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484192,"/size":192,"@id":"MesHandleFree"}

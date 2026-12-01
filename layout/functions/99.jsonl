@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":525680,"/size":65,"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":135168,"/size":1143,"@id":"?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292796,"/size":128,"@id":"?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713216,"/size":144,"@id":"I_RpcServerIsClientDisconnected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713232,"/size":144,"@id":"I_RpcServerIsClientDisconnected"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266944,"/size":736,"@id":"NdrUserMarshalUnmarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":902672,"/size":70,"@id":"`Ndr64StubWorker'::`1'::filt$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":901424,"/size":70,"@id":"`Ndr64StubWorker'::`1'::filt$2"}

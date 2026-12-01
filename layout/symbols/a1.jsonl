@@ -4,7 +4,7 @@
 {"/rva":978424,"/size":0,"/vaddr":6443429368,"@id":"??_C@_07PAFFAEFF@Linkage?$AA@"}
 {"/rva":175904,"/size":56,"/vaddr":6442626848,"@id":"??_GOSF_CCALL@@UEAAPEAXI@Z"}
 {"/rva":699896,"/size":116,"/vaddr":6443150840,"@id":"?AgeOldestCachedSContext@LRPC_SASSOCIATION@@AEAAXXZ"}
-{"/rva":797344,"/size":176,"/vaddr":6443248288,"@id":"?BindingCopy@SVR_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
+{"/rva":797376,"/size":176,"/vaddr":6443248320,"@id":"?BindingCopy@SVR_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
 {"/rva":146776,"/size":0,"/vaddr":6442597720,"@id":"?DeleteSecurityContext@SECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":830352,"/size":64,"/vaddr":6443281296,"@id":"?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":273816,"/size":0,"/vaddr":6442724760,"@id":"?FatalLookupErrorEncountered@EP_LOOKUP_DATA@@QEAAJXZ"}

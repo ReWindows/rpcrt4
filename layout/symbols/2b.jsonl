@@ -7,8 +7,8 @@
 {"/rva":203104,"/size":596,"/vaddr":6442654048,"@id":"?FindIdleConnection@OSF_CASSOCIATION@@QEAAPEAVOSF_CCONNECTION@@XZ"}
 {"/rva":450976,"/size":0,"/vaddr":6442901920,"@id":"?Ndr64UnionMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":18332,"/size":116,"/vaddr":6442469276,"@id":"?ResolveEndpointWithEpMapper@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/rva":793152,"/size":96,"/vaddr":6443244096,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":739936,"/size":52,"/vaddr":6443190880,"@id":"?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"}
+{"/rva":793184,"/size":96,"/vaddr":6443244128,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":740032,"/size":52,"/vaddr":6443190976,"@id":"?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"}
 {"/procedure_size":43,"/rva":563632,"/size":43,"/vaddr":6443014576,"@id":"BASE_CONNECTION::ReleasePartialReceiveQuotaIfNecessary"}
 {"/rva":914896,"/size":0,"/vaddr":6443365840,"@id":"RpcLegacyEvents"}
 {"/rva":527344,"/size":112,"/vaddr":6442978288,"@id":"RpcServerRegisterAuthInfoW"}

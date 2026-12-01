@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":723392,"/size":88,"@id":"?CalculateSendLength@OSF_CCALL@@AEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723488,"/size":88,"@id":"?CalculateSendLength@OSF_CCALL@@AEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347712,"/size":368,"@id":"?FreeReservedNotificationInfo@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95968,"/size":16,"@id":"?InquireProcNum@LRPC_SCALL@@UEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":536424,"/size":171,"@id":"?Ndr64pCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}

@@ -6,10 +6,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":707772,"/size":148,"@id":"?NewPipeCallIdSeen@LRPC_PIPE_HISTORY_INFORMATION@@QEAAH_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524992,"/size":80,"@id":"?RpcpPurgeAndSetEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547516,"/size":216,"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770788,"/size":108,"@id":"?SqmCallRecvNdr@@YAXHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770820,"/size":108,"@id":"?SqmCallRecvNdr@@YAXHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494512,"/size":156,"@id":"NdrDllGetClassObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498336,"/size":48,"@id":"NdrServerCall2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":825880,"/size":136,"@id":"NdrpInitArrayInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714672,"/size":96,"@id":"RpcRevertContainerImpersonation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":871332,"/size":128,"@id":"Template_xqb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714688,"/size":96,"@id":"RpcRevertContainerImpersonation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871364,"/size":128,"@id":"Template_xqb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576224,"/size":32,"@id":"__imp_load_FreeAddrInfoW"}

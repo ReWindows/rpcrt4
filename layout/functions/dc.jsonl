@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":871620,"/size":184,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871652,"/size":184,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478420,"/size":210,"@id":"?ConvertToExclusive@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227312,"/size":112,"@id":"?DecrementPeriodicGarbageCollectItems@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786832,"/size":128,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786864,"/size":128,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331552,"/size":80,"@id":"?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694980,"/size":120,"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54836,"/size":312,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267680,"/size":144,"@id":"I_RpcBindingIsClientLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842368,"/size":48,"@id":"RpcSmEnableAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":711144,"/size":172,"@id":"Template_ccxxx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842400,"/size":48,"@id":"RpcSmEnableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711160,"/size":172,"@id":"Template_ccxxx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578692,"/size":28,"@id":"wcscmp"}

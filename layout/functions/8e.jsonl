@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":217264,"/size":44,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96336,"/size":106,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235872,"/size":80,"@id":"NdrFreeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714464,"/size":48,"@id":"RpcMgmtWaitServerListen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714480,"/size":48,"@id":"RpcMgmtWaitServerListen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573712,"/size":32,"@id":"__imp_load_ntohs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580896,"/size":52,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
