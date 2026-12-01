@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22180,"/size":152,"@id":"?DoesBindingForInterfaceExist@OSF_CASSOCIATION@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14200,"/size":52,"@id":"?FreeBufferDo@OSF_CCALL@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137856,"/size":16,"@id":"?IsSyncCall@LRPC_SCALL@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701496,"/size":200,"@id":"?KillPipe@LRPC_S_OUT_PIPE@@QEAAXJHPEAVLRPC_S_KILL_PIPE_OUTPUT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868624,"/size":157,"@id":"?Ndr64MesTypeFree@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":332160,"/size":239,"@id":"?NdrFullPointerQueryRefId@@YAHPEAU_FULL_PTR_XLAT_TABLES@@KEPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760760,"/size":92,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAD@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823152,"/size":96,"@id":"NdrGetDcomProtocolVersion"}
-{"/cfg_edges":[],"/instructions":[],"/rva":514896,"/size":32,"@id":"__imp_load_SeciFreeCallContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858386,"/size":70,"@id":"`NdrpReadPipeElementsFromBuffer'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701112,"/size":200,"@id":"?KillPipe@LRPC_S_OUT_PIPE@@QEAAXJHPEAVLRPC_S_KILL_PIPE_OUTPUT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868144,"/size":157,"@id":"?Ndr64MesTypeFree@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333760,"/size":239,"@id":"?NdrFullPointerQueryRefId@@YAHPEAU_FULL_PTR_XLAT_TABLES@@KEPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760488,"/size":92,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822704,"/size":96,"@id":"NdrGetDcomProtocolVersion"}
+{"/cfg_edges":[],"/instructions":[],"/rva":516592,"/size":32,"@id":"__imp_load_SeciFreeCallContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857906,"/size":70,"@id":"`NdrpReadPipeElementsFromBuffer'::`1'::fin$0"}
