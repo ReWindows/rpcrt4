@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":453760,"/size":176,"@id":"I_RpcFilterDCOMActivation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729744,"/size":32,"@id":"RpcErrorResetEnumeration"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187616,"/size":48,"@id":"RpcServerUseProtseqEpExW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688248,"/size":160,"@id":"Template_zq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688264,"/size":160,"@id":"Template_zq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401184,"/size":64,"@id":"UuidFromStringW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503840,"/size":16,"@id":"_guard_dispatch_icall_nop"}
