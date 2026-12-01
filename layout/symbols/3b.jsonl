@@ -10,6 +10,7 @@
 {"/rva":91372,"/size":0,"/vaddr":6442542316,"@id":"?UnpickleEEInfoFromFault@LRPC_CASSOCIATION@@QEAAPEAUtagExtendedErrorInfo@@PEAU_LRPC_FAULT_MESSAGE@@@Z"}
 {"/rva":754940,"/size":264,"/vaddr":6443205884,"@id":"?UnregisterWithHandleLastIo@CLIENT_IO_PROVIDER@@QEAAHPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@H@Z"}
 {"/procedure_size":449,"/rva":408096,"/size":449,"/vaddr":6442859040,"@id":"COMMON_TowerExplode"}
+{"/rva":1057248,"/size":0,"/vaddr":6443508192,"@id":"Feature_1775978813__private_reporting"}
 {"/procedure_size":401,"/rva":56756,"/size":401,"/vaddr":6442507700,"@id":"LRPC_SYSTEM_HANDLE_DATA::AddSystemHandle"}
 {"/procedure_size":701,"/rva":343376,"/size":701,"/vaddr":6442794320,"@id":"Ndr64ConformantVaryingArrayMarshall"}
 {"/rva":93472,"/size":84,"/vaddr":6442544416,"@id":"RpcErrorGetNextRecord"}

@@ -17,6 +17,7 @@
 {"/rva":419064,"/size":272,"/vaddr":6442870008,"@id":"?wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState@@YA?ATwil_details_FeatureStateCache@@PEAT1@T1@PEBUwil_details_FeatureDescriptor@@@Z"}
 {"/procedure_size":237,"/rva":47820,"/size":237,"/vaddr":6442498764,"@id":"CO_SubmitSyncRead"}
 {"/rva":94336,"/size":128,"/vaddr":6442545280,"@id":"CreateProxyFromTypeInfo"}
+{"/rva":947592,"/size":0,"/vaddr":6443398536,"@id":"Feature_1775978813_logged_traits"}
 {"/procedure_size":42,"/rva":84488,"/size":42,"/vaddr":6442535432,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Find"}
 {"/rva":413100,"/size":84,"/vaddr":6442864044,"@id":"IsRemoteWinRTActivationPresent"}
 {"/procedure_size":874,"/rva":257072,"/size":874,"/vaddr":6442708016,"@id":"LRPC_BASE_CCALL::InitializeRequestAndAttributes"}

@@ -2,6 +2,7 @@
 {"/rva":140468,"/size":136,"/vaddr":6442591412,"@id":"??0LRPC_SCAUSAL_FLOW@@QEAA@_K@Z"}
 {"/rva":946840,"/size":0,"/vaddr":6443397784,"@id":"??_C@_1DE@FBCAIKBG@?$AAe?$AAx?$AAt?$AA?9?$AAm?$AAs?$AA?9?$AAw?$AAi?$AAn?$AA?9?$AAr?$AAp?$AAc?$AA?9@"}
 {"/rva":966296,"/size":0,"/vaddr":6443417240,"@id":"??_C@_1M@JPPBOKCJ@?$AAP?$AAo?$AAr?$AAt?$AAs@"}
+{"/rva":417528,"/size":104,"/vaddr":6442868472,"@id":"?Feature_1775978813__private_IsEnabled@@YAHXZ"}
 {"/rva":140100,"/size":0,"/vaddr":6442591044,"@id":"?FindOrCreateCausalFlow@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCAUSAL_FLOW@@_KHHH@Z"}
 {"/rva":379776,"/size":32,"/vaddr":6442830720,"@id":"?GetPresentationContext@LRPC_CCALL@@EEAAHXZ"}
 {"/rva":732912,"/size":280,"/vaddr":6443183856,"@id":"?HandleCancelMessage@LRPC_BASE_CCALL@@UEAAXH@Z"}
