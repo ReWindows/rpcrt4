@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 16 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 17 member(s).
 class SCALL {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddToActiveContextHandles@SCALL@@QEAAJPEAVServerContextHandle@@@Z
+    long AddToActiveContextHandles(ServerContextHandle *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompleteAsyncSecurityCallback@SCALL@@QEAAXJ@Z
     void CompleteAsyncSecurityCallback(long);

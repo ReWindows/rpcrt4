@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 10 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 9 member(s).
 class LRPC_CLIENT_IO {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FullReinitSync@LRPC_CLIENT_IO@@QEAAXXZ
     void FullReinitSync();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetRole@LRPC_CLIENT_IO@@QEAA?AW4tagLrpcClientIoRoles@@XZ
-    int GetRole();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InvokeCallback@LRPC_CLIENT_IO@@QEAAXXZ
     void InvokeCallback();

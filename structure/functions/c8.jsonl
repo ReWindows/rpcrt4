@@ -1,4 +1,3 @@
-{"@id":"?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ","symbol_ids":["?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ"]}
 {"@id":"?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ","symbol_ids":["?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ"]}
 {"@id":"?GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z","symbol_ids":["?GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"]}
 {"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z","symbol_ids":["?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"]}
@@ -10,6 +9,5 @@
 {"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ","symbol_ids":["?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"]}
 {"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z","symbol_ids":["?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z","NdrNsGetBuffer","NdrNsSendReceive","NdrpNsSendReceive"]}
 {"@id":"NdrConformantStructMemorySize","symbol_ids":["NdrConformantStructMemorySize"]}
-{"@id":"Template_jjqqqb","symbol_ids":["Template_jjqqqb"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}
 {"@id":"__imp_load_AuthziLogAuditEvent","symbol_ids":["__imp_load_AuthziLogAuditEvent"]}

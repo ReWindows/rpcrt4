@@ -1,6 +1,6 @@
 {"@id":"??1LRPC_SCALL@@UEAA@XZ","symbol_ids":["??1LRPC_SCALL@@UEAA@XZ"]}
 {"@id":"??_GRPC_THREAD_POOL_ALPC@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_THREAD_POOL_ALPC@@QEAAPEAXI@Z"]}
-{"@id":"?CompareAuthIdentity@@YAHPEAX0@Z","symbol_ids":["?CompareAuthIdentity@@YAHPEAX0@Z","CompareAuthIdentity"]}
+{"@id":"?CompareAuthIdentity@@YAHPEAX0@Z","symbol_ids":["?CompareAuthIdentity@@YAHPEAX0@Z"]}
 {"@id":"?GetAuthenticationLevel@BINDING_HANDLE@@QEAAKXZ","symbol_ids":["?GetAuthenticationLevel@BINDING_HANDLE@@QEAAKXZ"]}
 {"@id":"?Ndr64UserMarshallPointeeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXE@Z","symbol_ids":["?Ndr64UserMarshallPointeeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXE@Z","Ndr64UserMarshallPointeeMemorySize"]}
 {"@id":"?NdrpComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpComplexArrayBufferSize"]}

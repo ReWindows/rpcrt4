@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 34 member(s).
 class LRPC_BASE_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -91,6 +91,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SubmitResolveEndpointRequest@LRPC_BASE_BINDING_HANDLE@@QEAAJHPEAUCLIENT_AUTH_INFO@@PEAVRPC_UUID@@PEAU_RPC_CLIENT_INTERFACE@@KPEAPEAG@Z
     long SubmitResolveEndpointRequest(int, CLIENT_AUTH_INFO *, RPC_UUID *, _RPC_CLIENT_INTERFACE *, unsigned long, unsigned short * *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1LRPC_BASE_BINDING_HANDLE@@UEAA@XZ
+    virtual ~LRPC_BASE_BINDING_HANDLE();
 protected:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCachedCall@LRPC_BASE_BINDING_HANDLE@@IEAAPEAVLRPC_BASE_CCALL@@W4_LrpcCachedCallTypes@@@Z

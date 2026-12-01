@@ -11,6 +11,6 @@
 {"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z","symbol_ids":["?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"]}
 {"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z","symbol_ids":["?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"]}
 {"@id":"?Next@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAPEAVLRPC_SCAUSAL_FLOW@@E@Z","symbol_ids":["?Next@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAPEAVLRPC_SCAUSAL_FLOW@@E@Z"]}
-{"@id":"?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z","symbol_ids":["?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z","OSF_CCONNECTION::ProcessReceiveComplete"]}
+{"@id":"?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z","symbol_ids":["?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z"]}
 {"@id":"?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z","symbol_ids":["?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z"]}
 {"@id":"__imp_load_WSASend","symbol_ids":["__imp_load_WSASend"]}

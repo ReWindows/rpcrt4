@@ -1,3 +1,4 @@
+{"@id":"??1LRPC_BASE_BINDING_HANDLE@@UEAA@XZ","symbol_ids":["??1LRPC_BASE_BINDING_HANDLE@@UEAA@XZ"]}
 {"@id":"?CompleteOnePart@CLIENT_IO_PROVIDER@@QEAAXXZ","symbol_ids":["?CompleteOnePart@CLIENT_IO_PROVIDER@@QEAAXXZ","CLIENT_IO_PROVIDER::CompleteOnePart"]}
 {"@id":"?GetWireIdForSnego@SECURITY_CONTEXT@@QEAAJPEAK@Z","symbol_ids":["?GetWireIdForSnego@SECURITY_CONTEXT@@QEAAJPEAK@Z","SECURITY_CONTEXT::GetWireIdForSnego"]}
 {"@id":"?IsSupportedHttpTransAuthInfo@CLIENT_AUTH_INFO@@QEBAHPEBU1@@Z","symbol_ids":["?IsSupportedHttpTransAuthInfo@CLIENT_AUTH_INFO@@QEBAHPEBU1@@Z","CLIENT_AUTH_INFO::IsSupportedHttpTransAuthInfo"]}

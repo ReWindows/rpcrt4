@@ -9,5 +9,4 @@
 {"@id":"NdrProxyFreeBuffer","symbol_ids":["NdrProxyFreeBuffer"]}
 {"@id":"NdrSimpleStructUnmarshall","symbol_ids":["NdrSimpleStructUnmarshall"]}
 {"@id":"RpcBindingInqAuthClientExA","symbol_ids":["RpcBindingInqAuthClientExA"]}
-{"@id":"Template_zzzqqq","symbol_ids":["Template_zzzqqq"]}
 {"@id":"`Ndr64pEnquePointerBufferSize'::`1'::fin$0","symbol_ids":["`Ndr64pEnquePointerBufferSize'::`1'::fin$0"]}

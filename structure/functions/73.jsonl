@@ -6,7 +6,7 @@
 {"@id":"?IoCompleted@LRPC_CASSOCIATION@@QEAAXPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z","symbol_ids":["?IoCompleted@LRPC_CASSOCIATION@@QEAAXPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z","LRPC_CASSOCIATION::IoCompleted"]}
 {"@id":"?IsServerNullSession@SECURITY_CONTEXT@@QEAAHXZ","symbol_ids":["?IsServerNullSession@SECURITY_CONTEXT@@QEAAHXZ"]}
 {"@id":"?IssueCallStatusChangeNotification@SCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z","symbol_ids":["?IssueCallStatusChangeNotification@SCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z","SCALL::IssueCallStatusChangeNotification"]}
-{"@id":"?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64SystemHandleMarshall"]}
 {"@id":"?Ndr64UserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","symbol_ids":["?Ndr64UserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","Ndr64UserMarshalMarshall"]}
 {"@id":"?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z","symbol_ids":["?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z","NdrpPointerUnmarshall"]}
 {"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","symbol_ids":["?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"]}

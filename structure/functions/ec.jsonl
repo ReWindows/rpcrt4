@@ -1,8 +1,8 @@
 {"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z","symbol_ids":["?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"]}
 {"@id":"?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z","symbol_ids":["?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z"]}
 {"@id":"DceErrorInqTextW","symbol_ids":["DceErrorInqTextW"]}
+{"@id":"McTemplateU0zqzzjq","symbol_ids":["McTemplateU0zqzzjq"]}
 {"@id":"NdrMesTypeEncode","symbol_ids":["NdrMesTypeEncode"]}
 {"@id":"NdrPointerMemorySize","symbol_ids":["NdrPointerMemorySize"]}
 {"@id":"RpcBindingFree","symbol_ids":["RpcBindingFree"]}
-{"@id":"__guard_ss_verify_failure","symbol_ids":["__guard_ss_verify_failure"]}
 {"@id":"`Ndr64EnquePointeeFree'::`1'::fin$0","symbol_ids":["`Ndr64EnquePointeeFree'::`1'::fin$0"]}

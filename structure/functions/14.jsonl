@@ -1,5 +1,5 @@
 {"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z","symbol_ids":["?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z","CellHeap::AllocateCell"]}
-{"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z","symbol_ids":["?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"]}
+{"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z","symbol_ids":["?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z","CancelResolve"]}
 {"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ","symbol_ids":["?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"]}
 {"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z","symbol_ids":["?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"]}
 {"@id":"?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z","symbol_ids":["?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z","CCALL::IssueNotificationEntry"]}

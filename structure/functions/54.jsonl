@@ -1,7 +1,7 @@
-{"@id":"?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z","symbol_ids":["?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z"]}
+{"@id":"?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z","symbol_ids":["?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z","LRPC_CCALL::HandleCancelMessage"]}
 {"@id":"?InitializeServerDLL@@YAHXZ","symbol_ids":["?InitializeServerDLL@@YAHXZ"]}
 {"@id":"?LoadRpcShim@@YAJXZ","symbol_ids":["?LoadRpcShim@@YAJXZ"]}
-{"@id":"?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z","symbol_ids":["?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"]}
+{"@id":"?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z","symbol_ids":["?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z","Ndr64ExplicitBindHandleMgr"]}
 {"@id":"?Ndr64pPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z","symbol_ids":["?Ndr64pPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"]}
 {"@id":"?NotifyBHStateChange@LRPC_BIND_CCALL@@QEAAJW4tagLrpcBHStates@@PEAPEAVLRPC_CASSOCIATION@@@Z","symbol_ids":["?NotifyBHStateChange@LRPC_BIND_CCALL@@QEAAJW4tagLrpcBHStates@@PEAPEAVLRPC_CASSOCIATION@@@Z","LRPC_BIND_CCALL::NotifyBHStateChange"]}
 {"@id":"?ReadPackageLegInfo@@YAHXZ","symbol_ids":["?ReadPackageLegInfo@@YAHXZ"]}

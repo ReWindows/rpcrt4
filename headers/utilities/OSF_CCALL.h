@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 71 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 70 member(s).
 class OSF_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -70,9 +70,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ
     int IsAsyncPipeCallBeforePull();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ
-    int IsAsyncPipeCallBeforePush();
     // Category: Method | Source: PDB Internal
     // Symbol: ?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long NegotiateTransferSyntax(_RPC_MESSAGE *);

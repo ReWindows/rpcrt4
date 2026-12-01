@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 5 member(s).
 class LPC_NORMALIZED_SID {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,6 +10,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z
     long IterateAndVerify(LPC_NORMALIZED_SID *, LRPC_CASSOCIATION *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PrepareIteration@LPC_NORMALIZED_SID@@QEAAJHPEAVLRPC_CLIENT_IO@@K@Z
+    long PrepareIteration(int, LRPC_CLIENT_IO *, unsigned long);
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeOldSid@LPC_NORMALIZED_SID@@AEAAXXZ

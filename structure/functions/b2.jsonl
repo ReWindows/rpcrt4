@@ -10,6 +10,5 @@
 {"@id":"I_RpcServerUseProtseqEp2A","symbol_ids":["I_RpcServerUseProtseqEp2A"]}
 {"@id":"I_RpcSetSystemHandle","symbol_ids":["I_RpcSetSystemHandle"]}
 {"@id":"NdrDcomAsyncClientCall","symbol_ids":["NdrDcomAsyncClientCall"]}
-{"@id":"Template_zz","symbol_ids":["Template_zz"]}
 {"@id":"VerifyFloorLHSAndRHS","symbol_ids":["VerifyFloorLHSAndRHS"]}
 {"@id":"`EP_LOOKUP_DATA::LookupNextChunk'::`1'::filt$0","symbol_ids":["`EP_LOOKUP_DATA::LookupNextChunk'::`1'::filt$0"]}

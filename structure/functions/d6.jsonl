@@ -1,4 +1,3 @@
-{"@id":"??2@YAPEAX_K@Z","symbol_ids":["??2@YAPEAX_K@Z"]}
 {"@id":"?ActivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXH@Z","symbol_ids":["?ActivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXH@Z","RPC_SERVER::ActivateInterfaceGroup"]}
 {"@id":"?FindAndAddRefContextHandle@@YAPEAVServerContextHandle@@PEAVContextCollection@@PEAVWIRE_CONTEXT@@PEAXPEAH@Z","symbol_ids":["?FindAndAddRefContextHandle@@YAPEAVServerContextHandle@@PEAVContextCollection@@PEAVWIRE_CONTEXT@@PEAXPEAH@Z"]}
 {"@id":"?GetCurrentUserSid@@YAJPEAPEAX@Z","symbol_ids":["?GetCurrentUserSid@@YAJPEAPEAX@Z","GetCurrentUserSid"]}
