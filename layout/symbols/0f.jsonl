@@ -19,4 +19,4 @@
 {"/rva":1126488,"/size":0,"/vaddr":6443577432,"@id":"__imp_SspiDecryptAuthIdentity"}
 {"/rva":942040,"/size":0,"/vaddr":6443392984,"@id":"__imp__wcslwr"}
 {"/rva":497104,"/size":32,"/vaddr":6442948048,"@id":"__imp_load_LookupAccountSidLocalW"}
-{"/procedure_size":51,"/rva":791163,"/size":51,"/vaddr":6443242107,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0"}
+{"/procedure_size":51,"/rva":791243,"/size":51,"/vaddr":6443242187,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0"}

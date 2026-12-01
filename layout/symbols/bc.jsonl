@@ -13,7 +13,7 @@
 {"/rva":768728,"/size":208,"/vaddr":6443219672,"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"}
 {"/rva":412008,"/size":0,"/vaddr":6442862952,"@id":"?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z"}
 {"/procedure_size":212,"/rva":295072,"/size":212,"/vaddr":6442746016,"@id":"LRPC_CASSOCIATION::AllocateCall#1"}
-{"/rva":796352,"/size":80,"/vaddr":6443247296,"@id":"NdrProxyFreeBuffer"}
+{"/rva":796432,"/size":80,"/vaddr":6443247376,"@id":"NdrProxyFreeBuffer"}
 {"/rva":104688,"/size":304,"/vaddr":6442555632,"@id":"NdrSimpleStructUnmarshall"}
 {"/rva":452432,"/size":144,"/vaddr":6442903376,"@id":"RpcBindingInqAuthClientExA"}
 {"/rva":964768,"/size":0,"/vaddr":6443415712,"@id":"RpcHttpLogEventStopEvent"}

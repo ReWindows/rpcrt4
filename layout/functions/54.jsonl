@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":705672,"/size":1500,"@id":"?SendHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358784,"/size":38,"@id":"?SingleThreadedAddReference@REFERENCED_OBJECT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305680,"/size":112,"@id":"?StringCopyEscapeCharacters@@YAPEAGPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504432,"/size":16,"@id":"AcceptSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504400,"/size":16,"@id":"AcceptSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496176,"/size":24,"@id":"SwapTokenFromTransportIfNecessary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808265,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808345,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

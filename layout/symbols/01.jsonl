@@ -5,7 +5,7 @@
 {"/rva":472536,"/size":0,"/vaddr":6442923480,"@id":"?IsSupportedHttpTransAuthInfo@CLIENT_AUTH_INFO@@QEBAHPEBU1@@Z"}
 {"/rva":38876,"/size":0,"/vaddr":6442489820,"@id":"?Ndr64pSimpleTypeToExprValue@@YA_JEPEAE@Z"}
 {"/rva":780768,"/size":0,"/vaddr":6443231712,"@id":"?NdrFullPointerInsertRefId@@YAXPEAU_FULL_PTR_XLAT_TABLES@@KPEAXPEAE@Z"}
-{"/rva":811520,"/size":112,"/vaddr":6443262464,"@id":"?NdrPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":811600,"/size":112,"/vaddr":6443262544,"@id":"?NdrPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":389324,"/size":0,"/vaddr":6442840268,"@id":"?NdrReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@KH@Z"}
 {"/rva":726776,"/size":240,"/vaddr":6443177720,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAD0G@Z"}
 {"/rva":179340,"/size":0,"/vaddr":6442630284,"@id":"?RpcpLoadExtensionDll@@YAJW4RPC_EXTENSION_POINT_TYPE@@PEBGPEAXPEAPEAVDLL@@@Z"}

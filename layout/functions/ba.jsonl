@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":658156,"/size":112,"@id":"??0LRPC_FAST_BIND_CCALL@@QEAA@PEAJPEAVLRPC_FAST_BINDING_HANDLE@@HKPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":789632,"/size":28,"@id":"?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789712,"/size":28,"@id":"?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379768,"/size":88,"@id":"?DuplicateSID@@YAPEAXQEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394236,"/size":103,"@id":"?Free@BCache2@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721540,"/size":28,"@id":"?FwEpProtseq@@YAPEAGPEAU_FwEp@@@Z"}
@@ -7,11 +7,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37696,"/size":608,"@id":"?Ndr64ConformantStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850568,"/size":72,"@id":"?Ndr64pAreFullPointerFormatsEquivalent@@YAEPEBX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125792,"/size":282,"@id":"?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828836,"/size":752,"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828916,"/size":752,"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465616,"/size":80,"@id":"?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253232,"/size":112,"@id":"I_RpcBindingInqDynamicEndpointW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":19040,"/size":448,"@id":"NdrMesTypeDecode3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16144,"/size":192,"@id":"RpcEpRegisterNoReplaceA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315840,"/size":144,"@id":"RpcRevertToSelfEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497776,"/size":32,"@id":"__imp_load_SspiCompareAuthIdentities"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827698,"/size":57,"@id":"`NdrpAsyncHandlePipeError'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827778,"/size":57,"@id":"`NdrpAsyncHandlePipeError'::`1'::filt$0"}

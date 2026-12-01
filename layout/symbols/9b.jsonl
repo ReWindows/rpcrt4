@@ -3,7 +3,7 @@
 {"/rva":697152,"/size":28,"/vaddr":6443148096,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
 {"/rva":447760,"/size":40,"/vaddr":6442898704,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
 {"/rva":17144,"/size":0,"/vaddr":6442468088,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":504272,"/size":16,"/vaddr":6442955216,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/rva":504240,"/size":16,"/vaddr":6442955184,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/procedure_size":168,"/rva":448700,"/size":168,"/vaddr":6442899644,"@id":"GetSelectiveBindingSettings"}
 {"/rva":681440,"/size":64,"/vaddr":6443132384,"@id":"I_RpcSessionStrictContextHandle"}
 {"/procedure_size":888,"/rva":350576,"/size":888,"/vaddr":6442801520,"@id":"LRPC_CCALL::LRPC_CCALL"}

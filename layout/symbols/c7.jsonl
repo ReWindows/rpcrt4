@@ -3,12 +3,12 @@
 {"/rva":711424,"/size":744,"/vaddr":6443162368,"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z"}
 {"/rva":478360,"/size":56,"/vaddr":6442929304,"@id":"?EnterBufApiPartial@@YAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":460724,"/size":0,"/vaddr":6442911668,"@id":"?GetDceInfo@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAK@Z"}
-{"/rva":504208,"/size":0,"/vaddr":6442955152,"@id":"?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"}
+{"/rva":503984,"/size":0,"/vaddr":6442954928,"@id":"?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"}
 {"/rva":466952,"/size":0,"/vaddr":6442917896,"@id":"?InitializeCellHeap@@YAJXZ"}
-{"/rva":504464,"/size":0,"/vaddr":6442955408,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
+{"/rva":504496,"/size":0,"/vaddr":6442955440,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/rva":188580,"/size":92,"/vaddr":6442639524,"@id":"?NDRSConvertUserContextToContextHandle@@YAPEAVServerContextHandle@@PEAVSCALL@@PEAX@Z"}
 {"/rva":25440,"/size":1040,"/vaddr":6442476384,"@id":"?Ndr64ConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":817552,"/size":224,"/vaddr":6443268496,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
+{"/rva":817632,"/size":224,"/vaddr":6443268576,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
 {"/rva":704416,"/size":308,"/vaddr":6443155360,"@id":"?SendAlterContextPDU@OSF_CCALL@@AEAAJXZ"}
 {"/rva":378928,"/size":56,"/vaddr":6442829872,"@id":"I_RpcServerGetAssociationID"}
 {"/rva":710032,"/size":96,"/vaddr":6443160976,"@id":"I_RpcTransGetRdrData"}
@@ -16,7 +16,7 @@
 {"/procedure_size":745,"/rva":320240,"/size":745,"/vaddr":6442771184,"@id":"LRPC_BINDING_HANDLE::LRPC_BINDING_HANDLE"}
 {"/procedure_size":417,"/rva":307744,"/size":417,"/vaddr":6442758688,"@id":"LrpcIoComplete"}
 {"/rva":879696,"/size":16,"/vaddr":6443330640,"@id":"Ndr64AsyncServerCallAll"}
-{"/rva":792992,"/size":256,"/vaddr":6443243936,"@id":"NdrEncapsulatedUnionUnmarshall"}
+{"/rva":793072,"/size":256,"/vaddr":6443244016,"@id":"NdrEncapsulatedUnionUnmarshall"}
 {"/procedure_size":63,"/rva":505888,"/size":63,"/vaddr":6442956832,"@id":"NdrMesTypeAlignSize2$fin$0"}
 {"/rva":148528,"/size":304,"/vaddr":6442599472,"@id":"NdrVaryingArrayBufferSize"}
 {"/procedure_size":141,"/rva":208076,"/size":141,"/vaddr":6442659020,"@id":"RPCP_INTERFACE_GROUP::BeginActivity"}
