@@ -1,14 +1,14 @@
 {"/rva":983200,"/size":0,"/vaddr":6443434144,"@id":"??_C@_0HC@NPLICNLI@RPC?3?5To?5determine?5the?5symbolic?5@"}
-{"/rva":752992,"/size":56,"/vaddr":6443203936,"@id":"??_GLRPC_FAST_CCALL_AVRF@@UEAAPEAXI@Z"}
-{"/rva":434560,"/size":0,"/vaddr":6442885504,"@id":"?AbortAsyncCall@CALL@@UEAAJK@Z"}
-{"/rva":315344,"/size":0,"/vaddr":6442766288,"@id":"?FindOrCreateInterfaceInternal@RPC_SERVER@@AEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAJPEAHPEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":841704,"/size":136,"/vaddr":6443292648,"@id":"?NdrpStringStructLen@@YAJPEAEJ@Z"}
-{"/rva":284696,"/size":0,"/vaddr":6442735640,"@id":"?UuidGetValues@@YAJPEAU_UUID_CACHED_VALUES_STRUCT@@PECE@Z"}
+{"/rva":752736,"/size":56,"/vaddr":6443203680,"@id":"??_GLRPC_FAST_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":434304,"/size":0,"/vaddr":6442885248,"@id":"?AbortAsyncCall@CALL@@UEAAJK@Z"}
+{"/rva":315056,"/size":0,"/vaddr":6442766000,"@id":"?FindOrCreateInterfaceInternal@RPC_SERVER@@AEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAJPEAHPEAVRPCP_INTERFACE_GROUP@@@Z"}
+{"/rva":841448,"/size":136,"/vaddr":6443292392,"@id":"?NdrpStringStructLen@@YAJPEAEJ@Z"}
+{"/rva":284408,"/size":0,"/vaddr":6442735352,"@id":"?UuidGetValues@@YAJPEAU_UUID_CACHED_VALUES_STRUCT@@PECE@Z"}
 {"/rva":1089012,"/size":0,"/vaddr":6443539956,"@id":"?gNumberOfProcessors@@3IA"}
-{"/rva":795088,"/size":112,"/vaddr":6443246032,"@id":"NDRSContextMarshall"}
+{"/rva":794832,"/size":112,"/vaddr":6443245776,"@id":"NDRSContextMarshall"}
 {"/procedure_size":190,"/rva":899616,"/size":190,"/vaddr":6443350560,"@id":"Ndr64ClearOutParameters"}
 {"/procedure_size":160,"/rva":899924,"/size":160,"/vaddr":6443350868,"@id":"Ndr64pAsyncAbortCall"}
-{"/rva":804304,"/size":64,"/vaddr":6443255248,"@id":"NdrContextHandleSize"}
+{"/rva":804048,"/size":64,"/vaddr":6443254992,"@id":"NdrContextHandleSize"}
 {"/rva":13504,"/size":80,"/vaddr":6442464448,"@id":"NdrServerCallNdr64"}
 {"/rva":19264,"/size":176,"/vaddr":6442470208,"@id":"NdrUserMarshalMemorySize"}
 {"/procedure_size":138,"/rva":27848,"/size":138,"/vaddr":6442478792,"@id":"NdrpValidateComputeConformanceValue"}
@@ -16,4 +16,4 @@
 {"/rva":958288,"/size":0,"/vaddr":6443409232,"@id":"__imp_InitializeSecurityDescriptor"}
 {"/rva":959600,"/size":0,"/vaddr":6443410544,"@id":"__imp_RtlCreateSecurityDescriptor"}
 {"/rva":958424,"/size":0,"/vaddr":6443409368,"@id":"__imp_RtlSetBits"}
-{"/rva":482964,"/size":18,"/vaddr":6442933908,"@id":"__imp_load_AuthziInitializeAuditEventType"}
+{"/rva":482708,"/size":18,"/vaddr":6442933652,"@id":"__imp_load_AuthziInitializeAuditEventType"}
