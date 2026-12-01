@@ -1,8 +1,8 @@
-{"/rva":498160,"/size":0,"/vaddr":6442949104,"@id":"?CheckCompletionListUsage@RPC_ADDRESS@@UEAAXXZ"}
-{"/rva":756224,"/size":40,"/vaddr":6443207168,"@id":"?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
+{"/rva":498176,"/size":0,"/vaddr":6442949120,"@id":"?CheckCompletionListUsage@RPC_ADDRESS@@UEAAXXZ"}
+{"/rva":756256,"/size":40,"/vaddr":6443207200,"@id":"?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
 {"/rva":365064,"/size":0,"/vaddr":6442816008,"@id":"?InsertView@LRPC_VIEW_CACHE_BASE@@IEAAXPEAVLRPC_CACHED_VIEW_BASE@@K@Z"}
-{"/rva":873132,"/size":68,"/vaddr":6443324076,"@id":"?Lock@KASettings@@QEAAXXZ"}
-{"/rva":818048,"/size":136,"/vaddr":6443268992,"@id":"?MachineAccountRetryFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/rva":873164,"/size":68,"/vaddr":6443324108,"@id":"?Lock@KASettings@@QEAAXXZ"}
+{"/rva":818080,"/size":136,"/vaddr":6443269024,"@id":"?MachineAccountRetryFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/rva":296720,"/size":0,"/vaddr":6442747664,"@id":"?Ndr64ConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":301472,"/size":0,"/vaddr":6442752416,"@id":"?Ndr64ConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":918108,"/size":0,"/vaddr":6443369052,"@id":"?Ndr64GetBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@K@Z"}
@@ -11,7 +11,7 @@
 {"/rva":41728,"/size":0,"/vaddr":6442492672,"@id":"?OpenAddressChangeRequestSocket@TransportProtocol@@AEAAHH@Z"}
 {"/rva":363760,"/size":140,"/vaddr":6442814704,"@id":"?RemoveFromAddressDictionary@LRPC_SASSOCIATION@@QEAAXXZ"}
 {"/rva":1113544,"/size":0,"/vaddr":6443564488,"@id":"?hRpcHeap@@3PEAXEA"}
-{"/procedure_size":161,"/rva":469624,"/size":161,"/vaddr":6442920568,"@id":"AlpcSendReply"}
+{"/procedure_size":161,"/rva":469640,"/size":161,"/vaddr":6442920584,"@id":"AlpcSendReply"}
 {"/procedure_size":304,"/rva":331408,"/size":304,"/vaddr":6442782352,"@id":"NDR64_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch"}
 {"/rva":935608,"/size":0,"/vaddr":6443386552,"@id":"__imp_AlpcUnregisterCompletionListWorkerThread"}
 {"/procedure_size":86,"/rva":11654,"/size":86,"/vaddr":6442462598,"@id":"`NdrpCompleteAsyncClientCall'::`1'::filt$0"}

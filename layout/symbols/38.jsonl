@@ -1,12 +1,12 @@
 {"/rva":1003808,"/size":0,"/vaddr":6443454752,"@id":"??_C@_0P@HOMCJLOD@RpcWarningType?$AA@"}
-{"/rva":815072,"/size":64,"/vaddr":6443266016,"@id":"??_GLRPC_FAST_BIND_CCALL_AVRF@@UEAAPEAXI@Z"}
-{"/rva":729648,"/size":88,"/vaddr":6443180592,"@id":"?CalculateSendLength@OSF_CCALL@@AEAAKXZ"}
+{"/rva":815104,"/size":64,"/vaddr":6443266048,"@id":"??_GLRPC_FAST_BIND_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":729680,"/size":88,"/vaddr":6443180624,"@id":"?CalculateSendLength@OSF_CCALL@@AEAAKXZ"}
 {"/rva":368320,"/size":0,"/vaddr":6442819264,"@id":"?FreeReservedNotificationInfo@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@@Z"}
-{"/rva":506496,"/size":0,"/vaddr":6442957440,"@id":"?GetCallStatus@LRPC_SCALL@@UEAAJXZ"}
+{"/rva":506512,"/size":0,"/vaddr":6442957456,"@id":"?GetCallStatus@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":165680,"/size":16,"/vaddr":6442616624,"@id":"?InquireProcNum@LRPC_SCALL@@UEAAGXZ"}
-{"/rva":491016,"/size":0,"/vaddr":6442941960,"@id":"?Ndr64pCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/rva":484816,"/size":0,"/vaddr":6442935760,"@id":"?NdrConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":847800,"/size":840,"/vaddr":6443298744,"@id":"?NdrSimpleTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@E@Z"}
+{"/rva":491032,"/size":0,"/vaddr":6442941976,"@id":"?Ndr64pCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":484832,"/size":0,"/vaddr":6442935776,"@id":"?NdrConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":847832,"/size":840,"/vaddr":6443298776,"@id":"?NdrSimpleTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@E@Z"}
 {"/rva":423168,"/size":52,"/vaddr":6442874112,"@id":"?RpcpGetDefaultSecurityProviderInfo@@YAXXZ"}
 {"/rva":410728,"/size":0,"/vaddr":6442861672,"@id":"?Server2003NegotiateDisable@@YAJPEAK@Z"}
 {"/procedure_size":83,"/rva":47184,"/size":83,"/vaddr":6442498128,"@id":"FreeWrapper"}
@@ -17,6 +17,6 @@
 {"/procedure_size":54,"/rva":378972,"/size":54,"/vaddr":6442829916,"@id":"OSF_CCALL::SetCallState"}
 {"/rva":425648,"/size":32,"/vaddr":6442876592,"@id":"RpcEpUnregister"}
 {"/rva":421024,"/size":72,"/vaddr":6442871968,"@id":"RpcIfInqId"}
-{"/procedure_size":193,"/rva":480284,"/size":193,"/vaddr":6442931228,"@id":"RpcpCreateAndSaveAuthzContextFromToken"}
+{"/procedure_size":193,"/rva":480300,"/size":193,"/vaddr":6442931244,"@id":"RpcpCreateAndSaveAuthzContextFromToken"}
 {"/procedure_size":222,"/rva":344324,"/size":222,"/vaddr":6442795268,"@id":"THREAD::THREAD"}
 {"/rva":1077992,"/size":0,"/vaddr":6443528936,"@id":"WS2_32_NULL_THUNK_DATA_DLB"}
