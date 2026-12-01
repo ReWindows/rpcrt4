@@ -1,4 +1,3 @@
-{"@id":"??1EnabledStateManager@details@wil@@QEAA@XZ","symbol_ids":["??1EnabledStateManager@details@wil@@QEAA@XZ"]}
 {"@id":"??_EOSF_SCALL@@UEAAPEAXI@Z","symbol_ids":["??_EOSF_SCALL@@UEAAPEAXI@Z","??_GOSF_SCALL@@UEAAPEAXI@Z"]}
 {"@id":"?AcquireCredentialsForTokenIfNecessary@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z","symbol_ids":["?AcquireCredentialsForTokenIfNecessary@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z","OSF_BINDING_HANDLE::AcquireCredentialsForTokenIfNecessary"]}
 {"@id":"?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ","symbol_ids":["?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ","LRPC_BASE_CCALL::CancelCall"]}
