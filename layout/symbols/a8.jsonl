@@ -6,7 +6,7 @@
 {"/rva":1069300,"/size":0,"/vaddr":6443520244,"@id":"?SChannelCallsMade@@3KA"}
 {"/rva":837116,"/size":148,"/vaddr":6443288060,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
 {"/rva":492816,"/size":176,"/vaddr":6442943760,"@id":"I_RpcGetPortAllocationData"}
-{"/rva":723488,"/size":0,"/vaddr":6443174432,"@id":"I_RpcNsBindingSetEntryNameW"}
+{"/rva":723504,"/size":0,"/vaddr":6443174448,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/procedure_size":418,"/rva":18144,"/size":418,"/vaddr":6442469088,"@id":"Ndr64MesTypeEncode"}
 {"/rva":192656,"/size":92,"/vaddr":6442643600,"@id":"RpcEpResolveBinding"}
 {"/rva":961488,"/size":0,"/vaddr":6443412432,"@id":"SimpleTypeAlignment"}

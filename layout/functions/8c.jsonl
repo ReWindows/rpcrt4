@@ -2,9 +2,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490940,"/size":72,"@id":"?EndpointToPortNumber@@YAJPEAGAEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180508,"/size":989,"@id":"?FindSecurityPackage@@YAJKKPEAI0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170592,"/size":106,"@id":"?FixWireRepForDComVerGTE54@@YAKPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":770352,"/size":32,"@id":"?FwRtSyncInterfaceFiltering@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770368,"/size":32,"@id":"?FwRtSyncInterfaceFiltering@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":486176,"/size":64,"@id":"?NMP_ServerAbortListen@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831500,"/size":88,"@id":"?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831516,"/size":88,"@id":"?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375088,"/size":405,"@id":"?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471108,"/size":125,"@id":"?RemoveRecursiveCall@OSF_BINDING_HANDLE@@QEAAXPEAVOSF_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262180,"/size":84,"@id":"?RpcpAlpcInitializeMessageAttribute@@YAJKPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@_KPEA_K@Z"}

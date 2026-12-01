@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":467976,"/size":116,"@id":"??0CellHeap@@QEAA@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":843488,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810432,"/size":112,"@id":"?NdrConformantVaryingArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810448,"/size":112,"@id":"?NdrConformantVaryingArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":663532,"/size":96,"@id":"?Next@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAPEAVHashedSecurityCacheEntry@@E@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449344,"/size":12,"@id":"?OsfMapRpcProtocolSequence@@YAJPEAGPEAPEAVTRANS_INFO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":839296,"/size":76,"@id":"?PrepareConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}

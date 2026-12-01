@@ -10,7 +10,7 @@
 {"/rva":278232,"/size":0,"/vaddr":6442729176,"@id":"?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z"}
 {"/rva":275168,"/size":492,"/vaddr":6442726112,"@id":"NDRSContextMarshall2"}
 {"/rva":145968,"/size":1284,"/vaddr":6442596912,"@id":"NdrComplexStructFree"}
-{"/rva":807728,"/size":254,"/vaddr":6443258672,"@id":"NdrXmitOrRepAsMemorySize"}
-{"/procedure_size":210,"/rva":819420,"/size":210,"/vaddr":6443270364,"@id":"NdrpDisableAllocate"}
+{"/rva":807744,"/size":254,"/vaddr":6443258688,"@id":"NdrXmitOrRepAsMemorySize"}
+{"/procedure_size":210,"/rva":819436,"/size":210,"/vaddr":6443270380,"@id":"NdrpDisableAllocate"}
 {"/rva":941456,"/size":0,"/vaddr":6443392400,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/rva":942600,"/size":0,"/vaddr":6443393544,"@id":"__imp_NtAlpcAcceptConnectPort"}

@@ -3,7 +3,7 @@
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":406096,"/size":0,"/vaddr":6442857040,"@id":"?InquireBindings@RPC_SERVER@@QEAAJPEAPEAU_RPC_BINDING_VECTOR@@PEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":823696,"/size":96,"/vaddr":6443274640,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
+{"/rva":823712,"/size":96,"/vaddr":6443274656,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
 {"/rva":257492,"/size":36,"/vaddr":6442708436,"@id":"?ReverseThunk@LRPC_BASE_MINI_THUNK@@QEAAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":286784,"/size":40,"/vaddr":6442737728,"@id":"?RpcpGetAndClearEEInfoFromThread@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/rva":703328,"/size":32,"/vaddr":6443154272,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
@@ -17,4 +17,4 @@
 {"/procedure_size":167,"/rva":238984,"/size":167,"/vaddr":6442689928,"@id":"OSF_CCALL::ReserveSpaceForSecurityIfNecessary"}
 {"/rva":199088,"/size":64,"/vaddr":6442650032,"@id":"RpcFreeAuthorizationContext"}
 {"/rva":504448,"/size":16,"/vaddr":6442955392,"@id":"VerifySignature"}
-{"/procedure_size":85,"/rva":808706,"/size":85,"/vaddr":6443259650,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/procedure_size":85,"/rva":808722,"/size":85,"/vaddr":6443259666,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

@@ -15,8 +15,8 @@
 {"/rva":205312,"/size":352,"/vaddr":6442656256,"@id":"I_RpcServerAllocateIpPort"}
 {"/rva":496732,"/size":0,"/vaddr":6442947676,"@id":"IsMatchPrincipalNamePresent"}
 {"/procedure_size":196,"/rva":311584,"/size":196,"/vaddr":6442762528,"@id":"LRPC_FAST_BINDING_HANDLE::SetAuthInformation"}
-{"/procedure_size":57,"/rva":798834,"/size":57,"/vaddr":6443249778,"@id":"MesInqProcEncodingId$filt$0"}
-{"/rva":784352,"/size":144,"/vaddr":6443235296,"@id":"NdrEncapsulatedUnionMarshall"}
+{"/procedure_size":57,"/rva":798850,"/size":57,"/vaddr":6443249794,"@id":"MesInqProcEncodingId$filt$0"}
+{"/rva":784368,"/size":144,"/vaddr":6443235312,"@id":"NdrEncapsulatedUnionMarshall"}
 {"/rva":195680,"/size":264,"/vaddr":6442646624,"@id":"NdrVaryingArrayMarshall"}
 {"/procedure_size":137,"/rva":486032,"/size":137,"/vaddr":6442936976,"@id":"RPC_SERVER::InquirePrincipalName"}
 {"/rva":8480,"/size":108,"/vaddr":6442459424,"@id":"RpcAsyncInitializeHandle"}

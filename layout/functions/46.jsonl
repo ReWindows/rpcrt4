@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":372368,"/size":224,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485148,"/size":184,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474036,"/size":144,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738100,"/size":216,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738116,"/size":216,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13792,"/size":208,"@id":"NdrClearOutParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390208,"/size":252,"@id":"NdrClientInitializeNew"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507585,"/size":60,"@id":"NdrMesTypeFree2$fin$0"}
