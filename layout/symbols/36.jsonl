@@ -2,7 +2,7 @@
 {"/rva":988352,"/size":0,"/vaddr":6443439296,"@id":"??_C@_1BM@CCGGFJHC@?$AAi?$AAm?$AAp?$AAe?$AAr?$AAs?$AAo?$AAn?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":491068,"/size":52,"/vaddr":6442942012,"@id":"??_GLRPC_C_IN_OUT_PIPE@@QEAAPEAXI@Z"}
 {"/rva":957664,"/size":0,"/vaddr":6443408608,"@id":"?ConvertRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEBEE@ZB"}
-{"/rva":462952,"/size":0,"/vaddr":6442913896,"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ"}
+{"/rva":462956,"/size":0,"/vaddr":6442913900,"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ"}
 {"/rva":1110264,"/size":0,"/vaddr":6443561208,"@id":"?EnableSparseLrpcSPipesCleanupCount@@3KA"}
 {"/rva":443104,"/size":16,"/vaddr":6442894048,"@id":"?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ"}
 {"/rva":27040,"/size":0,"/vaddr":6442477984,"@id":"?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}

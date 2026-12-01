@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27280,"/size":136,"@id":"?NdrpAddCorrelationData@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE_JH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708776,"/size":152,"@id":"?NewPipeCallIdSeen@LRPC_PIPE_HISTORY_INFORMATION@@QEAAH_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436512,"/size":53,"@id":"?RpcpPurgeAndSetEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":463136,"/size":216,"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463140,"/size":216,"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":770120,"/size":104,"@id":"?SqmCallRecvNdr@@YAXHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409568,"/size":132,"@id":"NdrDllGetClassObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411344,"/size":32,"@id":"NdrServerCall2"}
