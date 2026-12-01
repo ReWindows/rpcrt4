@@ -3,5 +3,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":630992,"/size":56,"@id":"?CleanupIdleSContexts@LRPC_ADDRESS@@EEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436580,"/size":476,"@id":"?GetView@LRPC_VIEW_CACHE@@QEAAH_KPEAPEAX1PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396928,"/size":128,"@id":"?Ndr64SupplementMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":753100,"/size":516,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqt_EtwEventWriteTransfer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830240,"/size":32,"@id":"RpcSmFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753116,"/size":516,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqt_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830256,"/size":32,"@id":"RpcSmFree"}

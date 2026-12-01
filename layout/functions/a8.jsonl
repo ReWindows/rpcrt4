@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204228,"/size":48,"@id":"?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":630384,"/size":56,"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":640260,"/size":172,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734720,"/size":1508,"@id":"I_RpcGetPortAllocationData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721104,"/size":96,"@id":"I_RpcNsBindingSetEntryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":734736,"/size":1508,"@id":"I_RpcGetPortAllocationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721120,"/size":96,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266816,"/size":112,"@id":"RpcEpResolveBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700958,"/size":18,"@id":"__imp_load_AuthziInitializeAuditParams"}

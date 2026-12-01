@@ -11,7 +11,7 @@
 {"/rva":248096,"/size":392,"/vaddr":6442699040,"@id":"?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z"}
 {"/rva":246632,"/size":144,"/vaddr":6442697576,"@id":"?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z"}
 {"/rva":616816,"/size":272,"/vaddr":6443067760,"@id":"?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ"}
-{"/rva":807316,"/size":20,"/vaddr":6443258260,"@id":"Feature_4038823224__private_IsEnabledFallback"}
+{"/rva":807332,"/size":20,"/vaddr":6443258276,"@id":"Feature_4038823224__private_IsEnabledFallback"}
 {"/rva":308928,"/size":192,"/vaddr":6442759872,"@id":"NdrSimpleStructMarshall"}
 {"/rva":244384,"/size":420,"/vaddr":6442695328,"@id":"RpcBindingCreateW"}
 {"/rva":954272,"/size":0,"/vaddr":6443405216,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

@@ -1,5 +1,5 @@
 {"/rva":599408,"/size":64,"/vaddr":6443050352,"@id":"??_GLRPC_FAST_BIND_CCALL_AVRF@@UEAAPEAXI@Z"}
-{"/rva":723508,"/size":96,"/vaddr":6443174452,"@id":"?CalculateSendLength@OSF_CCALL@@AEAAKXZ"}
+{"/rva":723524,"/size":96,"/vaddr":6443174468,"@id":"?CalculateSendLength@OSF_CCALL@@AEAAKXZ"}
 {"/rva":83072,"/size":220,"/vaddr":6442534016,"@id":"?FreeReservedNotificationInfo@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":625616,"/size":0,"/vaddr":6443076560,"@id":"?GetCallStatus@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":622192,"/size":16,"/vaddr":6443073136,"@id":"?InquireProcNum@LRPC_SCALL@@UEAAGXZ"}
@@ -9,7 +9,7 @@
 {"/rva":310268,"/size":836,"/vaddr":6442761212,"@id":"?NdrSimpleTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@E@Z"}
 {"/rva":264824,"/size":56,"/vaddr":6442715768,"@id":"?RpcpGetDefaultSecurityProviderInfo@@YAXXZ"}
 {"/rva":645928,"/size":192,"/vaddr":6443096872,"@id":"?Server2003NegotiateDisable@@YAJPEAK@Z"}
-{"/rva":842000,"/size":1376,"/vaddr":6443292944,"@id":"I_RpcInitHttpImports"}
+{"/rva":842016,"/size":1376,"/vaddr":6443292960,"@id":"I_RpcInitHttpImports"}
 {"/rva":877216,"/size":992,"/vaddr":6443328160,"@id":"Ndr64pServerMarshal"}
 {"/rva":665808,"/size":32,"/vaddr":6443116752,"@id":"RpcEpUnregister"}
 {"/rva":273808,"/size":80,"/vaddr":6442724752,"@id":"RpcIfInqId"}

@@ -1,7 +1,7 @@
 {"/rva":911792,"/size":0,"/vaddr":6443362736,"@id":"??_7NDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":965744,"/size":0,"/vaddr":6443416688,"@id":"??_C@_1EK@OMJAPNNM@?$AAD?$AAA?$AA3?$AA2?$AAE?$AA2?$AA8?$AA1?$AA?9?$AA3?$AA8?$AA3?$AAE?$AA?9?$AA4@"}
 {"/rva":282408,"/size":80,"/vaddr":6442733352,"@id":"?AddAddress@RPC_SERVER@@QEAAHPEAVRPC_ADDRESS@@@Z"}
-{"/rva":738368,"/size":684,"/vaddr":6443189312,"@id":"?AuditInboundRpcCall_old@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z"}
+{"/rva":738384,"/size":684,"/vaddr":6443189328,"@id":"?AuditInboundRpcCall_old@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z"}
 {"/rva":588640,"/size":32,"/vaddr":6443039584,"@id":"?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z"}
 {"/rva":416876,"/size":48,"/vaddr":6442867820,"@id":"?DeleteItemByBruteForce@SIMPLE_DICT@@QEAAPEAXPEAX@Z"}
 {"/rva":439640,"/size":212,"/vaddr":6442890584,"@id":"?IncreaseNumberOfItemsInCache@LRPC_VIEW_CACHE_BASE@@IEAAXXZ"}
@@ -12,6 +12,6 @@
 {"/rva":666288,"/size":124,"/vaddr":6443117232,"@id":"?TCP_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/rva":33012,"/size":60,"/vaddr":6442483956,"@id":"?TransClose@OSF_CCONNECTION@@QEAAXXZ"}
 {"/rva":104420,"/size":692,"/vaddr":6442555364,"@id":"?UpdateRpcInterfaceInformation@RPC_INTERFACE@@QEAAJPEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/procedure_size":52,"/rva":868023,"/size":52,"/vaddr":6443318967,"@id":"I_RpcSystemFunction001$filt$0"}
-{"/rva":829968,"/size":48,"/vaddr":6443280912,"@id":"NdrRpcSmSetClientToOsf"}
+{"/procedure_size":52,"/rva":868039,"/size":52,"/vaddr":6443318983,"@id":"I_RpcSystemFunction001$filt$0"}
+{"/rva":829984,"/size":48,"/vaddr":6443280928,"@id":"NdrRpcSmSetClientToOsf"}
 {"/rva":287552,"/size":448,"/vaddr":6442738496,"@id":"OsfTowerConstruct"}

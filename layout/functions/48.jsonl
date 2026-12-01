@@ -3,10 +3,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":636140,"/size":272,"@id":"?HandleCallbackRequest@LRPC_CASSOCIATION@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67936,"/size":384,"@id":"?InitializeCallbackEnvironmentIfNecessary@RPC_THREAD_POOL@@CAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103888,"/size":140,"@id":"?Insert@SIMPLE_DICT@@QEAAIPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798976,"/size":192,"@id":"?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798992,"/size":192,"@id":"?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127492,"/size":552,"@id":"?MaybeQueueCall@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAHPEAPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":583964,"/size":128,"@id":"?Ndr64UserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665860,"/size":280,"@id":"?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715056,"/size":128,"@id":"I_RpcServerStartService"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715072,"/size":128,"@id":"I_RpcServerStartService"}
 {"/cfg_edges":[],"/instructions":[],"/rva":891360,"/size":672,"@id":"Ndr64pClientInit"}
 {"/cfg_edges":[],"/instructions":[],"/rva":562896,"/size":100,"@id":"UuidEqual"}

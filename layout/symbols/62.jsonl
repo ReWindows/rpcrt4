@@ -2,7 +2,7 @@
 {"/rva":908336,"/size":0,"/vaddr":6443359280,"@id":"??_7SVR_BINDING_HANDLE@@6B@"}
 {"/rva":976704,"/size":0,"/vaddr":6443427648,"@id":"??_C@_0EJ@DAMDEPDK@Possible?5security?5threat?3?5Insec@"}
 {"/rva":284168,"/size":72,"/vaddr":6442735112,"@id":"?IdlePeriodInSeconds@RPCP_INTERFACE_GROUP@@QEAAKXZ"}
-{"/rva":782096,"/size":156,"/vaddr":6443233040,"@id":"?ProcessComplexTReceive@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
+{"/rva":782112,"/size":156,"/vaddr":6443233056,"@id":"?ProcessComplexTReceive@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":123008,"/size":64,"/vaddr":6442573952,"@id":"?RemoveReference@HashedSecurityCacheEntry@@QEAAXXZ"}
 {"/rva":84652,"/size":180,"/vaddr":6442535596,"@id":"?TransAsyncReceive@OSF_CCONNECTION@@QEAAJXZ"}
 {"/rva":963952,"/size":0,"/vaddr":6443414896,"@id":"?WsTransportTable@@3QBUWS_TRANS_INFO@@B"}

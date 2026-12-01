@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":236208,"/size":204,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":627788,"/size":240,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644976,"/size":144,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772468,"/size":220,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752580,"/size":520,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqbr13_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772484,"/size":220,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752596,"/size":520,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqbr13_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12896,"/size":292,"@id":"NdrClearOutParameters"}
 {"/cfg_edges":[],"/instructions":[],"/rva":559264,"/size":288,"@id":"NdrClientInitializeNew"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867370,"/size":60,"@id":"NdrMesTypeFree2$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867386,"/size":60,"@id":"NdrMesTypeFree2$fin$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701187,"/size":21,"@id":"__imp_load_ConvertSecurityDescriptorToStringSecurityDescriptorW"}

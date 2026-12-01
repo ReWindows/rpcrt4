@@ -1,13 +1,13 @@
 {"/rva":125024,"/size":0,"/vaddr":6442575968,"@id":"??_ELRPC_SCALL_BROKEN_FLOW@@UEAAPEAXI@Z"}
 {"/rva":442760,"/size":148,"/vaddr":6442893704,"@id":"?AlpcSendWaitReceivePort@LRPC_SASSOCIATION@@QEAAJKPEAU_PORT_MESSAGE@@PEAU_ALPC_MESSAGE_ATTRIBUTES@@0PEA_K1PEAT_LARGE_INTEGER@@@Z"}
-{"/rva":849296,"/size":144,"/vaddr":6443300240,"@id":"?COMMON_AddressChangeThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
+{"/rva":849312,"/size":144,"/vaddr":6443300256,"@id":"?COMMON_AddressChangeThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
 {"/rva":268600,"/size":72,"/vaddr":6442719544,"@id":"?Convert@CNlDelUnicodeAnsi@@QEAAJXZ"}
 {"/rva":187352,"/size":120,"/vaddr":6442638296,"@id":"?CreateLrpcBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z"}
 {"/rva":116292,"/size":40,"/vaddr":6442567236,"@id":"?FreeOldSid@LPC_NORMALIZED_SID@@AEAAXXZ"}
-{"/rva":822416,"/size":64,"/vaddr":6443273360,"@id":"?NdrContextHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":825088,"/size":608,"/vaddr":6443276032,"@id":"?NdrpComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":822432,"/size":64,"/vaddr":6443273376,"@id":"?NdrContextHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":825104,"/size":608,"/vaddr":6443276048,"@id":"?NdrpComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":560096,"/size":272,"/vaddr":6443011040,"@id":"?NdrpUserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":749824,"/size":248,"/vaddr":6443200768,"@id":"?Receive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":749840,"/size":248,"/vaddr":6443200784,"@id":"?Receive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":636412,"/size":336,"/vaddr":6443087356,"@id":"?ValidateCallbackRequest@@YAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_ADDRESS@@HPEAPEAU_LRPC_RESPONSE_MESSAGE@@@Z"}
 {"/rva":1064712,"/size":0,"/vaddr":6443515656,"@id":"?gfUnsecureInterfaceRegistered@@3HA"}
 {"/rva":646560,"/size":432,"/vaddr":6443097504,"@id":"NdrNonConformantStringUnmarshall"}

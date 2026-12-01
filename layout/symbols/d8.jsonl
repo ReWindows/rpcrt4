@@ -9,10 +9,10 @@
 {"/rva":402256,"/size":1456,"/vaddr":6442853200,"@id":"?Ndr64TopLevelPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":563040,"/size":96,"/vaddr":6443013984,"@id":"?Ndr64pRangedCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/rva":299504,"/size":896,"/vaddr":6442750448,"@id":"?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/rva":845456,"/size":32,"/vaddr":6443296400,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":845472,"/size":32,"/vaddr":6443296416,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":116928,"/size":48,"/vaddr":6442567872,"@id":"?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ"}
 {"/rva":51424,"/size":0,"/vaddr":6442502368,"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z"}
-{"/rva":792144,"/size":0,"/vaddr":6443243088,"@id":"CompleteAuthToken"}
+{"/rva":792160,"/size":0,"/vaddr":6443243104,"@id":"CompleteAuthToken"}
 {"/rva":283836,"/size":332,"/vaddr":6442734780,"@id":"McTemplateU0zzzqqq_EtwEventWriteTransfer"}
 {"/rva":403712,"/size":100,"/vaddr":6442854656,"@id":"NdrFullPointerXlatFree"}
 {"/rva":687408,"/size":504,"/vaddr":6443138352,"@id":"NdrpClientMarshal"}

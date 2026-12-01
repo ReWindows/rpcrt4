@@ -8,8 +8,8 @@
 {"/rva":583280,"/size":0,"/vaddr":6443034224,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/rva":598888,"/size":152,"/vaddr":6443049832,"@id":"?Ndr64pCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/rva":657488,"/size":128,"/vaddr":6443108432,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
-{"/rva":712688,"/size":28,"/vaddr":6443163632,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
-{"/rva":846112,"/size":340,"/vaddr":6443297056,"@id":"?WS_ConvertClientAddress@@YAJPEBUsockaddr@@KPEAPEAG@Z"}
+{"/rva":712704,"/size":28,"/vaddr":6443163648,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/rva":846128,"/size":340,"/vaddr":6443297072,"@id":"?WS_ConvertClientAddress@@YAJPEBUsockaddr@@KPEAPEAG@Z"}
 {"/rva":953496,"/size":0,"/vaddr":6443404440,"@id":"__imp_HeapFree"}
 {"/rva":953824,"/size":0,"/vaddr":6443404768,"@id":"__imp_TransactNamedPipe"}
 {"/rva":699089,"/size":18,"/vaddr":6443150033,"@id":"__imp_load_GetLocalEndPointMapperCrossVmPipeName"}
