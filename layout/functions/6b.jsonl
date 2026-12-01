@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":264104,"/size":328,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828308,"/size":461,"@id":"?NdrpXmitOrRepAsPtrUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714508,"/size":276,"@id":"?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98752,"/size":132,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163072,"/size":216,"@id":"?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751280,"/size":112,"@id":"I_RpcBindingHandleToAsyncHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436320,"/size":64,"@id":"I_RpcSetNDRSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":267152,"/size":240,"@id":"NdrConformantStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42376,"/size":232,"@id":"OsfTowerExplode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423552,"/size":112,"@id":"rpc_mgmt_is_server_listening"}

@@ -1,0 +1,1 @@
+{"@id":"canonical-x86-instructions-cfg-retention","analyzer":"extract","id":"canonical-x86-instructions-cfg-retention","reason":"decoded instructions were consumed by proof recovery and omitted from compact binding IR; use pgressive mode to retain them","status":"unsupported"}

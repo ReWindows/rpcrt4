@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":26280,"/size":72,"@id":"?CancelIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":116400,"/size":624,"@id":"?ConvertToString@RPC_UUID@@QEAAPEAGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":74192,"/size":36,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365788,"/size":382,"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339172,"/size":748,"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811680,"/size":112,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885304,"/size":156,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714080,"/size":16,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4104,"/size":372,"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":163296,"/size":149,"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45152,"/size":64,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410856,"/size":181,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751840,"/size":144,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834112,"/size":96,"@id":"NdrStubGetBuffer"}

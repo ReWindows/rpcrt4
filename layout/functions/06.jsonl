@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":124600,"/size":52,"@id":"?AddEndpoint@DCE_BINDING@@QEAAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501472,"/size":16,"@id":"?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":142720,"/size":48,"@id":"?GetCallStatus@LRPC_FAST_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":288480,"/size":320,"@id":"?Ndr64EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881056,"/size":64,"@id":"?Ndr64SupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834748,"/size":88,"@id":"?NdrpCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773084,"/size":132,"@id":"?StripComputerNameIfRedundant@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106608,"/size":48,"@id":"?ThreadPoolInvokeCallback@LRPC_CLIENT_IO@@SAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875216,"/size":208,"@id":"?WS_ServerAbortListen@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249360,"/size":144,"@id":"NdrConformantArrayBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492704,"/size":32,"@id":"__imp_load_AuthzFreeResourceManager"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490816,"/size":32,"@id":"__imp_load_LookupAccountNameLocalW"}

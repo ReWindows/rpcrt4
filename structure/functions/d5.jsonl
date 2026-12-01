@@ -1,0 +1,9 @@
+{"@id":"??0CHeapUnicode@@QEAA@XZ","symbol_ids":["??0CHeapUnicode@@QEAA@XZ"]}
+{"@id":"?CO_Send@@YAJPEAXIPEAE0@Z","symbol_ids":["?CO_Send@@YAJPEAXIPEAE0@Z"]}
+{"@id":"?FreeBuffer@SVR_BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreeBuffer@SVR_BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?InquirePrincipalName@RPC_SERVER@@QEAAJKPEAPEAG@Z","symbol_ids":["?InquirePrincipalName@RPC_SERVER@@QEAAJKPEAPEAG@Z","RPC_SERVER::InquirePrincipalName"]}
+{"@id":"?NdrPipesInitialize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAVNDR_PIPE_HELPER@@PEAU_NDR_ALLOCA_CONTEXT@@@Z","symbol_ids":["?NdrPipesInitialize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAVNDR_PIPE_HELPER@@PEAU_NDR_ALLOCA_CONTEXT@@@Z"]}
+{"@id":"Ndr64AsyncClientCall$fin$1","symbol_ids":["Ndr64AsyncClientCall$fin$1"]}
+{"@id":"NdrAsyncServerCall$filt$0","symbol_ids":["NdrAsyncServerCall$filt$0"]}
+{"@id":"NdrpClientFinally","symbol_ids":["NdrpClientFinally"]}
+{"@id":"RpcServerInqBindingHandle","symbol_ids":["RpcServerInqBindingHandle"]}

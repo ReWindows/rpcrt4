@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":501424,"/size":32,"@id":"??0CHeapUnicode@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872704,"/size":272,"@id":"?CO_Send@@YAJPEAXIPEAE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811584,"/size":96,"@id":"?FreeBuffer@SVR_BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":88716,"/size":137,"@id":"?InquirePrincipalName@RPC_SERVER@@QEAAJKPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863160,"/size":1224,"@id":"?NdrPipesInitialize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAVNDR_PIPE_HELPER@@PEAU_NDR_ALLOCA_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924006,"/size":143,"@id":"Ndr64AsyncClientCall$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12225,"/size":55,"@id":"NdrAsyncServerCall$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428368,"/size":576,"@id":"NdrpClientFinally"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112304,"/size":48,"@id":"RpcServerInqBindingHandle"}

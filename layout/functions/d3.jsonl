@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":391808,"/size":56,"@id":"??_EOSF_CCONNECTION@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":368088,"/size":44,"@id":"??_GServerContextHandle@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344564,"/size":92,"@id":"?DisconnectAlpcPort@LRPC_ADDRESS@@AEAAXPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":152248,"/size":236,"@id":"?EnableAsync@LRPC_CASSOCIATION@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876520,"/size":124,"@id":"?GetIpAddrTableHelper@@YAKPEAPEAU_MIB_IPADDRTABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":270132,"/size":60,"@id":"?MultiplyWithOverflowCheck@@YAK_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":262404,"/size":156,"@id":"?NdrpCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725216,"/size":128,"@id":"I_RpcCertProcessAndProvision"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98672,"/size":80,"@id":"InternalVerifyStackAvailable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483424,"/size":80,"@id":"RpcServerInterfaceGroupDeactivate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":91696,"/size":168,"@id":"RpcServerRegisterIf3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500852,"/size":108,"@id":"__GSHandlerCheckCommon"}

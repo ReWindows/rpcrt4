@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":16,"@id":"??0BucketStats@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":41472,"/size":56,"@id":"??0OSF_ASSOCIATION_DICT@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80688,"/size":511,"@id":"?DispatchToStub@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454560,"/size":159,"@id":"?Ndr64NonConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461828,"/size":313,"@id":"?Ndr64pPointerLayoutMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424768,"/size":1151,"@id":"?NdrUnmarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277132,"/size":192,"@id":"?NdrpGetAllocateAllNodesContext@@YAPEAUNDR_ALLOC_ALL_NODES_CONTEXT@@PEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":112880,"/size":224,"@id":"?RpcpCopySecurityDescriptor@@YAJPEAXPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885776,"/size":144,"@id":"?SetSelectiveBindingSubnets@@YAKKPEAKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":44856,"/size":148,"@id":"?UTIL_WriteFile@@YAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726328,"/size":120,"@id":"?ValidateSChannelFullAuthIdentity@@YAJKPEAU_SEC_WINNT_AUTH_IDENTITY_W@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":430656,"/size":160,"@id":"MesEncodeIncrementalHandleCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447728,"/size":80,"@id":"NdrCStdStubBuffer_Release"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276960,"/size":64,"@id":"NdrConformantStringMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452896,"/size":176,"@id":"NdrFixedArrayMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":879264,"/size":176,"@id":"NdrMesSimpleTypeAlignSizeAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491392,"/size":32,"@id":"__imp_load_LogonUserExExW"}

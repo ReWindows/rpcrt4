@@ -1,0 +1,46 @@
+# rpcrt4
+
+What `rpcrt4` looks like in every Windows build since Windows 10: its classes,
+functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
+
+1 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+`windows.json` lists every Windows build and the binary it shipped.
+
+Commits follow build numbers, not release dates. Windows 10 kept getting updates after
+Windows 11 began, so a 2025 Windows 10 binary can sit before a 2021 Windows 11 one, and
+neighbouring commits can be different Windows versions: compare two specific binaries
+rather than reading a big diff between neighbours as one update.
+
+Unofficial: not affiliated with or endorsed by Microsoft. This is analysis output only;
+no Microsoft binaries or PDBs are stored here.
+
+## Read it
+
+- `headers/`: recovered C++ class headers.
+- `rust/`: generated Rust bindings.
+- `structure/`: everything Windissect knows, without addresses, one record per line.
+  This is the part to diff.
+- `layout/`: the addresses, by record.
+
+## Compare two binaries
+
+```sh
+git diff bin-<old key> bin-<new key> -- structure headers
+```
+
+The full IR of each binary, with the evidence behind every claim, is attached to the
+release of the same name. Without it, rebuild everything but the evidence from the repo:
+
+```sh
+windissect rewindows join . --without-build --out ir.json
+windissect diff old.json ir.json --markdown-out changes.md
+```
+
+Binaries and PDBs come from Microsoft's symbol server, found through
+[Winbindex](https://winbindex.m417z.com) by m417z.
+
+## Binaries
+
+| binary | first shipped in | analysis |
+| --- | --- | ---: |
+| `1436498107-DDBB693758FE4495B7E47E0BF144D3BC-1` | Windows 10.0.10240.0 | 3 |

@@ -1,0 +1,1 @@
+{"@id":"LRPC_S_OUT_PIPE","confidence":"certain","evidence_symbol":"?InitOutPipeData@LRPC_SCALL@@AEAAJXZ","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_S_OUT_PIPE","size":176,"source":"pe-allocation-vftable-dataflow"}

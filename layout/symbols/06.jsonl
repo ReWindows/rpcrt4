@@ -1,0 +1,17 @@
+{"/rva":124600,"/size":52,"/vaddr":6442575544,"@id":"?AddEndpoint@DCE_BINDING@@QEAAXPEAG@Z"}
+{"/rva":501472,"/size":16,"/vaddr":6442952416,"@id":"?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"}
+{"/rva":142720,"/size":48,"/vaddr":6442593664,"@id":"?GetCallStatus@LRPC_FAST_BINDING_HANDLE@@UEAAJXZ"}
+{"/rva":288480,"/size":0,"/vaddr":6442739424,"@id":"?Ndr64EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
+{"/rva":881056,"/size":64,"/vaddr":6443332000,"@id":"?Ndr64SupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":834748,"/size":88,"/vaddr":6443285692,"@id":"?NdrpCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":773084,"/size":132,"/vaddr":6443224028,"@id":"?StripComputerNameIfRedundant@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/rva":106608,"/size":48,"/vaddr":6442557552,"@id":"?ThreadPoolInvokeCallback@LRPC_CLIENT_IO@@SAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":875216,"/size":208,"/vaddr":6443326160,"@id":"?WS_ServerAbortListen@@YAXPEAX@Z"}
+{"/procedure_size":209,"/rva":411492,"/size":209,"/vaddr":6442862436,"@id":"InitializeRpcProtocolLrpc"}
+{"/procedure_size":165,"/rva":354660,"/size":165,"/vaddr":6442805604,"@id":"LRPC_SASSOCIATION::FreeCachedCalls"}
+{"/rva":249360,"/size":144,"/vaddr":6442700304,"@id":"NdrConformantArrayBufferSize"}
+{"/procedure_size":293,"/rva":276368,"/size":293,"/vaddr":6442727312,"@id":"NdrpPointerMemorySize"}
+{"/procedure_size":792,"/rva":342352,"/size":792,"/vaddr":6442793296,"@id":"SWMRLock::LockSharedOrExclusive"}
+{"/rva":936216,"/size":0,"/vaddr":6443387160,"@id":"__imp_RtlReleaseSRWLockExclusive"}
+{"/rva":492704,"/size":32,"/vaddr":6442943648,"@id":"__imp_load_AuthzFreeResourceManager"}
+{"/rva":490816,"/size":32,"/vaddr":6442941760,"@id":"__imp_load_LookupAccountNameLocalW"}

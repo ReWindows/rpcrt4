@@ -1,0 +1,2 @@
+{"@id":"DCE_BINDING","confidence":"certain","evidence_symbol":"RpcStringBindingComposeW","identity":"constructor","kind":"allocation-size-evidence","name":"DCE_BINDING","size":48,"source":"pe-allocation-constructor-dataflow"}
+{"@id":"LRPC_S_IN_PIPE","confidence":"certain","evidence_symbol":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_S_IN_PIPE","size":88,"source":"pe-allocation-vftable-dataflow"}

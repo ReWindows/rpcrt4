@@ -1,0 +1,17 @@
+{"@id":"?CheckForRobust@@YAJPEAU_RPC_SERVER_INTERFACE@@@Z","symbol_ids":["?CheckForRobust@@YAJPEAU_RPC_SERVER_INTERFACE@@@Z"]}
+{"@id":"?CompRpcpErrorAddRecord@@YAXKKGPEAG@Z","symbol_ids":["?CompRpcpErrorAddRecord@@YAXKKGPEAG@Z"]}
+{"@id":"?EpLookupNotifyRoutine@@YAXPEAU_RPC_ASYNC_STATE@@PEAXW4_RPC_ASYNC_EVENT@@@Z","symbol_ids":["?EpLookupNotifyRoutine@@YAXPEAU_RPC_ASYNC_STATE@@PEAXW4_RPC_ASYNC_EVENT@@@Z"]}
+{"@id":"?FreeObject@LRPC_BASE_CCALL@@UEAAXXZ","symbol_ids":["?FreeObject@LRPC_BASE_CCALL@@UEAAXXZ","LRPC_BASE_CCALL::FreeObject"]}
+{"@id":"?LockUnlockMachineAccountParameters@@YAXHPEAX@Z","symbol_ids":["?LockUnlockMachineAccountParameters@@YAXHPEAX@Z"]}
+{"@id":"?MakePartiallyBound@DCE_BINDING@@QEAAXXZ","symbol_ids":["?MakePartiallyBound@DCE_BINDING@@QEAAXXZ"]}
+{"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z","symbol_ids":["?MarshallChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"]}
+{"@id":"?Ndr64NonConformantStringMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64NonConformantStringMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","Ndr64NonConformantStringMemorySize"]}
+{"@id":"?Ndr64pEnquePointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z","symbol_ids":["?Ndr64pEnquePointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"]}
+{"@id":"?NdrPipeSendReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@@Z","symbol_ids":["?NdrPipeSendReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@@Z"]}
+{"@id":"?NdrpEmbeddedRepeatPointerConvert@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z","symbol_ids":["?NdrpEmbeddedRepeatPointerConvert@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"]}
+{"@id":"?NotifyConnectionBindCompleted@OSF_CASSOCIATION@@QEAAXXZ","symbol_ids":["?NotifyConnectionBindCompleted@OSF_CASSOCIATION@@QEAAXXZ","OSF_CASSOCIATION::NotifyConnectionBindCompleted"]}
+{"@id":"?ObjectSetType@@YAJPEAVRPC_UUID@@0@Z","symbol_ids":["?ObjectSetType@@YAJPEAVRPC_UUID@@0@Z","ObjectSetType"]}
+{"@id":"?RpcpAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?RpcpAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"]}
+{"@id":"?SignOrSeal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@@Z","symbol_ids":["?SignOrSeal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@@Z","SECURITY_CONTEXT::SignOrSeal"]}
+{"@id":"CreateProxyFromTypeInfo","symbol_ids":["CreateProxyFromTypeInfo"]}
+{"@id":"NdrConformantVaryingStructFree","symbol_ids":["NdrConformantVaryingStructFree"]}

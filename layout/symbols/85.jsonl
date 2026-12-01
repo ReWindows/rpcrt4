@@ -1,0 +1,26 @@
+{"/rva":1003208,"/size":0,"/vaddr":6443454152,"@id":"??_C@_0CK@NDGPAFGH@?7Out?5of?5memory?5?9?5can?8t?5print?5sta@"}
+{"/rva":91576,"/size":120,"/vaddr":6442542520,"@id":"?CheckForRobust@@YAJPEAU_RPC_SERVER_INTERFACE@@@Z"}
+{"/rva":887948,"/size":145,"/vaddr":6443338892,"@id":"?CompRpcpErrorAddRecord@@YAXKKGPEAG@Z"}
+{"/rva":477936,"/size":16,"/vaddr":6442928880,"@id":"?EpLookupNotifyRoutine@@YAXPEAU_RPC_ASYNC_STATE@@PEAXW4_RPC_ASYNC_EVENT@@@Z"}
+{"/rva":181328,"/size":0,"/vaddr":6442632272,"@id":"?FreeObject@LRPC_BASE_CCALL@@UEAAXXZ"}
+{"/rva":818096,"/size":176,"/vaddr":6443269040,"@id":"?LockUnlockMachineAccountParameters@@YAXHPEAX@Z"}
+{"/rva":124916,"/size":40,"/vaddr":6442575860,"@id":"?MakePartiallyBound@DCE_BINDING@@QEAAXXZ"}
+{"/rva":860080,"/size":80,"/vaddr":6443311024,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":462160,"/size":0,"/vaddr":6442913104,"@id":"?Ndr64NonConformantStringMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/rva":497828,"/size":299,"/vaddr":6442948772,"@id":"?Ndr64pEnquePointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
+{"/rva":862820,"/size":340,"/vaddr":6443313764,"@id":"?NdrPipeSendReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@@Z"}
+{"/rva":851768,"/size":200,"/vaddr":6443302712,"@id":"?NdrpEmbeddedRepeatPointerConvert@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":370272,"/size":0,"/vaddr":6442821216,"@id":"?NotifyConnectionBindCompleted@OSF_CASSOCIATION@@QEAAXXZ"}
+{"/rva":420600,"/size":0,"/vaddr":6442871544,"@id":"?ObjectSetType@@YAJPEAVRPC_UUID@@0@Z"}
+{"/rva":103520,"/size":60,"/vaddr":6442554464,"@id":"?RpcpAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/rva":398820,"/size":0,"/vaddr":6442849764,"@id":"?SignOrSeal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@@Z"}
+{"/procedure_size":248,"/rva":51208,"/size":248,"/vaddr":6442502152,"@id":"CO_SubmitSyncRead"}
+{"/rva":460368,"/size":128,"/vaddr":6442911312,"@id":"CreateProxyFromTypeInfo"}
+{"/procedure_size":41,"/rva":417192,"/size":41,"/vaddr":6442868136,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Find"}
+{"/rva":489868,"/size":84,"/vaddr":6442940812,"@id":"IsRemoteWinRTActivationPresent"}
+{"/procedure_size":1159,"/rva":179776,"/size":1159,"/vaddr":6442630720,"@id":"LRPC_BASE_CCALL::InitializeRequestAndAttributes"}
+{"/procedure_size":215,"/rva":280532,"/size":215,"/vaddr":6442731476,"@id":"Ndr64GenericHandleMgr"}
+{"/rva":821344,"/size":160,"/vaddr":6443272288,"@id":"NdrConformantVaryingStructFree"}
+{"/procedure_size":94,"/rva":485612,"/size":94,"/vaddr":6442936556,"@id":"NdrpWritePicklingBuffer"}
+{"/rva":935512,"/size":0,"/vaddr":6443386456,"@id":"__imp_RtlDeleteResource"}
+{"/rva":936480,"/size":0,"/vaddr":6443387424,"@id":"__imp___C_specific_handler"}

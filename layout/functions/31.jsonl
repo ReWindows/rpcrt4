@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":353368,"/size":96,"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375576,"/size":403,"@id":"?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99308,"/size":180,"@id":"?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366756,"/size":396,"@id":"?DestroyContextHandlesForGuard@@YAXPEAXH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756624,"/size":32,"@id":"?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110032,"/size":340,"@id":"?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761816,"/size":104,"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":39280,"/size":369,"@id":"?WS_SubmitAccept@@YAXPEAUBASE_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":192640,"/size":1920,"@id":"I_RpcFreeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":914072,"/size":136,"@id":"Ndr64ClientNegotiateTransferSyntax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":454496,"/size":64,"@id":"NdrFixedArrayBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":923119,"/size":190,"@id":"NdrpClientCall3$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493936,"/size":128,"@id":"__tailMerge_bcryptPrimitives_dll"}
