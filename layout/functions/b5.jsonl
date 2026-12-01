@@ -1,8 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":225276,"/size":136,"@id":"?ActivateCall@OSF_CCALL@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAVOSF_BINDING@@1KW4OSF_CCALL_STATE@@PEAURPC_DISPATCH_TABLE@@PEAVOSF_CCONNECTION@@PEAVCSECURITY_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":447856,"/size":708,"@id":"?COMMON_TowerConstruct@@YAJPEAD00PEAGPEAKPEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":31088,"/size":48,"@id":"?GenerateRandomNumber@@YAJPEAEH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":274784,"/size":741,"@id":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":360448,"/size":32,"@id":"NdrConformantVaryingArrayBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":734784,"/size":444,"@id":"RpcErrorSaveErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843392,"/size":16,"@id":"RpcSsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458656,"/size":176,"@id":"rpc_mgmt_inq_princ_name"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228908,"/size":136,"@id":"?ActivateCall@OSF_CCALL@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAVOSF_BINDING@@1KW4OSF_CCALL_STATE@@PEAURPC_DISPATCH_TABLE@@PEAVOSF_CCONNECTION@@PEAVCSECURITY_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452912,"/size":708,"@id":"?COMMON_TowerConstruct@@YAJPEAD00PEAGPEAKPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":31152,"/size":48,"@id":"?GenerateRandomNumber@@YAJPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":278416,"/size":741,"@id":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488008,"/size":180,"@id":"?WilInitialize_Result@wil@@YAXW4WilInitializeCommand@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364544,"/size":80,"@id":"NdrConformantVaryingArrayBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739680,"/size":444,"@id":"RpcErrorSaveErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848064,"/size":16,"@id":"RpcSsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463712,"/size":176,"@id":"rpc_mgmt_inq_princ_name"}

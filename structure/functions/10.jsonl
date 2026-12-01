@@ -1,12 +1,15 @@
 {"@id":"?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z","symbol_ids":["?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z"]}
+{"@id":"?CloseHandle@details@wil@@YAXPEAX@Z","symbol_ids":["?CloseHandle@details@wil@@YAXPEAX@Z"]}
 {"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
 {"@id":"?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z","symbol_ids":["?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z","OSF_SCALL::DispatchRPCCall"]}
 {"@id":"?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ","symbol_ids":["?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"]}
 {"@id":"?LookupBinding@LRPC_SASSOCIATION@@QEAAPEAVLRPC_SBINDING@@K@Z","symbol_ids":["?LookupBinding@LRPC_SASSOCIATION@@QEAAPEAVLRPC_SBINDING@@K@Z"]}
 {"@id":"?NdrpCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","symbol_ids":["?NdrpCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"]}
 {"@id":"?PrepareSectionForUse@LRPC_SECTION_CACHE@@AEAAHPEAVLRPC_CACHED_SECTION@@PEAVSectionReadyForUseInfo@@PEAPEAX@Z","symbol_ids":["?PrepareSectionForUse@LRPC_SECTION_CACHE@@AEAAHPEAVLRPC_CACHED_SECTION@@PEAVSectionReadyForUseInfo@@PEAPEAX@Z"]}
+{"@id":"?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z","symbol_ids":["?Read@UsageIndexProperty@details_abi@wil@@QEAA_NAEAPEAEPEAE@Z"]}
 {"@id":"?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?SetTransportOption@LRPC_FAST_BINDING_HANDLE@@UEAAJK_K@Z","symbol_ids":["?SetTransportOption@LRPC_FAST_BINDING_HANDLE@@UEAAJK_K@Z","LRPC_FAST_BINDING_HANDLE::SetTransportOption"]}
+{"@id":"?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z","symbol_ids":["?WilApiImpl_RecordFeatureUsage@details@wil@@YAXIIIPEBD@Z"]}
 {"@id":"RpcMgmtInqStats","symbol_ids":["RpcMgmtInqStats"]}
 {"@id":"RpcServerRegisterIf2","symbol_ids":["RpcServerRegisterIf2"]}
 {"@id":"RpcThreadPoolLegacyBranch","symbol_ids":["RpcThreadPoolLegacyBranch"]}

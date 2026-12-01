@@ -6,3 +6,4 @@
 {"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z","symbol_ids":["?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z","LRPC_SCALL::ImpersonateClient"]}
 {"@id":"?InitializeRpcVerifier@@YAXXZ","symbol_ids":["?InitializeRpcVerifier@@YAXXZ"]}
 {"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z","symbol_ids":["?RtlDisownModuleHeapAllocation@details@wil@@YAJPEAX0@Z"]}

@@ -9,4 +9,5 @@
 {"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z","symbol_ids":["?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"]}
 {"@id":"?UpdateMaxFragLength@OSF_CCALL@@AEAAXK@Z","symbol_ids":["?UpdateMaxFragLength@OSF_CCALL@@AEAAXK@Z","OSF_CCALL::UpdateMaxFragLength"]}
 {"@id":"?WS_Initialize_Internal@@YAJPEAVWS_CLIENT_CONNECTION@@@Z","symbol_ids":["?WS_Initialize_Internal@@YAJPEAVWS_CLIENT_CONNECTION@@@Z"]}
+{"@id":"?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z","symbol_ids":["?reset@?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?ReleaseMutex@details@wil@@YAX0@ZU?$integral_constant@_K$01@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@QEAAXPEAX@Z"]}
 {"@id":"RpcBindingCreateA","symbol_ids":["RpcBindingCreateA"]}
