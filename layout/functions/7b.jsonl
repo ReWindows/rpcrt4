@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":433776,"/size":16,"@id":"?CheckCompletionListUsage@RPC_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455168,"/size":36,"@id":"?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":340796,"/size":192,"@id":"?InsertView@LRPC_VIEW_CACHE_BASE@@IEAAXPEAVLRPC_CACHED_VIEW_BASE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864124,"/size":84,"@id":"?Lock@KASettings@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798224,"/size":132,"@id":"?MachineAccountRetryFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864172,"/size":84,"@id":"?Lock@KASettings@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798272,"/size":132,"@id":"?MachineAccountRetryFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333696,"/size":544,"@id":"?Ndr64ConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221760,"/size":912,"@id":"?Ndr64ConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":892156,"/size":88,"@id":"?Ndr64GetBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@K@Z"}

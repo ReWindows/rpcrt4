@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":794080,"/size":64,"@id":"??_ENORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794128,"/size":64,"@id":"??_ENORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151952,"/size":137,"@id":"?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381332,"/size":332,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":66640,"/size":36,"@id":"?IsIoStarting@BASE_CONNECTION@@QEAAHXZ"}

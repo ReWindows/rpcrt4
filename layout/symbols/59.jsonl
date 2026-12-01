@@ -5,7 +5,7 @@
 {"/rva":385600,"/size":80,"/vaddr":6442836544,"@id":"?GetErrorAndErrorClass@LRPC_FAST_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
 {"/rva":1089344,"/size":0,"/vaddr":6443540288,"@id":"?GlobalManagementInterface@@3PEAVRPC_INTERFACE@@EA"}
 {"/rva":404016,"/size":16,"/vaddr":6442854960,"@id":"?Ndr64EmbeddedUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/rva":852272,"/size":200,"/vaddr":6443303216,"@id":"?NdrpAsyncHandlePipeError@@YAXPEAXJ@Z"}
+{"/rva":852320,"/size":200,"/vaddr":6443303264,"@id":"?NdrpAsyncHandlePipeError@@YAXPEAXJ@Z"}
 {"/rva":392576,"/size":0,"/vaddr":6442843520,"@id":"?SetReservedMessageAvailable@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/rva":1087328,"/size":0,"/vaddr":6443538272,"@id":"?g_SbCachedModuleTable_AeNamespace@@3U_SWITCHBRANCH_CACHED_MODULE_TABLE@@A"}
 {"/rva":1090712,"/size":0,"/vaddr":6443541656,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUngigUwzbglmzUlyquivUznwGEUkivxlnkOlyq@rpcmtrt"}

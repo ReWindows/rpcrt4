@@ -7,9 +7,9 @@
 {"/rva":325520,"/size":152,"/vaddr":6442776464,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":433312,"/size":16,"/vaddr":6442884256,"@id":"?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"}
 {"/rva":1089424,"/size":0,"/vaddr":6443540368,"@id":"?LrpcEmergencyMessageMutex@@3PEAVMUTEX@@EA"}
-{"/rva":818900,"/size":60,"/vaddr":6443269844,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
-{"/rva":856932,"/size":756,"/vaddr":6443307876,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":718456,"/size":264,"/vaddr":6443169400,"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"}
+{"/rva":818948,"/size":60,"/vaddr":6443269892,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
+{"/rva":856980,"/size":756,"/vaddr":6443307924,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":718504,"/size":264,"/vaddr":6443169448,"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"}
 {"/rva":1089580,"/size":0,"/vaddr":6443540524,"@id":"?fFirewallInited@@3HA"}
 {"/procedure_size":37,"/rva":354684,"/size":37,"/vaddr":6442805628,"@id":"LRPC_CASSOCIATION::UnpickleEEInfoFromFault"}
 {"/rva":988720,"/size":0,"/vaddr":6443439664,"@id":"Microsoft_Windows_RPCKeywords"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":315200,"/size":56,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743872,"/size":76,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729788,"/size":80,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743920,"/size":76,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729836,"/size":80,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298084,"/size":24,"@id":"?IntLogBase2@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424008,"/size":300,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282176,"/size":211,"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}

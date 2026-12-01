@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":41200,"/size":214,"@id":"?BindCompleteNotify@OSF_CCALL@@QEAAJPEAUp_result_t@@HPEAPEAVOSF_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390560,"/size":208,"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":883008,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":883056,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888848,"/size":1421,"@id":"?Ndr64AsyncServerWorker@@YAXPEAU_RPC_MESSAGE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847888,"/size":32,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847936,"/size":32,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8572,"/size":52,"@id":"?NdrpFreeAsyncHandleAndMessage@@YAXPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342264,"/size":105,"@id":"?PostDispatchCleanup@LRPC_SCALL@@AEAAXJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429696,"/size":128,"@id":"?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":88136,"/size":240,"@id":"?UnregisterManagerEpv@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":882336,"/size":124,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":882384,"/size":124,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475733,"/size":44,"@id":"NDRCContextBinding$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":331056,"/size":378,"@id":"Ndr64pPointerLayoutMarshallCallback"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843484,"/size":357,"@id":"NdrpEnableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843532,"/size":357,"@id":"NdrpEnableAllocate"}

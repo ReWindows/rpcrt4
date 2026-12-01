@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435328,"/size":16,"@id":"?CallStateChangeNotify@LRPC_BINDING_HANDLE@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_BASE_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401828,"/size":44,"@id":"?CreateAndSetActivityId@CALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":52016,"/size":947,"@id":"?FastSendReceive@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884964,"/size":48,"@id":"?Ndr64pEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885012,"/size":48,"@id":"?Ndr64pEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299644,"/size":115,"@id":"?ReadPolicySettings@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391648,"/size":23,"@id":"?ReleasePartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39584,"/size":64,"@id":"?RpcpAddEEInfoToChain@@YAXPEAPEAUtagExtendedErrorInfo@@PEAU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430876,"/size":12,"@id":"?TransAbortConnection@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436256,"/size":16,"@id":"?TransportProtocol__AssertProtocolListIntegrity@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118864,"/size":61,"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720048,"/size":32,"@id":"I_RpcTransGetThreadEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720096,"/size":32,"@id":"I_RpcTransGetThreadEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400640,"/size":208,"@id":"McGenControlCallbackV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720192,"/size":96,"@id":"RpcCancelThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720240,"/size":96,"@id":"RpcCancelThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469432,"/size":18,"@id":"__imp_load_WSAGetLastError"}

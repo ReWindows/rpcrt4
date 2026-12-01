@@ -7,13 +7,13 @@
 {"/rva":55744,"/size":64,"/vaddr":6442506688,"@id":"?GetCallSecurityContext@OSF_CCALL@@QEAAPEAVCSECURITY_CONTEXT@@XZ"}
 {"/rva":64208,"/size":176,"/vaddr":6442515152,"@id":"?NMP_FreePipeInstance@@YAXPEAUNMP_ADDRESS@@PEAVNMP_PIPE_INSTANCE@@H@Z"}
 {"/rva":370524,"/size":104,"/vaddr":6442821468,"@id":"?NdrpExprGetVar@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"}
-{"/rva":749696,"/size":48,"/vaddr":6443200640,"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":749744,"/size":48,"/vaddr":6443200688,"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":464460,"/size":0,"/vaddr":6442915404,"@id":"?SameSecurityDescriptor@RPC_ADDRESS@@QEAAHPEAX@Z"}
-{"/rva":700144,"/size":592,"/vaddr":6443151088,"@id":"?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z"}
-{"/rva":873120,"/size":76,"/vaddr":6443324064,"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"}
+{"/rva":700160,"/size":592,"/vaddr":6443151104,"@id":"?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z"}
+{"/rva":873168,"/size":76,"/vaddr":6443324112,"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"}
 {"/rva":16272,"/size":128,"/vaddr":6442467216,"@id":"I_RpcBindingSetPrivateOption"}
 {"/procedure_size":178,"/rva":453196,"/size":178,"/vaddr":6442904140,"@id":"LRPC_ADDRESS::GetCurrentModifiedId"}
 {"/procedure_size":209,"/rva":371812,"/size":209,"/vaddr":6442822756,"@id":"LRPC_CASSOCIATION::DropMsgAttributes"}
 {"/procedure_size":189,"/rva":328160,"/size":189,"/vaddr":6442779104,"@id":"NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch"}
-{"/rva":814336,"/size":336,"/vaddr":6443265280,"@id":"NdrServerContextNewUnmarshall"}
+{"/rva":814384,"/size":336,"/vaddr":6443265328,"@id":"NdrServerContextNewUnmarshall"}
 {"/procedure_size":167,"/rva":403152,"/size":167,"/vaddr":6442854096,"@id":"NdrpRangeMemorySize"}

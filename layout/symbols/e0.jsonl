@@ -1,14 +1,14 @@
 {"/rva":412512,"/size":0,"/vaddr":6442863456,"@id":"#ordinal1000"}
 {"/rva":992016,"/size":0,"/vaddr":6443442960,"@id":"??_C@_1EM@MJLECMIF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAl?$AAa@"}
-{"/rva":711136,"/size":372,"/vaddr":6443162080,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":711152,"/size":372,"/vaddr":6443162096,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":410416,"/size":0,"/vaddr":6442861360,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/rva":449892,"/size":60,"/vaddr":6442900836,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
 {"/rva":365632,"/size":92,"/vaddr":6442816576,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
 {"/rva":365724,"/size":108,"/vaddr":6442816668,"@id":"?NDRSContextInitializeCollection@@YAJPEAPEAVContextCollection@@@Z"}
 {"/rva":1089884,"/size":0,"/vaddr":6443540828,"@id":"?NMPCallsReceived@@3KA"}
 {"/rva":931488,"/size":0,"/vaddr":6443382432,"@id":"?Ndr64SimpleTypeMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAE@ZB"}
-{"/rva":726448,"/size":156,"/vaddr":6443177392,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
-{"/rva":876412,"/size":188,"/vaddr":6443327356,"@id":"FreeEEInfoRecord"}
+{"/rva":726496,"/size":156,"/vaddr":6443177440,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
+{"/rva":876460,"/size":188,"/vaddr":6443327404,"@id":"FreeEEInfoRecord"}
 {"/procedure_size":273,"/rva":345648,"/size":273,"/vaddr":6442796592,"@id":"NDRHash<_REFID_TO_FULLPTR_ELEMENT>::~NDRHash<_REFID_TO_FULLPTR_ELEMENT>"}
 {"/procedure_size":77,"/rva":380560,"/size":77,"/vaddr":6442831504,"@id":"Ndr64SystemHandleUnmarshall"}
 {"/rva":274480,"/size":336,"/vaddr":6442725424,"@id":"NdrConformantStringBufferSize"}
@@ -16,7 +16,7 @@
 {"/rva":326080,"/size":32,"/vaddr":6442777024,"@id":"NdrTypeFree"}
 {"/procedure_size":211,"/rva":282176,"/size":211,"/vaddr":6442733120,"@id":"NdrpConformantVaryingArrayBufferSize"}
 {"/procedure_size":290,"/rva":29184,"/size":290,"/vaddr":6442480128,"@id":"OSF_CASSOCIATION::ShutdownRequested"}
-{"/rva":738128,"/size":160,"/vaddr":6443189072,"@id":"RpcEpRegisterNoReplaceW"}
-{"/rva":733792,"/size":16,"/vaddr":6443184736,"@id":"RpcErrorClearInformation"}
+{"/rva":738176,"/size":160,"/vaddr":6443189120,"@id":"RpcEpRegisterNoReplaceW"}
+{"/rva":733840,"/size":16,"/vaddr":6443184784,"@id":"RpcErrorClearInformation"}
 {"/procedure_size":202,"/rva":374588,"/size":202,"/vaddr":6442825532,"@id":"RpcpLookupAccountNameDirect"}
 {"/rva":966584,"/size":0,"/vaddr":6443417528,"@id":"__imp_CloseThreadpoolTimer"}

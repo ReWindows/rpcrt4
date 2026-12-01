@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":22316,"/size":76,"@id":"?Attach@CHeapUnicode@@QEAAJPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350256,"/size":48,"@id":"?Compare@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728384,"/size":120,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728432,"/size":120,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22392,"/size":521,"@id":"?DeactivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXHHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85000,"/size":1080,"@id":"?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843080,"/size":184,"@id":"?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843128,"/size":184,"@id":"?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433600,"/size":32,"@id":"?InquireProcNum@OSF_SCALL@@UEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436032,"/size":16,"@id":"?MarshallChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409888,"/size":32,"@id":"?NMP_ConnectionRevertToSelf@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29920,"/size":148,"@id":"RpcBindingVectorFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736976,"/size":128,"@id":"RpcNsBindingInqEntryNameA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737024,"/size":128,"@id":"RpcNsBindingInqEntryNameA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324336,"/size":284,"@id":"TowerExplode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":468319,"/size":18,"@id":"__imp_load_ValidateRemoteVmNamedPipeEndpoint"}

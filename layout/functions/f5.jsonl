@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":71744,"/size":56,"@id":"??_EOSF_SCONNECTION@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93696,"/size":112,"@id":"?AlpcNonPipeSend@LRPC_BASE_CCALL@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774880,"/size":96,"@id":"?AsyncSend@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774928,"/size":96,"@id":"?AsyncSend@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":658568,"/size":208,"@id":"?CleanupSparsePipes@LRPC_SASSOCIATION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784528,"/size":80,"@id":"?FwRtRegisterAllInterfaces@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784576,"/size":80,"@id":"?FwRtRegisterAllInterfaces@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435664,"/size":16,"@id":"?GetProtSeq@LRPC_BASE_BINDING_HANDLE@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466176,"/size":244,"@id":"?HVSOCKET_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451040,"/size":206,"@id":"?InquireAuthClient@OSF_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"}
@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":419920,"/size":32,"@id":"?Ndr64NonConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394180,"/size":25,"@id":"?Ndr64pConvertTo2GB@@YAI_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290608,"/size":276,"@id":"?NdrpConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702468,"/size":224,"@id":"?SendFault@OSF_CCALL@@AEAAXJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844032,"/size":64,"@id":"?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702484,"/size":224,"@id":"?SendFault@OSF_CCALL@@AEAAXJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844080,"/size":64,"@id":"?SetAllocContext@@YAXPEAU_ALLOCATION_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":474976,"/size":231,"@id":"NdrComplexArrayMarshall$fin$0"}

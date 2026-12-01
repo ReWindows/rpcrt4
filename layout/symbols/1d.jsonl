@@ -6,7 +6,7 @@
 {"/rva":1089352,"/size":0,"/vaddr":6443540296,"@id":"?BTFNOverrideState@@3W4_BindTimeFeatureNegotiationOverride@@A"}
 {"/rva":407260,"/size":0,"/vaddr":6442858204,"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/rva":1089840,"/size":0,"/vaddr":6443540784,"@id":"?NMPCallsMade@@3KA"}
-{"/rva":885624,"/size":52,"/vaddr":6443336568,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
+{"/rva":885672,"/size":52,"/vaddr":6443336616,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
 {"/rva":1089892,"/size":0,"/vaddr":6443540836,"@id":"?RawRpcCallsReceived@@3KA"}
 {"/rva":395328,"/size":0,"/vaddr":6442846272,"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"}
 {"/procedure_size":79,"/rva":394984,"/size":79,"/vaddr":6442845928,"@id":"FixWireRepForDComVerGTE54"}

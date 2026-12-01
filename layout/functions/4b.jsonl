@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":96288,"/size":96,"@id":"?HandleConnectionClose@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":351592,"/size":127,"@id":"?ImpersonateClientEx@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405760,"/size":213,"@id":"?NdrpConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":781120,"/size":544,"@id":"?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781168,"/size":544,"@id":"?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154172,"/size":84,"@id":"?RpcpCloneCurrentEEInfoChain@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":50024,"/size":56,"@id":"?SwapToken@OSF_BINDING_HANDLE@@QEAAHPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":785320,"/size":260,"@id":"?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785368,"/size":260,"@id":"?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476902,"/size":52,"@id":"I_RpcServerUnsubscribeForDisconnectNotification$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841424,"/size":32,"@id":"NdrGetSimpleTypeBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841472,"/size":32,"@id":"NdrGetSimpleTypeBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":73344,"/size":880,"@id":"RpcStringBindingParseW"}
