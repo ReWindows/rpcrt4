@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":30308,"/size":3104,"@id":"?SendBindPacket@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@HPEAVOSF_CCALL@@EKPEAW4AssocGroupIdLockMode@@HPEAPEAUrpcconn_common@@PEAIPEAU5@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195144,"/size":60,"@id":"?SignalAsync@LRPC_CLIENT_IO@@QEAAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":870640,"/size":528,"@id":"Ndr64pClientSetupTransferSyntax"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813964,"/size":228,"@id":"Template_zzjd"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814044,"/size":228,"@id":"Template_zzjd"}

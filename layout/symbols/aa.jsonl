@@ -10,8 +10,8 @@
 {"/rva":1076680,"/size":0,"/vaddr":6443527624,"@id":"?pBaseNameUnicodeString@@3PEAU_UNICODE_STRING@@EA"}
 {"/procedure_size":281,"/rva":443040,"/size":281,"/vaddr":6442893984,"@id":"GetCurrentUserSid"}
 {"/rva":412752,"/size":540,"/vaddr":6442863696,"@id":"I_RpcSendReceive"}
-{"/rva":503728,"/size":0,"/vaddr":6442954672,"@id":"I_RpcTransDatagramAllocate"}
-{"/rva":811072,"/size":224,"/vaddr":6443262016,"@id":"NdrMesSimpleTypeEncode"}
+{"/rva":503616,"/size":0,"/vaddr":6442954560,"@id":"I_RpcTransDatagramAllocate"}
+{"/rva":811152,"/size":224,"/vaddr":6443262096,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":327680,"/size":288,"/vaddr":6442778624,"@id":"NdrMesTypeAlignSize"}
 {"/procedure_size":2314,"/rva":234400,"/size":2314,"/vaddr":6442685344,"@id":"OSF_SCONNECTION::ProcessReceiveComplete"}
 {"/procedure_size":147,"/rva":239468,"/size":147,"/vaddr":6442690412,"@id":"UTIL_ReadFile"}

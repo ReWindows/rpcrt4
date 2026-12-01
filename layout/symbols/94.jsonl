@@ -3,7 +3,7 @@
 {"/rva":747984,"/size":48,"/vaddr":6443198928,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
 {"/rva":1078256,"/size":0,"/vaddr":6443529200,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/procedure_size":191,"/rva":176656,"/size":191,"/vaddr":6442627600,"@id":"CaptureModifiedIdEx"}
-{"/rva":504192,"/size":0,"/vaddr":6442955136,"@id":"EnumerateSecurityPackagesW"}
+{"/rva":504224,"/size":0,"/vaddr":6442955168,"@id":"EnumerateSecurityPackagesW"}
 {"/procedure_size":187,"/rva":174360,"/size":187,"/vaddr":6442625304,"@id":"LPC_NORMALIZED_SID::Compare"}
 {"/procedure_size":64,"/rva":484320,"/size":64,"/vaddr":6442935264,"@id":"NMP_ServerAbortListen"}
 {"/procedure_size":110,"/rva":466720,"/size":110,"/vaddr":6442917664,"@id":"OSF_SCALL::AsyncSend"}

@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":751264,"/size":368,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15868,"/size":148,"@id":"?QueueIOCompletion@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":39232,"/size":39,"@id":"?SetSendBufferSizeIfNecessary@OSF_CCALL@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699376,"/size":88,"@id":"RpcBindingReset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699456,"/size":88,"@id":"RpcBindingReset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498532,"/size":44,"@id":"_DllMainCRTStartupForGS2"}

@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176140,"/size":24,"@id":"?ReferenceCredentials@CLIENT_AUTH_INFO@@QEBAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":780200,"/size":208,"@id":"?SetupOutPipe@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCOutPipeStates@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":212360,"/size":166,"@id":"?WaitForCalls@RPC_INTERFACE@@QEAAXPEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806496,"/size":80,"@id":"NdrProxyFreeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806576,"/size":80,"@id":"NdrProxyFreeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374080,"/size":288,"@id":"NdrSimpleStructUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451376,"/size":144,"@id":"RpcBindingInqAuthClientExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":734916,"/size":316,"@id":"Template_zzzqqq"}

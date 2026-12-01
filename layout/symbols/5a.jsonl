@@ -18,7 +18,7 @@
 {"/procedure_size":292,"/rva":402684,"/size":292,"/vaddr":6442853628,"@id":"NdrpCheckClientTopLevelConformance"}
 {"/procedure_size":96,"/rva":52336,"/size":96,"/vaddr":6442503280,"@id":"OSF_CASSOCIATION::NotifyConnectionBindCompleted"}
 {"/procedure_size":688,"/rva":470844,"/size":688,"/vaddr":6442921788,"@id":"SECURITY_CONTEXT::InitializeFirstTime"}
-{"/rva":813964,"/size":228,"/vaddr":6443264908,"@id":"Template_zzjd"}
+{"/rva":814044,"/size":228,"/vaddr":6443264988,"@id":"Template_zzjd"}
 {"/procedure_size":66,"/rva":108216,"/size":66,"/vaddr":6442559160,"@id":"ThreadSelf"}
 {"/rva":949992,"/size":0,"/vaddr":6443400936,"@id":"__imp_GetTokenInformation"}
 {"/rva":1134968,"/size":0,"/vaddr":6443585912,"@id":"WS2_32_NULL_THUNK_DATA_DLA"}

@@ -3,13 +3,13 @@
 {"/rva":1076912,"/size":0,"/vaddr":6443527856,"@id":"?GlobalRpcServer@@3PEAVRPC_SERVER@@EA"}
 {"/rva":765296,"/size":28,"/vaddr":6443216240,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
 {"/rva":55496,"/size":0,"/vaddr":6442506440,"@id":"?LookForExistingConnection@OSF_CASSOCIATION@@AEAAJHHKPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@PEAHHPEAPEAVOSF_CCONNECTION@@2PEAW4OSF_CCALL_STATE@@PEAPEAVCSECURITY_CONTEXT@@@Z"}
-{"/rva":849264,"/size":32,"/vaddr":6443300208,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/rva":849344,"/size":32,"/vaddr":6443300288,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
 {"/rva":958040,"/size":0,"/vaddr":6443408984,"@id":"?NetworkService@@3U_SID@@B"}
-{"/rva":846576,"/size":0,"/vaddr":6443297520,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":845200,"/size":0,"/vaddr":6443296144,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":233040,"/size":0,"/vaddr":6442683984,"@id":"?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z"}
 {"/rva":64676,"/size":220,"/vaddr":6442515620,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
 {"/rva":159124,"/size":0,"/vaddr":6442610068,"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"}
-{"/rva":503728,"/size":0,"/vaddr":6442954672,"@id":"I_RpcTransDatagramAllocate2"}
+{"/rva":503616,"/size":0,"/vaddr":6442954560,"@id":"I_RpcTransDatagramAllocate2"}
 {"/procedure_size":155,"/rva":421944,"/size":155,"/vaddr":6442872888,"@id":"LRPC_SCAUSAL_FLOW::FailQueuedCalls"}
 {"/rva":1077368,"/size":0,"/vaddr":6443528312,"@id":"Microsoft_Windows_RPCHandle"}
 {"/procedure_size":87,"/rva":507030,"/size":87,"/vaddr":6442957974,"@id":"NdrStubCall2$fin$3"}

@@ -3,11 +3,11 @@
 {"/rva":691880,"/size":120,"/vaddr":6443142824,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
 {"/rva":430132,"/size":0,"/vaddr":6442881076,"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/rva":152560,"/size":0,"/vaddr":6442603504,"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":832688,"/size":208,"/vaddr":6443283632,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":832768,"/size":208,"/vaddr":6443283712,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":227520,"/size":0,"/vaddr":6442678464,"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/rva":696612,"/size":60,"/vaddr":6443147556,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
 {"/rva":1077160,"/size":0,"/vaddr":6443528104,"@id":"?ObjectTable@@3PEAV?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@EA"}
-{"/rva":711108,"/size":28,"/vaddr":6443162052,"@id":"?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":711188,"/size":28,"/vaddr":6443162132,"@id":"?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":45492,"/size":0,"/vaddr":6442496436,"@id":"?UpdateMaxFragLength@OSF_CCALL@@AEAAXK@Z"}
 {"/rva":459344,"/size":80,"/vaddr":6442910288,"@id":"?WS_Initialize_Internal@@YAJPEAVWS_CLIENT_CONNECTION@@@Z"}
 {"/procedure_size":430,"/rva":104904,"/size":430,"/vaddr":6442555848,"@id":"DCE_BINDING::CreateBindingHandle"}

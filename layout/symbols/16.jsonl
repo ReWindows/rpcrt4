@@ -20,4 +20,4 @@
 {"/rva":950432,"/size":0,"/vaddr":6443401376,"@id":"__imp_AlpcRegisterCompletionList"}
 {"/rva":948888,"/size":0,"/vaddr":6443399832,"@id":"__imp_DuplicateHandle"}
 {"/rva":951040,"/size":0,"/vaddr":6443401984,"@id":"__imp_RtlUnicodeToMultiByteSize"}
-{"/procedure_size":57,"/rva":838818,"/size":57,"/vaddr":6443289762,"@id":"`NdrpPullPipeForClient'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":838898,"/size":57,"/vaddr":6443289842,"@id":"`NdrpPullPipeForClient'::`1'::filt$0"}

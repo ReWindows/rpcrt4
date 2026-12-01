@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":752048,"/size":112,"@id":"??_ELRPC_CASSOCIATION_AVRF@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732464,"/size":132,"@id":"?EpAddOn@RPC_INTERFACE@@QEAAXPEAU_FwEps@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732544,"/size":132,"@id":"?EpAddOn@RPC_INTERFACE@@QEAAXPEAU_FwEps@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":755972,"/size":176,"@id":"?KillPipe@LRPC_C_IN_PIPE@@QEAAXJHPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741448,"/size":44,"@id":"?LookupFailedCleanup@EP_LOOKUP_DATA@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818688,"/size":64,"@id":"?NdrByteCountPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818768,"/size":64,"@id":"?NdrByteCountPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427696,"/size":208,"@id":"?NdrpConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65488,"/size":101,"@id":"?PrepareDeactivateAddress@LRPC_ADDRESS@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122688,"/size":441,"@id":"?SetAuthInformation@LRPC_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670720,"/size":124,"@id":"?SetSendBufferSizeIfNecessary@OSF_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492144,"/size":20,"@id":"I_RpcServerSetAddressChangeFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12480,"/size":155,"@id":"NdrAsyncClientCall$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817008,"/size":160,"@id":"NdrInterfacePointerMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806656,"/size":128,"@id":"NdrProxyInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817088,"/size":160,"@id":"NdrInterfacePointerMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806736,"/size":128,"@id":"NdrProxyInitialize"}

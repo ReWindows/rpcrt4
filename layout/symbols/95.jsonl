@@ -14,5 +14,5 @@
 {"/rva":691696,"/size":44,"/vaddr":6443142640,"@id":"I_RpcFwThisIsTheManager"}
 {"/procedure_size":840,"/rva":151712,"/size":840,"/vaddr":6442602656,"@id":"LRPC_CCALL::FreeObject"}
 {"/procedure_size":286,"/rva":242440,"/size":286,"/vaddr":6442693384,"@id":"NMP_AbortHelper"}
-{"/rva":813408,"/size":112,"/vaddr":6443264352,"@id":"NdrServerInitializePartial"}
+{"/rva":813488,"/size":112,"/vaddr":6443264432,"@id":"NdrServerInitializePartial"}
 {"/rva":949888,"/size":0,"/vaddr":6443400832,"@id":"__imp_CopySid"}

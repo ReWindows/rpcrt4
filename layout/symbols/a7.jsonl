@@ -3,10 +3,10 @@
 {"/rva":434364,"/size":84,"/vaddr":6442885308,"@id":"?AdvanceRecord@LRPC_CANCEL_HISTORY_INFORMATION@@QEAAXKPEAVMUTEX@@@Z"}
 {"/rva":133872,"/size":0,"/vaddr":6442584816,"@id":"?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":256884,"/size":0,"/vaddr":6442707828,"@id":"?COMMON_ListenForPNPNotifications@@YAXXZ"}
-{"/rva":501536,"/size":0,"/vaddr":6442952480,"@id":"?EnsureNSLoaded@@YAXXZ"}
+{"/rva":501808,"/size":0,"/vaddr":6442952752,"@id":"?EnsureNSLoaded@@YAXXZ"}
 {"/rva":39280,"/size":0,"/vaddr":6442490224,"@id":"?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/rva":682080,"/size":64,"/vaddr":6443133024,"@id":"?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":832576,"/size":64,"/vaddr":6443283520,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
+{"/rva":832656,"/size":64,"/vaddr":6443283600,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
 {"/rva":487616,"/size":0,"/vaddr":6442938560,"@id":"?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z"}
 {"/rva":84228,"/size":0,"/vaddr":6442535172,"@id":"?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/rva":314384,"/size":0,"/vaddr":6442765328,"@id":"?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -15,8 +15,8 @@
 {"/rva":1074288,"/size":0,"/vaddr":6443525232,"@id":"?g_SbTableEntry_RpcThreadPoolBranch_AeNamespace@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/rva":442096,"/size":20,"/vaddr":6442893040,"@id":"I_RpcInitNdrImports"}
 {"/procedure_size":331,"/rva":245856,"/size":331,"/vaddr":6442696800,"@id":"NMP_NewConnection"}
-{"/procedure_size":48,"/rva":804737,"/size":48,"/vaddr":6443255681,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
+{"/procedure_size":48,"/rva":804817,"/size":48,"/vaddr":6443255761,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
 {"/procedure_size":199,"/rva":476012,"/size":199,"/vaddr":6442926956,"@id":"OSF_BINDING_HANDLE::AddRecursiveEntry"}
 {"/rva":951312,"/size":0,"/vaddr":6443402256,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":950376,"/size":0,"/vaddr":6443401320,"@id":"__imp_RtlLookupElementGenericTableAvl"}
-{"/procedure_size":70,"/rva":710442,"/size":70,"/vaddr":6443161386,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}
+{"/procedure_size":70,"/rva":710522,"/size":70,"/vaddr":6443161466,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}

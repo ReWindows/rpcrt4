@@ -2,11 +2,11 @@
 {"/rva":969104,"/size":0,"/vaddr":6443420048,"@id":"??_C@_1CI@DMDKHNIO@?$AAA?$AAl?$AAg?$AAo?$AAr?$AAi?$AAt?$AAh?$AAm?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
 {"/rva":455188,"/size":0,"/vaddr":6442906132,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
 {"/rva":787936,"/size":112,"/vaddr":6443238880,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
-{"/rva":723728,"/size":64,"/vaddr":6443174672,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
+{"/rva":723808,"/size":64,"/vaddr":6443174752,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":257376,"/size":16,"/vaddr":6442708320,"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
 {"/rva":427084,"/size":0,"/vaddr":6442878028,"@id":"?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":411564,"/size":100,"/vaddr":6442862508,"@id":"?NdrpHandleAllocate@@YAJPEAPEAX@Z"}
-{"/rva":779456,"/size":240,"/vaddr":6443230400,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
+{"/rva":779520,"/size":240,"/vaddr":6443230464,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
 {"/rva":480188,"/size":0,"/vaddr":6442931132,"@id":"?RpcpDuplicateAuthzContext@@YAJPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAU1@@Z"}
 {"/rva":425216,"/size":32,"/vaddr":6442876160,"@id":"?Size@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAKXZ"}
 {"/rva":456352,"/size":0,"/vaddr":6442907296,"@id":"?WS_CheckForShutdowns@@YAJPEAX@Z"}
