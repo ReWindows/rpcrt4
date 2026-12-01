@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":357776,"/size":32,"@id":"?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":435936,"/size":83,"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357792,"/size":32,"@id":"?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435952,"/size":83,"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233180,"/size":1158,"@id":"?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293216,"/size":124,"@id":"?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713184,"/size":144,"@id":"I_RpcServerIsClientDisconnected"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383824,"/size":672,"@id":"NdrUserMarshalUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713200,"/size":144,"@id":"I_RpcServerIsClientDisconnected"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383840,"/size":672,"@id":"NdrUserMarshalUnmarshall"}

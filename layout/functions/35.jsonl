@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":721008,"/size":132,"@id":"?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":722624,"/size":76,"@id":"?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782560,"/size":832,"@id":"?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793236,"/size":596,"@id":"?HandlePipeAck@LRPC_BASE_CCALL@@QEAAXPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":794812,"/size":196,"@id":"?HandlePipePull@LRPC_BASE_CCALL@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721024,"/size":132,"@id":"?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722640,"/size":76,"@id":"?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782576,"/size":832,"@id":"?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793252,"/size":596,"@id":"?HandlePipeAck@LRPC_BASE_CCALL@@QEAAXPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794828,"/size":196,"@id":"?HandlePipePull@LRPC_BASE_CCALL@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257708,"/size":112,"@id":"?Insert@SIMPLE_DICT2@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":926220,"/size":102,"@id":"?Ndr64pInitUserMarshalCB@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR64_USER_MARSHAL_FORMAT@@W4_USER_MARSHAL_CB_TYPE@@PEAU_USER_MARSHAL_CB@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180096,"/size":112,"@id":"?RtlStringCbCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170952,"/size":131,"@id":"?WS_TransportLoad@@YAPEBURPC_CONNECTION_TRANSPORT@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":173120,"/size":332,"@id":"NdrServerInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":487904,"/size":12,"@id":"__imp_load_AuthzFreeAuditEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":487920,"/size":12,"@id":"__imp_load_AuthzFreeAuditEvent"}

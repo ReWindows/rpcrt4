@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208120,"/size":304,"@id":"?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726656,"/size":32,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726672,"/size":32,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":9032,"/size":270,"@id":"?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17640,"/size":241,"@id":"?Ndr64pMesProcEncodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KW4MIDL_ES_CODE@@PEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32832,"/size":636,"@id":"?NdrpConformantVaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":441952,"/size":16,"@id":"?TestCancel@OSF_SCALL@@UEAAIXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443328,"/size":256,"@id":"?TransSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIHHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":441968,"/size":16,"@id":"?TestCancel@OSF_SCALL@@UEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443344,"/size":256,"@id":"?TransSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256268,"/size":71,"@id":"?UnlockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748272,"/size":80,"@id":"RpcCancelThread"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760176,"/size":48,"@id":"RpcErrorGetNumberOfRecords"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855034,"/size":57,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748288,"/size":80,"@id":"RpcCancelThread"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760192,"/size":48,"@id":"RpcErrorGetNumberOfRecords"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855050,"/size":57,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

@@ -6,11 +6,11 @@
 {"/rva":49424,"/size":0,"/vaddr":6442500368,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":70320,"/size":56,"/vaddr":6442521264,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":16224,"/size":176,"/vaddr":6442467168,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
-{"/rva":739112,"/size":168,"/vaddr":6443190056,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
+{"/rva":739128,"/size":168,"/vaddr":6443190072,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
 {"/rva":1110152,"/size":0,"/vaddr":6443561096,"@id":"?UnsecureCallsMade@@3KA"}
 {"/rva":1006688,"/size":0,"/vaddr":6443457632,"@id":"HV_GUID_ZERO"}
 {"/procedure_size":385,"/rva":28428,"/size":385,"/vaddr":6442479372,"@id":"Ndr64pPointerMemorySizeInternal"}
-{"/procedure_size":188,"/rva":414276,"/size":188,"/vaddr":6442865220,"@id":"NdrpSystemHandleMarshallCommon"}
-{"/procedure_size":81,"/rva":452908,"/size":81,"/vaddr":6442903852,"@id":"OSF_SCALL::GetServerPrincipalName"}
+{"/procedure_size":188,"/rva":414292,"/size":188,"/vaddr":6442865236,"@id":"NdrpSystemHandleMarshallCommon"}
+{"/procedure_size":81,"/rva":452924,"/size":81,"/vaddr":6442903868,"@id":"OSF_SCALL::GetServerPrincipalName"}
 {"/rva":978048,"/size":0,"/vaddr":6443428992,"@id":"__imp_GetThreadId"}
 {"/rva":979976,"/size":0,"/vaddr":6443430920,"@id":"__imp_NtSetIoCompletionEx"}
