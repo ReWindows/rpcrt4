@@ -121,7 +121,7 @@ pub unsafe fn GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKey
 
 /// Method | PDB Internal | ABI __cdecl | ?Next@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAPEAVHashedSecurityCacheEntry@@E@Z
 pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry_Next(this: *mut GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry, p0: u8) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x6b5da);
+    let address = crate::resolve(0x6b65a);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry, u8) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -129,7 +129,7 @@ pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_Hashe
 
 /// Method | PDB Internal | ABI __cdecl | ?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z
 pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry_Remove(this: *mut GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry, p0: *mut ::core::ffi::c_void) -> u8 {
-    let address = crate::resolve(0x6b644);
+    let address = crate::resolve(0x6b6c4);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry, *mut ::core::ffi::c_void) -> u8 = ::core::mem::transmute(address);
     f(this, p0)
@@ -137,7 +137,7 @@ pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_Hashe
 
 /// Method | PDB Internal | ABI __cdecl | ?ListFind@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAPEAVHashedSecurityCacheEntry@@AEAU_LUID@@@Z
 pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry_ListFind(this: *mut GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry, p0: *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void {
-    let address = crate::resolve(0x91f48);
+    let address = crate::resolve(0x91fc8);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_HashedSecurityCacheEntry__CompareLuid_____struct__LUID_const____class_HashedSecurityCacheEntry, *mut ::core::ffi::c_void) -> *mut ::core::ffi::c_void = ::core::mem::transmute(address);
     f(this, p0)
@@ -145,7 +145,7 @@ pub unsafe fn GenericTable_class_HashedSecurityCacheEntry__4__int____cdecl_Hashe
 
 /// Method | PDB Internal | ABI __cdecl | ?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ
 pub unsafe fn GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY_SwitchToTree(this: *mut GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY) -> () {
-    let address = crate::resolve(0xb3118);
+    let address = crate::resolve(0xb3198);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn(*mut GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_class_RPC_UUID______class_RPC_UUID_const____class_OBJECT_ENTRY) -> () = ::core::mem::transmute(address);
     f(this)

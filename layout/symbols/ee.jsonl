@@ -3,7 +3,7 @@
 {"/rva":166912,"/size":0,"/vaddr":6442617856,"@id":"?Allocate@BCACHE@@QEAAPEAX_K@Z"}
 {"/rva":317284,"/size":0,"/vaddr":6442768228,"@id":"?CompleteBind@LRPC_CASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@PEAUtagLRPC_BIND_DATA@@PEAPEAVLRPC_BINDING@@@Z"}
 {"/rva":275188,"/size":0,"/vaddr":6442726132,"@id":"?Ndr64OutInit@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEAE@Z"}
-{"/rva":1049048,"/size":0,"/vaddr":6443499992,"@id":"?PeriodicGarbageCollectItems@@3JA"}
+{"/rva":1049064,"/size":0,"/vaddr":6443500008,"@id":"?PeriodicGarbageCollectItems@@3JA"}
 {"/rva":96492,"/size":0,"/vaddr":6442547436,"@id":"?Register@CLIENT_IO_PROVIDER@@QEAAJPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@HH@Z"}
 {"/rva":15460,"/size":0,"/vaddr":6442466404,"@id":"?RtlStringCbCopyW@@YAJPEAG_KPEBG@Z"}
 {"/rva":345040,"/size":168,"/vaddr":6442795984,"@id":"I_RpcServerInqRemoteConnAddress"}
@@ -12,8 +12,8 @@
 {"/procedure_size":998,"/rva":377312,"/size":998,"/vaddr":6442828256,"@id":"NMP_Open"}
 {"/rva":194416,"/size":764,"/vaddr":6442645360,"@id":"NdrComplexArrayMarshall"}
 {"/rva":288448,"/size":80,"/vaddr":6442739392,"@id":"NdrConformantArrayMemorySize"}
-{"/rva":796768,"/size":16,"/vaddr":6443247712,"@id":"NdrRpcSsDefaultAllocate"}
-{"/rva":680720,"/size":16,"/vaddr":6443131664,"@id":"RpcAsyncRegisterInfo"}
-{"/rva":608304,"/size":96,"/vaddr":6443059248,"@id":"RpcServerInqIf"}
+{"/rva":796896,"/size":16,"/vaddr":6443247840,"@id":"NdrRpcSsDefaultAllocate"}
+{"/rva":680848,"/size":16,"/vaddr":6443131792,"@id":"RpcAsyncRegisterInfo"}
+{"/rva":608432,"/size":96,"/vaddr":6443059376,"@id":"RpcServerInqIf"}
 {"/rva":927056,"/size":0,"/vaddr":6443378000,"@id":"__imp_TpSetDefaultPoolStackInformation"}
-{"/rva":683696,"/size":96,"/vaddr":6443134640,"@id":"rpc_mgmt_inq_if_ids"}
+{"/rva":683824,"/size":96,"/vaddr":6443134768,"@id":"rpc_mgmt_inq_if_ids"}

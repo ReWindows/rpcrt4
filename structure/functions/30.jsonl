@@ -9,3 +9,4 @@
 {"@id":"?SendDeferredReply@LRPC_SCALL@@QEAAXPEAK@Z","symbol_ids":["?SendDeferredReply@LRPC_SCALL@@QEAAXPEAK@Z"]}
 {"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z","symbol_ids":["?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"]}
 {"@id":"RpcServerUnregisterIf","symbol_ids":["RpcServerUnregisterIf"]}
+{"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}

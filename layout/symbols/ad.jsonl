@@ -1,11 +1,12 @@
 {"/rva":957696,"/size":0,"/vaddr":6443408640,"@id":"??_C@_0DG@DOLCCMDA@RPC?3?5Protocol?3?5?$CFS?5NetworkAddres@"}
 {"/rva":408060,"/size":32,"/vaddr":6442859004,"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"}
 {"/rva":301844,"/size":192,"/vaddr":6442752788,"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"}
-{"/rva":633248,"/size":272,"/vaddr":6443084192,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":633376,"/size":272,"/vaddr":6443084320,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":1048312,"/size":0,"/vaddr":6443499256,"@id":"?gLoadableTransport@@3PEAVLOADABLE_TRANSPORT@@EA"}
+{"/rva":420408,"/size":40,"/vaddr":6442871352,"@id":"Feature_491408703__private_IsEnabledDeviceUsage"}
 {"/procedure_size":43,"/rva":28192,"/size":43,"/vaddr":6442479136,"@id":"LRPC_ADDRESS::CleanupIdleSContexts"}
 {"/rva":277616,"/size":176,"/vaddr":6442728560,"@id":"NdrFixedArrayMemorySize"}
 {"/procedure_size":115,"/rva":31412,"/size":115,"/vaddr":6442482356,"@id":"ReadPolicySettings"}
-{"/rva":797120,"/size":48,"/vaddr":6443248064,"@id":"RpcSmDisableAllocate"}
+{"/rva":797248,"/size":48,"/vaddr":6443248192,"@id":"RpcSmDisableAllocate"}
 {"/procedure_size":95,"/rva":15460,"/size":95,"/vaddr":6442466404,"@id":"RtlStringCbCopyW"}
 {"/rva":1101896,"/size":0,"/vaddr":6443552840,"@id":"__imp_SspiCopyAuthIdentity"}

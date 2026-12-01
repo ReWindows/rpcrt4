@@ -4,7 +4,6 @@
 {"@id":"?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z","symbol_ids":["?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"]}
 {"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z","symbol_ids":["?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z","NdrpAllocPicklingBuffer"]}
 {"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z","symbol_ids":["?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"]}
-{"@id":"?wil_details_FeatureReporting_ReportUsageToService@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z","symbol_ids":["?wil_details_FeatureReporting_ReportUsageToService@@YAXPEAUwil_details_FeatureReportingCache@@IHHPEBUFEATURE_LOGGED_TRAITS@@HW4wil_ReportingKind@@_K@Z"]}
 {"@id":"HexStringToUShort","symbol_ids":["HexStringToUShort"]}
 {"@id":"NdrXmitOrRepAsBufferSize$fin$0","symbol_ids":["NdrXmitOrRepAsBufferSize$fin$0"]}
 {"@id":"NdrpAsyncClientExceptionHandling","symbol_ids":["NdrpAsyncClientExceptionHandling"]}

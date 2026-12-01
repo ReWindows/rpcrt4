@@ -7,7 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":374880,"/size":192,"@id":"?PerformIdleChangeNotification@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372336,"/size":47,"@id":"?RpcpStrictAlpcToRpcStatus@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290816,"/size":204,"@id":"I_RpcSendReceive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680272,"/size":16,"@id":"I_RpcTransDatagramAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774160,"/size":240,"@id":"NdrMesSimpleTypeEncode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680400,"/size":16,"@id":"I_RpcTransDatagramAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774288,"/size":240,"@id":"NdrMesSimpleTypeEncode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286880,"/size":256,"@id":"NdrMesTypeAlignSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":423819,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423947,"/size":12,"@id":"memcpy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420908,"/size":252,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
