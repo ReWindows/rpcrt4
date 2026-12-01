@@ -12,6 +12,7 @@
 {"/rva":1115288,"/size":0,"/vaddr":6443566232,"@id":"?TCPCallsReceived@@3KA"}
 {"/rva":1115872,"/size":0,"/vaddr":6443566816,"@id":"?gBCacheMode@@3W4BCacheMode@@A"}
 {"/rva":1116032,"/size":0,"/vaddr":6443566976,"@id":"?g_wil_details_apiRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
+{"/rva":1115368,"/size":0,"/vaddr":6443566312,"@id":"Feature_2380745022__private_featureState"}
 {"/rva":469040,"/size":22,"/vaddr":6442919984,"@id":"I_RpcServerSetAddressChangeFn"}
 {"/procedure_size":158,"/rva":11304,"/size":158,"/vaddr":6442462248,"@id":"NdrAsyncClientCall$fin$1"}
 {"/rva":837856,"/size":160,"/vaddr":6443288800,"@id":"NdrInterfacePointerMemorySize"}

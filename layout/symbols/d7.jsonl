@@ -15,7 +15,6 @@
 {"/rva":488212,"/size":160,"/vaddr":6442939156,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":376296,"/size":0,"/vaddr":6442827240,"@id":"?ValidateSubscribeArguments@@YAJPEAXW4_RPC_NOTIFICATIONS@@PEAPEAVSCALL@@@Z"}
 {"/rva":798488,"/size":876,"/vaddr":6443249432,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
-{"/rva":1115368,"/size":0,"/vaddr":6443566312,"@id":"Feature_MSRC71389_RpcEncapsulatedUnionCorrFlags__private_reporting"}
 {"/rva":440992,"/size":0,"/vaddr":6442891936,"@id":"I_RpcBindingInqDynamicEndpointA"}
 {"/rva":730784,"/size":64,"/vaddr":6443181728,"@id":"I_RpcGetExtendedError"}
 {"/rva":442208,"/size":0,"/vaddr":6442893152,"@id":"ImpersonateSecurityContext"}

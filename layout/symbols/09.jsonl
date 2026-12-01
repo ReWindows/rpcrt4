@@ -10,6 +10,7 @@
 {"/rva":488504,"/size":88,"/vaddr":6442939448,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
 {"/rva":994768,"/size":0,"/vaddr":6443445712,"@id":"?gCacheHints@@3QBUBUFFER_CACHE_HINTS@@B"}
 {"/procedure_size":24,"/rva":384720,"/size":24,"/vaddr":6442835664,"@id":"CO_Recv"}
+{"/rva":1115376,"/size":0,"/vaddr":6443566320,"@id":"Feature_2380745022__private_reporting"}
 {"/rva":440928,"/size":0,"/vaddr":6442891872,"@id":"I_RpcTransVerifyClientRuntimeCallFromContext"}
 {"/procedure_size":321,"/rva":54176,"/size":321,"/vaddr":6442505120,"@id":"InitializeDefaultSecurityDescriptor"}
 {"/procedure_size":238,"/rva":429580,"/size":238,"/vaddr":6442880524,"@id":"IsRpcProtocolSequenceSupported"}
