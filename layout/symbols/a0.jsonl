@@ -1,0 +1,15 @@
+{"/rva":156872,"/size":544,"/vaddr":6442607816,"@id":"??1OSF_SCONNECTION@@UEAA@XZ"}
+{"/rva":976600,"/size":0,"/vaddr":6443427544,"@id":"??_C@_1CO@EDABBMAM@?$AAE?$AAx?$AAt?$AAE?$AAr?$AAr?$AAo?$AAr?$AAI?$AAn?$AAf?$AAo?$AAE?$AAx?$AAc@"}
+{"/rva":757744,"/size":564,"/vaddr":6443208688,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
+{"/rva":858352,"/size":212,"/vaddr":6443309296,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
+{"/rva":605040,"/size":192,"/vaddr":6443055984,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":978568,"/size":0,"/vaddr":6443429512,"@id":"?__MIDLFormatString@@3U_MIDL_FORMAT_STRING@@B"}
+{"/rva":1065344,"/size":0,"/vaddr":6443516288,"@id":"?fLoggedLegacyEventsError@@3PAHA"}
+{"/procedure_size":70,"/rva":868883,"/size":70,"/vaddr":6443319827,"@id":"RegisterEntries$filt$1"}
+{"/rva":832736,"/size":32,"/vaddr":6443283680,"@id":"RpcSmSetThreadHandle"}
+{"/rva":978976,"/size":0,"/vaddr":6443429920,"@id":"SimpleTypeBufferSize"}
+{"/rva":954216,"/size":0,"/vaddr":6443405160,"@id":"__imp_ReleaseSRWLockExclusive"}
+{"/rva":955664,"/size":0,"/vaddr":6443406608,"@id":"__imp_RtlReleaseRelativeName"}
+{"/rva":953728,"/size":0,"/vaddr":6443404672,"@id":"__imp_VirtualAlloc"}
+{"/rva":701643,"/size":18,"/vaddr":6443152587,"@id":"__imp_load_GetEndPointMapperCrossVmPipeNamespace"}
+{"/procedure_size":66,"/rva":898869,"/size":66,"/vaddr":6443349813,"@id":"`Ndr64AsyncServerWorker'::`1'::filt$1"}

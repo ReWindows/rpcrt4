@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":596536,"/size":40,"@id":"??1SWMRLock@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":420828,"/size":404,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655008,"/size":64,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742864,"/size":64,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675056,"/size":16,"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148700,"/size":180,"@id":"?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390576,"/size":420,"@id":"?NdrpHandleAllocate@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788908,"/size":180,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784952,"/size":136,"@id":"?RpcpDuplicateAuthzContext@@YAJPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620492,"/size":52,"@id":"?Size@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":202688,"/size":512,"@id":"?WS_CheckForShutdowns@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":673728,"/size":32,"@id":"I_RpcServerDisableExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":48,"@id":"NdrClientCall2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568080,"/size":48,"@id":"NdrCorrelationFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387312,"/size":560,"@id":"RpcServerInqCallAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720976,"/size":336,"@id":"RpcServerUseProtseqIfExW"}

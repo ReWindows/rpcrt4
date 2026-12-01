@@ -1,0 +1,7 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":865132,"/size":44,"@id":"??1DLL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710012,"/size":68,"@id":"??1LRPC_SASSOCIATION_AVRF@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652088,"/size":88,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605536,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721636,"/size":76,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87104,"/size":512,"@id":"NdrNonEncapsulatedUnionMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403448,"/size":268,"@id":"RegisterRpcEndpointsA"}

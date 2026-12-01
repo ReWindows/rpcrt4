@@ -1,0 +1,13 @@
+{"/rva":642944,"/size":24,"/vaddr":6443093888,"@id":"??0CHeapUnicode@@QEAA@XZ"}
+{"/rva":976368,"/size":0,"/vaddr":6443427312,"@id":"??_C@_1GG@MOEIIHKF@?$AAS?$AAy?$AAs?$AAt?$AAe?$AAm?$AA?2?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAC@"}
+{"/rva":638816,"/size":288,"/vaddr":6443089760,"@id":"?CO_Send@@YAJPEAXIPEAE0@Z"}
+{"/rva":795040,"/size":64,"/vaddr":6443245984,"@id":"?FreeBuffer@SVR_BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":399576,"/size":172,"/vaddr":6442850520,"@id":"?InquirePrincipalName@RPC_SERVER@@QEAAJKPEAPEAG@Z"}
+{"/rva":191820,"/size":548,"/vaddr":6442642764,"@id":"?NMP_CreateFile@@YAJPEAGKPEAPEAX@Z"}
+{"/rva":677036,"/size":1156,"/vaddr":6443127980,"@id":"?NdrPipesInitialize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAVNDR_PIPE_HELPER@@PEAU_NDR_ALLOCA_CONTEXT@@@Z"}
+{"/rva":819668,"/size":332,"/vaddr":6443270612,"@id":"McTemplateU0zzzz_EtwEventWriteTransfer"}
+{"/procedure_size":166,"/rva":898639,"/size":166,"/vaddr":6443349583,"@id":"Ndr64AsyncClientCall$fin$1"}
+{"/procedure_size":77,"/rva":14263,"/size":77,"/vaddr":6442465207,"@id":"NdrAsyncServerCall$filt$0"}
+{"/rva":15808,"/size":432,"/vaddr":6442466752,"@id":"NdrpClientFinally"}
+{"/rva":597472,"/size":64,"/vaddr":6443048416,"@id":"RpcServerInqBindingHandle"}
+{"/rva":1110616,"/size":0,"/vaddr":6443561560,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLA"}

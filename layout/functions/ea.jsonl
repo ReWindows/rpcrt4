@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":699148,"/size":44,"@id":"??1LRPC_PIPE_ERROR_INFO@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686016,"/size":44,"@id":"?COMMON_ResubmitListenCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853036,"/size":84,"@id":"?MirrorProtocolState@TransportProtocol@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139904,"/size":156,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733408,"/size":280,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107280,"/size":464,"@id":"NdrComplexArrayBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":129568,"/size":352,"@id":"NdrConformantArrayUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702838,"/size":18,"@id":"__imp_load_listen"}

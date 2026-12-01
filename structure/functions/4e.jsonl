@@ -1,0 +1,14 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@555@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U3@U3@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@555@Z"]}
+{"@id":"??1LRPC_SCALL@@UEAA@XZ","symbol_ids":["??1LRPC_SCALL@@UEAA@XZ"]}
+{"@id":"??2OSF_SCALL@@SAPEAX_KI@Z","symbol_ids":["??2OSF_SCALL@@SAPEAX_KI@Z"]}
+{"@id":"??_GRPC_THREAD_POOL_ALPC@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_THREAD_POOL_ALPC@@QEAAPEAXI@Z"]}
+{"@id":"?CompareAuthIdentity@@YAHPEAX0@Z","symbol_ids":["?CompareAuthIdentity@@YAHPEAX0@Z"]}
+{"@id":"?GetAuthenticationLevel@BINDING_HANDLE@@QEAAKXZ","symbol_ids":["?GetAuthenticationLevel@BINDING_HANDLE@@QEAAKXZ"]}
+{"@id":"?Ndr64UserMarshallPointeeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXE@Z","symbol_ids":["?Ndr64UserMarshallPointeeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXE@Z"]}
+{"@id":"?NdrpComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
+{"@id":"?NdrpEmbeddedPointerUnmarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","symbol_ids":["?NdrpEmbeddedPointerUnmarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"]}
+{"@id":"?Unlock@CSECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?Unlock@CSECURITY_CONTEXT@@QEAAXXZ"]}
+{"@id":"EpCopyLookupHandle","symbol_ids":["EpCopyLookupHandle"]}
+{"@id":"I_RpcOpenClientProcess","symbol_ids":["I_RpcOpenClientProcess"]}
+{"@id":"RpcCertGeneratePrincipalNameW","symbol_ids":["RpcCertGeneratePrincipalNameW"]}
+{"@id":"memmove","symbol_ids":["memmove"]}

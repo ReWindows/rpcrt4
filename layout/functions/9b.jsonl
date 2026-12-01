@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":639136,"/size":232,"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731056,"/size":28,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":630164,"/size":224,"@id":"?Insert@BITSET@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852944,"/size":40,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57968,"/size":784,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779616,"/size":32,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717728,"/size":64,"@id":"I_RpcSessionStrictContextHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326776,"/size":96,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604768,"/size":120,"@id":"NdrConformantVaryingArrayFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683632,"/size":112,"@id":"NdrpGetTypeFormatString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701715,"/size":18,"@id":"__imp_load_WaitRemotePipe"}

@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":618768,"/size":144,"@id":"?AsyncSend@LRPC_FAST_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744500,"/size":104,"@id":"?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790960,"/size":32,"@id":"?FwRtEpDelete@@YAXPEAT_FwCommandData@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651536,"/size":32,"@id":"?GlobalMutexClear@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433024,"/size":160,"@id":"?Ndr64pMesTypeInit@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PROC_CONTEXT@@PEBU_MIDL_STUB_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818784,"/size":292,"@id":"?NdrpLogIIDMisMatchEvent@@YAXPEFAU_GUID@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697256,"/size":72,"@id":"?ShouldSkipLogging@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659280,"/size":224,"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}

@@ -1,0 +1,13 @@
+{"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z","symbol_ids":["?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"]}
+{"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z","symbol_ids":["?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"]}
+{"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
+{"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
+{"@id":"?NdrMesTypeFree@@YAXPEAXPEBU_MIDL_STUB_DESC@@PEBE0@Z","symbol_ids":["?NdrMesTypeFree@@YAXPEAXPEBU_MIDL_STUB_DESC@@PEBE0@Z"]}
+{"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
+{"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z","symbol_ids":["?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"]}
+{"@id":"?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
+{"@id":"?RestoreOldThreadToken@@YAXPEAX@Z","symbol_ids":["?RestoreOldThreadToken@@YAXPEAX@Z"]}
+{"@id":"?TransOpen@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAG111PEAXHK@Z","symbol_ids":["?TransOpen@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAG111PEAXHK@Z"]}
+{"@id":"?W2AAttachHelper@@YAJPEBGPEAPEAD@Z","symbol_ids":["?W2AAttachHelper@@YAJPEBGPEAPEAD@Z"]}
+{"@id":"NdrUnmarshallBasetypeInline","symbol_ids":["NdrUnmarshallBasetypeInline"]}
+{"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0","symbol_ids":["`NdrpEnquePointerUnmarshall'::`1'::fin$0"]}

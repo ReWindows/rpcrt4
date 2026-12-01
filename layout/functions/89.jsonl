@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":527496,"/size":72,"@id":"??1LRPC_BASE_CCALL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701088,"/size":236,"@id":"?AcceptThirdLeg@OSF_SCONNECTION@@QEAAJKPEAU_SecBufferDesc@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463896,"/size":392,"@id":"?ActivateCallWithConnection@OSF_CCALL@@QEAAJPEAVOSF_BINDING@@0KW4OSF_CCALL_STATE@@PEAURPC_DISPATCH_TABLE@@PEAVOSF_CCONNECTION@@PEAVCSECURITY_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666224,"/size":48,"@id":"?Allocate@NONOICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357260,"/size":40,"@id":"?FreeEmergencyOrNormalMessage@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731364,"/size":92,"@id":"?IsEndpointResolved@OSF_BINDING_HANDLE@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561568,"/size":240,"@id":"?Ndr64VaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581488,"/size":32,"@id":"?NdrpSimpleTypeCharMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140060,"/size":668,"@id":"?NormalizeServerSid@LRPC_BASE_BINDING_HANDLE@@IEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607624,"/size":48,"@id":"?RecordDispatchedCall@LRPC_SCAUSAL_FLOW@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849008,"/size":32,"@id":"?WS_ListenAborted@@YAPEAUCO_ADDRESS@@PEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699292,"/size":124,"@id":"?WaitServerListen@RPC_SERVER@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339760,"/size":1120,"@id":"I_RpcGetBufferWithObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506080,"/size":212,"@id":"I_RpcReceive"}

@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":773252,"/size":64,"@id":"??0RPC_HTTP_RDR_DATA@@QEAA@PEBV0@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":156004,"/size":112,"@id":"?FreeAllBindings@OSF_CASSOCIATION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446376,"/size":164,"@id":"?FreeAlpcSectionAndView@LRPC_BASE_CCALL@@IEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787108,"/size":528,"@id":"?InitializeInPipeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415340,"/size":64,"@id":"?InquireBindingSkipRpcAddress@@YAHPEAVRPC_ADDRESS@@PEAVRPCP_INTERFACE_GROUP@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644544,"/size":24,"@id":"?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":650592,"/size":16,"@id":"?Ndr64EmbeddedUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":101872,"/size":464,"@id":"?Ndr64SimpleStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":593328,"/size":112,"@id":"?Ndr64TopLevelUserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787920,"/size":36,"@id":"?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":249220,"/size":156,"@id":"?Remove@ContextCollection@@QEAAXPEAVServerContextHandle@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752688,"/size":96,"@id":"?RevertDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":273892,"/size":192,"@id":"?SendCausalFlowListForCleanup@LRPC_CASSOCIATION@@QEAAXPEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675184,"/size":20,"@id":"?ServerStartingToListen@OSF_ADDRESS@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90256,"/size":944,"@id":"NdrPointerMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13592,"/size":29,"@id":"RpcAsyncAbortCall$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771248,"/size":368,"@id":"RpcNetworkIsProtseqValidA"}

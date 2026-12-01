@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":716912,"/size":96,"@id":"??_I@YAXPEAX_K1P6AX0@Z@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":781824,"/size":56,"@id":"?CancelConnect@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":613908,"/size":44,"@id":"?DeleteConnection@OSF_CCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713020,"/size":180,"@id":"?ImpersonateClientContainer@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":603808,"/size":32,"@id":"?Ndr64EmbeddedUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659616,"/size":64,"@id":"?NegotiateTransferSyntax@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715440,"/size":16,"@id":"?ServerStoppedListening@LRPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840704,"/size":208,"@id":"?UnmarshallType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812992,"/size":80,"@id":"DllRegisterServer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817456,"/size":688,"@id":"NdrMesProcEncodeDecode2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871226,"/size":47,"@id":"NdrXmitOrRepAsMemorySize$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":399056,"/size":352,"@id":"RpcBindingInqAuthInfoExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715908,"/size":92,"@id":"RpcpReportFatalErrorExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708684,"/size":132,"@id":"wil_details_FeatureReporting_ReportUsageToService"}

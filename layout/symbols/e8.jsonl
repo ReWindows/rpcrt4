@@ -1,0 +1,15 @@
+{"/rva":937152,"/size":0,"/vaddr":6443388096,"@id":"??_7NORMALIZATION_SID_IO@@6B@"}
+{"/rva":465408,"/size":124,"/vaddr":6442916352,"@id":"?DereferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}
+{"/rva":67008,"/size":192,"/vaddr":6442517952,"@id":"?Dispatch@NDR_POINTER_QUEUE@@QEAAXXZ"}
+{"/rva":222312,"/size":608,"/vaddr":6442673256,"@id":"?EnumerateAndCallEachAddress@RPC_SERVER@@QEAAJW4AddressCallbackType@1@PEAX@Z"}
+{"/rva":731824,"/size":1312,"/vaddr":6443182768,"@id":"?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"}
+{"/rva":81312,"/size":384,"/vaddr":6442532256,"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
+{"/rva":147924,"/size":244,"/vaddr":6442598868,"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"}
+{"/rva":699236,"/size":44,"/vaddr":6443150180,"@id":"?SetExtendedError@@YAXJ@Z"}
+{"/procedure_size":47,"/rva":870799,"/size":47,"/vaddr":6443321743,"@id":"NdrXmitOrRepAsBufferSize$fin$0"}
+{"/rva":831232,"/size":80,"/vaddr":6443282176,"@id":"NdrpAsyncClientExceptionHandling"}
+{"/rva":393488,"/size":160,"/vaddr":6442844432,"@id":"RpcImpersonateClient2"}
+{"/procedure_size":70,"/rva":869927,"/size":70,"/vaddr":6443320871,"@id":"RpcMgmtEpEltInqNextA$filt$0"}
+{"/rva":665376,"/size":160,"/vaddr":6443116320,"@id":"RpcMgmtStopServerListening"}
+{"/rva":195072,"/size":1260,"/vaddr":6442646016,"@id":"RpcStringBindingComposeA"}
+{"/rva":955160,"/size":0,"/vaddr":6443406104,"@id":"__imp_RtlDeleteElementGenericTableAvl"}

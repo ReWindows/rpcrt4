@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":45900,"/size":612,"@id":"?NDRCContextUnmarshallInternal@@YAXPEAPEAXPEAX11K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":568480,"/size":384,"@id":"?Ndr64ConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789088,"/size":224,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300848,"/size":224,"@id":"I_RpcSend"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819248,"/size":192,"@id":"McTemplateU0zz_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802544,"/size":32,"@id":"NDRSContextMarshallEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870746,"/size":47,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702447,"/size":18,"@id":"__imp_load_SspiDecryptAuthIdentity"}
+{"/cfg_edges":[],"/instructions":[],"/rva":13869,"/size":52,"@id":"`Ndr64pCompleteAsyncCall'::`1'::filt$0"}

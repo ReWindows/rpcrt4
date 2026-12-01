@@ -1,0 +1,11 @@
+{"/rva":217876,"/size":20,"/vaddr":6442668820,"@id":"??2OSF_SCONNECTION@@SAPEAX_KI@Z"}
+{"/rva":975904,"/size":0,"/vaddr":6443426848,"@id":"??_C@_0DG@DOLCCMDA@RPC?3?5Protocol?3?5?$CFS?5NetworkAddres@"}
+{"/rva":965664,"/size":0,"/vaddr":6443416608,"@id":"??_C@_1DA@OIHKLOBK@?$AAN?$AAo?$AA?5?$AAM?$AAo?$AAd?$AAu?$AAl?$AAe?$AA?5?$AAP?$AAo?$AAi?$AAn?$AAt@"}
+{"/rva":673688,"/size":40,"/vaddr":6443124632,"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"}
+{"/rva":694428,"/size":180,"/vaddr":6443145372,"@id":"?InqRemoteConnAddress@OSF_SCONNECTION@@QEAAJPEAXPEAK1@Z"}
+{"/rva":446640,"/size":304,"/vaddr":6442897584,"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"}
+{"/rva":733728,"/size":240,"/vaddr":6443184672,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":1064896,"/size":0,"/vaddr":6443515840,"@id":"?gLoadableTransport@@3PEAVLOADABLE_TRANSPORT@@EA"}
+{"/rva":587328,"/size":192,"/vaddr":6443038272,"@id":"NdrFixedArrayMemorySize"}
+{"/rva":832512,"/size":48,"/vaddr":6443283456,"@id":"RpcSmDisableAllocate"}
+{"/rva":1110088,"/size":0,"/vaddr":6443561032,"@id":"__imp_SspiCopyAuthIdentity"}

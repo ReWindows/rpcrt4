@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":594824,"/size":120,"@id":"??1LRPC_FAST_BINDING_HANDLE@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834048,"/size":224,"@id":"?BufferSizeType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241992,"/size":992,"@id":"?CompleteOnePart@LRPC_CASSOCIATION@@QEAAXJJPEAVLRPC_CLIENT_IO@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":310516,"/size":380,"@id":"?CreateBindingHandle@DCE_BINDING@@QEAAPEAVBINDING_HANDLE@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":141524,"/size":44,"@id":"?FullReinitSync@LRPC_CLIENT_IO@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":859280,"/size":96,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER64@@UEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802052,"/size":348,"@id":"?NDRSContextEmergencyCleanup@@YAXPEAXPEAU_NDR_SCONTEXT@@P6AX0@Z0H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":64208,"/size":80,"@id":"?Ndr64UDTSimpleTypeMarshall1@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640956,"/size":380,"@id":"?ValidateCallbackReply@@YAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_ADDRESS@@PEAPEAVCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875504,"/size":1712,"@id":"Ndr64pServerUnMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614832,"/size":48,"@id":"UuidHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702964,"/size":18,"@id":"__imp_load_GetNameInfoW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703072,"/size":18,"@id":"__imp_load_getaddrinfo"}
