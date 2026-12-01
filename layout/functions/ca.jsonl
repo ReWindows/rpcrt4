@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190752,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712512,"/size":100,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712336,"/size":100,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267632,"/size":104,"@id":"NdrNonEncapsulatedUnionMarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":475168,"/size":240,"@id":"RegisterRpcEndpointsA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477840,"/size":240,"@id":"RegisterRpcEndpointsA"}
