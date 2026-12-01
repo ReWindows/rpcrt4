@@ -3,6 +3,5 @@
 {"@id":"?AllocWrapper@@YAPEAX_K@Z","symbol_ids":["?AllocWrapper@@YAPEAX_K@Z","AllocWrapper"]}
 {"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z","RpcpErrorAddRecord"]}
-{"@id":"?ULongAdd@@YAJKKPEAK@Z","symbol_ids":["?ULongAdd@@YAJKKPEAK@Z"]}
 {"@id":"MesHandleFree","symbol_ids":["MesHandleFree"]}
 {"@id":"__guard_ss_verify_failure_default","symbol_ids":["__guard_ss_verify_failure_default"]}

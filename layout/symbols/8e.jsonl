@@ -1,13 +1,13 @@
 {"/rva":989512,"/size":0,"/vaddr":6443440456,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension?$AA@"}
-{"/rva":442080,"/size":0,"/vaddr":6442893024,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
-{"/rva":158696,"/size":0,"/vaddr":6442609640,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/rva":334256,"/size":0,"/vaddr":6442785200,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
+{"/rva":445248,"/size":0,"/vaddr":6442896192,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
+{"/rva":160968,"/size":0,"/vaddr":6442611912,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":336496,"/size":0,"/vaddr":6442787440,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":1110120,"/size":0,"/vaddr":6443561064,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
-{"/procedure_size":61,"/rva":419624,"/size":61,"/vaddr":6442870568,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
-{"/procedure_size":84,"/rva":429176,"/size":84,"/vaddr":6442880120,"@id":"Ndr64UserMarshalMemorySize"}
-{"/rva":392128,"/size":80,"/vaddr":6442843072,"@id":"NdrFreeBuffer"}
+{"/procedure_size":61,"/rva":422664,"/size":61,"/vaddr":6442873608,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
+{"/procedure_size":84,"/rva":432344,"/size":84,"/vaddr":6442883288,"@id":"Ndr64UserMarshalMemorySize"}
+{"/rva":394368,"/size":80,"/vaddr":6442845312,"@id":"NdrFreeBuffer"}
 {"/rva":992848,"/size":0,"/vaddr":6443443792,"@id":"NdrTypeFlags"}
-{"/rva":714736,"/size":48,"/vaddr":6443165680,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":714400,"/size":48,"/vaddr":6443165344,"@id":"RpcMgmtWaitServerListen"}
 {"/rva":979704,"/size":0,"/vaddr":6443430648,"@id":"__imp_RtlIntegerToUnicodeString"}
-{"/rva":487417,"/size":133,"/vaddr":6442938361,"@id":"__imp_load_ntohs"}
-{"/procedure_size":52,"/rva":498784,"/size":52,"/vaddr":6442949728,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/rva":490937,"/size":133,"/vaddr":6442941881,"@id":"__imp_load_ntohs"}
+{"/procedure_size":52,"/rva":502096,"/size":52,"/vaddr":6442953040,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

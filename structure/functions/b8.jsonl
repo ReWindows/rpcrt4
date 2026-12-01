@@ -3,7 +3,7 @@
 {"@id":"?GetRole@LRPC_CLIENT_IO@@QEAA?AW4tagLrpcClientIoRoles@@XZ","symbol_ids":["?GetRole@LRPC_CLIENT_IO@@QEAA?AW4tagLrpcClientIoRoles@@XZ"]}
 {"@id":"?Init@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAJXZ","symbol_ids":["?Init@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAJXZ","NDRHash<_CONTEXT_HANDLE_ELEMENT>::Init"]}
 {"@id":"?Ndr64EmbeddedXmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64EmbeddedXmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}
-{"@id":"?Ndr64TopLevelPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64TopLevelPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64TopLevelPointerBufferSize"]}
+{"@id":"?Ndr64TopLevelPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64TopLevelPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?SanitizeErrorCodeFromServer@@YAJJ@Z","symbol_ids":["?SanitizeErrorCodeFromServer@@YAJJ@Z"]}
 {"@id":"?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z","symbol_ids":["?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"]}
 {"@id":"?UnregisterIf@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@IPEAVRPCP_INTERFACE_GROUP@@@Z","symbol_ids":["?UnregisterIf@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@IPEAVRPCP_INTERFACE_GROUP@@@Z","RPC_SERVER::UnregisterIf"]}

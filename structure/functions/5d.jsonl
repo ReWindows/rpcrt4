@@ -7,4 +7,5 @@
 {"@id":"?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z","symbol_ids":["?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z","NdrpSystemHandleUnmarshallCommon"]}
 {"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z","symbol_ids":["?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"]}
 {"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z","symbol_ids":["?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"]}
+{"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z","symbol_ids":["?ULongLongMult@@YAJ_K0PEA_K@Z"]}
 {"@id":"RpcServerInterfaceGroupCreateA","symbol_ids":["RpcServerInterfaceGroupCreateA"]}
