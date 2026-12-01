@@ -14,4 +14,4 @@
 {"/procedure_size":676,"/rva":27792,"/size":676,"/vaddr":6442478736,"@id":"NdrpConformantStringUnmarshall"}
 {"/procedure_size":341,"/rva":241776,"/size":341,"/vaddr":6442692720,"@id":"RPC_INTERFACE::UnregisterManagerEpv"}
 {"/procedure_size":108,"/rva":138044,"/size":108,"/vaddr":6442588988,"@id":"RestoreOldThreadToken"}
-{"/procedure_size":51,"/rva":468560,"/size":51,"/vaddr":6442919504,"@id":"SCALL::DoPostDispatchProcessing"}
+{"/procedure_size":51,"/rva":468564,"/size":51,"/vaddr":6442919508,"@id":"SCALL::DoPostDispatchProcessing"}

@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 2072421755U || rva >= image_size) return nullptr;
+if (live_timestamp != 3760956562U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "30917cdb493e47fc76b2e93f9add30523e982e8900bc62d0312676ab8134fcda"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "7a6abac8203b8172c91265a4d3a9d8f14046bf3c1fd58541885f24aceed532d4"; }
 
 // RVA 0x185C; ?NdrpFreeAsyncMsg@@YAXPEAU_NDR_ASYNC_MESSAGE@@@Z; PDB internal.
 inline void global_NdrpFreeAsyncMsg(void* p0) {
@@ -9017,10 +9017,10 @@ inline void RPC_INTERFACE_DoCacheSuccess(void* self, void* p0, void* p1) {
     return target(self, p0, p1, p2, p3, p4);
 }
 
-// RVA 0x72650; ?DoPostDispatchProcessing@SCALL@@QEAAXXZ; PDB internal.
+// RVA 0x72654; ?DoPostDispatchProcessing@SCALL@@QEAAXXZ; PDB internal.
 inline void SCALL_DoPostDispatchProcessing(void* self) {
     using Fn = void (*)(void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72650U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x72654U)));
     target(self);
 }
 
