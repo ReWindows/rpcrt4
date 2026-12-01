@@ -1,7 +1,7 @@
 {"/rva":890760,"/size":0,"/vaddr":6443341704,"@id":"??_7NMP_ADDRESS@@6B@"}
 {"/rva":944000,"/size":0,"/vaddr":6443394944,"@id":"??_C@_1O@FPLAMNKF@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AA?$AA@"}
-{"/rva":727792,"/size":40,"/vaddr":6443178736,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
-{"/rva":483972,"/size":100,"/vaddr":6442934916,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":727856,"/size":40,"/vaddr":6443178800,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
+{"/rva":484372,"/size":108,"/vaddr":6442935316,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1061952,"/size":0,"/vaddr":6443512896,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/procedure_size":283,"/rva":149776,"/size":283,"/vaddr":6442600720,"@id":"CaptureModifiedIdEx"}
 {"/rva":432592,"/size":0,"/vaddr":6442883536,"@id":"EnumerateSecurityPackagesW"}

@@ -6,8 +6,8 @@
 {"/rva":378760,"/size":168,"/vaddr":6442829704,"@id":"?InqRemoteConnAddress@@YAJPEAVSCALL@@PEAXPEAK2@Z"}
 {"/rva":431600,"/size":0,"/vaddr":6442882544,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/rva":407544,"/size":0,"/vaddr":6442858488,"@id":"?Ndr64pCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
-{"/rva":746336,"/size":116,"/vaddr":6443197280,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
-{"/rva":660080,"/size":32,"/vaddr":6443111024,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/rva":746400,"/size":116,"/vaddr":6443197344,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
+{"/rva":660096,"/size":32,"/vaddr":6443111040,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":452848,"/size":0,"/vaddr":6442903792,"@id":"?WS_ConvertClientAddress@@YAJPEBUsockaddr@@KPEAPEAG@Z"}
 {"/procedure_size":153,"/rva":400336,"/size":153,"/vaddr":6442851280,"@id":"LRPC_BASE_CCALL::SetState"}
 {"/procedure_size":630,"/rva":222856,"/size":630,"/vaddr":6442673800,"@id":"MTSyntaxBinding::FindOrCreateBinding"}

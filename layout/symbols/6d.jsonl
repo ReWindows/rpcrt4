@@ -1,12 +1,12 @@
-{"/rva":962008,"/size":0,"/vaddr":6443412952,"@id":"??_C@_0CG@MAPKJADB@System?2CurrentControlSet?2Service@"}
+{"/rva":962016,"/size":0,"/vaddr":6443412960,"@id":"??_C@_0CG@MAPKJADB@System?2CurrentControlSet?2Service@"}
 {"/rva":159872,"/size":0,"/vaddr":6442610816,"@id":"??_ELRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
-{"/rva":647580,"/size":192,"/vaddr":6443098524,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
+{"/rva":647596,"/size":192,"/vaddr":6443098540,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
 {"/rva":468912,"/size":0,"/vaddr":6442919856,"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ"}
-{"/rva":484072,"/size":44,"/vaddr":6442935016,"@id":"?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z"}
-{"/rva":682364,"/size":40,"/vaddr":6443133308,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
-{"/rva":734224,"/size":32,"/vaddr":6443185168,"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"}
+{"/rva":483872,"/size":40,"/vaddr":6442934816,"@id":"?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z"}
+{"/rva":682432,"/size":40,"/vaddr":6443133376,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
+{"/rva":734288,"/size":32,"/vaddr":6443185232,"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"}
 {"/rva":97216,"/size":1088,"/vaddr":6442548160,"@id":"?Ndr64SimpleStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":794440,"/size":296,"/vaddr":6443245384,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":794504,"/size":296,"/vaddr":6443245448,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":469792,"/size":0,"/vaddr":6442920736,"@id":"?NextAddress@IP_ADDRESS_RESOLVER@@QEAAJPEAUsockaddr_storage@@@Z"}
 {"/rva":246420,"/size":0,"/vaddr":6442697364,"@id":"?SetActivityIDFromThread@CALL@@QEAAXXZ"}
 {"/procedure_size":44,"/rva":235984,"/size":44,"/vaddr":6442686928,"@id":"ClearThreadSecurityContext"}
@@ -20,4 +20,4 @@
 {"/procedure_size":100,"/rva":290260,"/size":100,"/vaddr":6442741204,"@id":"OSF_CASSOCIATION::FreeAllBindings"}
 {"/procedure_size":495,"/rva":247892,"/size":495,"/vaddr":6442698836,"@id":"OSF_CCALL::EatAuthInfoFromPacket"}
 {"/rva":934112,"/size":0,"/vaddr":6443385056,"@id":"__imp__wcsnicmp"}
-{"/rva":852128,"/size":368,"/vaddr":6443303072,"@id":"_resetstkoflw_static"}
+{"/rva":852192,"/size":368,"/vaddr":6443303136,"@id":"_resetstkoflw_static"}

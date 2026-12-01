@@ -2,7 +2,7 @@
 {"/rva":431440,"/size":0,"/vaddr":6442882384,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":459216,"/size":0,"/vaddr":6442910160,"@id":"?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z"}
 {"/rva":431440,"/size":0,"/vaddr":6442882384,"@id":"?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ"}
-{"/rva":667872,"/size":228,"/vaddr":6443118816,"@id":"?IsCurrentUserAdmin@@YAJXZ"}
+{"/rva":667888,"/size":228,"/vaddr":6443118832,"@id":"?IsCurrentUserAdmin@@YAJXZ"}
 {"/rva":877704,"/size":0,"/vaddr":6443328648,"@id":"?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"}
 {"/rva":339092,"/size":716,"/vaddr":6442790036,"@id":"?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z"}
 {"/rva":159292,"/size":0,"/vaddr":6442610236,"@id":"?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z"}
