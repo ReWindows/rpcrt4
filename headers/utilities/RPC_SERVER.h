@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 34 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
 class RPC_SERVER {
 public:
     // Category: Method | Source: PDB Internal
@@ -82,9 +82,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterIf@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@IPEAVRPCP_INTERFACE_GROUP@@@Z
     long UnregisterIf(_RPC_SERVER_INTERFACE *, RPC_UUID *, unsigned int, RPCP_INTERFACE_GROUP *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z
-    int UpdateIfDictCopy(RPC_INTERFACE_DICT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UseRpcProtocolSequence@RPC_SERVER@@QEAAJPEAG0I0PEAXKKPEAPEAGHPEAVMTMLinkSymmetric@@PEAVRPCP_INTERFACE_GROUP@@@Z
     long UseRpcProtocolSequence(unsigned short *, unsigned short *, unsigned int, unsigned short *, void *, unsigned long, unsigned long, unsigned short * *, int, MTMLinkSymmetric *, RPCP_INTERFACE_GROUP *);

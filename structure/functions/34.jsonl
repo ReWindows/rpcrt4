@@ -10,6 +10,7 @@
 {"@id":"?HVSOCKET_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@@Z","symbol_ids":["?HVSOCKET_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@@Z"]}
 {"@id":"?KillPipe@LRPC_C_IN_OUT_PIPE@@QEAAXJPEAUtagExtendedErrorInfo@@HPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z","symbol_ids":["?KillPipe@LRPC_C_IN_OUT_PIPE@@QEAAXJPEAUtagExtendedErrorInfo@@HPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"]}
 {"@id":"?SendReceiveLoop@LRPC_CALLBACK@@QEAAJHPEAU_RPC_SYNTAX_IDENTIFIER@@PEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@KHPEAVRPC_UUID@@PEAVLRPC_SBINDING@@@Z","symbol_ids":["?SendReceiveLoop@LRPC_CALLBACK@@QEAAJHPEAU_RPC_SYNTAX_IDENTIFIER@@PEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@KHPEAVRPC_UUID@@PEAVLRPC_SBINDING@@@Z"]}
+{"@id":"Feature_757041466__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_757041466__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"IUnknown_Release_Proxy","symbol_ids":["IUnknown_Release_Proxy"]}
 {"@id":"I_RpcServerCheckClientRestriction","symbol_ids":["I_RpcServerCheckClientRestriction"]}
 {"@id":"I_RpcTransIoCancelled","symbol_ids":["I_RpcTransIoCancelled"]}

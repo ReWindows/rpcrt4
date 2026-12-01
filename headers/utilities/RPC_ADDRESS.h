@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 16 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 17 member(s).
 class RPC_ADDRESS {
 public:
     // Category: Method | Source: PE Export
@@ -28,6 +28,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LinkToInterfaceIfNecessary@RPC_ADDRESS@@QEAAHPEAVMTMLinkSymmetric@@@Z
     int LinkToInterfaceIfNecessary(MTMLinkSymmetric *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?MatchFwEp@RPC_ADDRESS@@QEAAHPEAU_FwEp@@@Z
+    int MatchFwEp(_FwEp *);
     // Category: Method | Source: PE Export
     // Symbol: ?PnpNotify@RPC_ADDRESS@@UEAAXXZ
     virtual void PnpNotify();
