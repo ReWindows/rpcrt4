@@ -4,7 +4,7 @@
 {"/rva":719776,"/size":128,"/vaddr":6443170720,"@id":"I_RpcBindingCopy"}
 {"/procedure_size":103,"/rva":570192,"/size":103,"/vaddr":6443021136,"@id":"LRPC_FAST_CCALL::ActualCancelCall"}
 {"/procedure_size":84,"/rva":823558,"/size":84,"/vaddr":6443274502,"@id":"NdrMesProcEncodeDecode2$fin$0"}
-{"/rva":1042256,"/size":0,"/vaddr":6443493200,"@id":"__DELAY_IMPORT_DESCRIPTOR_IPHLPAPI_DLL"}
+{"/rva":1042264,"/size":0,"/vaddr":6443493208,"@id":"__DELAY_IMPORT_DESCRIPTOR_IPHLPAPI_DLL"}
 {"/rva":909560,"/size":0,"/vaddr":6443360504,"@id":"__imp_CancelIoEx"}
 {"/rva":909736,"/size":0,"/vaddr":6443360680,"@id":"__imp_ConnectNamedPipe"}
 {"/rva":911656,"/size":0,"/vaddr":6443362600,"@id":"__imp_RtlAcquireSRWLockExclusive"}

@@ -21,4 +21,4 @@
 {"/rva":911848,"/size":0,"/vaddr":6443362792,"@id":"__imp_RtlFreeHeap"}
 {"/rva":928336,"/size":0,"/vaddr":6443379280,"@id":"_load_config_used"}
 {"/procedure_size":85,"/rva":584078,"/size":85,"/vaddr":6443035022,"@id":"`Ndr64pEnquePointerBufferSize'::`1'::fin$0"}
-{"/rva":1042816,"/size":0,"/vaddr":6443493760,"@id":"api-ms-win-security-lsalookup-l1-1-1_NULL_THUNK_DATA_DLN"}
+{"/rva":1042824,"/size":0,"/vaddr":6443493768,"@id":"api-ms-win-security-lsalookup-l1-1-1_NULL_THUNK_DATA_DLN"}

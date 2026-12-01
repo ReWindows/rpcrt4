@@ -25,5 +25,5 @@
 {"/rva":571840,"/size":368,"/vaddr":6443022784,"@id":"Template_jqqzzzqqq"}
 {"/rva":1064168,"/size":0,"/vaddr":6443515112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":1078856,"/size":0,"/vaddr":6443529800,"@id":"g_ulAdditionalProbeSize"}
-{"/rva":1042576,"/size":0,"/vaddr":6443493520,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
-{"/rva":1042792,"/size":0,"/vaddr":6443493736,"@id":"WS2_32_NULL_THUNK_DATA_DLN"}
+{"/rva":1042584,"/size":0,"/vaddr":6443493528,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
+{"/rva":1042800,"/size":0,"/vaddr":6443493744,"@id":"WS2_32_NULL_THUNK_DATA_DLN"}

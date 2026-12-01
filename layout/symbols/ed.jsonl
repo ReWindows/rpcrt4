@@ -1,6 +1,6 @@
 {"/rva":854428,"/size":68,"/vaddr":6443305372,"@id":"??2NDR_MINICOMPUTE_QUEUE_ELEMENT@@SAPEAX_KPEAVNDR_MINICOMPUTE_QUEUE@@@Z"}
 {"/rva":802156,"/size":40,"/vaddr":6443253100,"@id":"??_GLRPC_CLIENT_IO@@QEAAPEAXI@Z"}
-{"/rva":295244,"/size":144,"/vaddr":6442746188,"@id":"?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z"}
+{"/rva":295248,"/size":144,"/vaddr":6442746192,"@id":"?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z"}
 {"/rva":188048,"/size":0,"/vaddr":6442638992,"@id":"?BaseClone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
 {"/rva":324416,"/size":800,"/vaddr":6442775360,"@id":"?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"}
 {"/rva":702300,"/size":100,"/vaddr":6443153244,"@id":"?CFCallDispatchFailure@LRPC_SASSOCIATION@@QEAAHPEAU_LRPC_REQUEST_MESSAGE@@@Z"}

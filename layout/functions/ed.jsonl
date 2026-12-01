@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":854428,"/size":68,"@id":"??2NDR_MINICOMPUTE_QUEUE_ELEMENT@@SAPEAX_KPEAVNDR_MINICOMPUTE_QUEUE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":802156,"/size":40,"@id":"??_GLRPC_CLIENT_IO@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":295244,"/size":144,"@id":"?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295248,"/size":144,"@id":"?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":188048,"/size":178,"@id":"?BaseClone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":324416,"/size":800,"@id":"?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702300,"/size":100,"@id":"?CFCallDispatchFailure@LRPC_SASSOCIATION@@QEAAHPEAU_LRPC_REQUEST_MESSAGE@@@Z"}

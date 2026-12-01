@@ -14,6 +14,6 @@
 {"/rva":978696,"/size":0,"/vaddr":6443429640,"@id":"RpcServerCallStartEvent"}
 {"/rva":215904,"/size":12,"/vaddr":6442666848,"@id":"RpcStringFreeA"}
 {"/procedure_size":50,"/rva":33144,"/size":50,"/vaddr":6442484088,"@id":"TransportProtocol::IsAddressChangeMonitoringOn"}
-{"/rva":1042384,"/size":0,"/vaddr":6443493328,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":1042392,"/size":0,"/vaddr":6443493336,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":1135200,"/size":0,"/vaddr":6443586144,"@id":"__imp_ProcessAndProvisionCertificate"}
 {"/rva":910120,"/size":0,"/vaddr":6443361064,"@id":"__imp_SetCriticalSectionSpinCount"}

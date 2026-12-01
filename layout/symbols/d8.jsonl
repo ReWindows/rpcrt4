@@ -16,6 +16,6 @@
 {"/rva":370544,"/size":1008,"/vaddr":6442821488,"@id":"NdrpClientMarshal"}
 {"/procedure_size":3769,"/rva":399744,"/size":3769,"/vaddr":6442850688,"@id":"NdrpComplexArrayUnmarshall"}
 {"/procedure_size":212,"/rva":207228,"/size":212,"/vaddr":6442658172,"@id":"OSF_CASSOCIATION::~OSF_CASSOCIATION"}
-{"/rva":1042320,"/size":0,"/vaddr":6443493264,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":1042328,"/size":0,"/vaddr":6443493272,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":576256,"/size":32,"/vaddr":6443027200,"@id":"__imp_load_ConvertStringSidToSidW"}
 {"/rva":1080972,"/size":0,"/vaddr":6443531916,"@id":"g_ProtocolChangeNotification"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":69524,"/size":88,"@id":"??1SCALL@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30992,"/size":208,"@id":"?Abort@WS_CONNECTION@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285488,"/size":80,"@id":"?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":294612,"/size":240,"@id":"?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294612,"/size":244,"@id":"?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":234292,"/size":177,"@id":"?DCEEvaluateExpr@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781812,"/size":148,"@id":"?HandleCallbackRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791128,"/size":1080,"@id":"?KillPipe@LRPC_BASE_CCALL@@QEAAXJH@Z"}

@@ -17,4 +17,4 @@
 {"/procedure_size":162,"/rva":241436,"/size":162,"/vaddr":6442692380,"@id":"NdrMesTypeFree"}
 {"/rva":518448,"/size":32,"/vaddr":6442969392,"@id":"RpcEpRegisterA"}
 {"/rva":1078944,"/size":0,"/vaddr":6443529888,"@id":"__hmod__ext_ms_win_authz_context_l1_1_0_dll"}
-{"/rva":1044992,"/size":0,"/vaddr":6443495936,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1045000,"/size":0,"/vaddr":6443495944,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}
