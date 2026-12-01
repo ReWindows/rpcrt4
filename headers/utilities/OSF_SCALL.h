@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 80 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 79 member(s).
 class OSF_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -37,9 +37,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CleanupFailedCall@OSF_SCALL@@QEAAHJPEAUrpcconn_common@@@Z
     int CleanupFailedCall(long, rpcconn_common *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CleanupPac@OSF_SCALL@@QEAAXXZ
-    void CleanupPac();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ConvertToServerBinding@OSF_SCALL@@UEAAJPEAPEAX@Z
     virtual long ConvertToServerBinding(void * *);
