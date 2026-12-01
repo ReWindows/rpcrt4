@@ -1,4 +1,4 @@
-{"/rva":806212,"/size":236,"/vaddr":6443257156,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
+{"/rva":806196,"/size":236,"/vaddr":6443257140,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
 {"/rva":992496,"/size":0,"/vaddr":6443443440,"@id":"??_C@_0GC@BNGCDJMF@Possible?5security?5threat?3?5Server@"}
 {"/rva":338756,"/size":0,"/vaddr":6442789700,"@id":"??_GLRPC_SCONTEXT@@QEAAPEAXI@Z"}
 {"/rva":388556,"/size":0,"/vaddr":6442839500,"@id":"?DoAbortStateTransitions@LRPC_BASE_CCALL@@IEAAHJ@Z"}
@@ -8,11 +8,11 @@
 {"/rva":236808,"/size":88,"/vaddr":6442687752,"@id":"?IssueNotification@CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":1093808,"/size":0,"/vaddr":6443544752,"@id":"?NMP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
 {"/rva":15004,"/size":496,"/vaddr":6442465948,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
-{"/rva":432400,"/size":0,"/vaddr":6442883344,"@id":"?ProcessResponse@CALL@@UEAAXH@Z"}
-{"/rva":450500,"/size":108,"/vaddr":6442901444,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":762160,"/size":48,"/vaddr":6443213104,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
+{"/rva":432256,"/size":0,"/vaddr":6442883200,"@id":"?ProcessResponse@CALL@@UEAAXH@Z"}
+{"/rva":450356,"/size":108,"/vaddr":6442901300,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":762144,"/size":48,"/vaddr":6443213088,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
 {"/procedure_size":663,"/rva":383944,"/size":663,"/vaddr":6442834888,"@id":"LRPC_SASSOCIATION::GetClientName"}
-{"/rva":471520,"/size":124,"/vaddr":6442922464,"@id":"NdrpGetProcFormatString"}
+{"/rva":471376,"/size":124,"/vaddr":6442922320,"@id":"NdrpGetProcFormatString"}
 {"/procedure_size":1613,"/rva":207020,"/size":1613,"/vaddr":6442657964,"@id":"OSF_CASSOCIATION::AllocateOrInitCCall"}
-{"/rva":433552,"/size":0,"/vaddr":6442884496,"@id":"SealMessage"}
-{"/rva":483472,"/size":332,"/vaddr":6442934416,"@id":"__report_gsfailure"}
+{"/rva":433408,"/size":0,"/vaddr":6442884352,"@id":"SealMessage"}
+{"/rva":483328,"/size":332,"/vaddr":6442934272,"@id":"__report_gsfailure"}
