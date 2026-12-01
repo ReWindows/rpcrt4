@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":726144,"/size":100,"@id":"?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726800,"/size":72,"@id":"?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726096,"/size":100,"@id":"?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726752,"/size":72,"@id":"?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447408,"/size":976,"@id":"?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":684668,"/size":508,"@id":"?HandlePipeAck@LRPC_BASE_CCALL@@QEAAXPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690328,"/size":204,"@id":"?HandlePipePull@LRPC_BASE_CCALL@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684652,"/size":508,"@id":"?HandlePipeAck@LRPC_BASE_CCALL@@QEAAXPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690312,"/size":204,"@id":"?HandlePipePull@LRPC_BASE_CCALL@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":195192,"/size":296,"@id":"?Insert@SIMPLE_DICT2@@QEAAHPEAX0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391800,"/size":104,"@id":"?RtlStringCbCopyA@@YAJPEAD_KPEBD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406776,"/size":152,"@id":"?WS_TransportLoad@@YAPEBURPC_CONNECTION_TRANSPORT@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330864,"/size":304,"@id":"NdrServerInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705108,"/size":18,"@id":"__imp_load_AuthzFreeAuditEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705092,"/size":18,"@id":"__imp_load_AuthzFreeAuditEvent"}
