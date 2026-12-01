@@ -1,8 +1,8 @@
-{"/rva":213968,"/size":0,"/vaddr":6442664912,"@id":"??0LRPC_BINDING_HANDLE@@QEAA@PEAJ@Z"}
-{"/rva":260480,"/size":144,"/vaddr":6442711424,"@id":"??_G?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAPEAXI@Z"}
+{"/rva":213984,"/size":0,"/vaddr":6442664928,"@id":"??0LRPC_BINDING_HANDLE@@QEAA@PEAJ@Z"}
+{"/rva":260496,"/size":144,"/vaddr":6442711440,"@id":"??_G?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAPEAXI@Z"}
 {"/rva":73976,"/size":40,"/vaddr":6442524920,"@id":"??_GRPC_TOKEN@@QEAAPEAXI@Z"}
 {"/rva":45028,"/size":0,"/vaddr":6442495972,"@id":"?NDRSContextEmergencyCleanup@@YAXPEAXPEAU<unnamed-type-NDR_SCONTEXT>@@P6AX0@Z0H@Z"}
-{"/rva":280352,"/size":0,"/vaddr":6442731296,"@id":"?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/rva":280368,"/size":0,"/vaddr":6442731312,"@id":"?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":43896,"/size":0,"/vaddr":6442494840,"@id":"?Ndr64UserMarshallPointeeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":54912,"/size":0,"/vaddr":6442505856,"@id":"?Ndr64pDcomClientExceptionHandling@@YAXPEAU_MIDL_STUB_MESSAGE@@KJPEAT_CLIENT_CALL_RETURN@@@Z"}
 {"/rva":59976,"/size":0,"/vaddr":6442510920,"@id":"?PerformIdleChangeNotification@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
@@ -10,10 +10,10 @@
 {"/rva":1084872,"/size":0,"/vaddr":6443535816,"@id":"?pBaseNameUnicodeString@@3PEAU_UNICODE_STRING@@EA"}
 {"/procedure_size":281,"/rva":77660,"/size":281,"/vaddr":6442528604,"@id":"GetCurrentUserSid"}
 {"/rva":30848,"/size":584,"/vaddr":6442481792,"@id":"I_RpcSendReceive"}
-{"/rva":430656,"/size":0,"/vaddr":6442881600,"@id":"I_RpcTransDatagramAllocate"}
-{"/rva":814016,"/size":224,"/vaddr":6443264960,"@id":"NdrMesSimpleTypeEncode"}
+{"/rva":430672,"/size":0,"/vaddr":6442881616,"@id":"I_RpcTransDatagramAllocate"}
+{"/rva":814048,"/size":224,"/vaddr":6443264992,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":62992,"/size":228,"/vaddr":6442513936,"@id":"NdrMesTypeAlignSize"}
 {"/procedure_size":2302,"/rva":172560,"/size":2302,"/vaddr":6442623504,"@id":"OSF_SCONNECTION::ProcessReceiveComplete"}
 {"/rva":1142784,"/size":0,"/vaddr":6443593728,"@id":"__imp_GetUnicastIpAddressTable"}
 {"/rva":953120,"/size":0,"/vaddr":6443404064,"@id":"__imp_InterlockedPushEntrySList"}
-{"/rva":486263,"/size":6,"/vaddr":6442937207,"@id":"memcpy"}
+{"/rva":486279,"/size":6,"/vaddr":6442937223,"@id":"memcpy"}
