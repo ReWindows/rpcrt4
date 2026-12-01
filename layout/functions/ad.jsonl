@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":458748,"/size":36,"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":459068,"/size":36,"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":38708,"/size":581,"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717040,"/size":240,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765012,"/size":168,"@id":"McTemplateU0jjqqqb"}
-{"/cfg_edges":[],"/instructions":[],"/rva":51104,"/size":160,"@id":"NdrFixedArrayMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834144,"/size":48,"@id":"RpcSmDisableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716960,"/size":240,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764916,"/size":168,"@id":"McTemplateU0jjqqqb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":51136,"/size":160,"@id":"NdrFixedArrayMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834064,"/size":48,"@id":"RpcSmDisableAllocate"}
