@@ -1,4 +1,3 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_fee8cea507d2413a58be13acfb66740a>@@CAXPEAX@Z"]}
 {"@id":"?BeginActivity@RPCP_INTERFACE_GROUP@@QEAAXXZ","symbol_ids":["?BeginActivity@RPCP_INTERFACE_GROUP@@QEAAXXZ","RPCP_INTERFACE_GROUP::BeginActivity"]}
 {"@id":"?Clear@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z","symbol_ids":["?Clear@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"]}
 {"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z","symbol_ids":["?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z","LRPC_SASSOCIATION::HandleCancelMessage"]}
