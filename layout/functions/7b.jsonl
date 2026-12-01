@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":740208,"/size":32,"@id":"?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396604,"/size":170,"@id":"?InsertView@LRPC_VIEW_CACHE_BASE@@IEAAXPEAVLRPC_CACHED_VIEW_BASE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876048,"/size":64,"@id":"?Lock@KASettings@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815056,"/size":124,"@id":"?MachineAccountRetryFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738448,"/size":32,"@id":"?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395324,"/size":170,"@id":"?InsertView@LRPC_VIEW_CACHE_BASE@@IEAAXPEAVLRPC_CACHED_VIEW_BASE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874224,"/size":64,"@id":"?Lock@KASettings@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813232,"/size":124,"@id":"?MachineAccountRetryFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":290240,"/size":564,"@id":"?Ndr64ConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299040,"/size":1017,"@id":"?Ndr64ConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916092,"/size":72,"@id":"?Ndr64GetBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":6438,"@id":"?NdrpClientCall2@@YA?AT_CLIENT_CALL_RETURN@@PEBU_MIDL_STUB_DESC@@PEBEPEAEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":20848,"/size":229,"@id":"?NdrpProcHeaderMarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":454488,"/size":168,"@id":"?OpenAddressChangeRequestSocket@TransportProtocol@@AEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453208,"/size":168,"@id":"?OpenAddressChangeRequestSocket@TransportProtocol@@AEAAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":197740,"/size":140,"@id":"?RemoveFromAddressDictionary@LRPC_SASSOCIATION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16474,"/size":86,"@id":"`NdrpCompleteAsyncClientCall'::`1'::filt$0"}
