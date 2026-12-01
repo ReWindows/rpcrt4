@@ -4,8 +4,8 @@
 {"/rva":496684,"/size":40,"/vaddr":6442947628,"@id":"?DoesAsyncCallHavePipe@@YAHPEAD@Z"}
 {"/rva":340756,"/size":0,"/vaddr":6442791700,"@id":"?EquaivalentDynamicEndpoint@RPC_ADDRESS@@QEAAJPEAG0PEAU_SECURITY_DESCRIPTOR@@KPEAVRPCP_INTERFACE_GROUP@@PEAH@Z"}
 {"/rva":194192,"/size":0,"/vaddr":6442645136,"@id":"?Ndr64MarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":859312,"/size":296,"/vaddr":6443310256,"@id":"?Ndr64pMesProcDecodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@W4SYNTAX_TYPE@@KPEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
-{"/rva":848960,"/size":156,"/vaddr":6443299904,"@id":"?NdrpVerifyPipe@@YAXPEAX@Z"}
+{"/rva":859392,"/size":296,"/vaddr":6443310336,"@id":"?Ndr64pMesProcDecodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@W4SYNTAX_TYPE@@KPEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
+{"/rva":849040,"/size":156,"/vaddr":6443299984,"@id":"?NdrpVerifyPipe@@YAXPEAX@Z"}
 {"/rva":748256,"/size":52,"/vaddr":6443199200,"@id":"?RpcpErrorAddRecord@@YAXKJGK@Z"}
 {"/rva":334184,"/size":56,"/vaddr":6442785128,"@id":"?RpcpGetThreadContext@@YAPEAXXZ"}
 {"/rva":292816,"/size":0,"/vaddr":6442743760,"@id":"?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}

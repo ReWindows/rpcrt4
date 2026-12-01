@@ -13,8 +13,8 @@
 {"/procedure_size":325,"/rva":77324,"/size":325,"/vaddr":6442528268,"@id":"EP_LOOKUP_DATA::ProcessNextChunk"}
 {"/procedure_size":90,"/rva":394972,"/size":90,"/vaddr":6442845916,"@id":"NMP_IsLocalAlias"}
 {"/rva":469728,"/size":112,"/vaddr":6442920672,"@id":"RpcServerSubscribeForNotification"}
-{"/rva":820944,"/size":88,"/vaddr":6443271888,"@id":"RpcUserFree"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"UnsealMessage"}
+{"/rva":821024,"/size":88,"/vaddr":6443271968,"@id":"RpcUserFree"}
+{"/rva":519696,"/size":0,"/vaddr":6442970640,"@id":"UnsealMessage"}
 {"/rva":907072,"/size":0,"/vaddr":6443358016,"@id":"__imp_NtAlpcDeleteSecurityContext"}
 {"/rva":1139016,"/size":0,"/vaddr":6443589960,"@id":"__imp_listen"}
 {"/rva":1138720,"/size":0,"/vaddr":6443589664,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLA"}

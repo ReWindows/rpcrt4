@@ -9,7 +9,7 @@
 {"/rva":84720,"/size":0,"/vaddr":6442535664,"@id":"?SetThreadPoolCallbackInstance@THREAD@@QEAAXPEAU_TP_CALLBACK_INSTANCE@@@Z"}
 {"/rva":81088,"/size":500,"/vaddr":6442532032,"@id":"NDRSContextMarshall2"}
 {"/rva":256672,"/size":1240,"/vaddr":6442707616,"@id":"NdrComplexStructFree"}
-{"/rva":824944,"/size":254,"/vaddr":6443275888,"@id":"NdrXmitOrRepAsMemorySize"}
-{"/procedure_size":210,"/rva":837312,"/size":210,"/vaddr":6443288256,"@id":"NdrpDisableAllocate"}
+{"/rva":825024,"/size":254,"/vaddr":6443275968,"@id":"NdrXmitOrRepAsMemorySize"}
+{"/procedure_size":210,"/rva":837392,"/size":210,"/vaddr":6443288336,"@id":"NdrpDisableAllocate"}
 {"/rva":906088,"/size":0,"/vaddr":6443357032,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/rva":907200,"/size":0,"/vaddr":6443358144,"@id":"__imp_NtAlpcAcceptConnectPort"}

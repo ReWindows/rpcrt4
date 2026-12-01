@@ -1,10 +1,10 @@
-{"/rva":825668,"/size":284,"/vaddr":6443276612,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":825748,"/size":284,"/vaddr":6443276692,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":345808,"/size":0,"/vaddr":6442796752,"@id":"??_EOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":374416,"/size":64,"/vaddr":6442825360,"@id":"?GetBindingHandleTimeout@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@@Z"}
 {"/rva":743752,"/size":184,"/vaddr":6443194696,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
 {"/rva":353648,"/size":48,"/vaddr":6442804592,"@id":"?IsNullUuid@RPC_UUID@@QEAAHXZ"}
 {"/rva":1081920,"/size":0,"/vaddr":6443532864,"@id":"?MachineAccountSidLastError@@3JA"}
-{"/rva":863884,"/size":36,"/vaddr":6443314828,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
+{"/rva":863964,"/size":36,"/vaddr":6443314908,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
 {"/rva":501420,"/size":324,"/vaddr":6442952364,"@id":"?NdrpPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":484668,"/size":168,"/vaddr":6442935612,"@id":"?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z"}
 {"/rva":134480,"/size":64,"/vaddr":6442585424,"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"}
@@ -12,7 +12,7 @@
 {"/rva":1080552,"/size":0,"/vaddr":6443531496,"@id":"?g_fRestrictRemoteClients@@3IA"}
 {"/rva":1080808,"/size":0,"/vaddr":6443531752,"@id":"?hRpcssContext@@3PEAXEA"}
 {"/procedure_size":169,"/rva":105892,"/size":169,"/vaddr":6442556836,"@id":"CaptureThreadToken"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"FreeCredentialsHandle"}
+{"/rva":519696,"/size":0,"/vaddr":6442970640,"@id":"FreeCredentialsHandle"}
 {"/procedure_size":150,"/rva":70324,"/size":150,"/vaddr":6442521268,"@id":"Ndr64CorrelationPass"}
 {"/rva":449936,"/size":80,"/vaddr":6442900880,"@id":"NdrOleAllocate"}
 {"/procedure_size":38,"/rva":164904,"/size":38,"/vaddr":6442615848,"@id":"REFERENCED_OBJECT::SingleThreadedAddReference"}

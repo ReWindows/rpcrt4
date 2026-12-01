@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":489152,"/size":64,"@id":"?ReplaceToken@@YAHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793984,"/size":28,"@id":"?RollbackBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":735748,"/size":316,"@id":"?SendBindNak@OSF_SCONNECTION@@QEAAHGK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858644,"/size":172,"@id":"?VerifyProtocolIsFunctional@TransportProtocol@@AEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858724,"/size":172,"@id":"?VerifyProtocolIsFunctional@TransportProtocol@@AEAAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695052,"/size":116,"@id":"I_RpcClntChkSystemHandleLeak"}
 {"/cfg_edges":[],"/instructions":[],"/rva":737552,"/size":180,"@id":"I_RpcFilterDCOMActivation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":751952,"/size":32,"@id":"RpcErrorResetEnumeration"}

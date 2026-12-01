@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":208752,"/size":32,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":123360,"/size":315,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":678480,"/size":2004,"@id":"?InitializeRpcVerifier@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819484,"/size":196,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819564,"/size":196,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":869040,"/size":32,"@id":"SafeAllocaAllocateFromHeap"}

@@ -2,11 +2,11 @@
 {"/rva":395872,"/size":0,"/vaddr":6442846816,"@id":"?DestroyContextHandlesForInterface@OSF_ADDRESS@@UEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
 {"/rva":788484,"/size":60,"/vaddr":6443239428,"@id":"?DuplicateHttpTransportCredentials@@YAPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_V3_W@@PEBU1@@Z"}
 {"/rva":786112,"/size":32,"/vaddr":6443237056,"@id":"?FwRtEpAddOn@@YAXPEAT_FwCommandData@@@Z"}
-{"/rva":779344,"/size":96,"/vaddr":6443230288,"@id":"?GetBuffer@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":779264,"/size":96,"/vaddr":6443230208,"@id":"?GetBuffer@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":341632,"/size":48,"/vaddr":6442792576,"@id":"?GetNetworkAddress@OSF_BINDING_HANDLE@@UEAAQEAGXZ"}
-{"/rva":519456,"/size":0,"/vaddr":6442970400,"@id":"?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"}
+{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"}
 {"/rva":7508,"/size":0,"/vaddr":6442458452,"@id":"?NdrAsyncSend@@YAXPEAU_MIDL_STUB_MESSAGE@@H@Z"}
-{"/rva":832944,"/size":208,"/vaddr":6443283888,"@id":"?NdrpPointerConvertInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":833024,"/size":208,"/vaddr":6443283968,"@id":"?NdrpPointerConvertInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":515616,"/size":0,"/vaddr":6442966560,"@id":"?PreDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
 {"/rva":504684,"/size":0,"/vaddr":6442955628,"@id":"?ProcessNewAddressEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":324232,"/size":0,"/vaddr":6442775176,"@id":"?RpcpNormalizeSecurityDescriptor@@YAJPEAXKPEAPEAX@Z"}
@@ -14,7 +14,7 @@
 {"/rva":726924,"/size":108,"/vaddr":6443177868,"@id":"?TransPostEvent@OSF_CCONNECTION@@QEAAJPEAX@Z"}
 {"/rva":1080936,"/size":0,"/vaddr":6443531880,"@id":"?ViewCacheBucketSizes@@3PA_KA"}
 {"/rva":474376,"/size":280,"/vaddr":6442925320,"@id":"I_RpcSvrGetSystemHandle"}
-{"/rva":824112,"/size":160,"/vaddr":6443275056,"@id":"NdrContextHandleMemorySize"}
+{"/rva":824192,"/size":160,"/vaddr":6443275136,"@id":"NdrContextHandleMemorySize"}
 {"/rva":484112,"/size":20,"/vaddr":6442935056,"@id":"NdrGetTypeFlags"}
 {"/rva":702240,"/size":48,"/vaddr":6443153184,"@id":"RpcNetworkIsProtseqValidW"}
 {"/procedure_size":128,"/rva":85620,"/size":128,"/vaddr":6442536564,"@id":"SWMRLock::UnlockExclusive"}

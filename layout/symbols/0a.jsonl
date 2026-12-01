@@ -3,7 +3,7 @@
 {"/rva":295120,"/size":32,"/vaddr":6442746064,"@id":"?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"}
 {"/rva":387496,"/size":0,"/vaddr":6442838440,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
 {"/rva":714368,"/size":32,"/vaddr":6443165312,"@id":"?IsAsyncPipeCallBeforePush@OSF_CCALL@@QEAAHXZ"}
-{"/rva":863952,"/size":96,"/vaddr":6443314896,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":864032,"/size":96,"/vaddr":6443314976,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":264928,"/size":0,"/vaddr":6442715872,"@id":"?NdrpReadPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
 {"/rva":1080664,"/size":0,"/vaddr":6443531608,"@id":"?pNdrOleExtensionsTable@@3PEBU_NDROLE_EXTENSION_ROUTINES_TABLE@@EB"}
 {"/rva":476944,"/size":108,"/vaddr":6442927888,"@id":"I_RpcAsyncAbortCall"}

@@ -1,6 +1,6 @@
-{"/rva":821768,"/size":316,"/vaddr":6443272712,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/rva":837044,"/size":108,"/vaddr":6443287988,"@id":"?GetAllocContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
-{"/rva":519728,"/size":0,"/vaddr":6442970672,"@id":"?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
+{"/rva":821848,"/size":316,"/vaddr":6443272792,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":837124,"/size":108,"/vaddr":6443288068,"@id":"?GetAllocContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
+{"/rva":519744,"/size":0,"/vaddr":6442970688,"@id":"?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
 {"/rva":794768,"/size":44,"/vaddr":6443245712,"@id":"?IsClientIoInList@CLIENT_IO_PROVIDER@@IEAAHPEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":486240,"/size":0,"/vaddr":6442937184,"@id":"?LrpcCreateRpcAddress@@YAPEAVRPC_ADDRESS@@XZ"}
 {"/rva":717896,"/size":712,"/vaddr":6443168840,"@id":"?ProcessResponse@OSF_CCALL@@AEAAJPEAUrpcconn_response@@PEAU_RPC_MESSAGE@@PEAH@Z"}
@@ -11,10 +11,10 @@
 {"/rva":1078904,"/size":0,"/vaddr":6443529848,"@id":"?pRpcSsDefaults@@3PEAU_MALLOC_FREE_STRUCT@@EA"}
 {"/rva":702736,"/size":160,"/vaddr":6443153680,"@id":"I_RpcBindingInqSecurityContextKeyInfo"}
 {"/rva":687552,"/size":208,"/vaddr":6443138496,"@id":"I_RpcOpenClientThread"}
-{"/rva":804208,"/size":144,"/vaddr":6443255152,"@id":"NdrEncapsulatedUnionBufferSize"}
+{"/rva":804288,"/size":144,"/vaddr":6443255232,"@id":"NdrEncapsulatedUnionBufferSize"}
 {"/rva":800448,"/size":128,"/vaddr":6443251392,"@id":"NdrEncapsulatedUnionFree"}
-{"/rva":838880,"/size":32,"/vaddr":6443289824,"@id":"RpcSmSwapClientAllocFree"}
+{"/rva":838960,"/size":32,"/vaddr":6443289904,"@id":"RpcSmSwapClientAllocFree"}
 {"/procedure_size":40,"/rva":385596,"/size":40,"/vaddr":6442836540,"@id":"SwapTokenIfNecessary"}
 {"/rva":1043636,"/size":0,"/vaddr":6443494580,"@id":"__DELAY_IMPORT_DESCRIPTOR_WS2_32_dll"}
 {"/rva":907112,"/size":0,"/vaddr":6443358056,"@id":"__imp_RtlGetCurrentProcessorNumber"}
-{"/procedure_size":51,"/rva":808113,"/size":51,"/vaddr":6443259057,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}
+{"/procedure_size":51,"/rva":808193,"/size":51,"/vaddr":6443259137,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}

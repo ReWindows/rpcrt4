@@ -15,7 +15,7 @@
 {"/rva":505932,"/size":0,"/vaddr":6442956876,"@id":"?NdrpWritePicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@PEAE_K@Z"}
 {"/rva":187712,"/size":0,"/vaddr":6442638656,"@id":"?NegotiateTransferSyntax@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":736064,"/size":68,"/vaddr":6443187008,"@id":"?SendFault@OSF_SCALL@@QEAAXJH@Z"}
-{"/rva":803712,"/size":48,"/vaddr":6443254656,"@id":"?ULongMult@@YAJKKPEAK@Z"}
+{"/rva":803792,"/size":48,"/vaddr":6443254736,"@id":"?ULongMult@@YAJKKPEAK@Z"}
 {"/rva":413296,"/size":0,"/vaddr":6442864240,"@id":"?WS_Close@@YAJPEAXH@Z"}
 {"/rva":16768,"/size":464,"/vaddr":6442467712,"@id":"I_RpcBindingCreateNP"}
 {"/procedure_size":356,"/rva":144504,"/size":356,"/vaddr":6442595448,"@id":"LRPC_BINDING_HANDLE::FindOrCreateCausalFlow"}

@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":430320,"/size":16,"@id":"?WS_Initialize@@YAJPEAXPEAG1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395664,"/size":144,"@id":"I_RpcTransServerNewConnection"}
 {"/cfg_edges":[],"/instructions":[],"/rva":797504,"/size":64,"@id":"NDRSContextUnmarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810240,"/size":208,"@id":"NdrInterfacePointerUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810320,"/size":208,"@id":"NdrInterfacePointerUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470592,"/size":296,"@id":"ResolveEndpointWithEpMapper"}
 {"/cfg_edges":[],"/instructions":[],"/rva":751888,"/size":64,"@id":"RpcErrorLoadErrorInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":699312,"/size":48,"@id":"RpcServerUseAllProtseqs"}

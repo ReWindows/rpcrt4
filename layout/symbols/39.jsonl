@@ -14,7 +14,7 @@
 {"/rva":1081476,"/size":0,"/vaddr":6443532420,"@id":"?NoSecCallbackCallsReceived@@3KA"}
 {"/rva":429200,"/size":208,"/vaddr":6442880144,"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"}
 {"/rva":727520,"/size":128,"/vaddr":6443178464,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
-{"/rva":855004,"/size":308,"/vaddr":6443305948,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
+{"/rva":855084,"/size":308,"/vaddr":6443306028,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
 {"/rva":489600,"/size":416,"/vaddr":6442940544,"@id":"I_RpcServerUseProtseq2A"}
 {"/procedure_size":115,"/rva":140228,"/size":115,"/vaddr":6442591172,"@id":"LRPC_BASE_CCALL::RemoveFromCausalFlowNotify"}
 {"/procedure_size":134,"/rva":97640,"/size":134,"/vaddr":6442548584,"@id":"LRPC_SASSOCIATION::AlpcSendWaitReceivePort"}

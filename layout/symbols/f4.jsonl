@@ -6,12 +6,12 @@
 {"/rva":444020,"/size":908,"/vaddr":6442894964,"@id":"?NdrpUnionMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":678292,"/size":92,"/vaddr":6443129236,"@id":"?SANSend@SAN_CONNECTION@@QEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":314496,"/size":0,"/vaddr":6442765440,"@id":"?SelectTransferSyntax@RPC_INTERFACE@@QEAAIPEAU_RPC_SYNTAX_IDENTIFIER@@I0PEAH11@Z"}
-{"/rva":693200,"/size":160,"/vaddr":6443144144,"@id":"?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":691856,"/size":148,"/vaddr":6443142800,"@id":"?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":430320,"/size":16,"/vaddr":6442881264,"@id":"?WS_Initialize@@YAJPEAXPEAG1H@Z"}
 {"/procedure_size":80,"/rva":450928,"/size":80,"/vaddr":6442901872,"@id":"I_RpcBindingInqCurrentModifiedId"}
 {"/rva":395664,"/size":144,"/vaddr":6442846608,"@id":"I_RpcTransServerNewConnection"}
 {"/rva":797504,"/size":64,"/vaddr":6443248448,"@id":"NDRSContextUnmarshall"}
-{"/rva":810240,"/size":208,"/vaddr":6443261184,"@id":"NdrInterfacePointerUnmarshall"}
+{"/rva":810320,"/size":208,"/vaddr":6443261264,"@id":"NdrInterfacePointerUnmarshall"}
 {"/rva":470592,"/size":296,"/vaddr":6442921536,"@id":"ResolveEndpointWithEpMapper"}
 {"/rva":751888,"/size":64,"/vaddr":6443202832,"@id":"RpcErrorLoadErrorInfo"}
 {"/rva":699312,"/size":48,"/vaddr":6443150256,"@id":"RpcServerUseAllProtseqs"}

@@ -12,7 +12,7 @@
 {"/rva":472912,"/size":136,"/vaddr":6442923856,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":501100,"/size":0,"/vaddr":6442952044,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/rva":435268,"/size":0,"/vaddr":6442886212,"@id":"?RpcpCopyUuidVector@@YAJPEAPEAU_UUID_VECTOR@@PEBU1@@Z"}
-{"/rva":857024,"/size":108,"/vaddr":6443307968,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
+{"/rva":857104,"/size":108,"/vaddr":6443308048,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
 {"/procedure_size":247,"/rva":88352,"/size":247,"/vaddr":6442539296,"@id":"LRPC_ADDRESS::CheckCompletionListUsage"}
 {"/procedure_size":234,"/rva":115368,"/size":234,"/vaddr":6442566312,"@id":"LRPC_CASSOCIATION::AllocateCall"}
 {"/procedure_size":88,"/rva":486240,"/size":88,"/vaddr":6442937184,"@id":"LrpcCreateRpcAddress"}

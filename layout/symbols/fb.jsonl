@@ -3,7 +3,7 @@
 {"/rva":97392,"/size":56,"/vaddr":6442548336,"@id":"??_GLRPC_SASSOCIATION@@UEAAPEAXI@Z"}
 {"/rva":746240,"/size":80,"/vaddr":6443197184,"@id":"?AddComputerNameToChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":773024,"/size":132,"/vaddr":6443223968,"@id":"?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
-{"/rva":852976,"/size":16,"/vaddr":6443303920,"@id":"?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z"}
+{"/rva":853056,"/size":16,"/vaddr":6443304000,"@id":"?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z"}
 {"/rva":410304,"/size":0,"/vaddr":6442861248,"@id":"?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z"}
 {"/rva":393792,"/size":0,"/vaddr":6442844736,"@id":"?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
 {"/rva":463760,"/size":0,"/vaddr":6442914704,"@id":"?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
@@ -16,7 +16,7 @@
 {"/procedure_size":315,"/rva":123360,"/size":315,"/vaddr":6442574304,"@id":"LRPC_SCALL::ImpersonateClient"}
 {"/rva":796496,"/size":36,"/vaddr":6443247440,"@id":"NDRCContextUnmarshall"}
 {"/procedure_size":100,"/rva":190796,"/size":100,"/vaddr":6442641740,"@id":"Ndr64pSimpleTypeToExprValue"}
-{"/rva":838432,"/size":96,"/vaddr":6443289376,"@id":"NdrRpcSsEnableAllocate"}
+{"/rva":838512,"/size":96,"/vaddr":6443289456,"@id":"NdrRpcSsEnableAllocate"}
 {"/rva":491712,"/size":112,"/vaddr":6442942656,"@id":"NdrStubForwardingFunction"}
 {"/rva":454240,"/size":28,"/vaddr":6442905184,"@id":"RpcRaiseException"}
 {"/rva":694424,"/size":136,"/vaddr":6443145368,"@id":"Template_qqxx"}

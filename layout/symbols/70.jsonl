@@ -6,7 +6,7 @@
 {"/rva":23344,"/size":0,"/vaddr":6442474288,"@id":"?GlobalMutexRequest@@YAXXZ"}
 {"/rva":134560,"/size":16,"/vaddr":6442585504,"@id":"?IsSyncCall@OSF_SCALL@@UEAAHXZ"}
 {"/rva":104028,"/size":104,"/vaddr":6442554972,"@id":"?RpcpAlpcpGetHeaderSize@@YAKK@Z"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"EncryptMessage"}
+{"/rva":519696,"/size":0,"/vaddr":6442970640,"@id":"EncryptMessage"}
 {"/rva":501392,"/size":28,"/vaddr":6442952336,"@id":"I_RpcSetDCOMAppId"}
 {"/procedure_size":60,"/rva":522576,"/size":60,"/vaddr":6442973520,"@id":"NdrMesTypeEncode2$fin$0"}
 {"/procedure_size":33,"/rva":521232,"/size":33,"/vaddr":6442972176,"@id":"NdrpClientUnMarshal$fin$0"}
@@ -17,4 +17,4 @@
 {"/rva":905264,"/size":0,"/vaddr":6443356208,"@id":"__imp_UnhandledExceptionFilter"}
 {"/rva":906568,"/size":0,"/vaddr":6443357512,"@id":"__imp__itoa_s"}
 {"/procedure_size":37,"/rva":520783,"/size":37,"/vaddr":6442971727,"@id":"`Ndr64pGetAllocateAllNodesContext'::`1'::fin$0"}
-{"/procedure_size":29,"/rva":842571,"/size":29,"/vaddr":6443293515,"@id":"`NdrPipeAlloc'::`1'::filt$0"}
+{"/procedure_size":29,"/rva":842651,"/size":29,"/vaddr":6443293595,"@id":"`NdrPipeAlloc'::`1'::filt$0"}

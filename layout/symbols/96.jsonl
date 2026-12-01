@@ -2,7 +2,7 @@
 {"/rva":1081104,"/size":0,"/vaddr":6443532048,"@id":"?MachineAccountProvider@@3PEAVCLIENT_IO_PROVIDER@@EA"}
 {"/rva":332900,"/size":0,"/vaddr":6442783844,"@id":"?NDRCContextUnmarshallInternal@@YAXPEAPEAXPEAX11K@Z"}
 {"/rva":27584,"/size":0,"/vaddr":6442478528,"@id":"?Ndr64ConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/rva":784160,"/size":208,"/vaddr":6443235104,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":784080,"/size":208,"/vaddr":6443235024,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":327280,"/size":480,"/vaddr":6442778224,"@id":"I_RpcSend"}
 {"/rva":696096,"/size":192,"/vaddr":6443147040,"@id":"I_RpcServerTurnOnOffKeepalives"}
 {"/rva":797472,"/size":32,"/vaddr":6443248416,"@id":"NDRSContextMarshallEx"}

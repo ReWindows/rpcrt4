@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":328448,"/size":209,"@id":"??1?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708440,"/size":472,"@id":"?ConnectionAborted@OSF_CCONNECTION@@QEAAXJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59824,"/size":304,"@id":"?EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779344,"/size":96,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779264,"/size":96,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368848,"/size":191,"@id":"?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24916,"/size":130,"@id":"?Ndr64UserMarshallPointeeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841232,"/size":42,"@id":"?NdrAsyncPipePush@@YAJPEADPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841312,"/size":42,"@id":"?NdrAsyncPipePush@@YAJPEADPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371136,"/size":24,"@id":"?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151696,"/size":32,"@id":"?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137440,"/size":690,"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z"}
