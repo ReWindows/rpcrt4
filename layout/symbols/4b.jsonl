@@ -11,10 +11,10 @@
 {"/rva":180340,"/size":56,"/vaddr":6442631284,"@id":"?SwapToken@OSF_BINDING_HANDLE@@QEAAHPEAPEAX@Z"}
 {"/rva":792188,"/size":260,"/vaddr":6443243132,"@id":"?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ"}
 {"/rva":1110576,"/size":0,"/vaddr":6443561520,"@id":"Feature_175873337__private_featureState"}
-{"/rva":1071296,"/size":0,"/vaddr":6443522240,"@id":"Feature_Servicing_Opnum_Filter__private_descriptor"}
+{"/rva":1071264,"/size":0,"/vaddr":6443522208,"@id":"Feature_Servicing_Opnum_Filter__private_descriptor"}
 {"/procedure_size":52,"/rva":514906,"/size":52,"/vaddr":6442965850,"@id":"I_RpcServerUnsubscribeForDisconnectNotification$filt$0"}
 {"/rva":847952,"/size":32,"/vaddr":6443298896,"@id":"NdrGetSimpleTypeBufferSize"}
 {"/procedure_size":29,"/rva":151272,"/size":29,"/vaddr":6442602216,"@id":"NdrpRaisePipeException"}
 {"/rva":213088,"/size":880,"/vaddr":6442664032,"@id":"RpcStringBindingParseW"}
-{"/rva":979728,"/size":0,"/vaddr":6443430672,"@id":"__imp_EtwEventWrite"}
-{"/rva":978776,"/size":0,"/vaddr":6443429720,"@id":"__imp_IsThreadpoolTimerSet"}
+{"/rva":979720,"/size":0,"/vaddr":6443430664,"@id":"__imp_EtwEventWrite"}
+{"/rva":978768,"/size":0,"/vaddr":6443429712,"@id":"__imp_IsThreadpoolTimerSet"}

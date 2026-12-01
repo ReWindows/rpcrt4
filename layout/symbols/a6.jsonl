@@ -12,7 +12,7 @@
 {"/rva":753744,"/size":1812,"/vaddr":6443204688,"@id":"?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/rva":1110504,"/size":0,"/vaddr":6443561448,"@id":"?g_fServerSideCellHeapInitialized@@3HA"}
 {"/rva":884388,"/size":132,"/vaddr":6443335332,"@id":"DoFirewallUpdate"}
-{"/rva":1008992,"/size":0,"/vaddr":6443459936,"@id":"HV_GUID_SILOHOST"}
+{"/rva":1008984,"/size":0,"/vaddr":6443459928,"@id":"HV_GUID_SILOHOST"}
 {"/rva":276512,"/size":160,"/vaddr":6442727456,"@id":"I_RpcServerInqLocalConnAddress"}
 {"/procedure_size":396,"/rva":232072,"/size":396,"/vaddr":6442683016,"@id":"LRPC_CASSOCIATION::OpenSecurityContextWorker"}
 {"/procedure_size":81,"/rva":416432,"/size":81,"/vaddr":6442867376,"@id":"LRPC_FAST_CCALL::AsyncSend"}
@@ -21,5 +21,5 @@
 {"/procedure_size":107,"/rva":174356,"/size":107,"/vaddr":6442625300,"@id":"OSF_BINDING::RemoveReference"}
 {"/rva":512192,"/size":32,"/vaddr":6442963136,"@id":"RpcInvokeCheckICall"}
 {"/rva":262112,"/size":208,"/vaddr":6442713056,"@id":"RpcServerInqCallAttributesA"}
-{"/rva":978520,"/size":0,"/vaddr":6443429464,"@id":"__imp_EnterCriticalSection"}
+{"/rva":978512,"/size":0,"/vaddr":6443429456,"@id":"__imp_EnterCriticalSection"}
 {"/rva":466130,"/size":18,"/vaddr":6442917074,"@id":"__imp_load_connect"}

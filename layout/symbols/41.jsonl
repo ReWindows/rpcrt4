@@ -12,6 +12,6 @@
 {"/procedure_size":1148,"/rva":918256,"/size":1148,"/vaddr":6443369200,"@id":"Ndr64AsyncServerWorker"}
 {"/procedure_size":121,"/rva":167072,"/size":121,"/vaddr":6442618016,"@id":"OSF_BINDING_HANDLE::Unbind"}
 {"/procedure_size":24,"/rva":207152,"/size":24,"/vaddr":6442658096,"@id":"ValidatePacket"}
-{"/rva":979984,"/size":0,"/vaddr":6443430928,"@id":"__imp_NtAlpcDisconnectPort"}
-{"/rva":978400,"/size":0,"/vaddr":6443429344,"@id":"__imp_RegSetValueExA"}
+{"/rva":979976,"/size":0,"/vaddr":6443430920,"@id":"__imp_NtAlpcDisconnectPort"}
+{"/rva":978392,"/size":0,"/vaddr":6443429336,"@id":"__imp_RegSetValueExA"}
 {"/rva":1107864,"/size":0,"/vaddr":6443558808,"@id":"__security_cookie_complement"}

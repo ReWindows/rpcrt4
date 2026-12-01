@@ -1,5 +1,5 @@
 {"/rva":469316,"/size":160,"/vaddr":6442920260,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
-{"/rva":989768,"/size":0,"/vaddr":6443440712,"@id":"??_C@_1BE@FPBDCMAD@?$AAl?$AAs?$AAa?$AAs?$AAs?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":989752,"/size":0,"/vaddr":6443440696,"@id":"??_C@_1BE@FPBDCMAD@?$AAl?$AAs?$AAa?$AAs?$AAs?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":350160,"/size":0,"/vaddr":6442801104,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
 {"/rva":18928,"/size":64,"/vaddr":6442469872,"@id":"??_GLRPC_SCALL_BROKEN_FLOW@@UEAAPEAXI@Z"}
 {"/rva":1111552,"/size":0,"/vaddr":6443562496,"@id":"?CallbackEnvironment@RPC_THREAD_POOL@@0REAU_TP_CALLBACK_ENVIRON_V3@@EA"}
@@ -22,4 +22,4 @@
 {"/procedure_size":452,"/rva":338016,"/size":452,"/vaddr":6442788960,"@id":"PerformGarbageCollection"}
 {"/procedure_size":307,"/rva":420464,"/size":307,"/vaddr":6442871408,"@id":"RPC_SERVER::ServerListen"}
 {"/rva":274864,"/size":328,"/vaddr":6442725808,"@id":"RpcBindingCreateW"}
-{"/rva":978656,"/size":0,"/vaddr":6443429600,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":978648,"/size":0,"/vaddr":6443429592,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

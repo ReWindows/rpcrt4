@@ -2,7 +2,7 @@
 {"/rva":177420,"/size":0,"/vaddr":6442628364,"@id":"??0OSF_CCONNECTION@@QEAA@PEAVOSF_CASSOCIATION@@PEAURPC_CONNECTION_TRANSPORT@@IPEAUCLIENT_AUTH_INFO@@HHPEAVOSF_CCALL@@PEAJ@Z"}
 {"/rva":449360,"/size":0,"/vaddr":6442900304,"@id":"??0SSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
 {"/rva":973936,"/size":0,"/vaddr":6443424880,"@id":"??_7LRPC_PIPE_CHUNK_SEND_CONTEXT@@6B@"}
-{"/rva":1003872,"/size":0,"/vaddr":6443454816,"@id":"??_C@_1EI@BHOEKOEP@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
+{"/rva":1003856,"/size":0,"/vaddr":6443454800,"@id":"??_C@_1EI@BHOEKOEP@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
 {"/rva":165792,"/size":0,"/vaddr":6442616736,"@id":"??_EREFERENCED_CLIENT_IO@@UEAAPEAXI@Z"}
 {"/rva":663612,"/size":176,"/vaddr":6443114556,"@id":"?AlpcAllocateSectionAndView@LRPC_SASSOCIATION@@QEAAJ_KU_CLIENT_ID@@PEAPEAX2PEA_K@Z"}
 {"/rva":350296,"/size":0,"/vaddr":6442801240,"@id":"?EnableAsyncIfNecessary@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
@@ -22,10 +22,10 @@
 {"/procedure_size":306,"/rva":7700,"/size":306,"/vaddr":6442458644,"@id":"NdrpInitializeAsyncMsg"}
 {"/rva":452896,"/size":64,"/vaddr":6442903840,"@id":"NdrpReleaseTypeGenCookie"}
 {"/procedure_size":456,"/rva":162652,"/size":456,"/vaddr":6442613596,"@id":"RpcGetSecurityProviderInfo"}
-{"/rva":1008120,"/size":0,"/vaddr":6443459064,"@id":"RpcRegisterEvent"}
+{"/rva":1008104,"/size":0,"/vaddr":6443459048,"@id":"RpcRegisterEvent"}
 {"/procedure_size":87,"/rva":388424,"/size":87,"/vaddr":6442839368,"@id":"UTIL_WaitForSyncIO"}
-{"/rva":1093868,"/size":0,"/vaddr":6443544812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
+{"/rva":1093836,"/size":0,"/vaddr":6443544780,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-profile-l1-1-0"}
 {"/rva":1109568,"/size":0,"/vaddr":6443560512,"@id":"g_ulAdditionalProbeSize"}
 {"/rva":1112256,"/size":0,"/vaddr":6443563200,"@id":"g_wil_details_RecordSRUMFeatureUsage"}
-{"/rva":1071856,"/size":0,"/vaddr":6443522800,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
-{"/rva":1072072,"/size":0,"/vaddr":6443523016,"@id":"WS2_32_NULL_THUNK_DATA_DLN"}
+{"/rva":1071824,"/size":0,"/vaddr":6443522768,"@id":"SspiCli_NULL_THUNK_DATA_DLN"}
+{"/rva":1072040,"/size":0,"/vaddr":6443522984,"@id":"WS2_32_NULL_THUNK_DATA_DLN"}

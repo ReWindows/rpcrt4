@@ -16,5 +16,5 @@
 {"/rva":124400,"/size":1140,"/vaddr":6442575344,"@id":"NdrComplexStructFree"}
 {"/rva":837280,"/size":253,"/vaddr":6443288224,"@id":"NdrXmitOrRepAsMemorySize"}
 {"/procedure_size":241,"/rva":849732,"/size":241,"/vaddr":6443300676,"@id":"NdrpDisableAllocate"}
-{"/rva":978680,"/size":0,"/vaddr":6443429624,"@id":"__imp_GlobalMemoryStatusEx"}
-{"/rva":979960,"/size":0,"/vaddr":6443430904,"@id":"__imp_NtAlpcAcceptConnectPort"}
+{"/rva":978672,"/size":0,"/vaddr":6443429616,"@id":"__imp_GlobalMemoryStatusEx"}
+{"/rva":979952,"/size":0,"/vaddr":6443430896,"@id":"__imp_NtAlpcAcceptConnectPort"}

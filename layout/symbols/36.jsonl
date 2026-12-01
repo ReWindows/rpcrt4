@@ -21,4 +21,4 @@
 {"/rva":681072,"/size":96,"/vaddr":6443132016,"@id":"RpcServerCompleteSecurityCallback"}
 {"/rva":423408,"/size":64,"/vaddr":6442874352,"@id":"RpcSsGetContextBinding"}
 {"/procedure_size":162,"/rva":163716,"/size":162,"/vaddr":6442614660,"@id":"SECURITY_CREDENTIALS::InquireDefaultPrincName"}
-{"/rva":979560,"/size":0,"/vaddr":6443430504,"@id":"__imp_AlpcRegisterCompletionListWorkerThread"}
+{"/rva":979552,"/size":0,"/vaddr":6443430496,"@id":"__imp_AlpcRegisterCompletionListWorkerThread"}

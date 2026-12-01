@@ -1,5 +1,5 @@
-{"/rva":1003240,"/size":0,"/vaddr":6443454184,"@id":"??_C@_0CC@GHOPLFAC@UnRegisterThreadForPauseInjecti@"}
-{"/rva":989008,"/size":0,"/vaddr":6443439952,"@id":"??_C@_1BE@OMAOMKE@?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$DN@"}
+{"/rva":1003224,"/size":0,"/vaddr":6443454168,"@id":"??_C@_0CC@GHOPLFAC@UnRegisterThreadForPauseInjecti@"}
+{"/rva":988992,"/size":0,"/vaddr":6443439936,"@id":"??_C@_1BE@OMAOMKE@?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$DN@"}
 {"/rva":199088,"/size":0,"/vaddr":6442650032,"@id":"??_ELRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
 {"/rva":662956,"/size":192,"/vaddr":6443113900,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
 {"/rva":217744,"/size":0,"/vaddr":6442668688,"@id":"?AllocateCall@LRPC_FAST_BINDING_HANDLE@@QEAAJHKPEAU_RPC_CLIENT_INTERFACE@@PEAPEAVLRPC_FAST_BIND_CCALL@@@Z"}
@@ -22,6 +22,6 @@
 {"/procedure_size":145,"/rva":167996,"/size":145,"/vaddr":6442618940,"@id":"OSF_CASSOCIATION::DereferenceToken"}
 {"/procedure_size":101,"/rva":174140,"/size":101,"/vaddr":6442625084,"@id":"OSF_CASSOCIATION::FreeAllBindings"}
 {"/procedure_size":139,"/rva":184720,"/size":139,"/vaddr":6442635664,"@id":"OSF_CCALL::EatAuthInfoFromPacket"}
-{"/rva":979312,"/size":0,"/vaddr":6443430256,"@id":"__imp__wcsnicmp"}
+{"/rva":979304,"/size":0,"/vaddr":6443430248,"@id":"__imp__wcsnicmp"}
 {"/rva":895124,"/size":344,"/vaddr":6443346068,"@id":"_resetstkoflw_static"}
 {"/rva":495104,"/size":84,"/vaddr":6442946048,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

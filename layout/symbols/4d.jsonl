@@ -16,6 +16,6 @@
 {"/procedure_size":32,"/rva":8144,"/size":32,"/vaddr":6442459088,"@id":"NdrAsyncSend"}
 {"/procedure_size":1096,"/rva":136592,"/size":1096,"/vaddr":6442587536,"@id":"NdrUnmarshallHandle"}
 {"/rva":745024,"/size":176,"/vaddr":6443195968,"@id":"RpcBindingInqAuthInfoExA"}
-{"/rva":978568,"/size":0,"/vaddr":6443429512,"@id":"__imp_CreateMutexExW"}
-{"/rva":980416,"/size":0,"/vaddr":6443431360,"@id":"__imp_RtlMultiByteToUnicodeN"}
+{"/rva":978560,"/size":0,"/vaddr":6443429504,"@id":"__imp_CreateMutexExW"}
+{"/rva":980408,"/size":0,"/vaddr":6443431352,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":466184,"/size":18,"/vaddr":6442917128,"@id":"__imp_load_getsockname"}

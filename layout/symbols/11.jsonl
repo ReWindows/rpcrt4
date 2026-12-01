@@ -1,5 +1,5 @@
-{"/rva":974944,"/size":0,"/vaddr":6443425888,"@id":"??_7LRPC_C_IN_PIPE@@6B@"}
-{"/rva":1006000,"/size":0,"/vaddr":6443456944,"@id":"??_C@_0BB@FLMDOLBE@?$CFs?5?3?5type?5?$CI0x?$CFx?$CJ@"}
+{"/rva":974984,"/size":0,"/vaddr":6443425928,"@id":"??_7LRPC_C_IN_PIPE@@6B@"}
+{"/rva":1005984,"/size":0,"/vaddr":6443456928,"@id":"??_C@_0BB@FLMDOLBE@?$CFs?5?3?5type?5?$CI0x?$CFx?$CJ@"}
 {"/rva":172744,"/size":0,"/vaddr":6442623688,"@id":"?BindCompleteNotify@OSF_CCALL@@QEAAJPEAUp_result_t@@HPEAPEAVOSF_BINDING@@@Z"}
 {"/rva":394304,"/size":0,"/vaddr":6442845248,"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z"}
 {"/rva":891664,"/size":32,"/vaddr":6443342608,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
@@ -11,14 +11,14 @@
 {"/rva":432016,"/size":96,"/vaddr":6442882960,"@id":"?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
 {"/rva":334140,"/size":0,"/vaddr":6442785084,"@id":"?UnregisterManagerEpv@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@I@Z"}
 {"/rva":890496,"/size":124,"/vaddr":6443341440,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
-{"/rva":1071176,"/size":0,"/vaddr":6443522120,"@id":"Feature_1226803514__private_descriptor"}
+{"/rva":1071144,"/size":0,"/vaddr":6443522088,"@id":"Feature_1226803514__private_descriptor"}
 {"/rva":410176,"/size":16,"/vaddr":6442861120,"@id":"I_RpcFree"}
 {"/rva":464668,"/size":0,"/vaddr":6442915612,"@id":"IsGetLocalEndPointMapperCrossVmPipeNamePresent"}
 {"/procedure_size":872,"/rva":292984,"/size":872,"/vaddr":6442743928,"@id":"LRPC_CASSOCIATION::AlpcConnect"}
-{"/rva":1002784,"/size":0,"/vaddr":6443453728,"@id":"NDR64_TRANSFER_SYNTAX"}
+{"/rva":1002768,"/size":0,"/vaddr":6443453712,"@id":"NDR64_TRANSFER_SYNTAX"}
 {"/procedure_size":44,"/rva":514740,"/size":44,"/vaddr":6442965684,"@id":"NDRCContextBinding$filt$0"}
 {"/procedure_size":356,"/rva":849980,"/size":356,"/vaddr":6443300924,"@id":"NdrpEnableAllocate"}
 {"/procedure_size":63,"/rva":397904,"/size":63,"/vaddr":6442848848,"@id":"NdrpSimpleTypeEnum16Marshall"}
-{"/rva":978448,"/size":0,"/vaddr":6443429392,"@id":"__imp_CompareStringW"}
-{"/rva":979736,"/size":0,"/vaddr":6443430680,"@id":"__imp_EtwEventActivityIdControl"}
+{"/rva":978440,"/size":0,"/vaddr":6443429384,"@id":"__imp_CompareStringW"}
+{"/rva":979728,"/size":0,"/vaddr":6443430672,"@id":"__imp_EtwEventActivityIdControl"}
 {"/rva":1167920,"/size":0,"/vaddr":6443618864,"@id":"__imp_GetLocalEndPointMapperCrossVmPipeName"}

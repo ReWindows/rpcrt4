@@ -18,6 +18,6 @@
 {"/procedure_size":84,"/rva":421400,"/size":84,"/vaddr":6442872344,"@id":"LRPC_CASSOCIATION::CloseSecurityContext"}
 {"/rva":824800,"/size":112,"/vaddr":6443275744,"@id":"NdrStubInitializeMarshall"}
 {"/procedure_size":217,"/rva":401536,"/size":217,"/vaddr":6442852480,"@id":"OSF_CASSOCIATION::FindOrCreateToken"}
-{"/rva":1093468,"/size":0,"/vaddr":6443544412,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
+{"/rva":1093436,"/size":0,"/vaddr":6443544380,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
 {"/rva":465456,"/size":139,"/vaddr":6442916400,"@id":"__imp_load_SspiGetComputerNameForSPN"}
 {"/procedure_size":57,"/rva":858490,"/size":57,"/vaddr":6443309434,"@id":"`NdrReadPipeElements'::`1'::filt$0"}

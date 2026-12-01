@@ -14,4 +14,4 @@
 {"/procedure_size":211,"/rva":443696,"/size":211,"/vaddr":6442894640,"@id":"OSF_SCONNECTION::TransAsyncSend"}
 {"/rva":293984,"/size":80,"/vaddr":6442744928,"@id":"RpcServerTestCancel"}
 {"/procedure_size":34,"/rva":425504,"/size":34,"/vaddr":6442876448,"@id":"WAITABLE_INTERLOCKED_INTEGER::Decrement"}
-{"/rva":979920,"/size":0,"/vaddr":6443430864,"@id":"__imp_NtCreateWnfStateName"}
+{"/rva":979912,"/size":0,"/vaddr":6443430856,"@id":"__imp_NtCreateWnfStateName"}

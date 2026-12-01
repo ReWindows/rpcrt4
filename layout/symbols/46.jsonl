@@ -1,5 +1,5 @@
 {"/rva":936632,"/size":0,"/vaddr":6443387576,"@id":"??_7?$__func@V<lambda_8db0ce862824541f40dfb767113f1e28>@@$$A6A_NPEAX_K01I@Z@__function@wistd@@6B@"}
-{"/rva":992696,"/size":0,"/vaddr":6443443640,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
+{"/rva":992680,"/size":0,"/vaddr":6443443624,"@id":"??_C@_0BE@KACOKPLP@NtQueryWnfStateData@"}
 {"/rva":470352,"/size":0,"/vaddr":6442921296,"@id":"??_G?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":436992,"/size":0,"/vaddr":6442887936,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1112608,"/size":0,"/vaddr":6443563552,"@id":"?DefaultSecurityDLLRead@@3HA"}
@@ -15,7 +15,7 @@
 {"/rva":448920,"/size":0,"/vaddr":6442899864,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
 {"/rva":484528,"/size":28,"/vaddr":6442935472,"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"}
 {"/rva":756176,"/size":216,"/vaddr":6443207120,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
-{"/rva":1071096,"/size":0,"/vaddr":6443522040,"@id":"Feature_12291384__private_descriptor"}
+{"/rva":1071064,"/size":0,"/vaddr":6443522008,"@id":"Feature_12291384__private_descriptor"}
 {"/procedure_size":41,"/rva":414224,"/size":41,"/vaddr":6442865168,"@id":"LRPC_FAST_BINDING_HANDLE::SetTransportOption"}
 {"/rva":505436,"/size":524,"/vaddr":6442956380,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqbr13_EtwEventWriteTransfer"}
 {"/procedure_size":341,"/rva":357264,"/size":341,"/vaddr":6442808208,"@id":"NMP_SetSecurity"}

@@ -1,6 +1,6 @@
 {"/rva":678608,"/size":40,"/vaddr":6443129552,"@id":"??1CHeapUnicode@@QEAA@XZ"}
 {"/rva":211624,"/size":0,"/vaddr":6442662568,"@id":"??1OSF_BINDING_HANDLE@@UEAA@XZ"}
-{"/rva":992976,"/size":0,"/vaddr":6443443920,"@id":"??_C@_1BE@MGBOFOPD@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAH?$AAo?$AAs?$AAt@"}
+{"/rva":992960,"/size":0,"/vaddr":6443443904,"@id":"??_C@_1BE@MGBOFOPD@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAH?$AAo?$AAs?$AAt@"}
 {"/rva":768120,"/size":100,"/vaddr":6443219064,"@id":"?AddRecursiveCall@LRPC_BINDING_HANDLE@@QEAAHPEAVLRPC_CCALL@@@Z"}
 {"/rva":186020,"/size":0,"/vaddr":6442636964,"@id":"?FindOrCreateAssociation@OSF_BINDING_HANDLE@@QEAAPEAVOSF_CASSOCIATION@@PEAVDCE_BINDING@@PEAVTRANS_INFO@@PEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":338476,"/size":152,"/vaddr":6442789420,"@id":"?Flush@BCACHE@@QEAAXXZ"}
@@ -23,5 +23,5 @@
 {"/rva":442672,"/size":32,"/vaddr":6442893616,"@id":"RpcEpRegisterA"}
 {"/procedure_size":83,"/rva":484152,"/size":83,"/vaddr":6442935096,"@id":"StringCopyWorkerW"}
 {"/rva":1108128,"/size":0,"/vaddr":6443559072,"@id":"__hmod__ext_ms_win_authz_context_l1_1_0_dll"}
-{"/rva":978504,"/size":0,"/vaddr":6443429448,"@id":"__imp_ReleaseMutex"}
-{"/rva":1074272,"/size":0,"/vaddr":6443525216,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":978496,"/size":0,"/vaddr":6443429440,"@id":"__imp_ReleaseMutex"}
+{"/rva":1074240,"/size":0,"/vaddr":6443525184,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}

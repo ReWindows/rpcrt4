@@ -18,5 +18,5 @@
 {"/procedure_size":234,"/rva":52592,"/size":234,"/vaddr":6442503536,"@id":"Ndr64ConformantStringUnmarshall"}
 {"/procedure_size":237,"/rva":513760,"/size":237,"/vaddr":6442964704,"@id":"NdrComplexArrayMarshall$fin$0"}
 {"/procedure_size":148,"/rva":337508,"/size":148,"/vaddr":6442788452,"@id":"RPC_INTERFACE::WaitForCalls"}
-{"/rva":977744,"/size":0,"/vaddr":6443428688,"@id":"__imp_SetUnhandledExceptionFilter"}
-{"/rva":977824,"/size":0,"/vaddr":6443428768,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":977736,"/size":0,"/vaddr":6443428680,"@id":"__imp_SetUnhandledExceptionFilter"}
+{"/rva":977816,"/size":0,"/vaddr":6443428760,"@id":"api-ms-win-core-handle-l1-1-0_NULL_THUNK_DATA"}

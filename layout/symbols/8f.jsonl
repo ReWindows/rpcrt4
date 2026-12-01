@@ -1,5 +1,5 @@
-{"/rva":1006192,"/size":0,"/vaddr":6443457136,"@id":"??_C@_0FM@MGDBEELE@Possible?5security?5threat?3?5Clien@"}
-{"/rva":1000408,"/size":0,"/vaddr":6443451352,"@id":"??_C@_1DG@KPLAEAEH@?$AAR?$AAp?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAP?$AAo?$AAo?$AAl?$AAC?$AAu@"}
+{"/rva":1006176,"/size":0,"/vaddr":6443457120,"@id":"??_C@_0FM@MGDBEELE@Possible?5security?5threat?3?5Clien@"}
+{"/rva":1000392,"/size":0,"/vaddr":6443451336,"@id":"??_C@_1DG@KPLAEAEH@?$AAR?$AAp?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAP?$AAo?$AAo?$AAl?$AAC?$AAu@"}
 {"/rva":413008,"/size":0,"/vaddr":6442863952,"@id":"?AlpcFreeView@LRPC_CASSOCIATION@@QEAAXPEAX@Z"}
 {"/rva":803472,"/size":112,"/vaddr":6443254416,"@id":"?CancelPrepareMachineAccount@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
 {"/rva":449136,"/size":56,"/vaddr":6442900080,"@id":"?Compare@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
@@ -18,6 +18,6 @@
 {"/procedure_size":110,"/rva":20188,"/size":110,"/vaddr":6442471132,"@id":"Ndr64pCommonStringSize"}
 {"/procedure_size":312,"/rva":185652,"/size":312,"/vaddr":6442636596,"@id":"OSF_CCALL::ProcessRequestOrResponse"}
 {"/rva":437792,"/size":0,"/vaddr":6442888736,"@id":"RevertSecurityContext"}
-{"/rva":979472,"/size":0,"/vaddr":6443430416,"@id":"__imp_NtAlpcImpersonateClientOfPort"}
-{"/rva":978296,"/size":0,"/vaddr":6443429240,"@id":"__imp_QueueUserAPC"}
-{"/rva":980560,"/size":0,"/vaddr":6443431504,"@id":"__imp_wcscmp"}
+{"/rva":979464,"/size":0,"/vaddr":6443430408,"@id":"__imp_NtAlpcImpersonateClientOfPort"}
+{"/rva":978288,"/size":0,"/vaddr":6443429232,"@id":"__imp_QueueUserAPC"}
+{"/rva":980552,"/size":0,"/vaddr":6443431496,"@id":"__imp_wcscmp"}

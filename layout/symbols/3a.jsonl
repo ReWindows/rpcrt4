@@ -1,4 +1,4 @@
-{"/rva":1005312,"/size":0,"/vaddr":6443456256,"@id":"??_C@_0CK@NDGPAFGH@?7Out?5of?5memory?5?9?5can?8t?5print?5st@"}
+{"/rva":1005296,"/size":0,"/vaddr":6443456240,"@id":"??_C@_0CK@NDGPAFGH@?7Out?5of?5memory?5?9?5can?8t?5print?5st@"}
 {"/rva":678872,"/size":116,"/vaddr":6443129816,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
 {"/rva":762032,"/size":48,"/vaddr":6443212976,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
 {"/rva":433744,"/size":0,"/vaddr":6442884688,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
@@ -17,6 +17,6 @@
 {"/procedure_size":278,"/rva":335196,"/size":278,"/vaddr":6442786140,"@id":"RPC_INTERFACE::RegisterTypeManager"}
 {"/procedure_size":438,"/rva":343268,"/size":438,"/vaddr":6442794212,"@id":"RPC_SERVER::EnumerateAndCallEachInterface"}
 {"/rva":358896,"/size":128,"/vaddr":6442809840,"@id":"RpcProtseqVectorFreeW"}
-{"/rva":978608,"/size":0,"/vaddr":6443429552,"@id":"__imp_ResetEvent"}
+{"/rva":978600,"/size":0,"/vaddr":6443429544,"@id":"__imp_ResetEvent"}
 {"/rva":1112724,"/size":0,"/vaddr":6443563668,"@id":"fFirewallTableFullyInitialized"}
 {"/rva":1112248,"/size":0,"/vaddr":6443563192,"@id":"g_wil_details_apiSubscribeFeatureStateChangeNotification"}

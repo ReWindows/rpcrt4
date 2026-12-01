@@ -12,11 +12,11 @@
 {"/rva":708916,"/size":176,"/vaddr":6443159860,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
 {"/rva":1110192,"/size":0,"/vaddr":6443561136,"@id":"?g_pfnDllShutdownInProgress@details@wil@@3P6AEXZEA"}
 {"/procedure_size":134,"/rva":162512,"/size":134,"/vaddr":6442613456,"@id":"DLL::DLL"}
-{"/rva":991112,"/size":0,"/vaddr":6443442056,"@id":"Microsoft_Windows_Networking_CorrelationId"}
+{"/rva":991096,"/size":0,"/vaddr":6443442040,"@id":"Microsoft_Windows_Networking_CorrelationId"}
 {"/procedure_size":81,"/rva":922384,"/size":81,"/vaddr":6443373328,"@id":"Ndr64pCleanupServerContextHandles"}
 {"/rva":126048,"/size":800,"/vaddr":6442576992,"@id":"NdrpClientInit"}
 {"/rva":358608,"/size":44,"/vaddr":6442809552,"@id":"RpcNetworkInqProtseqsW"}
-{"/rva":1008080,"/size":0,"/vaddr":6443459024,"@id":"RpcRaiseExceptionEvent"}
+{"/rva":1008064,"/size":0,"/vaddr":6443459008,"@id":"RpcRaiseExceptionEvent"}
 {"/rva":435700,"/size":316,"/vaddr":6442886644,"@id":"TransportLoad"}
 {"/procedure_size":36,"/rva":512400,"/size":36,"/vaddr":6442963344,"@id":"`NdrMesProcEncode3'::`1'::fin$0"}
-{"/rva":1072096,"/size":0,"/vaddr":6443523040,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1072064,"/size":0,"/vaddr":6443523008,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLN"}

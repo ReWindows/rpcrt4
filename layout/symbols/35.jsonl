@@ -15,7 +15,7 @@
 {"/rva":363408,"/size":276,"/vaddr":6442814352,"@id":"NdrServerInitialize"}
 {"/procedure_size":487,"/rva":375232,"/size":487,"/vaddr":6442826176,"@id":"NdrpUnionMarshall"}
 {"/procedure_size":273,"/rva":443408,"/size":273,"/vaddr":6442894352,"@id":"OSF_SCALL::ProcessSendComplete"}
-{"/rva":993152,"/size":0,"/vaddr":6443444096,"@id":"RpcClientCallEndEvent"}
-{"/rva":977760,"/size":0,"/vaddr":6443428704,"@id":"__imp_GetLastError"}
-{"/rva":978808,"/size":0,"/vaddr":6443429752,"@id":"__imp_WaitForThreadpoolIoCallbacks"}
+{"/rva":993136,"/size":0,"/vaddr":6443444080,"@id":"RpcClientCallEndEvent"}
+{"/rva":977752,"/size":0,"/vaddr":6443428696,"@id":"__imp_GetLastError"}
+{"/rva":978800,"/size":0,"/vaddr":6443429744,"@id":"__imp_WaitForThreadpoolIoCallbacks"}
 {"/rva":466876,"/size":18,"/vaddr":6442917820,"@id":"__imp_load_AuthzFreeAuditEvent"}

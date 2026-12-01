@@ -1,4 +1,4 @@
-{"/rva":990076,"/size":0,"/vaddr":6443441020,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2@"}
+{"/rva":990060,"/size":0,"/vaddr":6443441004,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2@"}
 {"/rva":410192,"/size":0,"/vaddr":6442861136,"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"}
 {"/rva":698992,"/size":28,"/vaddr":6443149936,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
 {"/rva":457664,"/size":44,"/vaddr":6442908608,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
@@ -14,4 +14,4 @@
 {"/rva":452800,"/size":96,"/vaddr":6442903744,"@id":"NdrpGetTypeFormatString"}
 {"/rva":1167472,"/size":0,"/vaddr":6443618416,"@id":"__imp_SeciAllocateAndSetIPAddress"}
 {"/rva":464963,"/size":29,"/vaddr":6442915907,"@id":"__imp_load_WaitRemotePipe"}
-{"/rva":980504,"/size":0,"/vaddr":6443431448,"@id":"__imp_memmove_s"}
+{"/rva":980496,"/size":0,"/vaddr":6443431440,"@id":"__imp_memmove_s"}

@@ -1,4 +1,4 @@
-{"/rva":993112,"/size":0,"/vaddr":6443444056,"@id":"??_C@_00CNPNBAHC@@"}
+{"/rva":993096,"/size":0,"/vaddr":6443444040,"@id":"??_C@_00CNPNBAHC@@"}
 {"/rva":199312,"/size":0,"/vaddr":6442650256,"@id":"??_ELRPC_FAST_CCALL@@UEAAPEAXI@Z"}
 {"/rva":717376,"/size":164,"/vaddr":6443168320,"@id":"?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"}
 {"/rva":768476,"/size":292,"/vaddr":6443219420,"@id":"?AlpcSendReply@@YAJPEAXPEAU_PORT_MESSAGE@@H00_K@Z"}
@@ -16,13 +16,13 @@
 {"/rva":824288,"/size":80,"/vaddr":6443275232,"@id":"NdrProxyGetBuffer"}
 {"/rva":157664,"/size":16,"/vaddr":6442608608,"@id":"NdrpClientExceptionHandling"}
 {"/procedure_size":182,"/rva":425920,"/size":182,"/vaddr":6442876864,"@id":"RPCP_INTERFACE_GROUP::PerformIdleChangeNotification"}
-{"/rva":1008216,"/size":0,"/vaddr":6443459160,"@id":"RPC_EVENTLOG_NDR_ALLOCATE_LEAK_FAILURE"}
+{"/rva":1008200,"/size":0,"/vaddr":6443459144,"@id":"RPC_EVENTLOG_NDR_ALLOCATE_LEAK_FAILURE"}
 {"/procedure_size":52,"/rva":748203,"/size":52,"/vaddr":6443199147,"@id":"RpcMgmtEpEltInqDone$filt$0"}
 {"/rva":382880,"/size":64,"/vaddr":6442833824,"@id":"RpcServerUnsubscribeForNotification"}
 {"/procedure_size":141,"/rva":175064,"/size":141,"/vaddr":6442626008,"@id":"SECURITY_CONTEXT::~SECURITY_CONTEXT"}
-{"/rva":996176,"/size":0,"/vaddr":6443447120,"@id":"SimpleTypeMemorySize"}
-{"/rva":977992,"/size":0,"/vaddr":6443428936,"@id":"__imp_GetProcAddress"}
-{"/rva":979064,"/size":0,"/vaddr":6443430008,"@id":"__imp_GetSidIdentifierAuthority"}
-{"/rva":980408,"/size":0,"/vaddr":6443431352,"@id":"__imp_RtlInitAnsiString"}
+{"/rva":996160,"/size":0,"/vaddr":6443447104,"@id":"SimpleTypeMemorySize"}
+{"/rva":977984,"/size":0,"/vaddr":6443428928,"@id":"__imp_GetProcAddress"}
+{"/rva":979056,"/size":0,"/vaddr":6443430000,"@id":"__imp_GetSidIdentifierAuthority"}
+{"/rva":980400,"/size":0,"/vaddr":6443431344,"@id":"__imp_RtlInitAnsiString"}
 {"/procedure_size":52,"/rva":514790,"/size":52,"/vaddr":6442965734,"@id":"`NDRSRundownContextHandle'::`1'::filt$0"}
 {"/procedure_size":36,"/rva":886685,"/size":36,"/vaddr":6443337629,"@id":"`NdrMesProcDecode3'::`1'::fin$0"}

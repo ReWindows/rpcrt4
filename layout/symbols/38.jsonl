@@ -19,5 +19,5 @@
 {"/rva":322352,"/size":80,"/vaddr":6442773296,"@id":"RpcIfInqId"}
 {"/procedure_size":144,"/rva":362792,"/size":144,"/vaddr":6442813736,"@id":"RpcpCreateAndSaveAuthzContextFromToken"}
 {"/procedure_size":222,"/rva":314620,"/size":222,"/vaddr":6442765564,"@id":"THREAD::THREAD"}
-{"/rva":978424,"/size":0,"/vaddr":6443429368,"@id":"__imp_RegQueryValueExW"}
-{"/rva":1074040,"/size":0,"/vaddr":6443524984,"@id":"WS2_32_NULL_THUNK_DATA_DLB"}
+{"/rva":978416,"/size":0,"/vaddr":6443429360,"@id":"__imp_RegQueryValueExW"}
+{"/rva":1074008,"/size":0,"/vaddr":6443524952,"@id":"WS2_32_NULL_THUNK_DATA_DLB"}

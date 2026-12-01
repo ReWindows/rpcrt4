@@ -8,7 +8,7 @@
 {"/rva":437056,"/size":32,"/vaddr":6442888000,"@id":"?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1112624,"/size":0,"/vaddr":6443563568,"@id":"?UnknownSecCallsReceived@@3KA"}
 {"/rva":486296,"/size":88,"/vaddr":6442937240,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/rva":994784,"/size":0,"/vaddr":6443445728,"@id":"?gCacheHints@@3QBUBUFFER_CACHE_HINTS@@B"}
+{"/rva":994768,"/size":0,"/vaddr":6443445712,"@id":"?gCacheHints@@3QBUBUFFER_CACHE_HINTS@@B"}
 {"/procedure_size":24,"/rva":394272,"/size":24,"/vaddr":6442845216,"@id":"CO_Recv"}
 {"/rva":436512,"/size":0,"/vaddr":6442887456,"@id":"I_RpcTransVerifyClientRuntimeCallFromContext"}
 {"/procedure_size":321,"/rva":331384,"/size":321,"/vaddr":6442782328,"@id":"InitializeDefaultSecurityDescriptor"}
@@ -18,7 +18,7 @@
 {"/rva":296720,"/size":260,"/vaddr":6442747664,"@id":"NdrFullPointerXlatInit"}
 {"/rva":436512,"/size":0,"/vaddr":6442887456,"@id":"NdrpNoopSizing"}
 {"/rva":1167880,"/size":0,"/vaddr":6443618824,"@id":"__imp_AuthzInitializeContextFromSid"}
-{"/rva":978688,"/size":0,"/vaddr":6443429632,"@id":"__imp_GetTickCount"}
-{"/rva":979192,"/size":0,"/vaddr":6443430136,"@id":"__imp_RtlIpv6StringToAddressW"}
-{"/rva":980552,"/size":0,"/vaddr":6443431496,"@id":"__imp_memmove"}
-{"/rva":995168,"/size":0,"/vaddr":6443446112,"@id":"__xmm@71717171717171717171717171717171"}
+{"/rva":978680,"/size":0,"/vaddr":6443429624,"@id":"__imp_GetTickCount"}
+{"/rva":979184,"/size":0,"/vaddr":6443430128,"@id":"__imp_RtlIpv6StringToAddressW"}
+{"/rva":980544,"/size":0,"/vaddr":6443431488,"@id":"__imp_memmove"}
+{"/rva":995152,"/size":0,"/vaddr":6443446096,"@id":"__xmm@71717171717171717171717171717171"}

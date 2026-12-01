@@ -16,7 +16,7 @@
 {"/procedure_size":44,"/rva":148376,"/size":44,"/vaddr":6442599320,"@id":"REFERENCED_OBJECT::SingleThreadedAddMultipleReferences"}
 {"/rva":749616,"/size":32,"/vaddr":6443200560,"@id":"RpcMgmtEpUnregister"}
 {"/rva":682352,"/size":80,"/vaddr":6443133296,"@id":"RpcServerInterfaceGroupInqBindings"}
-{"/rva":979896,"/size":0,"/vaddr":6443430840,"@id":"__imp_RtlInitializeBitMap"}
-{"/rva":980264,"/size":0,"/vaddr":6443431208,"@id":"__imp_TpAlpcRegisterCompletionList"}
+{"/rva":979888,"/size":0,"/vaddr":6443430832,"@id":"__imp_RtlInitializeBitMap"}
+{"/rva":980256,"/size":0,"/vaddr":6443431200,"@id":"__imp_TpAlpcRegisterCompletionList"}
 {"/rva":1110048,"/size":0,"/vaddr":6443560992,"@id":"g_wil_details_ensureSubscribedToFeatureConfigurationChanges"}
-{"/rva":1073784,"/size":0,"/vaddr":6443524728,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1073752,"/size":0,"/vaddr":6443524696,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLB"}

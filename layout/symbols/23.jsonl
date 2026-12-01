@@ -14,6 +14,6 @@
 {"/procedure_size":167,"/rva":174888,"/size":167,"/vaddr":6442625832,"@id":"OSF_CASSOCIATION::ConnectionAborted"}
 {"/procedure_size":792,"/rva":177420,"/size":792,"/vaddr":6442628364,"@id":"OSF_CCONNECTION::OSF_CCONNECTION"}
 {"/procedure_size":115,"/rva":265516,"/size":115,"/vaddr":6442716460,"@id":"THREAD::SetThreadPoolCallbackInstance"}
-{"/rva":980184,"/size":0,"/vaddr":6443431128,"@id":"__imp_RtlGetNtProductType"}
+{"/rva":980176,"/size":0,"/vaddr":6443431120,"@id":"__imp_RtlGetNtProductType"}
 {"/rva":1167528,"/size":0,"/vaddr":6443618472,"@id":"__imp_WSAStartup"}
 {"/rva":1112272,"/size":0,"/vaddr":6443563216,"@id":"g_wil_details_apiGetFeatureEnabledState"}

@@ -21,7 +21,7 @@
 {"/procedure_size":3433,"/rva":241472,"/size":3433,"/vaddr":6442692416,"@id":"LRPC_BINDING_HANDLE::NegotiateTransferSyntax"}
 {"/rva":314096,"/size":48,"/vaddr":6442765040,"@id":"NdrTypeSize"}
 {"/procedure_size":290,"/rva":180524,"/size":290,"/vaddr":6442631468,"@id":"OSF_CCONNECTION::TransOpen"}
-{"/rva":1007192,"/size":0,"/vaddr":6443458136,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
+{"/rva":1007176,"/size":0,"/vaddr":6443458120,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
 {"/rva":327376,"/size":96,"/vaddr":6442778320,"@id":"RpcServerUseProtseqEpW"}
 {"/rva":511972,"/size":139,"/vaddr":6442962916,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":467488,"/size":12,"/vaddr":6442918432,"@id":"_guard_check_icall_nop"}

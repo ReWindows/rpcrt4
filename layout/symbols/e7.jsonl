@@ -1,5 +1,5 @@
-{"/rva":992376,"/size":0,"/vaddr":6443443320,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException@"}
-{"/rva":1005952,"/size":0,"/vaddr":6443456896,"@id":"??_C@_1BE@KGBJBGOH@?$AA1?$AA2?$AA7?$AA?4?$AA0?$AA?4?$AA0?$AA?4?$AA1@"}
+{"/rva":992360,"/size":0,"/vaddr":6443443304,"@id":"??_C@_0BH@EEDPADAA@RaiseFailFastException@"}
+{"/rva":1005936,"/size":0,"/vaddr":6443456880,"@id":"??_C@_1BE@KGBJBGOH@?$AA1?$AA2?$AA7?$AA?4?$AA0?$AA?4?$AA0?$AA?4?$AA1@"}
 {"/rva":459888,"/size":0,"/vaddr":6442910832,"@id":"??_EOSF_ADDRESS@@UEAAPEAXI@Z"}
 {"/rva":780816,"/size":132,"/vaddr":6443231760,"@id":"?ActualCancelCall@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/rva":409664,"/size":0,"/vaddr":6442860608,"@id":"?BindingFree@SVR_BINDING_HANDLE@@UEAAXXZ"}
@@ -17,4 +17,4 @@
 {"/rva":313536,"/size":272,"/vaddr":6442764480,"@id":"NdrConformantVaryingArrayUnmarshall"}
 {"/procedure_size":113,"/rva":173040,"/size":113,"/vaddr":6442623984,"@id":"OSF_CCALL::FreeBuffer"}
 {"/rva":465986,"/size":18,"/vaddr":6442916930,"@id":"__imp_load_WSAIoctl"}
-{"/rva":977664,"/size":0,"/vaddr":6443428608,"@id":"KERNELBASE_NULL_THUNK_DATA"}
+{"/rva":977656,"/size":0,"/vaddr":6443428600,"@id":"KERNELBASE_NULL_THUNK_DATA"}

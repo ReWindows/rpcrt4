@@ -1,5 +1,5 @@
-{"/rva":1007848,"/size":0,"/vaddr":6443458792,"@id":"??_C@_0BN@MNOLOMFL@RPC?3?5Callback?5routine?3?50x?$CFp?6@"}
-{"/rva":1010024,"/size":0,"/vaddr":6443460968,"@id":"??_C@_0M@NMCAKEBO@?$CINull?5Uuid?$CJ@"}
+{"/rva":1007832,"/size":0,"/vaddr":6443458776,"@id":"??_C@_0BN@MNOLOMFL@RPC?3?5Callback?5routine?3?50x?$CFp?6@"}
+{"/rva":1010048,"/size":0,"/vaddr":6443460992,"@id":"??_C@_0M@NMCAKEBO@?$CINull?5Uuid?$CJ@"}
 {"/rva":470352,"/size":0,"/vaddr":6442921296,"@id":"??_E?$__base@$$A6A_NPEAX_K01I@Z@__function@wistd@@UEAAPEAXI@Z"}
 {"/rva":342400,"/size":56,"/vaddr":6442793344,"@id":"??_GLRPC_ADDRESS@@UEAAPEAXI@Z"}
 {"/rva":687768,"/size":168,"/vaddr":6443138712,"@id":"?AddActiveCall@OSF_CCONNECTION@@QEAAJKPEAVOSF_CCALL@@@Z"}
@@ -24,8 +24,8 @@
 {"/procedure_size":216,"/rva":189180,"/size":216,"/vaddr":6442640124,"@id":"OSF_CCALL::ActivateCallWithoutConnection"}
 {"/rva":679872,"/size":112,"/vaddr":6443130816,"@id":"RpcIfIdVectorFree"}
 {"/procedure_size":147,"/rva":347288,"/size":147,"/vaddr":6442798232,"@id":"RpcpCopyEndpointTemplate"}
-{"/rva":977984,"/size":0,"/vaddr":6443428928,"@id":"__imp_GetModuleHandleW"}
+{"/rva":977976,"/size":0,"/vaddr":6443428920,"@id":"__imp_GetModuleHandleW"}
 {"/rva":466202,"/size":18,"/vaddr":6442917146,"@id":"__imp_load_getnameinfo"}
-{"/rva":980136,"/size":0,"/vaddr":6443431080,"@id":"__imp_strchr"}
+{"/rva":980128,"/size":0,"/vaddr":6443431072,"@id":"__imp_strchr"}
 {"/rva":467500,"/size":218,"/vaddr":6442918444,"@id":"__security_init_cookie"}
-{"/rva":978440,"/size":0,"/vaddr":6443429384,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":978432,"/size":0,"/vaddr":6443429376,"@id":"api-ms-win-core-registry-l1-1-0_NULL_THUNK_DATA"}

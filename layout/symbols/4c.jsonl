@@ -17,5 +17,5 @@
 {"/rva":452640,"/size":128,"/vaddr":6442903584,"@id":"NdrpGetProcFormatString"}
 {"/procedure_size":1088,"/rva":187576,"/size":1088,"/vaddr":6442638520,"@id":"OSF_CASSOCIATION::AllocateOrInitCCall"}
 {"/rva":437792,"/size":0,"/vaddr":6442888736,"@id":"SealMessage"}
-{"/rva":978528,"/size":0,"/vaddr":6443429472,"@id":"__imp_InitializeCriticalSectionEx"}
+{"/rva":978520,"/size":0,"/vaddr":6443429464,"@id":"__imp_InitializeCriticalSectionEx"}
 {"/rva":467120,"/size":332,"/vaddr":6442918064,"@id":"__report_gsfailure"}

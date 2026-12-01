@@ -1,5 +1,5 @@
 {"/rva":467936,"/size":32,"/vaddr":6442918880,"@id":"?<lambda_invoker_cdecl>@<lambda_0ae89f7ca77040da3af7dd229dfecfb4>@@CAJU__WIL__WNF_STATE_NAME@@KPEAU__WIL__WNF_TYPE_ID@@PEAXPEBXK@Z"}
-{"/rva":993320,"/size":0,"/vaddr":6443444264,"@id":"??_C@_0BO@EELAKNPK@SbFilterProcedure_AeNamespace@"}
+{"/rva":993304,"/size":0,"/vaddr":6443444248,"@id":"??_C@_0BO@EELAKNPK@SbFilterProcedure_AeNamespace@"}
 {"/rva":436688,"/size":0,"/vaddr":6442887632,"@id":"?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
 {"/rva":668028,"/size":208,"/vaddr":6443118972,"@id":"?HandleBrokenPipeMessage@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_PIPE_MESSAGE@@@Z"}
 {"/rva":156184,"/size":0,"/vaddr":6442607128,"@id":"?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z"}
@@ -11,5 +11,5 @@
 {"/rva":742060,"/size":260,"/vaddr":6443193004,"@id":"?TrimEEInfoToLengthByRemovingStrings@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
 {"/rva":488248,"/size":52,"/vaddr":6442939192,"@id":"?destroy@?$manually_managed_shutdown_aware_object@VEnabledStateManager@details@wil@@@wil@@QEAAXXZ"}
 {"/rva":746928,"/size":32,"/vaddr":6443197872,"@id":"I_UuidCreate"}
-{"/rva":1071632,"/size":0,"/vaddr":6443522576,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcryptPrimitives_dll"}
+{"/rva":1071600,"/size":0,"/vaddr":6443522544,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcryptPrimitives_dll"}
 {"/rva":1167776,"/size":0,"/vaddr":6443618720,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLA"}

@@ -23,4 +23,4 @@
 {"/procedure_size":106,"/rva":412896,"/size":106,"/vaddr":6442863840,"@id":"Ndr64pCleanupClientOrphaning"}
 {"/rva":82560,"/size":992,"/vaddr":6442533504,"@id":"NdrpServerOutInit"}
 {"/procedure_size":214,"/rva":172744,"/size":214,"/vaddr":6442623688,"@id":"OSF_CCALL::BindCompleteNotify"}
-{"/rva":1007816,"/size":0,"/vaddr":6443458760,"@id":"RpcUseProtocolEvent"}
+{"/rva":1007800,"/size":0,"/vaddr":6443458744,"@id":"RpcUseProtocolEvent"}

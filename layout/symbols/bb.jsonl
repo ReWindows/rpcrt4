@@ -14,7 +14,7 @@
 {"/rva":510752,"/size":20,"/vaddr":6442961696,"@id":"Feature_Servicing_MSRC106852RegressionFix__private_IsEnabledFallback"}
 {"/procedure_size":663,"/rva":277528,"/size":663,"/vaddr":6442728472,"@id":"LRPC_SASSOCIATION::AddBinding"}
 {"/procedure_size":411,"/rva":145048,"/size":411,"/vaddr":6442595992,"@id":"LRPC_SASSOCIATION::~LRPC_SASSOCIATION"}
-{"/rva":978416,"/size":0,"/vaddr":6443429360,"@id":"__imp_RegGetValueA"}
-{"/rva":979632,"/size":0,"/vaddr":6443430576,"@id":"__imp_RtlAcquireSRWLockShared"}
-{"/rva":979440,"/size":0,"/vaddr":6443430384,"@id":"__imp_RtlInitializeResource"}
+{"/rva":978408,"/size":0,"/vaddr":6443429352,"@id":"__imp_RegGetValueA"}
+{"/rva":979624,"/size":0,"/vaddr":6443430568,"@id":"__imp_RtlAcquireSRWLockShared"}
+{"/rva":979432,"/size":0,"/vaddr":6443430376,"@id":"__imp_RtlInitializeResource"}
 {"/rva":466148,"/size":18,"/vaddr":6442917092,"@id":"__imp_load_WSAGetOverlappedResult"}

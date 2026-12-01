@@ -1,5 +1,5 @@
-{"/rva":1006320,"/size":0,"/vaddr":6443457264,"@id":"??_C@_19IFCPPFJA@?$AAR?$AAP?$AAC?$AA?1@"}
-{"/rva":992256,"/size":0,"/vaddr":6443443200,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
+{"/rva":1006304,"/size":0,"/vaddr":6443457248,"@id":"??_C@_19IFCPPFJA@?$AAR?$AAP?$AAC?$AA?1@"}
+{"/rva":992240,"/size":0,"/vaddr":6443443184,"@id":"??_C@_1CG@CGJKEFKG@?$AAC?$AAa?$AAl?$AAl?$AAC?$AAo?$AAn?$AAt?$AAe?$AAx?$AAt?$AA?3?$AA?$FL?$AA?$CF?$AAh@"}
 {"/rva":211568,"/size":56,"/vaddr":6442662512,"@id":"??_GOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":853184,"/size":32,"/vaddr":6443304128,"@id":"?InitParamEnum@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/rva":413328,"/size":164,"/vaddr":6442864272,"@id":"?IssueNotification@LRPC_FAST_BIND_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
@@ -18,9 +18,9 @@
 {"/procedure_size":84,"/rva":170240,"/size":84,"/vaddr":6442621184,"@id":"OSF_CASSOCIATION::UnlockAssocGroupId"}
 {"/procedure_size":41,"/rva":174000,"/size":41,"/vaddr":6442624944,"@id":"OSF_CCALL::FreeAsyncEpResolutionDataIfNecessary"}
 {"/procedure_size":36,"/rva":516006,"/size":36,"/vaddr":6442966950,"@id":"RpcSsGetContextBinding$filt$0"}
-{"/rva":979416,"/size":0,"/vaddr":6443430360,"@id":"__imp_AlpcRundownCompletionList"}
-{"/rva":979904,"/size":0,"/vaddr":6443430848,"@id":"__imp_NtDeleteWnfStateName"}
+{"/rva":979408,"/size":0,"/vaddr":6443430352,"@id":"__imp_AlpcRundownCompletionList"}
+{"/rva":979896,"/size":0,"/vaddr":6443430840,"@id":"__imp_NtDeleteWnfStateName"}
 {"/rva":1167728,"/size":0,"/vaddr":6443618672,"@id":"__imp_getsockname"}
 {"/rva":975904,"/size":0,"/vaddr":6443426848,"@id":"pfnUnmarshallRoutines"}
-{"/rva":1072232,"/size":0,"/vaddr":6443523176,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLN"}
-{"/rva":980568,"/size":0,"/vaddr":6443431512,"@id":"ntdll_NULL_THUNK_DATA"}
+{"/rva":1072200,"/size":0,"/vaddr":6443523144,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":980560,"/size":0,"/vaddr":6443431504,"@id":"ntdll_NULL_THUNK_DATA"}
