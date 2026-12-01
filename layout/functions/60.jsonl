@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":87020,"/size":36,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":386180,"/size":392,"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172816,"/size":832,"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790992,"/size":96,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885356,"/size":156,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791040,"/size":96,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885404,"/size":156,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":664928,"/size":16,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7684,"/size":374,"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97600,"/size":126,"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389920,"/size":44,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":299768,"/size":184,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709824,"/size":144,"@id":"I_RpcBindingToStaticStringBindingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817888,"/size":112,"@id":"NdrStubGetBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709840,"/size":144,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817936,"/size":112,"@id":"NdrStubGetBuffer"}

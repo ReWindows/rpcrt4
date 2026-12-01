@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":433392,"/size":16,"@id":"?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476320,"/size":79,"@id":"DispatchToStubInCNoAvrf$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":903936,"/size":1232,"@id":"Ndr64pFreeParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807792,"/size":288,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807840,"/size":288,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469558,"/size":18,"@id":"__imp_load_htons"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475960,"/size":85,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

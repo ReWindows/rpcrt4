@@ -1,8 +1,8 @@
 {"/rva":408752,"/size":24,"/vaddr":6442859696,"@id":"?LrpcEpResolveCompleteRoutine@@YAXPEAVEP_LOOKUP@@@Z"}
 {"/rva":427964,"/size":0,"/vaddr":6442878908,"@id":"?Ndr64pPointerLayoutBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
-{"/rva":851688,"/size":520,"/vaddr":6443302632,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
-{"/rva":806016,"/size":320,"/vaddr":6443256960,"@id":"?NdrpConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":881900,"/size":212,"/vaddr":6443332844,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
+{"/rva":851736,"/size":520,"/vaddr":6443302680,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
+{"/rva":806064,"/size":320,"/vaddr":6443257008,"@id":"?NdrpConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":881948,"/size":212,"/vaddr":6443332892,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
 {"/rva":161344,"/size":0,"/vaddr":6442612288,"@id":"?RpcpGetThreadPointer@@YAPEAVTHREAD@@XZ"}
 {"/rva":384640,"/size":0,"/vaddr":6442835584,"@id":"?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/rva":435792,"/size":32,"/vaddr":6442886736,"@id":"?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"}
@@ -14,7 +14,7 @@
 {"/procedure_size":525,"/rva":171536,"/size":525,"/vaddr":6442622480,"@id":"NdrMarshallHandle"}
 {"/procedure_size":164,"/rva":31788,"/size":164,"/vaddr":6442482732,"@id":"OSF_CCONNECTION::SupportedAuthInfo"}
 {"/procedure_size":44,"/rva":412820,"/size":44,"/vaddr":6442863764,"@id":"REFERENCED_OBJECT::SingleThreadedAddMultipleReferences"}
-{"/rva":740544,"/size":32,"/vaddr":6443191488,"@id":"RpcMgmtEpUnregister"}
+{"/rva":740592,"/size":32,"/vaddr":6443191536,"@id":"RpcMgmtEpUnregister"}
 {"/rva":675024,"/size":80,"/vaddr":6443125968,"@id":"RpcServerInterfaceGroupInqBindings"}
 {"/rva":967312,"/size":0,"/vaddr":6443418256,"@id":"__imp_RtlInitializeBitMap"}
 {"/rva":967984,"/size":0,"/vaddr":6443418928,"@id":"__imp_TpAlpcRegisterCompletionList"}

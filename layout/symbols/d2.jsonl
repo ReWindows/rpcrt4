@@ -1,9 +1,9 @@
 {"/rva":924400,"/size":0,"/vaddr":6443375344,"@id":"??_7LRPC_SASSOCIATION_AVRF@@6B@"}
 {"/rva":991296,"/size":0,"/vaddr":6443442240,"@id":"??_C@_1EA@HFNFHMHE@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
-{"/rva":710656,"/size":280,"/vaddr":6443161600,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
+{"/rva":710672,"/size":280,"/vaddr":6443161616,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
 {"/rva":395568,"/size":104,"/vaddr":6442846512,"@id":"?FreeObject@OSF_SCONNECTION@@UEAAXXZ"}
 {"/rva":347864,"/size":184,"/vaddr":6442798808,"@id":"?InitializeProcCount@SecurityCacheEntry@@QEAAJK@Z"}
-{"/rva":692464,"/size":224,"/vaddr":6443143408,"@id":"?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"}
+{"/rva":692480,"/size":224,"/vaddr":6443143424,"@id":"?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":194032,"/size":0,"/vaddr":6442644976,"@id":"?Ndr64UDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":370628,"/size":0,"/vaddr":6442821572,"@id":"?NdrExprComputeExpr@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":232448,"/size":0,"/vaddr":6442683392,"@id":"?NdrpComplexArrayMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
@@ -13,7 +13,7 @@
 {"/procedure_size":119,"/rva":65152,"/size":119,"/vaddr":6442516096,"@id":"LRPC_BASE_CCALL::SetAsyncHandle"}
 {"/procedure_size":173,"/rva":313008,"/size":173,"/vaddr":6442763952,"@id":"NMP_ConnectionQueryClientAddress"}
 {"/procedure_size":344,"/rva":285664,"/size":344,"/vaddr":6442736608,"@id":"Ndr64ConformantStringMemorySize"}
-{"/rva":808176,"/size":176,"/vaddr":6443259120,"@id":"NdrInterfacePointerBufferSize"}
+{"/rva":808224,"/size":176,"/vaddr":6443259168,"@id":"NdrInterfacePointerBufferSize"}
 {"/rva":673760,"/size":96,"/vaddr":6443124704,"@id":"RpcServerInqDefaultPrincNameA"}
 {"/rva":966016,"/size":0,"/vaddr":6443416960,"@id":"__imp_CreateNamedPipeW"}
 {"/rva":968000,"/size":0,"/vaddr":6443418944,"@id":"__imp_NtSetInformationFile"}
@@ -23,4 +23,4 @@
 {"/rva":469149,"/size":18,"/vaddr":6442920093,"@id":"__imp_load_SspiIsAuthIdentityEncrypted"}
 {"/rva":469059,"/size":18,"/vaddr":6442920003,"@id":"__imp_load_SspiZeroAuthIdentity"}
 {"/procedure_size":85,"/rva":487055,"/size":85,"/vaddr":6442937999,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
-{"/procedure_size":52,"/rva":730148,"/size":52,"/vaddr":6443181092,"@id":"`PickleEEInfo'::`1'::filt$0"}
+{"/procedure_size":52,"/rva":730196,"/size":52,"/vaddr":6443181140,"@id":"`PickleEEInfo'::`1'::filt$0"}

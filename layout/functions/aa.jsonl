@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":421312,"/size":192,"@id":"?PerformIdleChangeNotification@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343072,"/size":47,"@id":"?RpcpStrictAlpcToRpcStatus@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342080,"/size":184,"@id":"I_RpcSendReceive"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737728,"/size":16,"@id":"I_RpcTransDatagramAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":822320,"/size":240,"@id":"NdrMesSimpleTypeEncode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737776,"/size":16,"@id":"I_RpcTransDatagramAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822368,"/size":240,"@id":"NdrMesSimpleTypeEncode"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279872,"/size":264,"@id":"NdrMesTypeAlignSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472879,"/size":12,"@id":"memcpy"}

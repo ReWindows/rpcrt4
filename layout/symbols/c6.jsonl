@@ -7,5 +7,5 @@
 {"/procedure_size":139,"/rva":156568,"/size":139,"/vaddr":6442607512,"@id":"CloneEEInfoChain"}
 {"/procedure_size":213,"/rva":336484,"/size":213,"/vaddr":6442787428,"@id":"LRPC_SCALL::AsyncSendFailure"}
 {"/procedure_size":104,"/rva":80672,"/size":104,"/vaddr":6442531616,"@id":"OSF_SCALL::GetBuffer"}
-{"/rva":844848,"/size":48,"/vaddr":6443295792,"@id":"RpcSmFree"}
+{"/rva":844896,"/size":48,"/vaddr":6443295840,"@id":"RpcSmFree"}
 {"/procedure_size":644,"/rva":280136,"/size":644,"/vaddr":6442731080,"@id":"RpcpNormalizeSecurityDescriptor"}

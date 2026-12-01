@@ -4,7 +4,7 @@
 {"/rva":684560,"/size":760,"/vaddr":6443135504,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
 {"/rva":454512,"/size":92,"/vaddr":6442905456,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
 {"/rva":418480,"/size":16,"/vaddr":6442869424,"@id":"?NMP_Abort@@YAJPEAX@Z"}
-{"/rva":700768,"/size":84,"/vaddr":6443151712,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":700784,"/size":84,"/vaddr":6443151728,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/procedure_size":226,"/rva":160676,"/size":226,"/vaddr":6442611620,"@id":"AllocateExtendedErrorInfoRecord"}
 {"/procedure_size":702,"/rva":34592,"/size":702,"/vaddr":6442485536,"@id":"DCE_BINDING::StringBindingCompose"}
 {"/procedure_size":566,"/rva":184256,"/size":566,"/vaddr":6442635200,"@id":"Ndr64ComplexArrayFree"}
@@ -12,8 +12,8 @@
 {"/procedure_size":25,"/rva":394180,"/size":25,"/vaddr":6442845124,"@id":"Ndr64pConvertTo2GB"}
 {"/procedure_size":280,"/rva":12390,"/size":280,"/vaddr":6442463334,"@id":"NdrAsyncServerCall$fin$2"}
 {"/rva":391760,"/size":320,"/vaddr":6442842704,"@id":"NdrByteCountPointerUnmarshall"}
-{"/rva":804960,"/size":192,"/vaddr":6443255904,"@id":"NdrServerContextNewMarshall"}
+{"/rva":805008,"/size":192,"/vaddr":6443255952,"@id":"NdrServerContextNewMarshall"}
 {"/procedure_size":147,"/rva":358884,"/size":147,"/vaddr":6442809828,"@id":"NdrpReadPicklingBuffer"}
 {"/procedure_size":179,"/rva":464460,"/size":179,"/vaddr":6442915404,"@id":"RPC_ADDRESS::SameSecurityDescriptor"}
-{"/rva":740576,"/size":48,"/vaddr":6443191520,"@id":"RpcMgmtSetAuthorizationFn"}
+{"/rva":740624,"/size":48,"/vaddr":6443191568,"@id":"RpcMgmtSetAuthorizationFn"}
 {"/procedure_size":81,"/rva":449608,"/size":81,"/vaddr":6442900552,"@id":"SSECURITY_CONTEXT::SSECURITY_CONTEXT"}

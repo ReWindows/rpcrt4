@@ -8,8 +8,8 @@
 {"/rva":663156,"/size":996,"/vaddr":6443114100,"@id":"?KillPipe@LRPC_SCALL@@QEAAXJHH@Z"}
 {"/rva":357808,"/size":0,"/vaddr":6442808752,"@id":"?Ndr64MesTypeDecode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
 {"/rva":298540,"/size":0,"/vaddr":6442749484,"@id":"?PerformRpcInitialization@@YAJXZ"}
-{"/rva":696688,"/size":224,"/vaddr":6443147632,"@id":"?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"}
-{"/rva":862928,"/size":16,"/vaddr":6443313872,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":696704,"/size":224,"/vaddr":6443147648,"@id":"?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"}
+{"/rva":862976,"/size":16,"/vaddr":6443313920,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":349280,"/size":256,"/vaddr":6442800224,"@id":"I_RpcBindingInqLocalClientPID"}
 {"/procedure_size":482,"/rva":339248,"/size":482,"/vaddr":6442790192,"@id":"LRPC_BASE_CCALL::GetBuffer"}
 {"/procedure_size":474,"/rva":79540,"/size":474,"/vaddr":6442530484,"@id":"OSF_SCALL::DispatchHelper"}
