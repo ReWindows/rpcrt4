@@ -1,4 +1,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":606336,"/size":108,"@id":"?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":609408,"/size":256,"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776108,"/size":196,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776092,"/size":196,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":653048,"/size":344,"@id":"?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ"}

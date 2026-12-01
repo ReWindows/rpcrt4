@@ -11,7 +11,7 @@
 {"/rva":618680,"/size":280,"/vaddr":6443069624,"@id":"?Ndr64UserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
 {"/rva":532108,"/size":628,"/vaddr":6442983052,"@id":"?Ndr64UserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/rva":180160,"/size":104,"/vaddr":6442631104,"@id":"?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"}
-{"/rva":716736,"/size":32,"/vaddr":6443167680,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/rva":716816,"/size":32,"/vaddr":6443167760,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":195736,"/size":132,"/vaddr":6442646680,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
 {"/rva":404744,"/size":104,"/vaddr":6442855688,"@id":"GetFirewallTableCopy"}
 {"/rva":974776,"/size":0,"/vaddr":6443425720,"@id":"Microsoft_Windows_RPC_EventsLevels"}

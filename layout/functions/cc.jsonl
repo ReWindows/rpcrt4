@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":204376,"/size":696,"@id":"??0OSF_SCONNECTION@@QEAA@PEAVOSF_ADDRESS@@PEAURPC_CONNECTION_TRANSPORT@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464248,"/size":580,"@id":"??1LRPC_BINDING_HANDLE@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":584364,"/size":132,"@id":"?DeQue@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVNDR_MINICOMPUTE_QUEUE_ELEMENT@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749744,"/size":20,"@id":"?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749728,"/size":20,"@id":"?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":893904,"/size":336,"@id":"?Ndr64ServerInitialize@@YAPEAEPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":564872,"/size":144,"@id":"?NdrFreeTypeMemory@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804288,"/size":176,"@id":"?NdrFullPointerInsertRefId@@YAXPEAU_FULL_PTR_XLAT_TABLES@@KPEAEPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804272,"/size":176,"@id":"?NdrFullPointerInsertRefId@@YAXPEAU_FULL_PTR_XLAT_TABLES@@KPEAEPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":697532,"/size":372,"@id":"?RpcpLookupAccountSid@@YAJPEAXPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813440,"/size":96,"@id":"CStdStubBuffer_Connect"}
-{"/cfg_edges":[],"/instructions":[],"/rva":816752,"/size":288,"@id":"MesInqProcEncodingId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813424,"/size":96,"@id":"CStdStubBuffer_Connect"}
+{"/cfg_edges":[],"/instructions":[],"/rva":816736,"/size":288,"@id":"MesInqProcEncodingId"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703441,"/size":18,"@id":"__imp_load_MatchPrincipalName"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869917,"/size":68,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869901,"/size":68,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$1"}

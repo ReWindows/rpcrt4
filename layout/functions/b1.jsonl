@@ -11,6 +11,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":609872,"/size":128,"@id":"?Ndr64SupplementBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":689040,"/size":32,"@id":"?Receive@WS_SAN_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198120,"/size":136,"@id":"?RpcpErrorAddRecord@@YAXKJGK_KK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719392,"/size":192,"@id":"RpcMgmtInqIfIds"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719472,"/size":192,"@id":"RpcMgmtInqIfIds"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381216,"/size":96,"@id":"RpcRevertToSelf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":556800,"/size":128,"@id":"RpcSsDestroyClientContext"}

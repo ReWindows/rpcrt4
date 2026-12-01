@@ -3,6 +3,6 @@
 {"/rva":610224,"/size":108,"/vaddr":6443061168,"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
 {"/rva":172268,"/size":1376,"/vaddr":6442623212,"@id":"?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z"}
 {"/rva":233168,"/size":132,"/vaddr":6442684112,"@id":"?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z"}
-{"/rva":718704,"/size":128,"/vaddr":6443169648,"@id":"I_RpcServerIsClientDisconnected"}
+{"/rva":718784,"/size":128,"/vaddr":6443169728,"@id":"I_RpcServerIsClientDisconnected"}
 {"/rva":532736,"/size":908,"/vaddr":6442983680,"@id":"NdrUserMarshalUnmarshall"}
 {"/rva":965536,"/size":0,"/vaddr":6443416480,"@id":"WNF_RPCF_FWMAN_RUNNING"}

@@ -3,4 +3,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":118768,"/size":176,"@id":"NdrFreeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":686768,"/size":40,"@id":"RpcMgmtWaitServerListen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704200,"/size":18,"@id":"__imp_load_ntohs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868928,"/size":52,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868912,"/size":52,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

@@ -3,14 +3,14 @@
 {"/rva":133228,"/size":228,"/vaddr":6442584172,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/rva":1062456,"/size":0,"/vaddr":6443513400,"@id":"?DefaultSecurityDLL@@3PEAGEA"}
 {"/rva":341928,"/size":96,"/vaddr":6442792872,"@id":"?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
-{"/rva":762988,"/size":24,"/vaddr":6443213932,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
+{"/rva":762972,"/size":24,"/vaddr":6443213916,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
 {"/rva":619680,"/size":0,"/vaddr":6443070624,"@id":"?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
-{"/rva":713584,"/size":60,"/vaddr":6443164528,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL_AVRF@@EEAAJJ@Z"}
+{"/rva":713664,"/size":60,"/vaddr":6443164608,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL_AVRF@@EEAAJJ@Z"}
 {"/rva":644544,"/size":92,"/vaddr":6443095488,"@id":"?HandleCallbackReply@LRPC_SCALL@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":229928,"/size":160,"/vaddr":6442680872,"@id":"?NotifyAllActiveCalls@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/rva":698608,"/size":136,"/vaddr":6443149552,"@id":"?RpcpErrorAddRecord@@YAXKJGKKKK@Z"}
 {"/rva":363624,"/size":632,"/vaddr":6442814568,"@id":"?SetAuthInformation@@YAJPEAXPEAGPEAUCLIENT_AUTH_INFO@@KPEAVRPC_HTTP_RDR_DATA@@@Z"}
-{"/rva":776804,"/size":332,"/vaddr":6443227748,"@id":"?SqmCallMade@@YAXHHHKK@Z"}
+{"/rva":776788,"/size":332,"/vaddr":6443227732,"@id":"?SqmCallMade@@YAXHHHKK@Z"}
 {"/rva":896384,"/size":100,"/vaddr":6443347328,"@id":"Ndr64ClientZeroOut"}
 {"/rva":108176,"/size":96,"/vaddr":6442559120,"@id":"NdrConformantArrayFree"}
 {"/rva":656800,"/size":288,"/vaddr":6443107744,"@id":"NdrNonConformantStringMemorySize"}
@@ -19,4 +19,4 @@
 {"/rva":955648,"/size":0,"/vaddr":6443406592,"@id":"__imp_RtlInitializeCriticalSectionAndSpinCount"}
 {"/rva":1110056,"/size":0,"/vaddr":6443561000,"@id":"__imp_SspiCompareAuthIdentities"}
 {"/rva":704789,"/size":139,"/vaddr":6443155733,"@id":"__imp_load_GetIpAddrTable"}
-{"/rva":1066048,"/size":0,"/vaddr":6443516992,"@id":"pFirewallTable"}
+{"/rva":1066040,"/size":0,"/vaddr":6443516984,"@id":"pFirewallTable"}

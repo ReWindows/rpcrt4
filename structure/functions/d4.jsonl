@@ -17,3 +17,4 @@
 {"@id":"I_RpcRecordCalloutFailure","symbol_ids":["I_RpcRecordCalloutFailure"]}
 {"@id":"RpcServerInterfaceGroupCreateW","symbol_ids":["RpcServerInterfaceGroupCreateW"]}
 {"@id":"UnpickleEEInfo$filt$0","symbol_ids":["UnpickleEEInfo$filt$0","`PickleEEInfo'::`1'::filt$0"]}
+{"@id":"wil_details_AreDependenciesEnabled","symbol_ids":["wil_details_AreDependenciesEnabled"]}

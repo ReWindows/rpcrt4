@@ -3,14 +3,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":617040,"/size":144,"@id":"?DereferenceToken@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240168,"/size":360,"@id":"?EnumerateAndCallEachAssociation@LRPC_ADDRESS@@AEAAXW4AssociationCallbackType@1@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273368,"/size":120,"@id":"?Find@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@QEAAPEAVOBJECT_ENTRY@@AEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":792352,"/size":32,"@id":"?FwRtEnableUmFilteringForInterface@@YAXPEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792336,"/size":32,"@id":"?FwRtEnableUmFilteringForInterface@@YAXPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":385136,"/size":224,"@id":"?GetDefaultLevel@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402868,"/size":40,"@id":"?InitializeServerSideCellHeapIfNecessary@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420924,"/size":148,"@id":"?NdrpConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569412,"/size":44,"@id":"?NdrpGetLHBackwardCompatOption@@YAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790176,"/size":220,"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790160,"/size":220,"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":337312,"/size":480,"@id":"?RpcpConvertToLongRunning@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":669536,"/size":32,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737112,"/size":136,"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737160,"/size":136,"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313400,"/size":184,"@id":"McTemplateU0uuxxx_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380176,"/size":144,"@id":"UuidToStringA"}

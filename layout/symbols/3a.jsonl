@@ -1,6 +1,6 @@
 {"/rva":974960,"/size":0,"/vaddr":6443425904,"@id":"??_C@_0CK@NDGPAFGH@?7Out?5of?5memory?5?9?5can?8t?5print?5st@"}
 {"/rva":695420,"/size":40,"/vaddr":6443146364,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
-{"/rva":780672,"/size":48,"/vaddr":6443231616,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
+{"/rva":780656,"/size":48,"/vaddr":6443231600,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
 {"/rva":701028,"/size":60,"/vaddr":6443151972,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
 {"/rva":228328,"/size":144,"/vaddr":6442679272,"@id":"?DeleteCausalFlowEntry@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@H@Z"}
 {"/rva":282816,"/size":76,"/vaddr":6442733760,"@id":"?GetShutdownError@LRPC_CASSOCIATION@@QEAAJXZ"}
@@ -11,4 +11,4 @@
 {"/rva":881936,"/size":336,"/vaddr":6443332880,"@id":"NdrClientCall3"}
 {"/rva":637616,"/size":124,"/vaddr":6443088560,"@id":"RpcProtseqVectorFreeW"}
 {"/rva":954192,"/size":0,"/vaddr":6443405136,"@id":"__imp_ResetEvent"}
-{"/rva":1066044,"/size":0,"/vaddr":6443516988,"@id":"fFirewallTableFullyInitialized"}
+{"/rva":1066036,"/size":0,"/vaddr":6443516980,"@id":"fFirewallTableFullyInitialized"}
