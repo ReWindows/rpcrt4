@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":836184,"/size":281,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836328,"/size":281,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86304,"/size":56,"@id":"??_EOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78320,"/size":64,"@id":"?GetBindingHandleTimeout@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":729600,"/size":196,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729856,"/size":196,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79420,"/size":36,"@id":"?IsNullUuid@RPC_UUID@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886924,"/size":36,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887100,"/size":36,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54812,"/size":164,"@id":"?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":323916,"/size":84,"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331260,"/size":84,"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172352,"/size":32,"@id":"?RpcFreeBuffer@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346928,"/size":80,"@id":"NdrOleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465312,"/size":80,"@id":"RpcServerUseProtseqIfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":350368,"/size":80,"@id":"NdrOleAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466336,"/size":80,"@id":"RpcServerUseProtseqIfW"}
