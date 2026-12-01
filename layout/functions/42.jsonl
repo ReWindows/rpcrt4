@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":615456,"/size":108,"@id":"?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619984,"/size":256,"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786076,"/size":196,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":675896,"/size":344,"@id":"?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":599744,"/size":108,"@id":"?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604416,"/size":256,"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":770076,"/size":196,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660040,"/size":344,"@id":"?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ"}

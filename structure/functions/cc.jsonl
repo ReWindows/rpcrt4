@@ -4,6 +4,7 @@
 {"@id":"?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?Ndr64ServerInitialize@@YAPEAEPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z","symbol_ids":["?Ndr64ServerInitialize@@YAPEAEPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"]}
 {"@id":"?NdrFreeTypeMemory@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z","symbol_ids":["?NdrFreeTypeMemory@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"]}
+{"@id":"?NdrFullPointerInsertRefId@@YAXPEAU_FULL_PTR_XLAT_TABLES@@KPEAEPEAX@Z","symbol_ids":["?NdrFullPointerInsertRefId@@YAXPEAU_FULL_PTR_XLAT_TABLES@@KPEAEPEAX@Z","NdrFullPointerInsertRefId"]}
 {"@id":"?RpcpLookupAccountSid@@YAJPEAXPEAPEAG@Z","symbol_ids":["?RpcpLookupAccountSid@@YAJPEAXPEAPEAG@Z"]}
 {"@id":"CStdStubBuffer_Connect","symbol_ids":["CStdStubBuffer_Connect"]}
 {"@id":"MesInqProcEncodingId","symbol_ids":["MesInqProcEncodingId"]}
