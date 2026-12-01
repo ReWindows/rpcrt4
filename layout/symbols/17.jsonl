@@ -1,12 +1,12 @@
-{"/rva":595204,"/size":76,"/vaddr":6443046148,"@id":"??1LRPC_S_OUT_PIPE@@QEAA@XZ"}
+{"/rva":595008,"/size":80,"/vaddr":6443045952,"@id":"??1LRPC_S_OUT_PIPE@@QEAA@XZ"}
 {"/rva":94248,"/size":0,"/vaddr":6442545192,"@id":"?BeginActivity@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":156880,"/size":56,"/vaddr":6442607824,"@id":"?Clear@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
-{"/rva":376624,"/size":16,"/vaddr":6442827568,"@id":"?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":601756,"/size":268,"/vaddr":6443052700,"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z"}
-{"/rva":364036,"/size":0,"/vaddr":6442814980,"@id":"?Ndr64UserMarshallBufferSizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":810052,"/size":128,"/vaddr":6443260996,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
-{"/rva":679748,"/size":144,"/vaddr":6443130692,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
-{"/rva":217264,"/size":0,"/vaddr":6442668208,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
+{"/rva":377584,"/size":16,"/vaddr":6442828528,"@id":"?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":601564,"/size":268,"/vaddr":6443052508,"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z"}
+{"/rva":364996,"/size":0,"/vaddr":6442815940,"@id":"?Ndr64UserMarshallBufferSizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":809860,"/size":128,"/vaddr":6443260804,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
+{"/rva":679556,"/size":144,"/vaddr":6443130500,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
+{"/rva":218224,"/size":0,"/vaddr":6442669168,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
 {"/procedure_size":97,"/rva":54944,"/size":97,"/vaddr":6442505888,"@id":"LRPC_CCALL::NotifyPreStateChange"}
 {"/rva":1057664,"/size":0,"/vaddr":6443508608,"@id":"Microsoft_Windows_RPCEnableBits"}
 {"/rva":71536,"/size":84,"/vaddr":6442522480,"@id":"NdrNonEncapsulatedUnionFree"}
@@ -15,4 +15,4 @@
 {"/rva":934552,"/size":0,"/vaddr":6443385496,"@id":"__imp_NtWaitForAlertByThreadId"}
 {"/rva":933192,"/size":0,"/vaddr":6443384136,"@id":"__imp_VirtualProtect"}
 {"/procedure_size":36,"/rva":877846,"/size":36,"/vaddr":6443328790,"@id":"`Ndr64StubWorker'::`1'::filt$1"}
-{"/procedure_size":39,"/rva":423536,"/size":39,"/vaddr":6442874480,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}
+{"/procedure_size":39,"/rva":424480,"/size":39,"/vaddr":6442875424,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}
