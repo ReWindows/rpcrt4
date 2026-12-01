@@ -1,15 +1,15 @@
-{"/rva":434240,"/size":0,"/vaddr":6442885184,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
-{"/rva":438112,"/size":0,"/vaddr":6442889056,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/rva":299032,"/size":52,"/vaddr":6442749976,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
-{"/rva":355040,"/size":0,"/vaddr":6442805984,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
+{"/rva":434496,"/size":0,"/vaddr":6442885440,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
+{"/rva":438368,"/size":0,"/vaddr":6442889312,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":299240,"/size":52,"/vaddr":6442750184,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
+{"/rva":355248,"/size":0,"/vaddr":6442806192,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":1089688,"/size":0,"/vaddr":6443540632,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
 {"/procedure_size":155,"/rva":15440,"/size":155,"/vaddr":6442466384,"@id":"LRPC_SASSOCIATION::ProcessCausalFlowGapSingle"}
-{"/procedure_size":61,"/rva":406312,"/size":61,"/vaddr":6442857256,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
-{"/procedure_size":84,"/rva":349968,"/size":84,"/vaddr":6442800912,"@id":"Ndr64UserMarshalMemorySize"}
-{"/rva":209632,"/size":80,"/vaddr":6442660576,"@id":"NdrFreeBuffer"}
+{"/procedure_size":61,"/rva":406568,"/size":61,"/vaddr":6442857512,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
+{"/procedure_size":84,"/rva":350176,"/size":84,"/vaddr":6442801120,"@id":"Ndr64UserMarshalMemorySize"}
+{"/rva":209680,"/size":80,"/vaddr":6442660624,"@id":"NdrFreeBuffer"}
 {"/rva":972800,"/size":0,"/vaddr":6443423744,"@id":"NdrTypeFlags"}
-{"/rva":684512,"/size":48,"/vaddr":6443135456,"@id":"RpcMgmtWaitServerListen"}
-{"/rva":1070560,"/size":0,"/vaddr":6443521504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":684672,"/size":48,"/vaddr":6443135616,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":1070512,"/size":0,"/vaddr":6443521456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":959280,"/size":0,"/vaddr":6443410224,"@id":"__imp_RtlIntegerToUnicodeString"}
-{"/rva":481735,"/size":139,"/vaddr":6442932679,"@id":"__imp_load_ntohs"}
-{"/procedure_size":52,"/rva":487728,"/size":52,"/vaddr":6442938672,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/rva":481991,"/size":139,"/vaddr":6442932935,"@id":"__imp_load_ntohs"}
+{"/procedure_size":52,"/rva":487984,"/size":52,"/vaddr":6442938928,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
