@@ -9,7 +9,6 @@
 {"@id":"?Ndr64UDTSimpleTypeMarshall1@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64UDTSimpleTypeMarshall1@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?NdrpCastExprValueToExprValue@@YA?AUDCE_EXPR_VALUE@@DU1@@Z","symbol_ids":["?NdrpCastExprValueToExprValue@@YA?AUDCE_EXPR_VALUE@@DU1@@Z"]}
 {"@id":"?ValidateCallbackReply@@YAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_ADDRESS@@PEAPEAVCALL@@@Z","symbol_ids":["?ValidateCallbackReply@@YAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_ADDRESS@@PEAPEAVCALL@@@Z"]}
-{"@id":"MIDL_user_free","symbol_ids":["MIDL_user_free","NdrRpcSsDefaultFree"]}
 {"@id":"Ndr64pServerUnMarshal","symbol_ids":["Ndr64pServerUnMarshal"]}
 {"@id":"UuidHash","symbol_ids":["UuidHash"]}
 {"@id":"__imp_load_GetNameInfoW","symbol_ids":["__imp_load_GetNameInfoW"]}
