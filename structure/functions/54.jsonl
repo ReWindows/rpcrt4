@@ -1,4 +1,3 @@
-{"@id":"?ConvertProtocolIdToString@@YAPEAGK@Z","symbol_ids":["?ConvertProtocolIdToString@@YAPEAGK@Z"]}
 {"@id":"?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z","symbol_ids":["?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z","LRPC_CCALL::HandleCancelMessage"]}
 {"@id":"?LoadRpcShim@@YAJXZ","symbol_ids":["?LoadRpcShim@@YAJXZ"]}
 {"@id":"?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z","symbol_ids":["?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z","Ndr64ExplicitBindHandleMgr"]}

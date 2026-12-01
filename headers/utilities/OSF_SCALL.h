@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 88 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 84 member(s).
 class OSF_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,12 +22,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z
     long AuditInboundRpcCall(_GUID *, unsigned short *, unsigned long, RPC_CLIENT_IP_ADDRESS *, unsigned short *, unsigned short *, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditInboundRpcCall_new@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z
-    long AuditInboundRpcCall_new(_GUID *, unsigned short *, unsigned long, RPC_CLIENT_IP_ADDRESS *, unsigned short *, unsigned short *, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditInboundRpcCall_old@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z
-    long AuditInboundRpcCall_old(_GUID *, unsigned short *, unsigned long, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KI@Z
     void AuditRemoteRpcCall(rpcconn_request *, unsigned long, unsigned int);
@@ -67,12 +61,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z
     long EatAuthInfoFromPacket(rpcconn_request *, unsigned long *, int, unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?EatAuthInfoFromPacket_new@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z
-    long EatAuthInfoFromPacket_new(rpcconn_request *, unsigned long *, int, unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?EatAuthInfoFromPacket_old@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z
-    long EatAuthInfoFromPacket_old(rpcconn_request *, unsigned long *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
     virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);

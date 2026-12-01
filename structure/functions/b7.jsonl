@@ -1,4 +1,3 @@
-{"@id":"?EatAuthInfoFromPacket_old@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z","symbol_ids":["?EatAuthInfoFromPacket_old@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z"]}
 {"@id":"?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ","symbol_ids":["?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ"]}
 {"@id":"?GenericHandleUnbind@@YAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z","symbol_ids":["?GenericHandleUnbind@@YAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"]}
 {"@id":"?GetBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z","symbol_ids":["?GetBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z","LRPC_BASE_CCALL::GetBuffer"]}
