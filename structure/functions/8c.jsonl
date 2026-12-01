@@ -15,4 +15,3 @@
 {"@id":"NdrpDcomClientExceptionHandling","symbol_ids":["NdrpDcomClientExceptionHandling"]}
 {"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0","symbol_ids":["`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"]}
 {"@id":"`Ndr64pCompleteAsyncClientCall'::`1'::filt$0","symbol_ids":["`Ndr64pCompleteAsyncClientCall'::`1'::filt$0"]}
-{"@id":"`NdrStubCall2Heap'::`1'::fin$4","symbol_ids":["`NdrStubCall2Heap'::`1'::fin$4"]}
