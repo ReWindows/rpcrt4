@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":20976,"/size":289,"@id":"?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436640,"/size":16,"@id":"?CleanupCachedSections@RPC_ADDRESS@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775032,"/size":72,"@id":"?FreeSendContextFromReceive@LRPC_BASE_CCALL@@IEAAXPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713072,"/size":92,"@id":"?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":456196,"/size":261,"@id":"?ProcessVerificationTrailer@OSF_SCALL@@QEAAHPEAUrpc_sec_verification_trailer_command@@PEAEPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":351952,"/size":48,"@id":"I_RpcFreeSystemHandleCollection"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824480,"/size":176,"@id":"NdrServerInitializeNew"}
-{"/cfg_edges":[],"/instructions":[],"/rva":317728,"/size":496,"@id":"NdrVaryingArrayUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19632,"/size":289,"@id":"?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436096,"/size":16,"@id":"?CleanupCachedSections@RPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774952,"/size":72,"@id":"?FreeSendContextFromReceive@LRPC_BASE_CCALL@@IEAAXPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712992,"/size":92,"@id":"?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457076,"/size":261,"@id":"?ProcessVerificationTrailer@OSF_SCALL@@QEAAHPEAUrpc_sec_verification_trailer_command@@PEAEPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361056,"/size":48,"@id":"I_RpcFreeSystemHandleCollection"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824400,"/size":176,"@id":"NdrServerInitializeNew"}
+{"/cfg_edges":[],"/instructions":[],"/rva":419248,"/size":496,"@id":"NdrVaryingArrayUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":11542,"/size":179,"@id":"`NdrpClientCall2'::`1'::fin$1"}
