@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":347248,"/size":16,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827264,"/size":32,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827584,"/size":32,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430656,"/size":32,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443532,"/size":24,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316272,"/size":160,"@id":"MesDecodeIncrementalHandleCreate"}

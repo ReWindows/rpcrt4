@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":230872,"/size":36,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392240,"/size":398,"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30608,"/size":787,"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":773120,"/size":96,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":858608,"/size":156,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773440,"/size":96,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":858928,"/size":156,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17440,"/size":16,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10188,"/size":374,"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":218364,"/size":125,"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397696,"/size":44,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272712,"/size":188,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":705808,"/size":128,"@id":"I_RpcBindingToStaticStringBindingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798976,"/size":96,"@id":"NdrStubGetBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706128,"/size":128,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":799296,"/size":96,"@id":"NdrStubGetBuffer"}

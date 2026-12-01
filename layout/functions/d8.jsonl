@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":163440,"/size":359,"@id":"?AlpcSend@LRPC_BASE_CCALL@@QEAAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":371712,"/size":187,"@id":"?CreateIoEx@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@00K_KPEAU_TP_IO@@@Z0HPEAPEAVRPC_THREAD_POOL_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":269072,"/size":168,"@id":"?FindInterface@RPC_SERVER@@QEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":687984,"/size":48,"@id":"?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688304,"/size":48,"@id":"?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28164,"/size":60,"@id":"?Lookup@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAPEAU_CONTEXT_HANDLE_ELEMENT@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85280,"/size":63,"@id":"?Ndr64FixedArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86064,"/size":2480,"@id":"?Ndr64TopLevelPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136896,"/size":78,"@id":"?Ndr64pRangedCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784432,"/size":496,"@id":"?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843984,"/size":20,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784752,"/size":496,"@id":"?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844304,"/size":20,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222576,"/size":48,"@id":"?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231104,"/size":48,"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192944,"/size":188,"@id":"NdrFullPointerXlatFree"}

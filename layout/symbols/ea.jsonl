@@ -1,12 +1,12 @@
-{"/rva":654704,"/size":48,"/vaddr":6443105648,"@id":"??1LRPC_PIPE_ERROR_INFO@@QEAA@XZ"}
-{"/rva":970320,"/size":0,"/vaddr":6443421264,"@id":"??_C@_04BOBIPDML@Bind?$AA@"}
+{"/rva":655024,"/size":48,"/vaddr":6443105968,"@id":"??1LRPC_PIPE_ERROR_INFO@@QEAA@XZ"}
+{"/rva":970368,"/size":0,"/vaddr":6443421312,"@id":"??_C@_04BOBIPDML@Bind?$AA@"}
 {"/rva":469712,"/size":48,"/vaddr":6442920656,"@id":"?COMMON_ResubmitListenCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/rva":473692,"/size":0,"/vaddr":6442924636,"@id":"?MirrorProtocolState@TransportProtocol@@AEAAXH@Z"}
-{"/rva":735140,"/size":172,"/vaddr":6443186084,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
-{"/rva":692912,"/size":280,"/vaddr":6443143856,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":735460,"/size":172,"/vaddr":6443186404,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
+{"/rva":693232,"/size":280,"/vaddr":6443144176,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":1070444,"/size":0,"/vaddr":6443521388,"@id":"?SyncPipeCallsReceived@@3KA"}
 {"/rva":1070544,"/size":0,"/vaddr":6443521488,"@id":"?g_SBSqmOptInKeyRead@@3HA"}
-{"/rva":1068960,"/size":0,"/vaddr":6443519904,"@id":"?g_SqmEnabled@@3HA"}
+{"/rva":1068976,"/size":0,"/vaddr":6443519920,"@id":"?g_SqmEnabled@@3HA"}
 {"/procedure_size":195,"/rva":366240,"/size":195,"/vaddr":6442817184,"@id":"AlpcAllocateSectionAndView"}
 {"/procedure_size":438,"/rva":438896,"/size":438,"/vaddr":6442889840,"@id":"CellSection::AllocateCellSection"}
 {"/procedure_size":86,"/rva":288828,"/size":86,"/vaddr":6442739772,"@id":"IsBindTimeFeatureNegotiationDisabled"}
@@ -14,5 +14,5 @@
 {"/rva":55088,"/size":416,"/vaddr":6442506032,"@id":"NdrComplexArrayBufferSize"}
 {"/rva":120224,"/size":320,"/vaddr":6442571168,"@id":"NdrConformantArrayUnmarshall"}
 {"/procedure_size":184,"/rva":243344,"/size":184,"/vaddr":6442694288,"@id":"OSF_BINDING_HANDLE::NegotiateTransferSyntax"}
-{"/rva":943352,"/size":0,"/vaddr":6443394296,"@id":"__imp_EtwEventRegister"}
+{"/rva":943368,"/size":0,"/vaddr":6443394312,"@id":"__imp_EtwEventRegister"}
 {"/rva":480078,"/size":18,"/vaddr":6442931022,"@id":"__imp_load_listen"}

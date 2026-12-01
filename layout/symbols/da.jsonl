@@ -1,6 +1,6 @@
 {"/rva":264332,"/size":372,"/vaddr":6442715276,"@id":"??0RPC_SERVER@@QEAA@PEAJ@Z"}
 {"/rva":301124,"/size":0,"/vaddr":6442752068,"@id":"??1CStackAnsi@@QEAA@XZ"}
-{"/rva":954424,"/size":0,"/vaddr":6443405368,"@id":"?AnonymousSid@@3U_SID@@B"}
+{"/rva":954472,"/size":0,"/vaddr":6443405416,"@id":"?AnonymousSid@@3U_SID@@B"}
 {"/rva":287256,"/size":0,"/vaddr":6442738200,"@id":"?FreeCCall@OSF_CCALL@@QEAAXJ@Z"}
 {"/rva":430112,"/size":0,"/vaddr":6442881056,"@id":"?GetDefaultEffectiveOnly@LRPC_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":396240,"/size":0,"/vaddr":6442847184,"@id":"?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
@@ -12,8 +12,8 @@
 {"/rva":250500,"/size":0,"/vaddr":6442701444,"@id":"?SetSendBufferSizeIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/rva":430208,"/size":0,"/vaddr":6442881152,"@id":"?ToStringBinding@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/procedure_size":120,"/rva":372252,"/size":120,"/vaddr":6442823196,"@id":"RPC_THREAD_POOL::CreateTimer"}
-{"/rva":679328,"/size":96,"/vaddr":6443130272,"@id":"RpcBindingReset"}
+{"/rva":679648,"/size":96,"/vaddr":6443130592,"@id":"RpcBindingReset"}
 {"/rva":481092,"/size":44,"/vaddr":6442932036,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":1050976,"/size":0,"/vaddr":6443501920,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1051516,"/size":0,"/vaddr":6443502460,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":1051104,"/size":0,"/vaddr":6443502048,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1051644,"/size":0,"/vaddr":6443502588,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":940952,"/size":0,"/vaddr":6443391896,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

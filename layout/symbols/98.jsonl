@@ -1,4 +1,4 @@
-{"/rva":951408,"/size":0,"/vaddr":6443402352,"@id":"??_C@_1FG@EGMNBABE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
+{"/rva":951424,"/size":0,"/vaddr":6443402368,"@id":"??_C@_1FG@EGMNBABE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi?$AAe?$AAs?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs?$AAo?$AAf?$AAt?$AA?2?$AAW?$AAi?$AAn?$AAd@"}
 {"/rva":278468,"/size":40,"/vaddr":6442729412,"@id":"??_GCSECURITY_CONTEXT@@QEAAPEAXI@Z"}
 {"/rva":16816,"/size":64,"/vaddr":6442467760,"@id":"?AbortCall@LRPC_FAST_CCALL@@UEAAXJ@Z"}
 {"/rva":401180,"/size":0,"/vaddr":6442852124,"@id":"?Alloc@BCache2@@QEAAPEAX_K@Z"}
@@ -11,12 +11,12 @@
 {"/rva":405136,"/size":0,"/vaddr":6442856080,"@id":"?Ndr64UserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
 {"/rva":352300,"/size":440,"/vaddr":6442803244,"@id":"?Ndr64UserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/rva":371600,"/size":112,"/vaddr":6442822544,"@id":"?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"}
-{"/rva":668464,"/size":24,"/vaddr":6443119408,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
-{"/rva":704572,"/size":132,"/vaddr":6443155516,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
+{"/rva":668784,"/size":24,"/vaddr":6443119728,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/rva":704892,"/size":132,"/vaddr":6443155836,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
 {"/procedure_size":157,"/rva":237296,"/size":157,"/vaddr":6442688240,"@id":"CO_NmpThreadPoolCallback"}
 {"/rva":429268,"/size":48,"/vaddr":6442880212,"@id":"GetFirewallTableCopy"}
 {"/procedure_size":1169,"/rva":164448,"/size":1169,"/vaddr":6442615392,"@id":"LRPC_FAST_BINDING_HANDLE::NegotiateTransferSyntax"}
-{"/rva":960960,"/size":0,"/vaddr":6443411904,"@id":"Microsoft_Windows_RPC_EventsLevels"}
+{"/rva":961008,"/size":0,"/vaddr":6443411952,"@id":"Microsoft_Windows_RPC_EventsLevels"}
 {"/procedure_size":155,"/rva":461216,"/size":155,"/vaddr":6442912160,"@id":"OSF_ADDRESS::PrepareDeactivateAddress"}
 {"/rva":298752,"/size":32,"/vaddr":6442749696,"@id":"RpcEpRegisterW"}
 {"/rva":941768,"/size":0,"/vaddr":6443392712,"@id":"__imp_MakeSelfRelativeSD"}

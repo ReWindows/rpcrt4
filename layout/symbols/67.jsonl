@@ -1,15 +1,15 @@
 {"/rva":369664,"/size":0,"/vaddr":6442820608,"@id":"??0RPCP_INTERFACE_GROUP@@QEAA@PEAURPC_INTERFACE_TEMPLATEW@@KPEAURPC_ENDPOINT_TEMPLATEW@@KKP6AXPEAX2K@Z2PEAJ@Z"}
-{"/rva":968992,"/size":0,"/vaddr":6443419936,"@id":"??_C@_0HP@ENAEMIDC@RPC?3?5To?5determine?5the?5symbolic?5n@"}
+{"/rva":969040,"/size":0,"/vaddr":6443419984,"@id":"??_C@_0HP@ENAEMIDC@RPC?3?5To?5determine?5the?5symbolic?5n@"}
 {"/rva":139392,"/size":0,"/vaddr":6442590336,"@id":"??_ELRPC_FAST_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":430096,"/size":0,"/vaddr":6442881040,"@id":"?Allocate@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
 {"/rva":396860,"/size":0,"/vaddr":6442847804,"@id":"?AskForReservedMessage@LRPC_CASSOCIATION@@QEAAJXZ"}
-{"/rva":851776,"/size":32,"/vaddr":6443302720,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":852096,"/size":32,"/vaddr":6443303040,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":372380,"/size":0,"/vaddr":6442823324,"@id":"?CreateAlpc@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@0PEAU_TP_ALPC@@0@Z0PEAPEAVRPC_THREAD_POOL_ALPC@@@Z"}
-{"/rva":675680,"/size":0,"/vaddr":6443126624,"@id":"?I_RpcVerifierCorruptionExpected@@YAHXZ"}
+{"/rva":676000,"/size":0,"/vaddr":6443126944,"@id":"?I_RpcVerifierCorruptionExpected@@YAHXZ"}
 {"/rva":242960,"/size":0,"/vaddr":6442693904,"@id":"?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":430240,"/size":32,"/vaddr":6442881184,"@id":"?InquireIfUuid@OSF_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/rva":243712,"/size":48,"/vaddr":6442694656,"@id":"?IsNamedPipeTransport@DCE_BINDING@@QEAAHXZ"}
-{"/rva":742288,"/size":128,"/vaddr":6443193232,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
+{"/rva":742608,"/size":128,"/vaddr":6443193552,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
 {"/rva":430080,"/size":0,"/vaddr":6442881024,"@id":"?Ndr64VaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":305544,"/size":0,"/vaddr":6442756488,"@id":"?ObjectUuidCompose@DCE_BINDING@@QEAAPEAGPEAJ@Z"}
 {"/rva":1066928,"/size":0,"/vaddr":6443517872,"@id":"?PacketSizes@@3PAIA"}
@@ -20,4 +20,4 @@
 {"/rva":31408,"/size":272,"/vaddr":6442482352,"@id":"NdrConformantStructMarshall"}
 {"/procedure_size":49,"/rva":389596,"/size":49,"/vaddr":6442840540,"@id":"NdrpCommonTypeHeaderSize"}
 {"/procedure_size":125,"/rva":467980,"/size":125,"/vaddr":6442918924,"@id":"TransportProtocol::AddObjectToProtocolList"}
-{"/procedure_size":28,"/rva":503901,"/size":28,"/vaddr":6442954845,"@id":"`Ndr64MesTypeEncode'::`1'::fin$0"}
+{"/procedure_size":28,"/rva":504221,"/size":28,"/vaddr":6442955165,"@id":"`Ndr64MesTypeEncode'::`1'::fin$0"}
