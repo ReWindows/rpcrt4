@@ -1,0 +1,8 @@
+{"@id":"?GenerateSectionName@@YAXPEAGHKPEAK@Z","symbol_ids":["?GenerateSectionName@@YAXPEAGHKPEAK@Z","GenerateSectionName"]}
+{"@id":"?NdrpPipeElementBufferSize@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEK@Z","symbol_ids":["?NdrpPipeElementBufferSize@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"]}
+{"@id":"?ReleasePartialReceiveReserveIfNecessary@BASE_CONNECTION@@QEAAXXZ","symbol_ids":["?ReleasePartialReceiveReserveIfNecessary@BASE_CONNECTION@@QEAAXXZ"]}
+{"@id":"?RemoveConnection@OSF_ASSOCIATION@@QEAAXXZ","symbol_ids":["?RemoveConnection@OSF_ASSOCIATION@@QEAAXXZ"]}
+{"@id":"?RpcpErrorAddRecord@@YAXKJG_K0@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJG_K0@Z"]}
+{"@id":"NDRCCopyContextHandle","symbol_ids":["NDRCCopyContextHandle"]}
+{"@id":"NdrUserMarshalFree","symbol_ids":["NdrUserMarshalFree"]}
+{"@id":"__imp_load_AuthzInitializeContextFromAuthzContext","symbol_ids":["__imp_load_AuthzInitializeContextFromAuthzContext"]}

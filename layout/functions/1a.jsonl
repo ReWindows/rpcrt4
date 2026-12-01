@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":364880,"/size":2183,"@id":"?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":795616,"/size":152,"@id":"?GetMachineAccountSidWorker@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844640,"/size":48,"@id":"?GotoNextParam@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":286480,"/size":3728,"@id":"?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KPEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424892,"/size":238,"@id":"?IsRpcProtocolSequenceSupported@@YAJPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821452,"/size":140,"@id":"?MakeSureWeHaveNonPipeArgs@@YAXPEAU_MIDL_STUB_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452428,"/size":104,"@id":"?MonitorFunctionalProtocolForAddressChange@TransportProtocol@@AEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831712,"/size":32,"@id":"?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":135584,"/size":64,"@id":"?NdrpValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21020,"/size":33,"@id":"?PrepareMachineAccountSid@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814608,"/size":96,"@id":"CStdStubBuffer_IsIIDSupported"}
+{"/cfg_edges":[],"/instructions":[],"/rva":181088,"/size":224,"@id":"NdrClientInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240064,"/size":48,"@id":"RpcBindingInqAuthClientW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672768,"/size":80,"@id":"RpcServerUseAllProtseqsIf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721504,"/size":16,"@id":"RpcTestCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246560,"/size":44,"@id":"VerifyStackAvailable"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470224,"/size":37,"@id":"`NdrpFreeOlePointer'::`1'::fin$0"}

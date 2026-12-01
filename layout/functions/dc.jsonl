@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":888460,"/size":184,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":189344,"/size":40,"@id":"?DecrementPeriodicGarbageCollectItems@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774832,"/size":112,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394832,"/size":96,"@id":"?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316900,"/size":160,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344188,"/size":132,"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412080,"/size":307,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":309120,"/size":136,"@id":"I_RpcBindingIsClientLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842800,"/size":48,"@id":"RpcSmEnableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466819,"/size":29,"@id":"wcscmp"}

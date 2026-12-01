@@ -1,0 +1,13 @@
+{"@id":"?AcceptFirstTime@OSF_SCONNECTION@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAU_SecBufferDesc@@1KKK@Z","symbol_ids":["?AcceptFirstTime@OSF_SCONNECTION@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAU_SecBufferDesc@@1KKK@Z","OSF_SCONNECTION::AcceptFirstTime"]}
+{"@id":"?AdvanceRecord@LRPC_CANCEL_HISTORY_INFORMATION@@QEAAXKPEAVMUTEX@@@Z","symbol_ids":["?AdvanceRecord@LRPC_CANCEL_HISTORY_INFORMATION@@QEAAXKPEAVMUTEX@@@Z"]}
+{"@id":"?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","LRPC_SCALL::AsyncSend"]}
+{"@id":"?COMMON_ListenForPNPNotifications@@YAXXZ","symbol_ids":["?COMMON_ListenForPNPNotifications@@YAXXZ","COMMON_ListenForPNPNotifications"]}
+{"@id":"?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ","symbol_ids":["?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ","OSF_CCALL::FreeAsyncEpResolutionDataIfNecessary"]}
+{"@id":"?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ","symbol_ids":["?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"]}
+{"@id":"?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z","symbol_ids":["?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z","TransportProtocol::HandleProtocolChange"]}
+{"@id":"?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ","symbol_ids":["?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ","LRPC_SASSOCIATION::MessageReceivedWithClosePending"]}
+{"@id":"?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64ConformantVaryingArrayFree"]}
+{"@id":"?WS_Abort@@YAJPEAX@Z","symbol_ids":["?WS_Abort@@YAJPEAX@Z","?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"]}
+{"@id":"NdrXmitOrRepAsUnmarshall$fin$1","symbol_ids":["NdrXmitOrRepAsUnmarshall$fin$1"]}
+{"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0","symbol_ids":["`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"]}

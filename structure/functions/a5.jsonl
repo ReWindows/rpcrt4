@@ -1,0 +1,16 @@
+{"@id":"??_ESVR_BINDING_HANDLE@@UEAAPEAXI@Z","symbol_ids":["??_ESVR_BINDING_HANDLE@@UEAAPEAXI@Z","??_GSVR_BINDING_HANDLE@@UEAAPEAXI@Z"]}
+{"@id":"?BeginNullManagerCall@RPC_INTERFACE@@QEAAXXZ","symbol_ids":["?BeginNullManagerCall@RPC_INTERFACE@@QEAAXXZ"]}
+{"@id":"?Dispatch@NDR_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","NDR_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch"]}
+{"@id":"?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z","symbol_ids":["?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z"]}
+{"@id":"?HandleReply@LRPC_BIND_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleReply@LRPC_BIND_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","LRPC_BIND_CCALL::HandleReply"]}
+{"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z","symbol_ids":["?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"]}
+{"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"]}
+{"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z","symbol_ids":["?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"]}
+{"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z","symbol_ids":["?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"]}
+{"@id":"?RpcpSignalEventRundownRoutine@@YAXPEAX@Z","symbol_ids":["?RpcpSignalEventRundownRoutine@@YAXPEAX@Z"]}
+{"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"]}
+{"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z","symbol_ids":["?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z","OSF_CCONNECTION::TransferDefaultSecurityContextToCall"]}
+{"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","symbol_ids":["?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"]}
+{"@id":"Ndr64pSizing","symbol_ids":["Ndr64pSizing"]}
+{"@id":"NdrpClientCall3","symbol_ids":["NdrpClientCall3"]}
+{"@id":"NdrpServerInit","symbol_ids":["NdrpServerInit"]}

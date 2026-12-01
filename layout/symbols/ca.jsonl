@@ -1,0 +1,14 @@
+{"/rva":24964,"/size":88,"/vaddr":6442475908,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
+{"/rva":246960,"/size":60,"/vaddr":6442697904,"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
+{"/rva":1103040,"/size":0,"/vaddr":6443553984,"@id":"?FourLeggedPackages@@3PEAKEA"}
+{"/rva":1102016,"/size":0,"/vaddr":6443552960,"@id":"?GlobalMutex@@3PADA"}
+{"/rva":673300,"/size":80,"/vaddr":6443124244,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
+{"/rva":773744,"/size":64,"/vaddr":6443224688,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":364272,"/size":112,"/vaddr":6442815216,"@id":"NdrNonEncapsulatedUnionMarshall"}
+{"/procedure_size":113,"/rva":223200,"/size":113,"/vaddr":6442674144,"@id":"OSF_BINDING_HANDLE::AcquireTokenForTransport"}
+{"/procedure_size":560,"/rva":460020,"/size":560,"/vaddr":6442910964,"@id":"RPCP_INTERFACE_GROUP::PruneForEpRegistration"}
+{"/procedure_size":363,"/rva":54152,"/size":363,"/vaddr":6442505096,"@id":"RPC_SERVER::FindOrCreateInterfaceInternal"}
+{"/rva":197976,"/size":232,"/vaddr":6442648920,"@id":"RegisterRpcEndpointsA"}
+{"/rva":969672,"/size":0,"/vaddr":6443420616,"@id":"__imp_LoadLibraryExW"}
+{"/rva":970856,"/size":0,"/vaddr":6443421800,"@id":"__imp_NtWaitForSingleObject"}
+{"/rva":1066560,"/size":0,"/vaddr":6443517504,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLB"}

@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":829200,"/size":291,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707720,"/size":164,"@id":"?AbortQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":389360,"/size":56,"@id":"?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316720,"/size":172,"@id":"?CO_AddressThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203328,"/size":92,"@id":"?ConstructPContextList@@YAXPEAUp_cont_list_t@@PEAVOSF_BINDING@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686820,"/size":204,"@id":"?ForceIdleLeastEfficientConnection@OSF_CASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416416,"/size":34,"@id":"?FwManInstalledStateChangeNotification@@YAJU_WNF_STATE_NAME@@KPEAU_WNF_TYPE_ID@@PEAXPEBXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":303836,"/size":80,"@id":"?MessageReceived@LRPC_CASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449220,"/size":910,"@id":"?NMP_BuildDefaultDaclForPipe@@YAJPEAXPEAPEAU_ACL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":96496,"/size":2091,"@id":"?Ndr64EmbeddedPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830896,"/size":112,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765552,"/size":32,"@id":"?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748336,"/size":272,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887640,"/size":184,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":146256,"/size":2336,"@id":"NdrComplexStructBufferSize"}

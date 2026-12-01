@@ -1,0 +1,6 @@
+{"@id":"?Ndr64CorrelationPass@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Ndr64CorrelationPass@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","Ndr64CorrelationPass"]}
+{"@id":"?Ndr64EmbeddedXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?NdrpUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEEE@Z","symbol_ids":["?NdrpUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEEE@Z"]}
+{"@id":"?RegisterInterface@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@PEAXIIIP6AJ22@Z2PEAVRPCP_INTERFACE_GROUP@@@Z","symbol_ids":["?RegisterInterface@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@PEAXIIIP6AJ22@Z2PEAVRPCP_INTERFACE_GROUP@@@Z","RPC_SERVER::RegisterInterface"]}
+{"@id":"?SetFlagInterlockedOnce@CompositeFlags@@QEAAHI@Z","symbol_ids":["?SetFlagInterlockedOnce@CompositeFlags@@QEAAHI@Z"]}
+{"@id":"RpcpReportFatalError","symbol_ids":["RpcpReportFatalError"]}

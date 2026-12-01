@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":25292,"/size":111,"@id":"?DereferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339136,"/size":208,"@id":"?Dispatch@NDR_POINTER_QUEUE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":45204,"/size":470,"@id":"?EnumerateAndCallEachAddress@RPC_SERVER@@QEAAJW4AddressCallbackType@1@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690016,"/size":1504,"@id":"?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391468,"/size":284,"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887388,"/size":204,"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807828,"/size":45,"@id":"NdrXmitOrRepAsBufferSize$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840416,"/size":80,"@id":"NdrpAsyncClientExceptionHandling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":301248,"/size":144,"@id":"RpcImpersonateClient2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740888,"/size":70,"@id":"RpcMgmtEpEltInqNextA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424512,"/size":104,"@id":"RpcMgmtStopServerListening"}
+{"/cfg_edges":[],"/instructions":[],"/rva":29776,"/size":640,"@id":"RpcStringBindingComposeA"}

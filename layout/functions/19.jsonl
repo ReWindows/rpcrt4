@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":21840,"/size":429,"@id":"?Add@SID_CACHE@@QEAAJPEBGPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246688,"/size":138,"@id":"?BindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793344,"/size":48,"@id":"?BindingReset@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":294592,"/size":310,"@id":"?CleanupSystemHandles@LRPC_SYSTEM_HANDLE_DATA@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784396,"/size":404,"@id":"?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409208,"/size":38,"@id":"?EnableGCOnCounter@@YAJKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":349844,"/size":96,"@id":"?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727892,"/size":228,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719856,"/size":92,"@id":"I_RpcReallocPipeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":342896,"/size":480,"@id":"MesEncodeFixedBufferHandleCreate"}

@@ -1,0 +1,15 @@
+{"@id":"?AcquireCredentials@RPC_SERVER@@QEAAJKKPEAPEAVSECURITY_CREDENTIALS@@@Z","symbol_ids":["?AcquireCredentials@RPC_SERVER@@QEAAJKKPEAPEAVSECURITY_CREDENTIALS@@@Z","RPC_SERVER::AcquireCredentials"]}
+{"@id":"?AddRecursiveEntry@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@PEAU_RPC_CLIENT_INTERFACE@@@Z","symbol_ids":["?AddRecursiveEntry@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@PEAU_RPC_CLIENT_INTERFACE@@@Z"]}
+{"@id":"?AllocateExtendedErrorInfoRecord@@YAPEAUtagExtendedErrorInfo@@K@Z","symbol_ids":["?AllocateExtendedErrorInfoRecord@@YAPEAUtagExtendedErrorInfo@@K@Z","AllocateExtendedErrorInfoRecord"]}
+{"@id":"?DbgPrintUUID@@YAXPEAU_GUID@@@Z","symbol_ids":["?DbgPrintUUID@@YAXPEAU_GUID@@@Z"]}
+{"@id":"?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?I_RpcInitNdrImports@@YAXPEAPEBU_NDR_CALLBACK_ROUTINES_TABLE@@@Z","symbol_ids":["?I_RpcInitNdrImports@@YAXPEAPEBU_NDR_CALLBACK_ROUTINES_TABLE@@@Z","I_RpcInitNdrImports"]}
+{"@id":"?NdrUDTSimpeTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrUDTSimpeTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
+{"@id":"?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z","symbol_ids":["?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z"]}
+{"@id":"?RpcpCloneAndAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?RpcpCloneAndAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"]}
+{"@id":"?StringCharSearchWithEscape@@YAPEAGPEAGI@Z","symbol_ids":["?StringCharSearchWithEscape@@YAPEAGPEAGI@Z"]}
+{"@id":"?SwitchToTree@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAXXZ"]}
+{"@id":"?TransformLrpcEndpointToAlpcPortName@@YAJPEAGPEAPEAG@Z","symbol_ids":["?TransformLrpcEndpointToAlpcPortName@@YAJPEAGPEAPEAG@Z"]}
+{"@id":"NDRCContextMarshall","symbol_ids":["NDRCContextMarshall"]}
+{"@id":"RpcMgmtEpEltInqBegin","symbol_ids":["RpcMgmtEpEltInqBegin"]}
+{"@id":"__imp_load_freeaddrinfo","symbol_ids":["__imp_load_freeaddrinfo"]}

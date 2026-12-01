@@ -1,0 +1,12 @@
+{"@id":"?DestroyContextHandlesForInterface@OSF_ADDRESS@@UEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z","symbol_ids":["?DestroyContextHandlesForInterface@OSF_ADDRESS@@UEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"]}
+{"@id":"?FwRtEpAddOn@@YAXPEAT_FwCommandData@@@Z","symbol_ids":["?FwRtEpAddOn@@YAXPEAT_FwCommandData@@@Z"]}
+{"@id":"?GetNetworkAddress@OSF_BINDING_HANDLE@@UEAAQEAGXZ","symbol_ids":["?GetNetworkAddress@OSF_BINDING_HANDLE@@UEAAQEAGXZ"]}
+{"@id":"?NdrAsyncSend@@YAXPEAU_MIDL_STUB_MESSAGE@@H@Z","symbol_ids":["?NdrAsyncSend@@YAXPEAU_MIDL_STUB_MESSAGE@@H@Z","NdrAsyncSend"]}
+{"@id":"?NdrpPointerConvertInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpPointerConvertInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
+{"@id":"?ProcessNewAddressEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z","symbol_ids":["?ProcessNewAddressEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z","ProcessNewAddressEvent"]}
+{"@id":"?RpcpNormalizeSecurityDescriptor@@YAJPEAXKPEAPEAX@Z","symbol_ids":["?RpcpNormalizeSecurityDescriptor@@YAJPEAXKPEAPEAX@Z","RpcpNormalizeSecurityDescriptor"]}
+{"@id":"?SendNextCalls@LRPC_FAST_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z","symbol_ids":["?SendNextCalls@LRPC_FAST_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z","LRPC_FAST_CAUSAL_FLOW::SendNextCalls"]}
+{"@id":"?TransPostEvent@OSF_CCONNECTION@@QEAAJPEAX@Z","symbol_ids":["?TransPostEvent@OSF_CCONNECTION@@QEAAJPEAX@Z"]}
+{"@id":"NdrContextHandleMemorySize","symbol_ids":["NdrContextHandleMemorySize"]}
+{"@id":"NdrGetTypeFlags","symbol_ids":["NdrGetTypeFlags"]}
+{"@id":"RpcNetworkIsProtseqValidW","symbol_ids":["RpcNetworkIsProtseqValidW"]}

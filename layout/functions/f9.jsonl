@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":63760,"/size":76,"@id":"?Attach@CHeapAnsi@@QEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807984,"/size":1856,"@id":"?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729984,"/size":312,"@id":"?GetLengthOfPickledEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423848,"/size":89,"@id":"?HandleRumpMessage@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405528,"/size":40,"@id":"?IsStdCredsSecurityProvider@CLIENT_AUTH_INFO@@SAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":696620,"/size":132,"@id":"?ResetCallId@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887824,"/size":240,"@id":"I_RpcTransValidateOsfRpcHttpPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":183312,"/size":420,"@id":"NdrpServerMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":463265,"/size":18,"@id":"__imp_load_ValidatePrincipalName"}
