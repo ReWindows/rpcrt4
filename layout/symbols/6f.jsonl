@@ -1,6 +1,6 @@
 {"/rva":65252,"/size":136,"/vaddr":6442516196,"@id":"?Ndr64CorrelationPass@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":865696,"/size":16,"/vaddr":6443316640,"@id":"?Ndr64EmbeddedXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":833512,"/size":536,"/vaddr":6443284456,"@id":"?NdrpUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEEE@Z"}
+{"/rva":865744,"/size":16,"/vaddr":6443316688,"@id":"?Ndr64EmbeddedXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":833560,"/size":536,"/vaddr":6443284504,"@id":"?NdrpUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEEE@Z"}
 {"/rva":290680,"/size":0,"/vaddr":6442741624,"@id":"?RegisterInterface@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@PEAXIIIP6AJ22@Z2PEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/rva":924528,"/size":0,"/vaddr":6443375472,"@id":"?SyncNdr64Client@@3U_SYNTAX_DISPATCH_TABLE@@B"}
 {"/procedure_size":1742,"/rva":218144,"/size":1742,"/vaddr":6442669088,"@id":"LRPC_CCALL::FreeBuffer"}

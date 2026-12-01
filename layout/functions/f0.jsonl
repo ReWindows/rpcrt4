@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":240144,"/size":61,"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":437904,"/size":32,"@id":"I_RpcTransGetThreadEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428240,"/size":192,"@id":"McGenControlCallbackV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736080,"/size":80,"@id":"RpcCancelThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736128,"/size":80,"@id":"RpcCancelThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494480,"/size":32,"@id":"__imp_load_WSAGetLastError"}

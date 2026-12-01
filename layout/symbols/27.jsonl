@@ -4,7 +4,7 @@
 {"/rva":352240,"/size":144,"/vaddr":6442803184,"@id":"?CreateOsfBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z"}
 {"/rva":20256,"/size":0,"/vaddr":6442471200,"@id":"?Ndr64EmbeddedPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":430160,"/size":0,"/vaddr":6442881104,"@id":"?SafeAllocFreeProc@@YAXPEAX@Z"}
-{"/rva":697688,"/size":108,"/vaddr":6443148632,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
+{"/rva":697704,"/size":108,"/vaddr":6443148648,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
 {"/rva":277892,"/size":32,"/vaddr":6442728836,"@id":"?UnregisterForCancels@THREAD@@QEAAXXZ"}
 {"/rva":985056,"/size":0,"/vaddr":6443436000,"@id":"HV_GUID_LOOPBACK"}
 {"/procedure_size":69,"/rva":427172,"/size":69,"/vaddr":6442878116,"@id":"LRPC_SCROLLING_RECORD::LRPC_SCROLLING_RECORD"}

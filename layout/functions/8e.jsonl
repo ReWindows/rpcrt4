@@ -2,6 +2,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":418604,"/size":44,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":194896,"/size":136,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104944,"/size":68,"@id":"NdrFreeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":700960,"/size":48,"@id":"RpcMgmtWaitServerListen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700976,"/size":48,"@id":"RpcMgmtWaitServerListen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494224,"/size":32,"@id":"__imp_load_ntohs"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505104,"/size":52,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

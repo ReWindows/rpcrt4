@@ -21,7 +21,7 @@
 {"/procedure_size":1001,"/rva":305424,"/size":1001,"/vaddr":6442756368,"@id":"OSF_SCALL::SendNextFragment"}
 {"/procedure_size":273,"/rva":282144,"/size":273,"/vaddr":6442733088,"@id":"ParseAndCopyEndpointField"}
 {"/procedure_size":350,"/rva":290032,"/size":350,"/vaddr":6442740976,"@id":"RPC_SERVER::InquireBindings"}
-{"/rva":736080,"/size":80,"/vaddr":6443187024,"@id":"RpcCancelThreadEx"}
+{"/rva":736128,"/size":80,"/vaddr":6443187072,"@id":"RpcCancelThreadEx"}
 {"/rva":958304,"/size":0,"/vaddr":6443409248,"@id":"__imp_WinSqmIsOptedIn"}
 {"/rva":494480,"/size":32,"/vaddr":6442945424,"@id":"__imp_load_WSAGetLastError"}
 {"/rva":1143072,"/size":0,"/vaddr":6443594016,"@id":"__imp_setsockopt"}

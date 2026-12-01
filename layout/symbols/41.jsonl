@@ -1,4 +1,4 @@
-{"/rva":768400,"/size":152,"/vaddr":6443219344,"@id":"??1LRPC_SCALLBACK@@QEAA@XZ"}
+{"/rva":768448,"/size":152,"/vaddr":6443219392,"@id":"??1LRPC_SCALLBACK@@QEAA@XZ"}
 {"/rva":139216,"/size":0,"/vaddr":6442590160,"@id":"?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/rva":204976,"/size":0,"/vaddr":6442655920,"@id":"?CancelAsyncCall@LRPC_BASE_CCALL@@UEAAJH@Z"}
 {"/rva":186816,"/size":0,"/vaddr":6442637760,"@id":"?CleanupOrphanedCasaulFlowEntries@LRPC_BINDING_HANDLE@@AEAAXXZ"}
@@ -12,7 +12,7 @@
 {"/procedure_size":118,"/rva":441616,"/size":118,"/vaddr":6442892560,"@id":"NdrpCleanupClientOrphaning"}
 {"/procedure_size":345,"/rva":473888,"/size":345,"/vaddr":6442924832,"@id":"OSF_BINDING_HANDLE::BindingCopy"}
 {"/procedure_size":110,"/rva":344720,"/size":110,"/vaddr":6442795664,"@id":"OSF_BINDING_HANDLE::Unbind"}
-{"/rva":868160,"/size":32,"/vaddr":6443319104,"@id":"SafeAllocaAllocateFromHeap"}
+{"/rva":868208,"/size":32,"/vaddr":6443319152,"@id":"SafeAllocaAllocateFromHeap"}
 {"/procedure_size":24,"/rva":351892,"/size":24,"/vaddr":6442802836,"@id":"ValidatePacket"}
 {"/procedure_size":879,"/rva":452736,"/size":879,"/vaddr":6442903680,"@id":"WS_NewConnection"}
 {"/rva":959024,"/size":0,"/vaddr":6443409968,"@id":"__imp_NtAlpcDisconnectPort"}

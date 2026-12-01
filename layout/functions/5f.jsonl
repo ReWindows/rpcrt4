@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293900,"/size":490,"@id":"?CreateInterfaceGroup@RPC_SERVER@@QEAAJPEAURPC_INTERFACE_TEMPLATEW@@KPEAURPC_ENDPOINT_TEMPLATEW@@KKP6AXPEAX2K@Z2PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260984,"/size":108,"@id":"?FreeAllCausalFlows@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350932,"/size":41,"@id":"?IncrementCount@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501520,"/size":16,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501536,"/size":16,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366800,"/size":96,"@id":"?NMP_Initialize@@YAJPEAXPEAG1H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":867456,"/size":528,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867504,"/size":528,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59888,"/size":230,"@id":"?Ndr64ConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841744,"/size":171,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841760,"/size":171,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370648,"/size":199,"@id":"?OsfDeleteIdleConnections@OSF_CCONNECTION@@SAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379676,"/size":84,"@id":"?RPC_WSAStartup@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463404,"/size":417,"@id":"?SendRequestOrResponse@OSF_SCALL@@QEAAJPEAU_RPC_MESSAGE@@E@Z"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":363952,"/size":28,"@id":"?TransSecondarySize@OSF_ADDRESS@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419456,"/size":64,"@id":"CStdStubBuffer_Disconnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":396736,"/size":144,"@id":"MesEncodeDynBufferHandleCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":812752,"/size":128,"@id":"Ndr64DcomAsyncClientCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750848,"/size":240,"@id":"RpcBindingSetAuthInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837552,"/size":64,"@id":"RpcSmAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812800,"/size":128,"@id":"Ndr64DcomAsyncClientCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750896,"/size":240,"@id":"RpcBindingSetAuthInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837600,"/size":64,"@id":"RpcSmAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493168,"/size":128,"@id":"__tailMerge_ext_ms_win_rpc_ssl_l1_1_0_dll"}

@@ -2,8 +2,8 @@
 {"/rva":985136,"/size":0,"/vaddr":6443436080,"@id":"??_C@_04BOBIPDML@Bind?$AA@"}
 {"/rva":373264,"/size":48,"/vaddr":6442824208,"@id":"?COMMON_ResubmitListenCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/rva":372776,"/size":0,"/vaddr":6442823720,"@id":"?MirrorProtocolState@TransportProtocol@@AEAAXH@Z"}
-{"/rva":756316,"/size":152,"/vaddr":6443207260,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
-{"/rva":718464,"/size":244,"/vaddr":6443169408,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":756364,"/size":152,"/vaddr":6443207308,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
+{"/rva":718512,"/size":244,"/vaddr":6443169456,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":1086552,"/size":0,"/vaddr":6443537496,"@id":"?SyncPipeCallsReceived@@3KA"}
 {"/rva":1086640,"/size":0,"/vaddr":6443537584,"@id":"?g_SBSqmOptInKeyRead@@3HA"}
 {"/rva":1085232,"/size":0,"/vaddr":6443536176,"@id":"?g_SqmEnabled@@3HA"}

@@ -1,8 +1,8 @@
 {"/rva":967592,"/size":0,"/vaddr":6443418536,"@id":"??_C@_0CB@FAGACENF@I_RpcExtInitializeExtensionPoint@"}
 {"/rva":295944,"/size":0,"/vaddr":6442746888,"@id":"?DeactivateInterfaceGroupEndpoints@RPC_SERVER@@AEAAJPEAVRPCP_INTERFACE_GROUP@@HH@Z"}
-{"/rva":713984,"/size":32,"/vaddr":6443164928,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
-{"/rva":501856,"/size":0,"/vaddr":6442952800,"@id":"?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
-{"/rva":501808,"/size":0,"/vaddr":6442952752,"@id":"?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
+{"/rva":714032,"/size":32,"/vaddr":6443164976,"@id":"?FreeObject@OSF_CCALL@@UEAAXXZ"}
+{"/rva":501872,"/size":0,"/vaddr":6442952816,"@id":"?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/rva":501824,"/size":0,"/vaddr":6442952768,"@id":"?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":1085272,"/size":0,"/vaddr":6443536216,"@id":"?LrpcAssociations@@3PEAVHANDLE_TABLE@@EA"}
 {"/rva":6120,"/size":0,"/vaddr":6442457064,"@id":"?Ndr64pCompleteAsyncCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/rva":15636,"/size":0,"/vaddr":6442466580,"@id":"?Ndr64pMesProcEncodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KW4MIDL_ES_CODE@@PEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
@@ -14,9 +14,9 @@
 {"/procedure_size":246,"/rva":69356,"/size":246,"/vaddr":6442520300,"@id":"Ndr64pGetAllocateAllNodesContext"}
 {"/rva":488528,"/size":16,"/vaddr":6442939472,"@id":"NdrRpcSsDefaultFree"}
 {"/procedure_size":171,"/rva":376172,"/size":171,"/vaddr":6442827116,"@id":"RPC_THREAD_POOL::CreateAlpc"}
-{"/rva":736000,"/size":80,"/vaddr":6443186944,"@id":"RpcCancelThread"}
-{"/rva":748448,"/size":48,"/vaddr":6443199392,"@id":"RpcErrorGetNumberOfRecords"}
+{"/rva":736048,"/size":80,"/vaddr":6443186992,"@id":"RpcCancelThread"}
+{"/rva":748496,"/size":48,"/vaddr":6443199440,"@id":"RpcErrorGetNumberOfRecords"}
 {"/procedure_size":199,"/rva":455376,"/size":199,"/vaddr":6442906320,"@id":"WS_ClientBind"}
 {"/rva":1083400,"/size":0,"/vaddr":6443534344,"@id":"__hmod__IPHLPAPI_DLL"}
 {"/rva":959208,"/size":0,"/vaddr":6443410152,"@id":"__imp_wcsncpy_s"}
-{"/procedure_size":57,"/rva":840634,"/size":57,"/vaddr":6443291578,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":840650,"/size":57,"/vaddr":6443291594,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

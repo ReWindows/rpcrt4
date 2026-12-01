@@ -4,6 +4,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":426828,"/size":32,"@id":"?RpcpShouldFreeHandle@@YAHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505168,"/size":79,"@id":"DispatchToStubInCNoAvrf$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":897072,"/size":1424,"@id":"Ndr64pFreeParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804896,"/size":320,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804944,"/size":320,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494704,"/size":32,"@id":"__imp_load_htons"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502554,"/size":85,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}
