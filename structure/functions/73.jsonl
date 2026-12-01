@@ -1,6 +1,5 @@
 {"@id":"??1LRPC_CASSOCIATION@@UEAA@XZ","symbol_ids":["??1LRPC_CASSOCIATION@@UEAA@XZ","LRPC_CASSOCIATION::~LRPC_CASSOCIATION"]}
 {"@id":"??_ELRPC_SCALL_AVRF@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_SCALL_AVRF@@UEAAPEAXI@Z","??_GLRPC_SCALL_AVRF@@UEAAPEAXI@Z"]}
-{"@id":"??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z","symbol_ids":["??_G?$ThreadLocalStorage@PEAVThreadFailureCallbackHolder@details@wil@@@details_abi@wil@@QEAAPEAXI@Z"]}
 {"@id":"??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z","symbol_ids":["??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z"]}
 {"@id":"??_GOsfCCallSequence@@QEAAPEAXI@Z","symbol_ids":["??_GOsfCCallSequence@@QEAAPEAXI@Z"]}
 {"@id":"?FindActiveCall@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCALL@@_KW4tagActiveCallTypes@@@Z","symbol_ids":["?FindActiveCall@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCALL@@_KW4tagActiveCallTypes@@@Z","LRPC_SASSOCIATION::FindActiveCall"]}

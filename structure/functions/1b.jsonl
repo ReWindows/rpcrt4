@@ -1,9 +1,7 @@
-{"@id":"?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z","symbol_ids":["?<lambda_invoker_cdecl>@<lambda_152aa9d2a3a0648fa2fa7fcef514b376>@@CAXPEAX@Z"]}
 {"@id":"?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z","symbol_ids":["?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z","OSF_CCALL::EatAuthInfoFromPacket"]}
 {"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z","symbol_ids":["?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"]}
 {"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z","symbol_ids":["?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z","NdrCheckAsyncPipeStatus"]}
 {"@id":"?RpcpShouldFreeHandle@@YAHKK@Z","symbol_ids":["?RpcpShouldFreeHandle@@YAHKK@Z"]}
-{"@id":"?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z","symbol_ids":["?wil_details_WriteSRUMWnfUsageBuffer@@YAJPEAV?$heap_vector@Uwil_details_FeatureUsageSRUM@@@details_abi@wil@@@Z"]}
 {"@id":"DispatchToStubInCNoAvrf$filt$0","symbol_ids":["DispatchToStubInCNoAvrf$filt$0"]}
 {"@id":"Ndr64pFreeParams","symbol_ids":["Ndr64pFreeParams"]}
 {"@id":"NdrConformantVaryingStructBufferSize","symbol_ids":["NdrConformantVaryingStructBufferSize"]}
