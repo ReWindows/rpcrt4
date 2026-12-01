@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":353312,"/size":64,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771596,"/size":52,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353296,"/size":64,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771548,"/size":52,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271076,"/size":172,"@id":"?GetMaxRpcSize@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706832,"/size":224,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383820,"/size":455,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":666812,"/size":380,"@id":"McTemplateU0jqqzzzqqq"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706784,"/size":224,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383804,"/size":455,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":666764,"/size":380,"@id":"McTemplateU0jqqzzzqqq"}
 {"/cfg_edges":[],"/instructions":[],"/rva":884160,"/size":16,"@id":"Ndr64pClientExceptionHandling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819216,"/size":96,"@id":"NdrUserMarshalSimpleTypeConvert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":479956,"/size":18,"@id":"__imp_load_closesocket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819168,"/size":96,"@id":"NdrUserMarshalSimpleTypeConvert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479940,"/size":18,"@id":"__imp_load_closesocket"}

@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":264300,"/size":372,"@id":"??0RPC_SERVER@@QEAA@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301076,"/size":25,"@id":"??1CStackAnsi@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287208,"/size":387,"@id":"?FreeCCall@OSF_CCALL@@QEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396208,"/size":152,"@id":"?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":473852,"/size":182,"@id":"?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396192,"/size":152,"@id":"?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473836,"/size":182,"@id":"?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":83440,"/size":386,"@id":"?Ndr64UnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215504,"/size":44,"@id":"?Next@SIMPLE_DICT@@QEAAPEAXAEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":397384,"/size":261,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397368,"/size":261,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14796,"/size":164,"@id":"?QueueIOCompletion@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250468,"/size":39,"@id":"?SetSendBufferSizeIfNecessary@OSF_CCALL@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676880,"/size":96,"@id":"RpcBindingReset"}
-{"/cfg_edges":[],"/instructions":[],"/rva":481060,"/size":44,"@id":"_DllMainCRTStartupForGS2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676832,"/size":96,"@id":"RpcBindingReset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481044,"/size":44,"@id":"_DllMainCRTStartupForGS2"}
