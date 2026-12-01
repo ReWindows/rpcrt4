@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":792316,"/size":301,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434580,"/size":69,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792060,"/size":301,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433844,"/size":69,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78048,"/size":96,"@id":"??0SCALL@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483980,"/size":44,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401712,"/size":108,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797136,"/size":256,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754540,"/size":268,"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688224,"/size":572,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411728,"/size":256,"@id":"I_RpcBindingInqTransportType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483244,"/size":44,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400976,"/size":108,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796880,"/size":256,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688256,"/size":576,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410992,"/size":256,"@id":"I_RpcBindingInqTransportType"}
