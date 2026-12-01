@@ -11,7 +11,7 @@
 {"/rva":213528,"/size":0,"/vaddr":6442664472,"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/rva":204424,"/size":0,"/vaddr":6442655368,"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ"}
 {"/procedure_size":234,"/rva":121824,"/size":234,"/vaddr":6442572768,"@id":"CALL::FreeReservedNotificationInfo"}
-{"/rva":702928,"/size":96,"/vaddr":6443153872,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
+{"/rva":703200,"/size":96,"/vaddr":6443154144,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
 {"/procedure_size":77,"/rva":12273,"/size":77,"/vaddr":6442463217,"@id":"NdrAsyncServerCall$filt$1"}
 {"/rva":397440,"/size":48,"/vaddr":6442848384,"@id":"NdrpProxySendReceive"}
 {"/procedure_size":55,"/rva":218120,"/size":55,"/vaddr":6442669064,"@id":"OSF_SCONNECTION::TransQueryClientProcess"}

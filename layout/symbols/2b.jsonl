@@ -1,5 +1,5 @@
 {"/rva":377816,"/size":0,"/vaddr":6442828760,"@id":"??1THREAD@@QEAA@XZ"}
-{"/rva":773360,"/size":40,"/vaddr":6443224304,"@id":"??_GLRPC_SCALLBACK@@QEAAPEAXI@Z"}
+{"/rva":773376,"/size":40,"/vaddr":6443224320,"@id":"??_GLRPC_SCALLBACK@@QEAAPEAXI@Z"}
 {"/rva":225632,"/size":56,"/vaddr":6442676576,"@id":"??_GOSF_SCONNECTION@@UEAAPEAXI@Z"}
 {"/rva":224560,"/size":0,"/vaddr":6442675504,"@id":"?Abort@NMP_CONNECTION@@UEAAJXZ"}
 {"/rva":324872,"/size":0,"/vaddr":6442775816,"@id":"?ActuallyDoBinding@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@HKPEAPEAVOSF_BINDING@@PEAHPEAW4FAILURE_COUNT_STATE@@@Z"}
@@ -7,11 +7,11 @@
 {"/rva":450680,"/size":0,"/vaddr":6442901624,"@id":"?FindIdleConnection@OSF_CASSOCIATION@@QEAAPEAVOSF_CCONNECTION@@XZ"}
 {"/rva":48416,"/size":0,"/vaddr":6442499360,"@id":"?Ndr64UnionMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":721944,"/size":120,"/vaddr":6443172888,"@id":"?ResolveEndpointWithEpMapper@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/rva":794560,"/size":80,"/vaddr":6443245504,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":727664,"/size":52,"/vaddr":6443178608,"@id":"?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"}
+{"/rva":794576,"/size":80,"/vaddr":6443245520,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":727680,"/size":52,"/vaddr":6443178624,"@id":"?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"}
 {"/procedure_size":76,"/rva":335272,"/size":76,"/vaddr":6442786216,"@id":"CSECURITY_CONTEXT::Unlock"}
 {"/rva":977008,"/size":0,"/vaddr":6443427952,"@id":"RpcLegacyEvents"}
 {"/rva":248816,"/size":112,"/vaddr":6442699760,"@id":"RpcServerRegisterAuthInfoW"}
-{"/rva":806016,"/size":48,"/vaddr":6443256960,"@id":"RpcpBaseFormatTimeOut"}
+{"/rva":806032,"/size":48,"/vaddr":6443256976,"@id":"RpcpBaseFormatTimeOut"}
 {"/rva":1098940,"/size":0,"/vaddr":6443549884,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUwytoryUwzbglmzUlyquivUznwGEUkivxlnkOlyq@RpcDbg"}
 {"/rva":481873,"/size":18,"/vaddr":6442932817,"@id":"__imp_load_SeciAllocateAndSetIPAddress"}

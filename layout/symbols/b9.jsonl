@@ -1,5 +1,5 @@
 {"/rva":984208,"/size":0,"/vaddr":6443435152,"@id":"??_C@_1BO@NICHNMAK@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAe?$AAp?$AAm?$AAa?$AAp?$AAp?$AAe?$AAr?$AA?$AA@"}
-{"/rva":706496,"/size":32,"/vaddr":6443157440,"@id":"?AsyncSend@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":706768,"/size":32,"/vaddr":6443157712,"@id":"?AsyncSend@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":440288,"/size":168,"/vaddr":6442891232,"@id":"?ExtendSection@CellSection@@AEAAJPEAVCellHeap@@@Z"}
 {"/rva":431504,"/size":48,"/vaddr":6442882448,"@id":"?HandleAsyncSendFailure@LRPC_CCALL@@UEAAJJH@Z"}
 {"/rva":222380,"/size":0,"/vaddr":6442673324,"@id":"?NMP_AbortHelper@@YAJPEAXH@Z"}
@@ -10,7 +10,7 @@
 {"/rva":254320,"/size":0,"/vaddr":6442705264,"@id":"?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z"}
 {"/rva":262784,"/size":384,"/vaddr":6442713728,"@id":"NDRSContextMarshall2"}
 {"/rva":300976,"/size":1200,"/vaddr":6442751920,"@id":"NdrComplexStructFree"}
-{"/rva":836000,"/size":252,"/vaddr":6443286944,"@id":"NdrXmitOrRepAsMemorySize"}
-{"/procedure_size":240,"/rva":847696,"/size":240,"/vaddr":6443298640,"@id":"NdrpDisableAllocate"}
+{"/rva":836016,"/size":252,"/vaddr":6443286960,"@id":"NdrXmitOrRepAsMemorySize"}
+{"/procedure_size":240,"/rva":847712,"/size":240,"/vaddr":6443298656,"@id":"NdrpDisableAllocate"}
 {"/rva":966120,"/size":0,"/vaddr":6443417064,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/rva":967256,"/size":0,"/vaddr":6443418200,"@id":"__imp_NtAlpcAcceptConnectPort"}

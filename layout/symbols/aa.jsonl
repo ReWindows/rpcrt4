@@ -11,9 +11,9 @@
 {"/procedure_size":341,"/rva":247168,"/size":341,"/vaddr":6442698112,"@id":"GetCurrentUserSid"}
 {"/rva":347376,"/size":172,"/vaddr":6442798320,"@id":"I_RpcSendReceive"}
 {"/rva":432320,"/size":0,"/vaddr":6442883264,"@id":"I_RpcTransDatagramAllocate"}
-{"/rva":827984,"/size":224,"/vaddr":6443278928,"@id":"NdrMesSimpleTypeEncode"}
+{"/rva":828000,"/size":224,"/vaddr":6443278944,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":310176,"/size":232,"/vaddr":6442761120,"@id":"NdrMesTypeAlignSize"}
 {"/procedure_size":1185,"/rva":187832,"/size":1185,"/vaddr":6442638776,"@id":"OSF_SCONNECTION::ProcessReceiveComplete"}
 {"/rva":1155080,"/size":0,"/vaddr":6443606024,"@id":"__imp_GetUnicastIpAddressTable"}
 {"/rva":965400,"/size":0,"/vaddr":6443416344,"@id":"__imp_InterlockedPushEntrySList"}
-{"/rva":489343,"/size":12,"/vaddr":6442940287,"@id":"memcpy"}
+{"/rva":489615,"/size":12,"/vaddr":6442940559,"@id":"memcpy"}

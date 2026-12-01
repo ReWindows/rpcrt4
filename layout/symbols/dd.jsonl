@@ -4,10 +4,10 @@
 {"/rva":995584,"/size":0,"/vaddr":6443446528,"@id":"??_C@_0M@NMCAKEBO@?$CINull?5Uuid?$CJ?$AA@"}
 {"/rva":991488,"/size":0,"/vaddr":6443442432,"@id":"??_C@_1CC@MDEIIGAJ@?$AAU?$AAs?$AAe?$AAI?$AAn?$AAt?$AAe?$AAr?$AAn?$AAe?$AAt?$AAP?$AAo?$AAr?$AAt?$AAs?$AA?$AA@"}
 {"/rva":182336,"/size":0,"/vaddr":6442633280,"@id":"??_ELRPC_CASSOCIATION@@UEAAPEAXI@Z"}
-{"/rva":787824,"/size":324,"/vaddr":6443238768,"@id":"?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":787840,"/size":324,"/vaddr":6443238784,"@id":"?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":434048,"/size":16,"/vaddr":6442884992,"@id":"?GetRpcVerifierSettings@@YAPEAU_tRpcVerifierSettings@@XZ"}
 {"/rva":92656,"/size":0,"/vaddr":6442543600,"@id":"?NdrpValidateCorrelatedValue@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE_JH@Z"}
-{"/rva":779600,"/size":176,"/vaddr":6443230544,"@id":"?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
+{"/rva":779616,"/size":176,"/vaddr":6443230560,"@id":"?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
 {"/rva":455984,"/size":0,"/vaddr":6442906928,"@id":"?Send@WS_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":456032,"/size":0,"/vaddr":6442906976,"@id":"?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":433424,"/size":0,"/vaddr":6442884368,"@id":"FreeContextBuffer"}
@@ -17,7 +17,7 @@
 {"/procedure_size":164,"/rva":369456,"/size":164,"/vaddr":6442820400,"@id":"Ndr64VaryingArrayBufferSize"}
 {"/rva":414944,"/size":64,"/vaddr":6442865888,"@id":"NdrByteCountPointerFree"}
 {"/procedure_size":273,"/rva":98016,"/size":273,"/vaddr":6442548960,"@id":"NdrSafeAllocate"}
-{"/rva":820944,"/size":112,"/vaddr":6443271888,"@id":"NdrServerContextUnmarshall"}
+{"/rva":820960,"/size":112,"/vaddr":6443271904,"@id":"NdrServerContextUnmarshall"}
 {"/procedure_size":283,"/rva":396548,"/size":283,"/vaddr":6442847492,"@id":"NdrpAllocPicklingBuffer"}
 {"/procedure_size":499,"/rva":214400,"/size":499,"/vaddr":6442665344,"@id":"OSF_CASSOCIATION::UnBind"}
 {"/procedure_size":200,"/rva":449696,"/size":200,"/vaddr":6442900640,"@id":"OSF_SCALL::InquireAuthClient"}

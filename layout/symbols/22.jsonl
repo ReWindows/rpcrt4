@@ -1,9 +1,9 @@
-{"/rva":682944,"/size":276,"/vaddr":6443133888,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
+{"/rva":683216,"/size":276,"/vaddr":6443134160,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
 {"/rva":910196,"/size":0,"/vaddr":6443361140,"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"}
-{"/rva":837200,"/size":160,"/vaddr":6443288144,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":839024,"/size":208,"/vaddr":6443289968,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":837216,"/size":160,"/vaddr":6443288160,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":839040,"/size":208,"/vaddr":6443289984,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":414660,"/size":0,"/vaddr":6442865604,"@id":"?NdrMesTypeFree@@YAXPEAXPEBU_MIDL_STUB_DESC@@PEBE0@Z"}
-{"/rva":839712,"/size":48,"/vaddr":6443290656,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":839728,"/size":48,"/vaddr":6443290672,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":433728,"/size":48,"/vaddr":6442884672,"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":171312,"/size":0,"/vaddr":6442622256,"@id":"?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":110672,"/size":0,"/vaddr":6442561616,"@id":"?ParseAndCopyEndpointField@@YAJPEAPEAGPEAG@Z"}
@@ -17,4 +17,4 @@
 {"/procedure_size":882,"/rva":196512,"/size":882,"/vaddr":6442647456,"@id":"RPC_INTERFACE::DispatchToStubWithObject"}
 {"/rva":965504,"/size":0,"/vaddr":6443416448,"@id":"__imp_FormatMessageW"}
 {"/rva":967208,"/size":0,"/vaddr":6443418152,"@id":"__imp_RtlCheckForOrphanedCriticalSections"}
-{"/procedure_size":85,"/rva":817657,"/size":85,"/vaddr":6443268601,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}
+{"/procedure_size":85,"/rva":817673,"/size":85,"/vaddr":6443268617,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}
