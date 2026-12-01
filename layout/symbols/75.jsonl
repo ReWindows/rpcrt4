@@ -8,5 +8,5 @@
 {"/rva":54328,"/size":136,"/vaddr":6442505272,"@id":"?RemoveCredentialsFromCache@@YAJK@Z"}
 {"/rva":747688,"/size":264,"/vaddr":6443198632,"@id":"?TrimEEInfoToLengthByRemovingStrings@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
 {"/rva":752336,"/size":32,"/vaddr":6443203280,"@id":"I_UuidCreate"}
-{"/rva":1056276,"/size":0,"/vaddr":6443507220,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcryptPrimitives_dll"}
+{"/rva":1056284,"/size":0,"/vaddr":6443507228,"@id":"__DELAY_IMPORT_DESCRIPTOR_bcryptPrimitives_dll"}
 {"/rva":1151392,"/size":0,"/vaddr":6443602336,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLA"}

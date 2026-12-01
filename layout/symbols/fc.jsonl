@@ -23,6 +23,6 @@
 {"/rva":429052,"/size":736,"/vaddr":6442879996,"@id":"RpcpEpUnregister"}
 {"/rva":867040,"/size":96,"/vaddr":6443317984,"@id":"RpcpExtFreeExtensions"}
 {"/rva":117664,"/size":392,"/vaddr":6442568608,"@id":"TowerConstruct"}
-{"/rva":1077828,"/size":0,"/vaddr":6443528772,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
+{"/rva":1077844,"/size":0,"/vaddr":6443528788,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-1"}
 {"/rva":966272,"/size":0,"/vaddr":6443417216,"@id":"__imp_GetSecurityDescriptorControl"}
 {"/rva":967568,"/size":0,"/vaddr":6443418512,"@id":"__imp_NtAllocateReserveObject"}

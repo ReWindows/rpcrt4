@@ -10,7 +10,7 @@
 {"/procedure_size":1673,"/rva":364304,"/size":1673,"/vaddr":6442815248,"@id":"RPC_INTERFACE::DispatchToStubWorker"}
 {"/rva":748768,"/size":414,"/vaddr":6443199712,"@id":"RpcErrorSaveErrorInfo"}
 {"/rva":837264,"/size":16,"/vaddr":6443288208,"@id":"RpcSsFree"}
-{"/rva":1077968,"/size":0,"/vaddr":6443528912,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
+{"/rva":1077984,"/size":0,"/vaddr":6443528928,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":967176,"/size":0,"/vaddr":6443418120,"@id":"__imp_NtAlpcDeleteSectionView"}
 {"/rva":967656,"/size":0,"/vaddr":6443418600,"@id":"__imp_RtlUnicodeStringToAnsiString"}
 {"/rva":967320,"/size":0,"/vaddr":6443418264,"@id":"__imp___chkstk"}

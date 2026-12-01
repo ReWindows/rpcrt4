@@ -16,4 +16,4 @@
 {"/procedure_size":139,"/rva":51852,"/size":139,"/vaddr":6442502796,"@id":"NdrpReadPicklingBuffer"}
 {"/rva":754800,"/size":32,"/vaddr":6443205744,"@id":"RpcMgmtSetAuthorizationFn"}
 {"/procedure_size":82,"/rva":461364,"/size":82,"/vaddr":6442912308,"@id":"SSECURITY_CONTEXT::SSECURITY_CONTEXT"}
-{"/rva":1056084,"/size":0,"/vaddr":6443507028,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_1_dll"}
+{"/rva":1056092,"/size":0,"/vaddr":6443507036,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_1_dll"}

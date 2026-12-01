@@ -21,4 +21,4 @@
 {"/rva":703328,"/size":80,"/vaddr":6443154272,"@id":"RpcServerInterfaceGroupInqBindings"}
 {"/rva":966464,"/size":0,"/vaddr":6443417408,"@id":"__imp_RtlInitializeBitMap"}
 {"/rva":967448,"/size":0,"/vaddr":6443418392,"@id":"__imp_TpAlpcRegisterCompletionList"}
-{"/rva":1058432,"/size":0,"/vaddr":6443509376,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1058440,"/size":0,"/vaddr":6443509384,"@id":"ext-ms-win-core-winrt-remote-l1-1-0_NULL_THUNK_DATA_DLB"}

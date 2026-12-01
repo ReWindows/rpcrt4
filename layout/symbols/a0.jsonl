@@ -12,7 +12,7 @@
 {"/procedure_size":70,"/rva":497323,"/size":70,"/vaddr":6442948267,"@id":"RegisterEntries$filt$1"}
 {"/rva":837024,"/size":32,"/vaddr":6443287968,"@id":"RpcSmSetThreadHandle"}
 {"/rva":985568,"/size":0,"/vaddr":6443436512,"@id":"SimpleTypeBufferSize"}
-{"/rva":1078228,"/size":0,"/vaddr":6443529172,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
+{"/rva":1078244,"/size":0,"/vaddr":6443529188,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
 {"/rva":965960,"/size":0,"/vaddr":6443416904,"@id":"__imp_ReleaseSRWLockExclusive"}
 {"/rva":965504,"/size":0,"/vaddr":6443416448,"@id":"__imp_VirtualAlloc"}
 {"/rva":483856,"/size":32,"/vaddr":6442934800,"@id":"__imp_load_GetEndPointMapperCrossVmPipeNamespace"}

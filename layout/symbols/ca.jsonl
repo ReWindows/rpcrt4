@@ -12,5 +12,5 @@
 {"/rva":429788,"/size":232,"/vaddr":6442880732,"@id":"RegisterRpcEndpointsA"}
 {"/rva":965400,"/size":0,"/vaddr":6443416344,"@id":"__imp_LoadLibraryExW"}
 {"/rva":966544,"/size":0,"/vaddr":6443417488,"@id":"__imp_NtWaitForSingleObject"}
-{"/rva":1058880,"/size":0,"/vaddr":6443509824,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLB"}
+{"/rva":1058888,"/size":0,"/vaddr":6443509832,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLB"}
 {"/rva":965512,"/size":0,"/vaddr":6443416456,"@id":"api-ms-win-core-memory-l1-1-2_NULL_THUNK_DATA"}

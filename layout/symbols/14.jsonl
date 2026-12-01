@@ -15,7 +15,7 @@
 {"/rva":87824,"/size":32,"/vaddr":6442538768,"@id":"I_RpcServerDisableExceptionFilter"}
 {"/procedure_size":42,"/rva":343792,"/size":42,"/vaddr":6442794736,"@id":"LRPC_ADDRESS::CleanupCachedSections"}
 {"/procedure_size":178,"/rva":246992,"/size":178,"/vaddr":6442697936,"@id":"LRPC_BASE_CCALL::HandleReply"}
-{"/procedure_size":253,"/rva":217156,"/size":253,"/vaddr":6442668100,"@id":"LRPC_CASSOCIATION::AlpcCancelMessage"}
+{"/procedure_size":253,"/rva":217160,"/size":253,"/vaddr":6442668104,"@id":"LRPC_CASSOCIATION::AlpcCancelMessage"}
 {"/procedure_size":115,"/rva":221604,"/size":115,"/vaddr":6442672548,"@id":"LRPC_CASSOCIATION::HandleConnectionClose"}
 {"/procedure_size":365,"/rva":312864,"/size":365,"/vaddr":6442763808,"@id":"LRPC_FAST_BINDING_HANDLE::AllocateCall"}
 {"/rva":5408,"/size":44,"/vaddr":6442456352,"@id":"NdrClientCall2"}

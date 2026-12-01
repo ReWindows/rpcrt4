@@ -11,5 +11,5 @@
 {"/procedure_size":312,"/rva":302608,"/size":312,"/vaddr":6442753552,"@id":"DCE_BINDING::~DCE_BINDING"}
 {"/rva":190224,"/size":2064,"/vaddr":6442641168,"@id":"NdrpClientUnMarshal"}
 {"/rva":47088,"/size":48,"/vaddr":6442498032,"@id":"NdrpProxyGetBuffer"}
-{"/rva":1078208,"/size":0,"/vaddr":6443529152,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
+{"/rva":1078224,"/size":0,"/vaddr":6443529168,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-legacy-l1-1-0"}
 {"/rva":965704,"/size":0,"/vaddr":6443416648,"@id":"__imp_OpenProcessToken"}

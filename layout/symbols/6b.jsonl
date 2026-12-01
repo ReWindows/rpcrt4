@@ -12,5 +12,5 @@
 {"/procedure_size":101,"/rva":342944,"/size":101,"/vaddr":6442793888,"@id":"LRPC_ADDRESS::PrepareDeactivateAddress"}
 {"/rva":21680,"/size":240,"/vaddr":6442472624,"@id":"NdrConformantStructBufferSize"}
 {"/rva":426992,"/size":224,"/vaddr":6442877936,"@id":"OsfTowerExplode"}
-{"/rva":1077948,"/size":0,"/vaddr":6443528892,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":1077964,"/size":0,"/vaddr":6443528908,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
 {"/rva":80880,"/size":96,"/vaddr":6442531824,"@id":"rpc_mgmt_is_server_listening"}

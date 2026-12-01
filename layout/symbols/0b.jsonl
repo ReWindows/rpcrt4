@@ -20,7 +20,7 @@
 {"/rva":439840,"/size":48,"/vaddr":6442890784,"@id":"RpcBindingInqAuthClientA"}
 {"/rva":311600,"/size":144,"/vaddr":6442762544,"@id":"RpcBindingSetOption"}
 {"/rva":472992,"/size":96,"/vaddr":6442923936,"@id":"RpcMgmtInqServerPrincNameA"}
-{"/rva":1077888,"/size":0,"/vaddr":6443528832,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
+{"/rva":1077904,"/size":0,"/vaddr":6443528848,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-2-0"}
 {"/rva":965368,"/size":0,"/vaddr":6443416312,"@id":"__imp_QueryDepthSList"}
 {"/rva":485488,"/size":32,"/vaddr":6442936432,"@id":"__imp_load_WSASocketW"}
 {"/rva":492428,"/size":12,"/vaddr":6442943372,"@id":"memset"}

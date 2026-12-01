@@ -11,4 +11,4 @@
 {"/rva":49360,"/size":336,"/vaddr":6442500304,"@id":"NdrMesTypeAlignSize3"}
 {"/rva":41376,"/size":56,"/vaddr":6442492320,"@id":"NdrOleFree"}
 {"/procedure_size":119,"/rva":384432,"/size":119,"/vaddr":6442835376,"@id":"OSF_SCONNECTION::AbortConnection"}
-{"/rva":1077928,"/size":0,"/vaddr":6443528872,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}
+{"/rva":1077944,"/size":0,"/vaddr":6443528888,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-1"}

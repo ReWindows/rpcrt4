@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":331592,"/size":84,"@id":"?AllocateReservedNotificationInfoIfNecessary@CALL@@IEAAJW4_RPC_ASYNC_EVENT@@W4_RPC_NOTIFICATION_TYPES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352724,"/size":65,"@id":"?AlpcFreeSection@LRPC_ADDRESS@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":217416,"/size":100,"@id":"?AlpcFreeSectionAndView@LRPC_CASSOCIATION@@QEAAX_KPEAX1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217420,"/size":100,"@id":"?AlpcFreeSectionAndView@LRPC_CASSOCIATION@@QEAAX_KPEAX1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264496,"/size":255,"@id":"?HandleReinitSecurityAttributes@LRPC_CCALL@@EEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102300,"/size":387,"@id":"?InitializeRpcAllocator@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71064,"/size":163,"@id":"?LoadFirewallExtensionIfNecessary@@YAJXZ"}

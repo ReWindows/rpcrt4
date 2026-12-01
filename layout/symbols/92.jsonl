@@ -8,7 +8,7 @@
 {"/rva":327348,"/size":72,"/vaddr":6442778292,"@id":"?SetObjectUuid@BINDING_HANDLE@@QEAAXPEAVRPC_UUID@@@Z"}
 {"/rva":300668,"/size":0,"/vaddr":6442751612,"@id":"?StringBindingCompose@DCE_BINDING@@QEAAPEAGPEAVRPC_UUID@@H@Z"}
 {"/procedure_size":194,"/rva":447456,"/size":194,"/vaddr":6442898400,"@id":"GenerateSectionName"}
-{"/rva":707568,"/size":32,"/vaddr":6443158512,"@id":"I_RpcTurnOnEEInfoPropagation"}
+{"/rva":707488,"/size":32,"/vaddr":6443158432,"@id":"I_RpcTurnOnEEInfoPropagation"}
 {"/procedure_size":119,"/rva":319456,"/size":119,"/vaddr":6442770400,"@id":"LRPC_BASE_BINDING_HANDLE::ResolveEndpointComplete"}
 {"/procedure_size":272,"/rva":243664,"/size":272,"/vaddr":6442694608,"@id":"LRPC_BASE_CCALL::CancelCall"}
 {"/procedure_size":364,"/rva":239624,"/size":364,"/vaddr":6442690568,"@id":"LRPC_SCALL::LRPC_SCALL"}
