@@ -1,6 +1,6 @@
 {"/rva":959504,"/size":0,"/vaddr":6443410448,"@id":"??_7LRPC_SCALL_AVRF@@6B@"}
 {"/rva":985280,"/size":0,"/vaddr":6443436224,"@id":"??_C@_1CI@DMDKHNIO@?$AAA?$AAl?$AAg?$AAo?$AAr?$AAi?$AAt?$AAh?$AAm?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa?$AAt?$AAi?$AAo?$AAn?$AA?$AA@"}
-{"/rva":449764,"/size":0,"/vaddr":6442900708,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
+{"/rva":449768,"/size":0,"/vaddr":6442900712,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
 {"/rva":795456,"/size":112,"/vaddr":6443246400,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
 {"/rva":731856,"/size":64,"/vaddr":6443182800,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":436624,"/size":16,"/vaddr":6442887568,"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}

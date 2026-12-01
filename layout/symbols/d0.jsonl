@@ -11,7 +11,7 @@
 {"/rva":120620,"/size":0,"/vaddr":6442571564,"@id":"?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z"}
 {"/rva":341672,"/size":0,"/vaddr":6442792616,"@id":"?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ"}
 {"/procedure_size":829,"/rva":463424,"/size":829,"/vaddr":6442914368,"@id":"BINDING_HANDLE::SetAuthInformation"}
-{"/procedure_size":216,"/rva":449424,"/size":216,"/vaddr":6442900368,"@id":"CellHeap::SectionCreatedNotify"}
+{"/procedure_size":216,"/rva":449428,"/size":216,"/vaddr":6442900372,"@id":"CellHeap::SectionCreatedNotify"}
 {"/procedure_size":542,"/rva":263376,"/size":542,"/vaddr":6442714320,"@id":"LRPC_CCALL::HandleReply"}
 {"/procedure_size":224,"/rva":231168,"/size":224,"/vaddr":6442682112,"@id":"LRPC_SCALL::ReplyWithLargeData"}
 {"/procedure_size":54,"/rva":386608,"/size":54,"/vaddr":6442837552,"@id":"NMP_ConnectionImpersonateClient"}

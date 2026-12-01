@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":768236,"/size":80,"@id":"??0LRPC_CCALLBACK@@QEAA@PEAJPEAVLRPC_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488640,"/size":56,"@id":"??_GLRPC_C_IN_OUT_PIPE@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":449236,"/size":182,"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449240,"/size":182,"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493248,"/size":16,"@id":"?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28176,"/size":167,"@id":"?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491120,"/size":184,"@id":"?Ndr64pCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
