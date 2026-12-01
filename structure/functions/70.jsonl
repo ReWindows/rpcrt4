@@ -3,7 +3,6 @@
 {"@id":"?FwRtUpdateIfDictCopy@@YAXXZ","symbol_ids":["?FwRtUpdateIfDictCopy@@YAXXZ"]}
 {"@id":"?GetAuthenticationService@BINDING_HANDLE@@QEAAKXZ","symbol_ids":["?GetAuthenticationService@BINDING_HANDLE@@QEAAKXZ"]}
 {"@id":"?GlobalMutexRequest@@YAXXZ","symbol_ids":["?GlobalMutexRequest@@YAXXZ","GlobalMutexRequestExternal"]}
-{"@id":"?IsSyncCall@OSF_SCALL@@UEAAHXZ","symbol_ids":["?IsSyncCall@OSF_SCALL@@UEAAHXZ"]}
 {"@id":"?RpcpAlpcpGetHeaderSize@@YAKK@Z","symbol_ids":["?RpcpAlpcpGetHeaderSize@@YAKK@Z"]}
 {"@id":"I_RpcSetDCOMAppId","symbol_ids":["I_RpcSetDCOMAppId"]}
 {"@id":"NdrMesTypeEncode2$fin$0","symbol_ids":["NdrMesTypeEncode2$fin$0"]}
