@@ -9,6 +9,5 @@
 {"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z","symbol_ids":["?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"]}
 {"@id":"I_RpcDeleteMutex","symbol_ids":["I_RpcDeleteMutex"]}
 {"@id":"InitializeEPMapperClient","symbol_ids":["InitializeEPMapperClient"]}
-{"@id":"Ndr64pPointerLayoutUnmarshallCallback","symbol_ids":["Ndr64pPointerLayoutUnmarshallCallback"]}
 {"@id":"NdrConformantStructFree","symbol_ids":["NdrConformantStructFree"]}
 {"@id":"NdrMesSimpleTypeDecodeAll","symbol_ids":["NdrMesSimpleTypeDecodeAll"]}
