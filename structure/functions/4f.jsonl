@@ -7,6 +7,7 @@
 {"@id":"?RpcpPurgeAndSetEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?RpcpPurgeAndSetEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z","RpcpPurgeAndSetEEInfo"]}
 {"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z","symbol_ids":["?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z","CellHeap::SectionCreatedNotify"]}
 {"@id":"?SqmCallRecvNdr@@YAXHH@Z","symbol_ids":["?SqmCallRecvNdr@@YAXHH@Z"]}
+{"@id":"Feature_Servicing_WfpRpcFiltersAuthIssue__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_WfpRpcFiltersAuthIssue__private_IsEnabledDeviceUsage"]}
 {"@id":"NdrDllGetClassObject","symbol_ids":["NdrDllGetClassObject"]}
 {"@id":"NdrServerCall2","symbol_ids":["NdrServerCall2"]}
 {"@id":"NdrpInitArrayInfo","symbol_ids":["NdrpInitArrayInfo"]}

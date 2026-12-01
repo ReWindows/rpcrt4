@@ -9,4 +9,3 @@
 {"@id":"?RpcFreeBuffer@@YAXPEAX@Z","symbol_ids":["?RpcFreeBuffer@@YAXPEAX@Z","I_RpcBCacheFree"]}
 {"@id":"NdrOleAllocate","symbol_ids":["NdrOleAllocate"]}
 {"@id":"RpcServerUseProtseqIfW","symbol_ids":["RpcServerUseProtseqIfW"]}
-{"@id":"_purecall","symbol_ids":["_purecall"]}

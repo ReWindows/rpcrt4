@@ -10,4 +10,3 @@
 {"@id":"RpcSsAllocate","symbol_ids":["RpcSsAllocate"]}
 {"@id":"RpcSsGetThreadHandle","symbol_ids":["RpcSsGetThreadHandle"]}
 {"@id":"RpcSsSwapClientAllocFree","symbol_ids":["RpcSsSwapClientAllocFree"]}
-{"@id":"wil_StagingConfig_RecordFeatureUsage","symbol_ids":["wil_StagingConfig_RecordFeatureUsage"]}
