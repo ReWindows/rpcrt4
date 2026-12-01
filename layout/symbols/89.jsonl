@@ -21,5 +21,5 @@
 {"/procedure_size":358,"/rva":41724,"/size":358,"/vaddr":6442492668,"@id":"Ndr64UserMarshalUnmarshall"}
 {"/procedure_size":154,"/rva":411784,"/size":154,"/vaddr":6442862728,"@id":"OSF_CASSOCIATION::NotifyConnectionClosed"}
 {"/rva":1094824,"/size":0,"/vaddr":6443545768,"@id":"__@@_PchSym_@00@nrmrlUikxUmwiGEUmwiGEUlyquivUznwGEUkivxlnkOlyq@rpcndr64"}
-{"/rva":1078108,"/size":0,"/vaddr":6443529052,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
+{"/rva":1078124,"/size":0,"/vaddr":6443529068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-2"}
 {"/rva":965208,"/size":0,"/vaddr":6443416152,"@id":"__imp_SetLastError"}

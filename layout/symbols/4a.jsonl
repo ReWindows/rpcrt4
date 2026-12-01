@@ -16,6 +16,6 @@
 {"/procedure_size":537,"/rva":137968,"/size":537,"/vaddr":6442588912,"@id":"Ndr64TopLevelPointerMarshall"}
 {"/rva":52880,"/size":68,"/vaddr":6442503824,"@id":"NdrCStdStubBuffer2_Release"}
 {"/procedure_size":153,"/rva":473944,"/size":153,"/vaddr":6442924888,"@id":"TransportProtocol::SubmitAddressChangeQuery"}
-{"/rva":1077848,"/size":0,"/vaddr":6443528792,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
+{"/rva":1077864,"/size":0,"/vaddr":6443528808,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-file-l1-2-1"}
 {"/rva":966536,"/size":0,"/vaddr":6443417480,"@id":"__imp_NtDelayExecution"}
 {"/procedure_size":28,"/rva":494397,"/size":28,"/vaddr":6442945341,"@id":"`Ndr64MesTypeDecode'::`1'::fin$1"}

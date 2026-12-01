@@ -14,8 +14,8 @@
 {"/rva":74208,"/size":92,"/vaddr":6442525152,"@id":"NdrByteCountPointerMarshall"}
 {"/rva":295536,"/size":720,"/vaddr":6442746480,"@id":"NdrComplexArrayFree"}
 {"/procedure_size":132,"/rva":407296,"/size":132,"/vaddr":6442858240,"@id":"OSF_BINDING_HANDLE::BindingFree"}
-{"/rva":707488,"/size":80,"/vaddr":6443158432,"@id":"RpcNsBindingInqEntryNameW"}
+{"/rva":707744,"/size":72,"/vaddr":6443158688,"@id":"RpcNsBindingInqEntryNameW"}
 {"/procedure_size":149,"/rva":80716,"/size":149,"/vaddr":6442531660,"@id":"RpcpDuplicateTokenEx"}
 {"/procedure_size":63,"/rva":435164,"/size":63,"/vaddr":6442886108,"@id":"TransportProtocol::CancelAddressChangeRequestIfNecessary"}
-{"/rva":1078248,"/size":0,"/vaddr":6443529192,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
-{"/rva":1078028,"/size":0,"/vaddr":6443528972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}
+{"/rva":1078264,"/size":0,"/vaddr":6443529208,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-apiquery-l1-1-0"}
+{"/rva":1078044,"/size":0,"/vaddr":6443528988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l2-1-0"}

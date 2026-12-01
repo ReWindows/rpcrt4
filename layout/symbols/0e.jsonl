@@ -22,4 +22,4 @@
 {"/rva":965992,"/size":0,"/vaddr":6443416936,"@id":"__imp_WaitForSingleObjectEx"}
 {"/rva":976912,"/size":0,"/vaddr":6443427856,"@id":"__sz_ext_ms_win_authz_context_l1_1_0_dll"}
 {"/procedure_size":66,"/rva":845778,"/size":66,"/vaddr":6443296722,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
-{"/rva":1056776,"/size":0,"/vaddr":6443507720,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLN"}
+{"/rva":1056784,"/size":0,"/vaddr":6443507728,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLN"}

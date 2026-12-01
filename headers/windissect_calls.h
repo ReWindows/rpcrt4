@@ -20,7 +20,7 @@ if (base == nullptr) return nullptr;
 const auto pe = *reinterpret_cast<const std::uint32_t*>(base + 0x3c);
 const auto live_timestamp = *reinterpret_cast<const std::uint32_t*>(base + pe + 8);
 const auto image_size = *reinterpret_cast<const std::uint32_t*>(base + pe + 80);
-if (live_timestamp != 1514781311U || rva >= image_size) return nullptr;
+if (live_timestamp != 1519978161U || rva >= image_size) return nullptr;
 return base + rva;
 }
 inline ResolveRva resolver = nullptr; // Explicit identity/lifetime-validating resolver required.
@@ -34,7 +34,7 @@ const void* address = resolver(rva);
 if (address == nullptr) std::abort();
 return address;
 }
-namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "ec8dd3b0a4b1d67aee543dcf8a783b3a36cda4f2b616eac26f9e1d16402deedd"; }
+namespace windissect_calls { inline constexpr const char* expected_binary_sha256 = "ec2e70081f0b327743527d375008deb8d8c81dda7191c4bf03296d81f10b3029"; }
 
 // RVA 0x14D0; ?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t global_NdrValidateBoth(void* p0) {
@@ -3396,17 +3396,17 @@ inline void LRPC_CASSOCIATION_AlpcSendCancelMessage(void* self, std::uint32_t p0
     target(self, p0);
 }
 
-// RVA 0x3523C; ?AbortAssociation@LRPC_CASSOCIATION@@QEAAXJ@Z; PDB internal.
+// RVA 0x35240; ?AbortAssociation@LRPC_CASSOCIATION@@QEAAXJ@Z; PDB internal.
 inline void LRPC_CASSOCIATION_AbortAssociation(void* self, std::int32_t p0) {
     using Fn = void (*)(void*, std::int32_t);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x3523CU)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x35240U)));
     target(self, p0);
 }
 
-// RVA 0x352B0; ?CompleteBind@LRPC_CASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@PEAUtagLRPC_BIND_DATA@@PEAPEAVLRPC_BINDING@@@Z; PDB internal.
+// RVA 0x352B4; ?CompleteBind@LRPC_CASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@PEAUtagLRPC_BIND_DATA@@PEAPEAVLRPC_BINDING@@@Z; PDB internal.
 [[nodiscard]] inline std::int32_t LRPC_CASSOCIATION_CompleteBind(void* self, void* p0, void* p1, void* p2) {
     using Fn = std::int32_t (*)(void*, void*, void*, void*);
-    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x352B0U)));
+    auto target = reinterpret_cast<Fn>(const_cast<void*>(require(0x352B4U)));
     return target(self, p0, p1, p2);
 }
 

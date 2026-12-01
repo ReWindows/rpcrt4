@@ -13,6 +13,6 @@
 {"/procedure_size":338,"/rva":148076,"/size":338,"/vaddr":6442599020,"@id":"Ndr64pPointerLayoutBufferSizeCallback"}
 {"/rva":705360,"/size":96,"/vaddr":6443156304,"@id":"RpcCertMatchPrincipalName"}
 {"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"RpcClientCallStartEvent"}
-{"/rva":1078148,"/size":0,"/vaddr":6443529092,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":1078164,"/size":0,"/vaddr":6443529108,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
 {"/rva":976896,"/size":0,"/vaddr":6443427840,"@id":"__sz_IPHLPAPI_DLL"}
 {"/procedure_size":57,"/rva":494494,"/size":57,"/vaddr":6442945438,"@id":"`Ndr64pValidateMesHandle'::`1'::filt$0"}

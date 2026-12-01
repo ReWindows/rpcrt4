@@ -19,7 +19,7 @@
 {"/procedure_size":355,"/rva":264800,"/size":355,"/vaddr":6442715744,"@id":"LRPC_CCALL::PrepareCallForCaching"}
 {"/procedure_size":158,"/rva":336980,"/size":158,"/vaddr":6442787924,"@id":"LRPC_SASSOCIATION::MaybeQueueCall"}
 {"/rva":92736,"/size":20,"/vaddr":6442543680,"@id":"NdrGetSimpleTypeMemorySize"}
-{"/rva":1056116,"/size":0,"/vaddr":6443507060,"@id":"__DELAY_IMPORT_DESCRIPTOR_SspiCli_dll"}
+{"/rva":1056124,"/size":0,"/vaddr":6443507068,"@id":"__DELAY_IMPORT_DESCRIPTOR_SspiCli_dll"}
 {"/rva":967512,"/size":0,"/vaddr":6443418456,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":966576,"/size":0,"/vaddr":6443417520,"@id":"__imp_wcschr"}
 {"/procedure_size":101,"/rva":800057,"/size":101,"/vaddr":6443251001,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

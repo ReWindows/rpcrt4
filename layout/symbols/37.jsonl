@@ -18,6 +18,6 @@
 {"/rva":992040,"/size":0,"/vaddr":6443442984,"@id":"RPC_EVENTLOG_NDR_CONSTANT_IID_FAILURE"}
 {"/procedure_size":52,"/rva":749182,"/size":52,"/vaddr":6443200126,"@id":"RpcErrorSaveErrorInfo$filt$0"}
 {"/rva":34876,"/size":76,"/vaddr":6442485820,"@id":"RpcpRaiseException"}
-{"/rva":1077908,"/size":0,"/vaddr":6443528852,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-2-0"}
-{"/rva":1077988,"/size":0,"/vaddr":6443528932,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
+{"/rva":1077924,"/size":0,"/vaddr":6443528868,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-2-0"}
+{"/rva":1078004,"/size":0,"/vaddr":6443528948,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
 {"/rva":966024,"/size":0,"/vaddr":6443416968,"@id":"__imp_GetSystemTimeAsFileTime"}

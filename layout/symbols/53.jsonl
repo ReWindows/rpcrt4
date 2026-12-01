@@ -17,6 +17,6 @@
 {"/procedure_size":183,"/rva":96276,"/size":183,"/vaddr":6442547220,"@id":"NMP_FlushPipe"}
 {"/procedure_size":14,"/rva":399104,"/size":14,"/vaddr":6442850048,"@id":"QUEUE::~QUEUE"}
 {"/rva":749936,"/size":800,"/vaddr":6443200880,"@id":"RpcBindingCreateA"}
-{"/rva":1077868,"/size":0,"/vaddr":6443528812,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
+{"/rva":1077884,"/size":0,"/vaddr":6443528828,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":967336,"/size":0,"/vaddr":6443418280,"@id":"__imp_NtQueryValueKey"}
 {"/rva":967560,"/size":0,"/vaddr":6443418504,"@id":"__imp_RtlUnicodeToMultiByteN"}

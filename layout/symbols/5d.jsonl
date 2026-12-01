@@ -12,6 +12,6 @@
 {"/procedure_size":242,"/rva":330764,"/size":242,"/vaddr":6442781708,"@id":"LRPC_BIND_CCALL::BaseBind"}
 {"/procedure_size":258,"/rva":441372,"/size":258,"/vaddr":6442892316,"@id":"OSF_CCONNECTION::TransSend"}
 {"/rva":702368,"/size":960,"/vaddr":6443153312,"@id":"RpcServerInterfaceGroupCreateA"}
-{"/rva":1077237,"/size":0,"/vaddr":6443528181,"@id":"RpcSsDontSerializeContext"}
+{"/rva":1077253,"/size":0,"/vaddr":6443528197,"@id":"RpcSsDontSerializeContext"}
 {"/rva":966456,"/size":0,"/vaddr":6443417400,"@id":"__imp_RtlSetAllBits"}
 {"/rva":966904,"/size":0,"/vaddr":6443417848,"@id":"__imp_TpCallbackSendPendingAlpcMessage"}

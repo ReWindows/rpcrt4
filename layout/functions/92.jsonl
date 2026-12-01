@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":445940,"/size":256,"@id":"?SetDebugClientCallInformation@CCALL@@IEAAJPEAPEAUtagDebugClientCallInfo@@PEAHPEAPEAUtagDebugCallTargetInfo@@1PEAU_RPC_MESSAGE@@PEAUtagDebugThreadInfo@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":327348,"/size":72,"@id":"?SetObjectUuid@BINDING_HANDLE@@QEAAXPEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":300668,"/size":522,"@id":"?StringBindingCompose@DCE_BINDING@@QEAAPEAGPEAVRPC_UUID@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707568,"/size":32,"@id":"I_RpcTurnOnEEInfoPropagation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707488,"/size":32,"@id":"I_RpcTurnOnEEInfoPropagation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834144,"/size":36,"@id":"NdrPartialIgnoreServerInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":836992,"/size":32,"@id":"RpcSmSetClientAllocFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43616,"/size":80,"@id":"UuidCreate"}

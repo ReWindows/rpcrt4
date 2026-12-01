@@ -16,5 +16,5 @@
 {"/procedure_size":254,"/rva":133424,"/size":254,"/vaddr":6442584368,"@id":"NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch"}
 {"/rva":810816,"/size":336,"/vaddr":6443261760,"@id":"NdrServerContextNewUnmarshall"}
 {"/procedure_size":137,"/rva":69824,"/size":137,"/vaddr":6442520768,"@id":"NdrpRangeMemorySize"}
-{"/rva":1078168,"/size":0,"/vaddr":6443529112,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
+{"/rva":1078184,"/size":0,"/vaddr":6443529128,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-sysinfo-l1-2-1"}
 {"/rva":965232,"/size":0,"/vaddr":6443416176,"@id":"__imp_CreateFileW"}

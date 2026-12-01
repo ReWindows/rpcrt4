@@ -20,6 +20,6 @@
 {"/procedure_size":310,"/rva":29184,"/size":310,"/vaddr":6442480128,"@id":"Ndr64ConformantVaryingArrayMemorySize"}
 {"/procedure_size":143,"/rva":468656,"/size":143,"/vaddr":6442919600,"@id":"OSF_ADDRESS::PrepareDeactivateAddress"}
 {"/rva":430592,"/size":32,"/vaddr":6442881536,"@id":"RpcEpRegisterW"}
-{"/rva":1078328,"/size":0,"/vaddr":6443529272,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
+{"/rva":1078344,"/size":0,"/vaddr":6443529288,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-delayload-l1-1-1"}
 {"/rva":966264,"/size":0,"/vaddr":6443417208,"@id":"__imp_MakeSelfRelativeSD"}
 {"/procedure_size":75,"/rva":907902,"/size":75,"/vaddr":6443358846,"@id":"`Ndr64StubWorker'::`1'::fin$2"}

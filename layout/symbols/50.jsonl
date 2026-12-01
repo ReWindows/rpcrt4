@@ -15,6 +15,6 @@
 {"/procedure_size":419,"/rva":496440,"/size":419,"/vaddr":6442947384,"@id":"NdrStubCall2$fin$3"}
 {"/procedure_size":280,"/rva":465852,"/size":280,"/vaddr":6442916796,"@id":"SECURITY_CREDENTIALS::AcquireCredentialsForClient"}
 {"/rva":430752,"/size":32,"/vaddr":6442881696,"@id":"UuidIsNil"}
-{"/rva":1078008,"/size":0,"/vaddr":6443528952,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
+{"/rva":1078024,"/size":0,"/vaddr":6443528968,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-memory-l1-1-2"}
 {"/rva":967208,"/size":0,"/vaddr":6443418152,"@id":"__imp_RtlReportException"}
 {"/procedure_size":28,"/rva":494306,"/size":28,"/vaddr":6442945250,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}

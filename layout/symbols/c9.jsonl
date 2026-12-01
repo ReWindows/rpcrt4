@@ -16,6 +16,6 @@
 {"/rva":837056,"/size":32,"/vaddr":6443288000,"@id":"RpcSmSwapClientAllocFree"}
 {"/procedure_size":53,"/rva":80656,"/size":53,"/vaddr":6442531600,"@id":"RpcpPurgeAndSetEEInfo"}
 {"/procedure_size":40,"/rva":399032,"/size":40,"/vaddr":6442849976,"@id":"SwapTokenIfNecessary"}
-{"/rva":1056148,"/size":0,"/vaddr":6443507092,"@id":"__DELAY_IMPORT_DESCRIPTOR_WS2_32_dll"}
+{"/rva":1056156,"/size":0,"/vaddr":6443507100,"@id":"__DELAY_IMPORT_DESCRIPTOR_WS2_32_dll"}
 {"/rva":967088,"/size":0,"/vaddr":6443418032,"@id":"__imp_RtlGetCurrentProcessorNumber"}
 {"/procedure_size":51,"/rva":808776,"/size":51,"/vaddr":6443259720,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}

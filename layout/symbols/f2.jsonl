@@ -20,5 +20,5 @@
 {"/rva":967600,"/size":0,"/vaddr":6443418544,"@id":"__imp_NtDeleteWnfStateName"}
 {"/rva":1151336,"/size":0,"/vaddr":6443602280,"@id":"__imp_getsockname"}
 {"/rva":963392,"/size":0,"/vaddr":6443414336,"@id":"pfnUnmarshallRoutines"}
-{"/rva":1056880,"/size":0,"/vaddr":6443507824,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1056888,"/size":0,"/vaddr":6443507832,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLN"}
 {"/rva":967832,"/size":0,"/vaddr":6443418776,"@id":"ntdll_NULL_THUNK_DATA"}

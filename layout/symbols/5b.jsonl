@@ -20,5 +20,5 @@
 {"/rva":837376,"/size":96,"/vaddr":6443288320,"@id":"RpcSsSetClientAllocFree"}
 {"/procedure_size":72,"/rva":65380,"/size":72,"/vaddr":6442516324,"@id":"RpcpSystemHandleTypeSpecificWork"}
 {"/procedure_size":135,"/rva":457076,"/size":135,"/vaddr":6442908020,"@id":"SECURITY_CONTEXT::ImpersonateClient"}
-{"/rva":1056020,"/size":0,"/vaddr":6443506964,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
-{"/rva":1078068,"/size":0,"/vaddr":6443529012,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-0"}
+{"/rva":1056028,"/size":0,"/vaddr":6443506972,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
+{"/rva":1078084,"/size":0,"/vaddr":6443529028,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-2-0"}
