@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":425552,"/size":396,"@id":"?Cleanup@RPCP_INTERFACE_GROUP@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730736,"/size":128,"@id":"?ConvertPrivateBlobToPublicBlob@@YAJPEAUtagBinaryEEInfo@@HPEAUtagBinaryParam@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763968,"/size":320,"@id":"?DealWithLargeResponse@LRPC_CCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728476,"/size":164,"@id":"?IsEndpointRegistered@RPC_SERVER@@QEAAHPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":246608,"/size":180,"@id":"?Ndr64FixedArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355328,"/size":293,"@id":"?Ndr64pLateCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773356,"/size":152,"@id":"?ProcessComplexTSend@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865632,"/size":32,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801136,"/size":32,"@id":"?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428512,"/size":16,"@id":"?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"}

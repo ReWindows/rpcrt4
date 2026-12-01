@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":683180,"/size":228,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447540,"/size":52,"@id":"?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":662400,"/size":60,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL_AVRF@@EEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765032,"/size":92,"@id":"?HandleCallbackReply@LRPC_SCALL@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":912512,"/size":261,"@id":"?Ndr64ClientInitialize@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEAU_MIDL_STUBLESS_PROXY_INFO@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":113760,"/size":160,"@id":"?NotifyAllActiveCalls@LRPC_SASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732972,"/size":136,"@id":"?RpcpErrorAddRecord@@YAXKJGKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708000,"/size":688,"@id":"?SetAuthInformation@@YAJPEAXPEAGPEAUCLIENT_AUTH_INFO@@KPEAVRPC_HTTP_RDR_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750356,"/size":332,"@id":"?SqmCallMade@@YAXHHHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":919952,"/size":112,"@id":"Ndr64ClientZeroOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343808,"/size":68,"@id":"NdrConformantArrayFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832768,"/size":288,"@id":"NdrNonConformantStringMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":397776,"/size":68,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465533,"/size":18,"@id":"__imp_load_GetIpAddrTable"}

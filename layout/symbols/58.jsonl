@@ -1,0 +1,14 @@
+{"/rva":982400,"/size":0,"/vaddr":6443433344,"@id":"??_C@_1BM@CIMLCBOE@?$AAR?$AAP?$AAC?$AA?5?$AAI?$AAn?$AAt?$AAe?$AAr?$AAf?$AAa?$AAc?$AAe@"}
+{"/rva":997992,"/size":0,"/vaddr":6443448936,"@id":"??_C@_1CK@IDKAMBHH@?$AAF?$AAo?$AAu?$AAr?$AA?9?$AAl?$AAe?$AAg?$AAg?$AAe?$AAd?$AA?5?$AAp?$AAa?$AAc@"}
+{"/rva":427904,"/size":32,"/vaddr":6442878848,"@id":"?Allocate@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
+{"/rva":462112,"/size":0,"/vaddr":6442913056,"@id":"?HVSOCKET_GetLocalNetworkAddress@@YAJPEAPEAG@Z"}
+{"/rva":284704,"/size":0,"/vaddr":6442735648,"@id":"?Ndr64ConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":800820,"/size":220,"/vaddr":6443251764,"@id":"?PrepareIterationInternal@LPC_NORMALIZED_SID@@AEAAJPEAV1@PEAVLRPC_CASSOCIATION@@HPEAVLRPC_CLIENT_IO@@K@Z"}
+{"/rva":680928,"/size":128,"/vaddr":6443131872,"@id":"I_RpcBindingCopy"}
+{"/rva":682020,"/size":172,"/vaddr":6443132964,"@id":"McTemplateU0zd_EtwEventWriteTransfer"}
+{"/procedure_size":84,"/rva":824343,"/size":84,"/vaddr":6443275287,"@id":"NdrMesProcEncodeDecode2$fin$0"}
+{"/rva":969944,"/size":0,"/vaddr":6443420888,"@id":"__imp_CancelIoEx"}
+{"/rva":970128,"/size":0,"/vaddr":6443421072,"@id":"__imp_ConnectNamedPipe"}
+{"/rva":972168,"/size":0,"/vaddr":6443423112,"@id":"__imp_RtlAcquireSRWLockExclusive"}
+{"/procedure_size":29,"/rva":850203,"/size":29,"/vaddr":6443301147,"@id":"`NdrAsyncPipeAlloc'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":850342,"/size":57,"/vaddr":6443301286,"@id":"`NdrAsyncPipePull'::`1'::filt$0"}

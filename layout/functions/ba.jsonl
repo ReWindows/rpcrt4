@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":774372,"/size":112,"@id":"??0LRPC_FAST_BIND_CCALL@@QEAA@PEAJPEAVLRPC_FAST_BINDING_HANDLE@@HKPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813104,"/size":28,"@id":"?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360012,"/size":96,"@id":"?DuplicateSID@@YAPEAXQEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383300,"/size":210,"@id":"?Free@BCache2@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121160,"/size":92,"@id":"?LrpcTrimCachedViews@LRPC_CASSOCIATION@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276544,"/size":465,"@id":"?Ndr64ConformantStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":284064,"/size":286,"@id":"?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856512,"/size":866,"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447248,"/size":12,"@id":"?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52032,"/size":112,"@id":"I_RpcBindingInqDynamicEndpointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344672,"/size":412,"@id":"NdrMesTypeDecode3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740320,"/size":288,"@id":"RpcEpRegisterNoReplaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353792,"/size":144,"@id":"RpcRevertToSelfEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464751,"/size":18,"@id":"__imp_load_SspiCompareAuthIdentities"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855304,"/size":57,"@id":"`NdrpAsyncHandlePipeError'::`1'::filt$0"}

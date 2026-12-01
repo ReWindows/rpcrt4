@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":115396,"/size":133,"@id":"??1CALL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":753072,"/size":64,"@id":"??_ELRPC_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":431088,"/size":16,"@id":"?GetDefaultIdentityTracking@LRPC_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756884,"/size":140,"@id":"?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755248,"/size":180,"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717412,"/size":220,"@id":"?MaybeQueueThisCall@OSF_SCONNECTION@@QEAAHPEAVOSF_SCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":271808,"/size":148,"@id":"?Ndr64FixedArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794908,"/size":352,"@id":"?PrepareForAuditEvent@@YAHHPEAW4_AuditEventPrepareActions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701968,"/size":220,"@id":"?ResolveBinding@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432016,"/size":16,"@id":"?RestoreKeepAlivesIfNecessary@BASE_CONNECTION@@UEAAJPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703412,"/size":464,"@id":"?Send@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAU_RPC_ASYNC_STATE@@PEAVOSF_BINDING_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429472,"/size":16,"@id":"?SetTransportOption@SCALL@@UEAAXK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":103116,"/size":64,"@id":"?ValidatePacketBasic@@YAJPEAUrpcconn_common@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818928,"/size":144,"@id":"Ndr64DcomAsyncStubCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824560,"/size":256,"@id":"NdrMesSimpleTypeDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12596,"/size":52,"@id":"`NdrpCompleteAsyncServerCall'::`1'::filt$0"}

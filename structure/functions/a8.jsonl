@@ -1,0 +1,9 @@
+{"@id":"??_ELRPC_SASSOCIATION@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_SASSOCIATION@@UEAAPEAXI@Z","??_GLRPC_SASSOCIATION@@UEAAPEAXI@Z"]}
+{"@id":"?AddReferenceIfNotZero@REFERENCED_OBJECT@@QEAAHXZ","symbol_ids":["?AddReferenceIfNotZero@REFERENCED_OBJECT@@QEAAHXZ","REFERENCED_OBJECT::AddReferenceIfNotZero"]}
+{"@id":"?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ","symbol_ids":["?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ","ClearThreadSecurityContext"]}
+{"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ","symbol_ids":["?FreeObject@OSF_SCALL@@UEAAXXZ","OSF_SCALL::FreeObject"]}
+{"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z","symbol_ids":["?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"]}
+{"@id":"I_RpcGetPortAllocationData","symbol_ids":["I_RpcGetPortAllocationData"]}
+{"@id":"I_RpcNsBindingSetEntryNameW","symbol_ids":["I_RpcNsBindingSetEntryNameW"]}
+{"@id":"RpcEpResolveBinding","symbol_ids":["RpcEpResolveBinding"]}
+{"@id":"__imp_load_AuthziInitializeAuditParams","symbol_ids":["__imp_load_AuthziInitializeAuditParams"]}

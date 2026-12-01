@@ -1,0 +1,13 @@
+{"/rva":376040,"/size":152,"/vaddr":6442826984,"@id":"?Ndr64CorrelationPass@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":886048,"/size":16,"/vaddr":6443336992,"@id":"?Ndr64EmbeddedXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":842440,"/size":600,"/vaddr":6443293384,"@id":"?NdrpUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEEE@Z"}
+{"/rva":109760,"/size":0,"/vaddr":6442560704,"@id":"?RegisterInterface@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@PEAXIIIP6AJ22@Z2PEAVRPCP_INTERFACE_GROUP@@@Z"}
+{"/rva":414644,"/size":40,"/vaddr":6442865588,"@id":"?SetFlagInterlockedOnce@CompositeFlags@@QEAAHI@Z"}
+{"/rva":933888,"/size":0,"/vaddr":6443384832,"@id":"?SyncNdr64Client@@3U_SYNTAX_DISPATCH_TABLE@@B"}
+{"/procedure_size":694,"/rva":162688,"/size":694,"/vaddr":6442613632,"@id":"LRPC_CCALL::FreeBuffer"}
+{"/procedure_size":665,"/rva":329344,"/size":665,"/vaddr":6442780288,"@id":"LRPC_SCALL::FindOrCreateCacheEntry"}
+{"/procedure_size":323,"/rva":4104,"/size":323,"/vaddr":6442455048,"@id":"NdrpFreeAsyncMsg"}
+{"/rva":672672,"/size":84,"/vaddr":6443123616,"@id":"RpcpReportFatalError"}
+{"/procedure_size":275,"/rva":364288,"/size":275,"/vaddr":6442815232,"@id":"SCALL::IssueCallStatusChangeNotification"}
+{"/procedure_size":121,"/rva":369764,"/size":121,"/vaddr":6442820708,"@id":"UTIL_GetOverlappedResultEx"}
+{"/rva":971840,"/size":0,"/vaddr":6443422784,"@id":"__imp_NtClose"}

@@ -1,0 +1,14 @@
+{"@id":"??0LRPC_FAST_BINDING_HANDLE@@AEAA@PEAJ@Z","symbol_ids":["??0LRPC_FAST_BINDING_HANDLE@@AEAA@PEAJ@Z","LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE"]}
+{"@id":"?Connect@LRPC_CASSOCIATION@@QEAAJPEAVLRPC_CLIENT_IO@@HKPEAVLPC_NORMALIZED_SID@@PEAX@Z","symbol_ids":["?Connect@LRPC_CASSOCIATION@@QEAAJPEAVLRPC_CLIENT_IO@@HKPEAVLPC_NORMALIZED_SID@@PEAX@Z","LRPC_CASSOCIATION::Connect"]}
+{"@id":"?CopyBindingHandleWithoutFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@@Z","symbol_ids":["?CopyBindingHandleWithoutFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@@Z"]}
+{"@id":"?FindOrCreateBinding@MTSyntaxBinding@@SAJPEAU_RPC_CLIENT_INTERFACE@@PEAVSIMPLE_DICT@@P6APEAV1@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@ZP6AHPEAV1@PEAX@Z6PEAHQEAPEAV1@QEAH@Z","symbol_ids":["?FindOrCreateBinding@MTSyntaxBinding@@SAJPEAU_RPC_CLIENT_INTERFACE@@PEAVSIMPLE_DICT@@P6APEAV1@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@ZP6AHPEAV1@PEAX@Z6PEAHQEAPEAV1@QEAH@Z","MTSyntaxBinding::FindOrCreateBinding"]}
+{"@id":"?GetMachineAccountSid@@YAJPEAPEAX@Z","symbol_ids":["?GetMachineAccountSid@@YAJPEAPEAX@Z"]}
+{"@id":"?KillPipe@LRPC_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z","symbol_ids":["?KillPipe@LRPC_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"]}
+{"@id":"?Ndr64ComplexStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64ComplexStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","Ndr64ComplexStructUnmarshall"]}
+{"@id":"?SendReceive@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z","symbol_ids":["?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"]}
+{"@id":"?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z","symbol_ids":["?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z"]}
+{"@id":"FreeEEInfoPrivateParam","symbol_ids":["FreeEEInfoPrivateParam"]}
+{"@id":"NdrDcomAsyncStubCall","symbol_ids":["NdrDcomAsyncStubCall"]}
+{"@id":"NdrpGetTypeGenCookie","symbol_ids":["NdrpGetTypeGenCookie"]}
+{"@id":"`NdrpGetAllocateAllNodesContext'::`1'::fin$0","symbol_ids":["`NdrpGetAllocateAllNodesContext'::`1'::fin$0"]}

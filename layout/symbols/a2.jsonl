@@ -1,0 +1,13 @@
+{"/rva":329056,"/size":0,"/vaddr":6442780000,"@id":"??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ"}
+{"/rva":431488,"/size":16,"/vaddr":6442882432,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":447916,"/size":0,"/vaddr":6442898860,"@id":"?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z"}
+{"/rva":429408,"/size":16,"/vaddr":6442880352,"@id":"?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ"}
+{"/rva":678624,"/size":228,"/vaddr":6443129568,"@id":"?IsCurrentUserAdmin@@YAJXZ"}
+{"/rva":914156,"/size":0,"/vaddr":6443365100,"@id":"?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"}
+{"/rva":306932,"/size":0,"/vaddr":6442757876,"@id":"?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z"}
+{"/rva":169952,"/size":0,"/vaddr":6442620896,"@id":"?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z"}
+{"/rva":985872,"/size":0,"/vaddr":6443436816,"@id":"?StatusMap@@3QBUSTATUS_MAPPING@@B"}
+{"/rva":429792,"/size":16,"/vaddr":6442880736,"@id":"?Unbind@BINDING_HANDLE@@UEAAXXZ"}
+{"/rva":400048,"/size":48,"/vaddr":6442850992,"@id":"NdrFixedArrayFree"}
+{"/rva":971032,"/size":0,"/vaddr":6443421976,"@id":"__imp_GetSidLengthRequired"}
+{"/rva":972120,"/size":0,"/vaddr":6443423064,"@id":"__imp_TpDisablePoolCallbackChecks"}

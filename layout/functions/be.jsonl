@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":115296,"/size":100,"@id":"??1SCALL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447776,"/size":131,"@id":"?Abort@WS_CONNECTION@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376400,"/size":96,"@id":"?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404652,"/size":182,"@id":"?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356732,"/size":178,"@id":"?DCEEvaluateExpr@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765256,"/size":136,"@id":"?HandleCallbackRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782172,"/size":1156,"@id":"?KillPipe@LRPC_BASE_CCALL@@QEAAXJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":7616,"/size":69,"@id":"?NdrLastAsyncReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":295064,"/size":54,"@id":"?NdrpSetTracingActivityIDIfEnabled@@YAHAEAU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358540,"/size":159,"@id":"?RpcpSystemHandleTypeSpecificWork@@YAJPEAPEAXEEW4_LRPC_SYSTEM_HANDLE_MARSHAL_DIRECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68956,"/size":564,"@id":"?TransSendReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIPEAPEAXPEAIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415108,"/size":38,"@id":"?UnlockCompletionListZone@LRPC_ADDRESS@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338992,"/size":32,"@id":"I_RpcExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847536,"/size":48,"@id":"RpcSmDestroyClientContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":365632,"/size":240,"@id":"_InitializeDLL"}

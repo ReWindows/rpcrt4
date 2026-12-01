@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":436996,"/size":167,"@id":"??0CellSection@@AEAA@PEAJPEAXPEAVCellHeap@@PEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761952,"/size":104,"@id":"??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772780,"/size":112,"@id":"?AddNetworkOption@DCE_BINDING@@QEAAJPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428688,"/size":16,"@id":"?CleanupSystemHandles@CALL@@UEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447072,"/size":32,"@id":"?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768068,"/size":192,"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198144,"/size":656,"@id":"NdrComplexArrayUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313968,"/size":352,"@id":"NdrVaryingArrayMemorySize"}

@@ -1,0 +1,9 @@
+{"@id":"?AbortAsyncCall@CALL@@UEAAJK@Z","symbol_ids":["?AbortAsyncCall@CALL@@UEAAJK@Z","?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"]}
+{"@id":"?FindOrCreateInterfaceInternal@RPC_SERVER@@AEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAJPEAHPEAVRPCP_INTERFACE_GROUP@@@Z","symbol_ids":["?FindOrCreateInterfaceInternal@RPC_SERVER@@AEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAJPEAHPEAVRPCP_INTERFACE_GROUP@@@Z","RPC_SERVER::FindOrCreateInterfaceInternal"]}
+{"@id":"?NdrpStringStructLen@@YAJPEAEJ@Z","symbol_ids":["?NdrpStringStructLen@@YAJPEAEJ@Z"]}
+{"@id":"?UuidGetValues@@YAJPEAU_UUID_CACHED_VALUES_STRUCT@@PECE@Z","symbol_ids":["?UuidGetValues@@YAJPEAU_UUID_CACHED_VALUES_STRUCT@@PECE@Z","UuidGetValues"]}
+{"@id":"NDRSContextMarshall","symbol_ids":["NDRSContextMarshall"]}
+{"@id":"NdrContextHandleSize","symbol_ids":["NdrContextHandleSize"]}
+{"@id":"NdrServerCallNdr64","symbol_ids":["NdrServerCallNdr64"]}
+{"@id":"NdrUserMarshalMemorySize","symbol_ids":["NdrUserMarshalMemorySize"]}
+{"@id":"__imp_load_AuthziInitializeAuditEventType","symbol_ids":["__imp_load_AuthziInitializeAuditEventType"]}

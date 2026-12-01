@@ -1,0 +1,6 @@
+{"@id":"??0RPC_INTERFACE@@QEAA@PEAU_RPC_SERVER_INTERFACE@@PEAVRPC_SERVER@@IIIP6AJPEAX2@Z2PEAJPEAVRPCP_INTERFACE_GROUP@@@Z","symbol_ids":["??0RPC_INTERFACE@@QEAA@PEAU_RPC_SERVER_INTERFACE@@PEAVRPC_SERVER@@IIIP6AJPEAX2@Z2PEAJPEAVRPCP_INTERFACE_GROUP@@@Z"]}
+{"@id":"?ActuallySetupAddress@LRPC_ADDRESS@@AEAAJPEAGPEAX@Z","symbol_ids":["?ActuallySetupAddress@LRPC_ADDRESS@@AEAAJPEAGPEAX@Z","LRPC_ADDRESS::ActuallySetupAddress"]}
+{"@id":"?AllocWrapper@@YAPEAX_K@Z","symbol_ids":["?AllocWrapper@@YAPEAX_K@Z","AllocWrapper"]}
+{"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z","RpcpErrorAddRecord"]}
+{"@id":"MesHandleFree","symbol_ids":["MesHandleFree"]}

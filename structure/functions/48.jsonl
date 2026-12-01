@@ -1,0 +1,13 @@
+{"@id":"??0OSF_ASSOCIATION@@QEAA@PEAVOSF_ADDRESS@@PEAVRPC_CLIENT_PROCESS_IDENTIFIER@@PEAJ@Z","symbol_ids":["??0OSF_ASSOCIATION@@QEAA@PEAVOSF_ADDRESS@@PEAVRPC_CLIENT_PROCESS_IDENTIFIER@@PEAJ@Z","OSF_ASSOCIATION::OSF_ASSOCIATION"]}
+{"@id":"??_ELRPC_SCALL@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_SCALL@@UEAAPEAXI@Z","??_GLRPC_SCALL@@UEAAPEAXI@Z"]}
+{"@id":"?HandleCallbackRequest@LRPC_CASSOCIATION@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleCallbackRequest@LRPC_CASSOCIATION@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
+{"@id":"?InitializeCallbackEnvironmentIfNecessary@RPC_THREAD_POOL@@CAJXZ","symbol_ids":["?InitializeCallbackEnvironmentIfNecessary@RPC_THREAD_POOL@@CAJXZ","RPC_THREAD_POOL::InitializeCallbackEnvironmentIfNecessary"]}
+{"@id":"?Insert@SIMPLE_DICT@@QEAAIPEAX@Z","symbol_ids":["?Insert@SIMPLE_DICT@@QEAAIPEAX@Z"]}
+{"@id":"?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z","symbol_ids":["?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z"]}
+{"@id":"?MaybeQueueCall@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAHPEAPEAVLRPC_SCAUSAL_FLOW@@@Z","symbol_ids":["?MaybeQueueCall@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAHPEAPEAVLRPC_SCAUSAL_FLOW@@@Z","LRPC_SASSOCIATION::MaybeQueueCall"]}
+{"@id":"?Ndr64UserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","symbol_ids":["?Ndr64UserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","Ndr64UserMarshalBufferSize"]}
+{"@id":"?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ","symbol_ids":["?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"]}
+{"@id":"?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z","symbol_ids":["?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z","BASE_CONNECTION::RequestPartialReceiveQuota"]}
+{"@id":"I_RpcServerStartService","symbol_ids":["I_RpcServerStartService"]}
+{"@id":"Ndr64pClientInit","symbol_ids":["Ndr64pClientInit"]}
+{"@id":"UuidEqual","symbol_ids":["UuidEqual"]}

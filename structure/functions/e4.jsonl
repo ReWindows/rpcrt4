@@ -1,0 +1,17 @@
+{"@id":"??0BINDING_HANDLE@@QEAA@XZ","symbol_ids":["??0BINDING_HANDLE@@QEAA@XZ"]}
+{"@id":"??1SIMPLE_DICT2@@QEAA@XZ","symbol_ids":["??1SIMPLE_DICT2@@QEAA@XZ","SIMPLE_DICT2::~SIMPLE_DICT2"]}
+{"@id":"??_GMUTEX@@QEAAPEAXI@Z","symbol_ids":["??_GMUTEX@@QEAAPEAXI@Z"]}
+{"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z","symbol_ids":["?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z","RPC_SERVER::CloseInterfaceGroup"]}
+{"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
+{"@id":"?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","LRPC_CCALL::HandleReply"]}
+{"@id":"?IsPortWithSharedSection@@YAHPEAX@Z","symbol_ids":["?IsPortWithSharedSection@@YAHPEAX@Z"]}
+{"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z","symbol_ids":["?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"]}
+{"@id":"?MinPacketLength@@YAIPEAUrpcconn_common@@@Z","symbol_ids":["?MinPacketLength@@YAIPEAUrpcconn_common@@@Z"]}
+{"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z","symbol_ids":["?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"]}
+{"@id":"?RpcpCopyUuidVector@@YAJPEAPEAU_UUID_VECTOR@@PEBU1@@Z","symbol_ids":["?RpcpCopyUuidVector@@YAJPEAPEAU_UUID_VECTOR@@PEBU1@@Z","RpcpCopyUuidVector"]}
+{"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z","symbol_ids":["?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"]}
+{"@id":"NdrComplexStructMemorySize","symbol_ids":["NdrComplexStructMemorySize"]}
+{"@id":"RpcBindingToStringBindingA","symbol_ids":["RpcBindingToStringBindingA"]}
+{"@id":"`Ndr64AsyncServerWorker'::`1'::filt$0","symbol_ids":["`Ndr64AsyncServerWorker'::`1'::filt$0"]}
+{"@id":"`Ndr64StubWorker'::`1'::fin$4","symbol_ids":["`Ndr64StubWorker'::`1'::fin$4"]}

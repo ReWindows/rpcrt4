@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":774096,"/size":152,"@id":"??0LRPC_BIND_CCALL@@QEAA@PEAJPEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":658892,"/size":80,"@id":"?AlpcFreeSection@LRPC_SASSOCIATION@@QEAAXPEAX_KU_CLIENT_ID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":107840,"/size":36,"@id":"?Compare@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725092,"/size":436,"@id":"?CompleteAsyncSecurityCallback@SCALL@@QEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":114052,"/size":152,"@id":"?FreeCachedCalls@LRPC_SASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755136,"/size":112,"@id":"?LrpcRetryAlpcConnect@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261600,"/size":2608,"@id":"?Ndr64ComplexStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861888,"/size":356,"@id":"?NdrpEmbeddedRepeatPointerUnmarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759544,"/size":536,"@id":"?RequestBufferSend@LRPC_PIPE_SENDER@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KKH1PEA_KPEAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":450160,"/size":132,"@id":"?RpcpErrorAddRecord@@YAXKJGK_K0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709056,"/size":404,"@id":"?SetTransportOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":446624,"/size":250,"@id":"?WS_SyncSend@@YAJPEAXIPEAEHHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":722560,"/size":32,"@id":"I_RpcTransGetThreadEventThreadOptional"}
+{"/cfg_edges":[],"/instructions":[],"/rva":730140,"/size":152,"@id":"McTemplateU0jjqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":406336,"/size":192,"@id":"UuidFromStringA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":465497,"/size":18,"@id":"__imp_load_GetUnicastIpAddressTable"}

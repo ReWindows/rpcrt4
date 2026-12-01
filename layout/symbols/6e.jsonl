@@ -1,0 +1,16 @@
+{"/rva":1000688,"/size":0,"/vaddr":6443451632,"@id":"??_C@_07PAFFAEFF@Linkage@"}
+{"/rva":169288,"/size":0,"/vaddr":6442620232,"@id":"?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAVLRPC_SYSTEM_HANDLE_DATA@@@Z"}
+{"/rva":876512,"/size":96,"/vaddr":6443327456,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
+{"/rva":764688,"/size":144,"/vaddr":6443215632,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
+{"/rva":291864,"/size":0,"/vaddr":6442742808,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
+{"/rva":7152,"/size":36,"/vaddr":6442458096,"@id":"?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z"}
+{"/rva":403376,"/size":76,"/vaddr":6442854320,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/rva":755428,"/size":56,"/vaddr":6443206372,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
+{"/rva":679824,"/size":160,"/vaddr":6443130768,"@id":"I_RpcTransCertMatchPrincipalName"}
+{"/procedure_size":277,"/rva":329056,"/size":277,"/vaddr":6442780000,"@id":"NDRHash<_FULL_PTR_TO_REFID_ELEMENT>::~NDRHash<_FULL_PTR_TO_REFID_ELEMENT>"}
+{"/procedure_size":164,"/rva":294128,"/size":164,"/vaddr":6442745072,"@id":"Ndr64SimpleStructFree"}
+{"/rva":312448,"/size":288,"/vaddr":6442763392,"@id":"NdrComplexArrayMemorySize"}
+{"/rva":675856,"/size":80,"/vaddr":6443126800,"@id":"RpcMgmtStatsVectorFree"}
+{"/rva":970472,"/size":0,"/vaddr":6443421416,"@id":"__imp_CreateEventW"}
+{"/rva":971216,"/size":0,"/vaddr":6443422160,"@id":"__imp_RtlTryEnterCriticalSection"}
+{"/rva":970176,"/size":0,"/vaddr":6443421120,"@id":"api-ms-win-core-namedpipe-l1-1-0_NULL_THUNK_DATA"}
