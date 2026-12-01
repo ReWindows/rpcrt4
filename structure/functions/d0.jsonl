@@ -4,7 +4,7 @@
 {"@id":"?IntLogBase2@@YAII@Z","symbol_ids":["?IntLogBase2@@YAII@Z"]}
 {"@id":"?Ndr64EmbeddedTypeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedTypeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z","symbol_ids":["?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z","Ndr64SimpleTypeUnmarshall"]}
-{"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpConformantVaryingArrayBufferSize"]}
+{"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z","symbol_ids":["?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z","OSF_CCONNECTION::OpenConnectionAndBind"]}
 {"@id":"?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z","symbol_ids":["?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z","LRPC_BASE_BINDING_HANDLE::ResolveEndpointComplete"]}
 {"@id":"?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z","symbol_ids":["?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z","EP_LOOKUP_DATA::ReturnLookupValues"]}
