@@ -1,12 +1,12 @@
 {"/rva":964000,"/size":0,"/vaddr":6443414944,"@id":"??_C@_1EI@LMDNNDDJ@?$AAN?$AAD?$AAR?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAM?$AAa?$AAx?$AAE?$AAx?$AAt?$AAe?$AAn?$AAs?$AAi?$AAo?$AAn?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAL?$AAe?$AAn@"}
 {"/rva":964512,"/size":0,"/vaddr":6443415456,"@id":"??_C@_1EM@MJLECMIF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAl?$AAa?$AAy?$AAF?$AAa?$AAu?$AAl?$AAt?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAT?$AAr?$AAa?$AAn?$AAs@"}
-{"/rva":689312,"/size":144,"/vaddr":6443140256,"@id":"?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"}
+{"/rva":689216,"/size":144,"/vaddr":6443140160,"@id":"?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ"}
 {"/rva":1064960,"/size":0,"/vaddr":6443515904,"@id":"?AddressChangeFn@@3P6AXPEAX@ZEA"}
 {"/rva":919712,"/size":0,"/vaddr":6443370656,"@id":"?AsyncDceClient@@3U_SYNTAX_DISPATCH_TABLE@@B"}
-{"/rva":690960,"/size":84,"/vaddr":6443141904,"@id":"?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":752720,"/size":828,"/vaddr":6443203664,"@id":"?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":763820,"/size":612,"/vaddr":6443214764,"@id":"?HandlePipeAck@LRPC_BASE_CCALL@@QEAAXPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
-{"/rva":765456,"/size":208,"/vaddr":6443216400,"@id":"?HandlePipePull@LRPC_BASE_CCALL@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/rva":690864,"/size":84,"/vaddr":6443141808,"@id":"?AsyncSend@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":752704,"/size":828,"/vaddr":6443203648,"@id":"?HandleCallbackSequence@LRPC_CCALL@@EEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":763804,"/size":612,"/vaddr":6443214748,"@id":"?HandlePipeAck@LRPC_BASE_CCALL@@QEAAXPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/rva":765440,"/size":208,"/vaddr":6443216384,"@id":"?HandlePipePull@LRPC_BASE_CCALL@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/rva":220724,"/size":288,"/vaddr":6442671668,"@id":"?Insert@SIMPLE_DICT2@@QEAAHPEAX0@Z"}
 {"/rva":875752,"/size":0,"/vaddr":6443326696,"@id":"?Ndr64pInitUserMarshalCB@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR64_USER_MARSHAL_FORMAT@@W4_USER_MARSHAL_CB_TYPE@@PEAU_USER_MARSHAL_CB@@@Z"}
 {"/rva":251796,"/size":112,"/vaddr":6442702740,"@id":"?RtlStringCbCopyA@@YAJPEAD_KPEBD@Z"}
