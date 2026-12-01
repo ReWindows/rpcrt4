@@ -1,2 +1,2 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":605556,"/size":60,"@id":"?AsyncCliCallStateTransitionCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802512,"/size":32,"@id":"I_RpcNDRSContextEmergencyCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605316,"/size":60,"@id":"?AsyncCliCallStateTransitionCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802336,"/size":32,"@id":"I_RpcNDRSContextEmergencyCleanup"}
