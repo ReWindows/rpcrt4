@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":747648,"/size":64,"@id":"??_EOSF_ADDRESS@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710112,"/size":144,"@id":"?ActualCancelCall@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":639456,"/size":80,"@id":"?BindingFree@SVR_BINDING_HANDLE@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668836,"/size":44,"@id":"?GetProtocolSequence@OSF_BINDING_HANDLE@@QEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644576,"/size":132,"@id":"?HandleReply@LRPC_CASSOCIATION@@QEAAHJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":638592,"/size":80,"@id":"?BindingFree@SVR_BINDING_HANDLE@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667972,"/size":44,"@id":"?GetProtocolSequence@OSF_BINDING_HANDLE@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643712,"/size":132,"@id":"?HandleReply@LRPC_CASSOCIATION@@QEAAHJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739584,"/size":32,"@id":"?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352408,"/size":808,"@id":"?LookupNextChunk@EP_LOOKUP_DATA@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812140,"/size":92,"@id":"?NdrpAreFullPointerFormatsEquivalent@@YAEPEBE0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":617136,"/size":60,"@id":"?PrepareForRetry@LRPC_FAST_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668272,"/size":48,"@id":"I_RpcGetNDRSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616192,"/size":60,"@id":"?PrepareForRetry@LRPC_FAST_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667408,"/size":48,"@id":"I_RpcGetNDRSlot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":501040,"/size":272,"@id":"NdrConformantVaryingArrayUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":711003,"/size":18,"@id":"__imp_load_WSAIoctl"}

@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":695936,"/size":44,"@id":"??1LRPC_C_IN_OUT_PIPE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641760,"/size":176,"@id":"?AcquireTokenForTransport@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640896,"/size":176,"@id":"?AcquireTokenForTransport@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791360,"/size":320,"@id":"?AlpcPipeSend@LRPC_BASE_CCALL@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KHHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714320,"/size":496,"@id":"?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201268,"/size":56,"@id":"?IsEEInfoEtwEnabled@@YAHXZ"}

@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":635152,"/size":256,"@id":"??0OSF_CCALL@@AEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634208,"/size":256,"@id":"??0OSF_CCALL@@AEAA@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":569728,"/size":64,"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":662272,"/size":176,"@id":"?GetTokenStats@@YAJPEAU_TOKEN_STATISTICS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661408,"/size":176,"@id":"?GetTokenStats@@YAJPEAU_TOKEN_STATISTICS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117536,"/size":624,"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287136,"/size":16,"@id":"?NdrpPerformRpcInitialization@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852980,"/size":108,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853236,"/size":108,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758700,"/size":28,"@id":"I_RpcTransServerDeleteAddress"}
-{"/cfg_edges":[],"/instructions":[],"/rva":673408,"/size":16,"@id":"UuidCreateNil"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672960,"/size":16,"@id":"UuidCreateNil"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710702,"/size":18,"@id":"__imp_load_SspiEncryptAuthIdentity"}

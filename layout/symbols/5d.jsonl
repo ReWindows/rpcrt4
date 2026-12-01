@@ -2,7 +2,7 @@
 {"/rva":971000,"/size":0,"/vaddr":6443421944,"@id":"??_C@_1DA@KGJNADBP@?$AAI?$AAg?$AAn?$AAo?$AAr?$AAe?$AAD?$AAe?$AAl?$AAe?$AAg?$AAa?$AAt?$AAi?$AAo@"}
 {"/rva":978488,"/size":0,"/vaddr":6443429432,"@id":"??_C@_1O@DCILLBBA@?$AAm?$AAs?$AAw?$AAm?$AAs?$AAg@"}
 {"/rva":490112,"/size":128,"/vaddr":6442941056,"@id":"?CallBound@LRPC_CCALL@@UEAAJH@Z"}
-{"/rva":641056,"/size":0,"/vaddr":6443092000,"@id":"?CancelAsyncCall@CALL@@UEAAJH@Z"}
+{"/rva":640192,"/size":0,"/vaddr":6443091136,"@id":"?CancelAsyncCall@CALL@@UEAAJH@Z"}
 {"/rva":555728,"/size":128,"/vaddr":6443006672,"@id":"?CompareWithDceBinding@OSF_CASSOCIATION@@QEAAHPEAVDCE_BINDING@@PEAH@Z"}
 {"/rva":276304,"/size":4768,"/vaddr":6442727248,"@id":"?DispatchRequest@LRPC_SCALL@@QEAAJPEAH@Z"}
 {"/rva":133248,"/size":660,"/vaddr":6442584192,"@id":"?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z"}
@@ -10,10 +10,10 @@
 {"/rva":187980,"/size":276,"/vaddr":6442638924,"@id":"?NMP_FlushPipe@@YAJPEAVNMP_PIPE_INSTANCE@@PEAUNMP_ADDRESS@@@Z"}
 {"/rva":585560,"/size":184,"/vaddr":6443036504,"@id":"?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z"}
 {"/rva":579732,"/size":60,"/vaddr":6443030676,"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"}
-{"/rva":845232,"/size":16,"/vaddr":6443296176,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/rva":845424,"/size":16,"/vaddr":6443296368,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":974720,"/size":0,"/vaddr":6443425664,"@id":"Microsoft_Windows_RPC_AuditKeywords"}
 {"/rva":722448,"/size":896,"/vaddr":6443173392,"@id":"RpcServerInterfaceGroupCreateA"}
-{"/rva":1050137,"/size":0,"/vaddr":6443501081,"@id":"RpcSsDontSerializeContext"}
+{"/rva":1050265,"/size":0,"/vaddr":6443501209,"@id":"RpcSsDontSerializeContext"}
 {"/rva":955800,"/size":0,"/vaddr":6443406744,"@id":"__imp_RtlSetAllBits"}
 {"/rva":956240,"/size":0,"/vaddr":6443407184,"@id":"__imp_TpCallbackSendPendingAlpcMessage"}
 {"/rva":901136,"/size":4080,"/vaddr":6443352080,"@id":"_guard_dispatch_icall$thunk$10345483385596137414"}

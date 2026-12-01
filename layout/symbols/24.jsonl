@@ -14,6 +14,6 @@
 {"/rva":968832,"/size":0,"/vaddr":6443419776,"@id":"NDR_TRANSFER_SYNTAX"}
 {"/rva":64928,"/size":1520,"/vaddr":6442515872,"@id":"NdrpMemoryIncrement"}
 {"/rva":537344,"/size":52,"/vaddr":6442988288,"@id":"RpcServerInterfaceGroupClose"}
-{"/rva":1070276,"/size":0,"/vaddr":6443521220,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUgizmhUxlnnlmUwzbglmzUlyquivUznwGEUkivxlnkOlyq@rpctrans"}
-{"/procedure_size":74,"/rva":869982,"/size":74,"/vaddr":6443320926,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/rva":1070292,"/size":0,"/vaddr":6443521236,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUgizmhUxlnnlmUwzbglmzUlyquivUznwGEUkivxlnkOlyq@rpctrans"}
+{"/procedure_size":74,"/rva":870238,"/size":74,"/vaddr":6443321182,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/rva":945112,"/size":0,"/vaddr":6443396056,"@id":"pfnMarshallRoutines"}

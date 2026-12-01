@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":804344,"/size":68,"@id":"?PurgeBucket@BCache2Cache@@QEAAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":742956,"/size":148,"@id":"?Remove@OsfCCallSequence@@QEAAPEAU_LIST_ENTRY@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189520,"/size":636,"@id":"I_RpcGetBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":676224,"/size":16,"@id":"I_RpcGetCurrentCallHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":675776,"/size":16,"@id":"I_RpcGetCurrentCallHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720672,"/size":64,"@id":"I_RpcServerRegisterForwardFunction"}
 {"/cfg_edges":[],"/instructions":[],"/rva":895600,"/size":688,"@id":"Ndr64pClientUnMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26944,"/size":156,"@id":"Ndr64pPicklingClientFinally"}

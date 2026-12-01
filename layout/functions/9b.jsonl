@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":647072,"/size":232,"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":646208,"/size":232,"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739616,"/size":28,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":633796,"/size":236,"@id":"?Insert@BITSET@@QEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852496,"/size":40,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632852,"/size":236,"@id":"?Insert@BITSET@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852752,"/size":40,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111440,"/size":96,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785920,"/size":32,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862892,"/size":151,"@id":"ComputeEventEntryHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863148,"/size":151,"@id":"ComputeEventEntryHash"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720896,"/size":64,"@id":"I_RpcSessionStrictContextHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273236,"/size":108,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":613360,"/size":128,"@id":"NdrConformantVaryingArrayFree"}

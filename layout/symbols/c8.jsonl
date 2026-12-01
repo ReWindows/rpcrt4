@@ -15,12 +15,12 @@
 {"/rva":708256,"/size":0,"/vaddr":6443159200,"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"}
 {"/rva":1068772,"/size":0,"/vaddr":6443519716,"@id":"?gFwExtensionState@@3W4FwExtensionState@@A"}
 {"/rva":1068760,"/size":0,"/vaddr":6443519704,"@id":"?gPageSize@@3KA"}
-{"/procedure_size":566,"/rva":863052,"/size":566,"/vaddr":6443313996,"@id":"CreateNewEventEntry"}
+{"/procedure_size":566,"/rva":863308,"/size":566,"/vaddr":6443314252,"@id":"CreateNewEventEntry"}
 {"/rva":558032,"/size":32,"/vaddr":6443008976,"@id":"GlobalMutexRequestExternal"}
 {"/rva":763440,"/size":308,"/vaddr":6443214384,"@id":"McTemplateU0zdzzjd_EtwEventWriteTransfer"}
 {"/rva":500656,"/size":384,"/vaddr":6442951600,"@id":"NdrConformantStructMemorySize"}
 {"/rva":971512,"/size":0,"/vaddr":6443422456,"@id":"RpcEtwGuid"}
-{"/rva":866648,"/size":36,"/vaddr":6443317592,"@id":"__GSHandlerCheck"}
+{"/rva":866904,"/size":36,"/vaddr":6443317848,"@id":"__GSHandlerCheck"}
 {"/rva":955352,"/size":0,"/vaddr":6443406296,"@id":"__imp_NtOpenThreadToken"}
 {"/rva":1114448,"/size":0,"/vaddr":6443565392,"@id":"__imp_inet_ntoa"}
 {"/rva":711875,"/size":18,"/vaddr":6443162819,"@id":"__imp_load_AuthziLogAuditEvent"}

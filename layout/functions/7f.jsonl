@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":242220,"/size":76,"@id":"?AddPrivateRecord@@YAJPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207760,"/size":476,"@id":"?DoSecurityCallbackHelper@RPC_INTERFACE@@QEAAJPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287632,"/size":384,"@id":"?DuplicateDceBinding@DCE_BINDING@@QEAAPEAV1@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":657380,"/size":72,"@id":"?FindSecurityContext@OSF_SCONNECTION@@QEAAPEAVSSECURITY_CONTEXT@@KKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656516,"/size":72,"@id":"?FindSecurityContext@OSF_SCONNECTION@@QEAAPEAVSSECURITY_CONTEXT@@KKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483172,"/size":156,"@id":"?IsSecureClient@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183008,"/size":160,"@id":"?IssueNotificationMain@CALL@@IEAAXW4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@W4_RPC_ASYNC_EVENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668528,"/size":112,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667664,"/size":112,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":368092,"/size":420,"@id":"?NdrpUnionMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743464,"/size":148,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22896,"/size":864,"@id":"NdrpClientInit"}
-{"/cfg_edges":[],"/instructions":[],"/rva":641984,"/size":64,"@id":"RpcNetworkInqProtseqsW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":641120,"/size":64,"@id":"RpcNetworkInqProtseqsW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":587784,"/size":432,"@id":"TransportLoad"}
-{"/cfg_edges":[],"/instructions":[],"/rva":873628,"/size":35,"@id":"`NdrMesProcEncode3'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873884,"/size":35,"@id":"`NdrMesProcEncode3'::`1'::fin$0"}

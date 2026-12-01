@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":699648,"/size":572,"@id":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":529824,"/size":1348,"@id":"?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":231856,"/size":752,"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847616,"/size":64,"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847808,"/size":64,"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":295536,"/size":992,"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823136,"/size":32,"@id":"NdrServerInitializeUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823328,"/size":32,"@id":"NdrServerInitializeUnmarshall"}

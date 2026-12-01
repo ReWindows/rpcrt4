@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":485728,"/size":256,"@id":"??0?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":707260,"/size":56,"@id":"??1NORMALIZATION_SID_IO@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":644180,"/size":176,"@id":"?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":643316,"/size":176,"@id":"?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242384,"/size":1912,"@id":"?DispatchToStubWithObject@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@PEAVRPC_UUID@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":777632,"/size":48,"@id":"?EncryptAuthIdentity@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610272,"/size":144,"@id":"?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":45856,"/size":1760,"@id":"?NdrpConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160856,"/size":1248,"@id":"?SendNextFragment@OSF_CCALL@@AEAAJEHPEAPEAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":610652,"/size":244,"@id":"EpAllocateLookupHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":672272,"/size":112,"@id":"NdrServerInitializePartial"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671536,"/size":112,"@id":"NdrServerInitializePartial"}

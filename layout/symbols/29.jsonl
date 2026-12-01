@@ -7,8 +7,8 @@
 {"/rva":9980,"/size":80,"/vaddr":6442460924,"@id":"?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":707028,"/size":32,"/vaddr":6443157972,"@id":"?RemoveObjectFromProtocolList@TransportProtocol@@SAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":770400,"/size":88,"/vaddr":6443221344,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
-{"/rva":845216,"/size":16,"/vaddr":6443296160,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/procedure_size":57,"/rva":872104,"/size":57,"/vaddr":6443323048,"@id":"I_RpcCompleteAndFree$filt$0"}
+{"/rva":845408,"/size":16,"/vaddr":6443296352,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/procedure_size":57,"/rva":872360,"/size":57,"/vaddr":6443323304,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/rva":571568,"/size":192,"/vaddr":6443022512,"@id":"RpcServerRegisterAuthInfoA"}
 {"/rva":955024,"/size":0,"/vaddr":6443405968,"@id":"__imp_NtWriteFile"}
 {"/rva":956080,"/size":0,"/vaddr":6443407024,"@id":"__imp_RtlEnumerateGenericTableAvl"}

@@ -4,4 +4,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":579792,"/size":1144,"@id":"?Send@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":801188,"/size":284,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184064,"/size":120,"@id":"RpcServerSubscribeForNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823168,"/size":96,"@id":"RpcUserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823360,"/size":96,"@id":"RpcUserFree"}

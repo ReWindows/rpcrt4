@@ -7,10 +7,10 @@
 {"/rva":358432,"/size":200,"/vaddr":6442809376,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/rva":421696,"/size":88,"/vaddr":6442872640,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
 {"/rva":155068,"/size":36,"/vaddr":6442606012,"@id":"?TransInitComplete@OSF_CCONNECTION@@QEAAXXZ"}
-{"/procedure_size":57,"/rva":871584,"/size":57,"/vaddr":6443322528,"@id":"RpcpEpReRaiseTriggers$filt$0"}
-{"/rva":1028440,"/size":0,"/vaddr":6443479384,"@id":"__DELAY_IMPORT_DESCRIPTOR_iphlpapi_dll"}
+{"/procedure_size":57,"/rva":871840,"/size":57,"/vaddr":6443322784,"@id":"RpcpEpReRaiseTriggers$filt$0"}
+{"/rva":1028560,"/size":0,"/vaddr":6443479504,"@id":"__DELAY_IMPORT_DESCRIPTOR_iphlpapi_dll"}
 {"/rva":1067120,"/size":0,"/vaddr":6443518064,"@id":"__hmod__api_ms_win_security_sddl_l1_1_0_dll"}
 {"/rva":711749,"/size":18,"/vaddr":6443162693,"@id":"__imp_load_AuthzInitializeContextFromSid"}
 {"/rva":984944,"/size":0,"/vaddr":6443435888,"@id":"__pfnDefaultDliFailureHook2"}
-{"/rva":867200,"/size":64,"/vaddr":6443318144,"@id":"__security_check_cookie"}
+{"/rva":867456,"/size":64,"/vaddr":6443318400,"@id":"__security_check_cookie"}
 {"/rva":727368,"/size":204,"/vaddr":6443178312,"@id":"wil_RtlStagingConfig_QueryFeatureState"}

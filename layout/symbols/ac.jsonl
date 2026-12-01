@@ -1,6 +1,6 @@
 {"/rva":973568,"/size":0,"/vaddr":6443424512,"@id":"??_C@_0CA@FJJCAGNI@RegisterThreadForPauseInjection@"}
 {"/rva":965712,"/size":0,"/vaddr":6443416656,"@id":"??_C@_1BI@GNILJHHA@?$AAT?$AAr?$AAu?$AAs?$AAt?$AAR?$AAi?$AAd?$AAD?$AAl?$AAl@"}
-{"/rva":617196,"/size":100,"/vaddr":6443068140,"@id":"?BasePrepareForRetry@LRPC_BASE_BINDING_HANDLE@@QEAAJJPEAVLRPC_BIND_CCALL@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
+{"/rva":616252,"/size":100,"/vaddr":6443067196,"@id":"?BasePrepareForRetry@LRPC_BASE_BINDING_HANDLE@@QEAAJJPEAVLRPC_BIND_CCALL@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
 {"/rva":735420,"/size":116,"/vaddr":6443186364,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":568464,"/size":64,"/vaddr":6443019408,"@id":"?FreeEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXXZ"}
 {"/rva":1069748,"/size":0,"/vaddr":6443520692,"@id":"?HTTPCallsMade@@3KA"}
@@ -10,9 +10,9 @@
 {"/rva":171924,"/size":220,"/vaddr":6442622868,"@id":"?ReserveSpaceForSecurityIfNecessary@OSF_CCALL@@AEAAJXZ"}
 {"/rva":805488,"/size":32,"/vaddr":6443256432,"@id":"?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"}
 {"/rva":794880,"/size":0,"/vaddr":6443245824,"@id":"?Send@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":644520,"/size":56,"/vaddr":6443095464,"@id":"?TakeOffQueue@QUEUE@@QEAAPEAXPEAI@Z"}
-{"/rva":676176,"/size":48,"/vaddr":6443127120,"@id":"RpcBindingSetAuthInfoA"}
+{"/rva":643656,"/size":56,"/vaddr":6443094600,"@id":"?TakeOffQueue@QUEUE@@QEAAPEAXPEAI@Z"}
+{"/rva":675728,"/size":48,"/vaddr":6443126672,"@id":"RpcBindingSetAuthInfoA"}
 {"/rva":775440,"/size":416,"/vaddr":6443226384,"@id":"RpcServerUseProtseqIfExA"}
 {"/rva":954168,"/size":0,"/vaddr":6443405112,"@id":"__imp_RegQueryInfoKeyA"}
-{"/rva":867360,"/size":16,"/vaddr":6443318304,"@id":"_guard_dispatch_icall"}
-{"/procedure_size":32,"/rva":871809,"/size":32,"/vaddr":6443322753,"@id":"`NdrSystemHandleFree'::`1'::filt$0"}
+{"/rva":867616,"/size":16,"/vaddr":6443318560,"@id":"_guard_dispatch_icall"}
+{"/procedure_size":32,"/rva":872065,"/size":32,"/vaddr":6443323009,"@id":"`NdrSystemHandleFree'::`1'::filt$0"}
