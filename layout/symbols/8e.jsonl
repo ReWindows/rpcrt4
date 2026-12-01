@@ -1,17 +1,17 @@
 {"/rva":967272,"/size":0,"/vaddr":6443418216,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension?$AA@"}
-{"/rva":438512,"/size":0,"/vaddr":6442889456,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
-{"/rva":441780,"/size":0,"/vaddr":6442892724,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/rva":265576,"/size":56,"/vaddr":6442716520,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
-{"/rva":166768,"/size":0,"/vaddr":6442617712,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
+{"/rva":438592,"/size":0,"/vaddr":6442889536,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
+{"/rva":441860,"/size":0,"/vaddr":6442892804,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":265656,"/size":56,"/vaddr":6442716600,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
+{"/rva":166848,"/size":0,"/vaddr":6442617792,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":1085640,"/size":0,"/vaddr":6443536584,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
 {"/procedure_size":155,"/rva":16368,"/size":155,"/vaddr":6442467312,"@id":"LRPC_SASSOCIATION::ProcessCausalFlowGapSingle"}
-{"/procedure_size":61,"/rva":254344,"/size":61,"/vaddr":6442705288,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
-{"/procedure_size":84,"/rva":213792,"/size":84,"/vaddr":6442664736,"@id":"Ndr64UserMarshalMemorySize"}
-{"/rva":175344,"/size":80,"/vaddr":6442626288,"@id":"NdrFreeBuffer"}
+{"/procedure_size":61,"/rva":254424,"/size":61,"/vaddr":6442705368,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
+{"/procedure_size":84,"/rva":213872,"/size":84,"/vaddr":6442664816,"@id":"Ndr64UserMarshalMemorySize"}
+{"/rva":175424,"/size":80,"/vaddr":6442626368,"@id":"NdrFreeBuffer"}
 {"/rva":971360,"/size":0,"/vaddr":6443422304,"@id":"NdrTypeFlags"}
-{"/rva":684832,"/size":48,"/vaddr":6443135776,"@id":"RpcMgmtWaitServerListen"}
-{"/rva":1068188,"/size":0,"/vaddr":6443519132,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":684912,"/size":48,"/vaddr":6443135856,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":1068204,"/size":0,"/vaddr":6443519148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
 {"/rva":959256,"/size":0,"/vaddr":6443410200,"@id":"__imp_RtlIntegerToUnicodeString"}
-{"/rva":488711,"/size":139,"/vaddr":6442939655,"@id":"__imp_load_ntohs"}
-{"/procedure_size":52,"/rva":503792,"/size":52,"/vaddr":6442954736,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/rva":488791,"/size":139,"/vaddr":6442939735,"@id":"__imp_load_ntohs"}
+{"/procedure_size":52,"/rva":503872,"/size":52,"/vaddr":6442954816,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
 {"/rva":1046016,"/size":0,"/vaddr":6443496960,"@id":"g_Feature_2649180478_42870777_FeatureDescriptorDetails"}
