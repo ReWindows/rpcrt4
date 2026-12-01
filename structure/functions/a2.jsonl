@@ -8,5 +8,3 @@
 {"@id":"?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z","symbol_ids":["?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z","ReceiveMessage"]}
 {"@id":"?Unbind@BINDING_HANDLE@@UEAAXXZ","symbol_ids":["?Unbind@BINDING_HANDLE@@UEAAXXZ"]}
 {"@id":"NdrFixedArrayFree","symbol_ids":["NdrFixedArrayFree"]}
-{"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
-{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

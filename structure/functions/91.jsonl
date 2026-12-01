@@ -7,7 +7,7 @@
 {"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS_AVRF@@EEAAJJ@Z","symbol_ids":["?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS_AVRF@@EEAAJJ@Z"]}
 {"@id":"?HandleRequest@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KHPEAVRPCP_ALPC_TOKEN_ATTR@@PEAVRPCP_ALPC_HANDLE_ATTR@@PEAVRPCP_ALPC_WORK_ON_BEHALF_ATTR@@@Z","symbol_ids":["?HandleRequest@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KHPEAVRPCP_ALPC_TOKEN_ATTR@@PEAVRPCP_ALPC_HANDLE_ATTR@@PEAVRPCP_ALPC_WORK_ON_BEHALF_ATTR@@@Z","LRPC_SASSOCIATION::HandleRequest"]}
 {"@id":"?InterfaceExported@RPC_INTERFACE@@QEAAJPEAU_UUID_VECTOR@@PEAEH@Z","symbol_ids":["?InterfaceExported@RPC_INTERFACE@@QEAAJPEAU_UUID_VECTOR@@PEAEH@Z","RPC_INTERFACE::InterfaceExported"]}
-{"@id":"?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z","symbol_ids":["?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"]}
+{"@id":"?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z","symbol_ids":["?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z","Ndr64pPointerMemorySizeInternal"]}
 {"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ","symbol_ids":["?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"]}
 {"@id":"?SetStackSize@RPC_THREAD_POOL@@SAJ_K0@Z","symbol_ids":["?SetStackSize@RPC_THREAD_POOL@@SAJ_K0@Z","RPC_THREAD_POOL::SetStackSize"]}
 {"@id":"I_RpcBindingInqMarshalledTargetInfo","symbol_ids":["I_RpcBindingInqMarshalledTargetInfo"]}

@@ -8,6 +8,5 @@
 {"@id":"?Ndr64ConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","symbol_ids":["?Ndr64ConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"]}
 {"@id":"?NdrpValidateMesHandleReturnStatus@@YAJPEAU_MIDL_ES_MESSAGE_EX@@@Z","symbol_ids":["?NdrpValidateMesHandleReturnStatus@@YAJPEAU_MIDL_ES_MESSAGE_EX@@@Z"]}
 {"@id":"?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ","symbol_ids":["?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"]}
-{"@id":"Feature_Servicing_RpcBufferAuditing__private_IsEnabledDeviceUsage","symbol_ids":["Feature_Servicing_RpcBufferAuditing__private_IsEnabledDeviceUsage"]}
 {"@id":"NdrCStdStubBuffer2_Release","symbol_ids":["NdrCStdStubBuffer2_Release"]}
 {"@id":"`Ndr64MesTypeDecode'::`1'::fin$1","symbol_ids":["`Ndr64MesTypeDecode'::`1'::fin$1"]}

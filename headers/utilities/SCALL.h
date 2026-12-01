@@ -14,8 +14,8 @@ public:
     // Symbol: ?DoPostDispatchProcessing@SCALL@@QEAAXXZ
     void DoPostDispatchProcessing();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
-    virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
+    // Symbol: ?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z
+    virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, AuditCacheEntry * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ImpersonateClientContainer@SCALL@@UEAAJXZ
     virtual long ImpersonateClientContainer();
@@ -26,8 +26,8 @@ public:
     // Symbol: ?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z
     virtual int IssueNotification(int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z
-    virtual void ReleaseAuditCacheEntry(SecurityCacheEntry *);
+    // Symbol: ?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z
+    virtual void ReleaseAuditCacheEntry(AuditCacheEntry *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z
     virtual void ReleaseCacheEntry(SecurityCacheEntry *);
