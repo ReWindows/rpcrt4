@@ -10,4 +10,5 @@
 {"@id":"?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z","symbol_ids":["?ProcessHeapAlloc@details@wil@@YAPEAXK_K@Z"]}
 {"@id":"?StringCopyWithEscape@@YAXPEAG0@Z","symbol_ids":["?StringCopyWithEscape@@YAXPEAG0@Z"]}
 {"@id":"?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z","symbol_ids":["?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z"]}
+{"@id":"Feature_Servicing_MSRC106852RegressionFix__private_IsEnabledFallback","symbol_ids":["Feature_Servicing_MSRC106852RegressionFix__private_IsEnabledFallback"]}
 {"@id":"__imp_load_WSAGetOverlappedResult","symbol_ids":["__imp_load_WSAGetOverlappedResult"]}

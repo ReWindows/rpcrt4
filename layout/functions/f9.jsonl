@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159492,"/size":76,"@id":"?Attach@CHeapAnsi@@QEAAJPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":817344,"/size":1840,"@id":"?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":739728,"/size":312,"@id":"?GetLengthOfPickledEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434468,"/size":89,"@id":"?HandleRumpMessage@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415048,"/size":40,"@id":"?IsStdCredsSecurityProvider@CLIENT_AUTH_INFO@@SAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":707868,"/size":132,"@id":"?ResetCallId@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":898496,"/size":240,"@id":"I_RpcTransValidateOsfRpcHttpPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359712,"/size":432,"@id":"NdrpServerMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":465169,"/size":18,"@id":"__imp_load_ValidatePrincipalName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817184,"/size":1840,"@id":"?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739568,"/size":312,"@id":"?GetLengthOfPickledEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":433780,"/size":89,"@id":"?HandleRumpMessage@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414312,"/size":40,"@id":"?IsStdCredsSecurityProvider@CLIENT_AUTH_INFO@@SAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":707708,"/size":132,"@id":"?ResetCallId@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898016,"/size":240,"@id":"I_RpcTransValidateOsfRpcHttpPacket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358704,"/size":432,"@id":"NdrpServerMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464481,"/size":18,"@id":"__imp_load_ValidatePrincipalName"}
