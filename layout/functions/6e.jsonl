@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":554328,"/size":104,"@id":"?AllocateContextCollection@ContextCollection@@SAJPEAPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342132,"/size":840,"@id":"?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAVLRPC_SYSTEM_HANDLE_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851200,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851184,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":662376,"/size":144,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415396,"/size":188,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":644080,"/size":76,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":547280,"/size":64,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723840,"/size":160,"@id":"I_RpcTransCertMatchPrincipalName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723920,"/size":160,"@id":"I_RpcTransCertMatchPrincipalName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85984,"/size":464,"@id":"NdrComplexArrayMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719904,"/size":64,"@id":"RpcMgmtStatsVectorFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719984,"/size":64,"@id":"RpcMgmtStatsVectorFree"}

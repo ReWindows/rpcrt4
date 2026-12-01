@@ -6,5 +6,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":237976,"/size":120,"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":649392,"/size":352,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380736,"/size":128,"@id":"I_RpcBindingIsClientLocal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833392,"/size":48,"@id":"RpcSmEnableAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865787,"/size":37,"@id":"wcscmp"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833376,"/size":48,"@id":"RpcSmEnableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865771,"/size":37,"@id":"wcscmp"}

@@ -1,5 +1,5 @@
 {"/rva":293552,"/size":640,"/vaddr":6442744496,"@id":"??0LRPC_BINDING_HANDLE@@QEAA@PEAJ@Z"}
-{"/rva":740412,"/size":68,"/vaddr":6443191356,"@id":"??1SSECURITY_CONTEXT@@IEAA@XZ"}
+{"/rva":740396,"/size":68,"/vaddr":6443191340,"@id":"??1SSECURITY_CONTEXT@@IEAA@XZ"}
 {"/rva":617184,"/size":48,"/vaddr":6443068128,"@id":"??_GRPC_TOKEN@@QEAAPEAXI@Z"}
 {"/rva":526576,"/size":896,"/vaddr":6442977520,"@id":"?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":581412,"/size":428,"/vaddr":6443032356,"@id":"?Ndr64UserMarshallPointeeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -10,10 +10,10 @@
 {"/rva":1064560,"/size":0,"/vaddr":6443515504,"@id":"?pBaseNameUnicodeString@@3PEAU_UNICODE_STRING@@EA"}
 {"/rva":1066400,"/size":0,"/vaddr":6443517344,"@id":"Feature_Servicing_RpcBufferAuditing__private_featureState"}
 {"/rva":330704,"/size":160,"/vaddr":6442781648,"@id":"I_RpcSendReceive"}
-{"/rva":713408,"/size":0,"/vaddr":6443164352,"@id":"I_RpcTransDatagramAllocate"}
-{"/rva":819392,"/size":224,"/vaddr":6443270336,"@id":"NdrMesSimpleTypeEncode"}
+{"/rva":713488,"/size":0,"/vaddr":6443164432,"@id":"I_RpcTransDatagramAllocate"}
+{"/rva":819376,"/size":224,"/vaddr":6443270320,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":74928,"/size":384,"/vaddr":6442525872,"@id":"NdrMesTypeAlignSize"}
 {"/rva":1110024,"/size":0,"/vaddr":6443560968,"@id":"__imp_GetUnicastIpAddressTable"}
 {"/rva":953608,"/size":0,"/vaddr":6443404552,"@id":"__imp_InterlockedPushEntrySList"}
-{"/rva":865751,"/size":12,"/vaddr":6443316695,"@id":"memcpy"}
-{"/rva":709384,"/size":240,"/vaddr":6443160328,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}
+{"/rva":865735,"/size":12,"/vaddr":6443316679,"@id":"memcpy"}
+{"/rva":709544,"/size":240,"/vaddr":6443160488,"@id":"wil_details_FeatureReporting_IncrementUsageInCache"}

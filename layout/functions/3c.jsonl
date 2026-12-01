@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":135716,"/size":36,"@id":"?UnregisterCallForCancels@OSF_CCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287600,"/size":736,"@id":"NdrGetBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":606864,"/size":64,"@id":"RpcFreeAuthorizationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":871599,"/size":85,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871583,"/size":85,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

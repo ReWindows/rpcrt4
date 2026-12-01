@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":607936,"/size":64,"@id":"??_ELRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":555384,"/size":200,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743888,"/size":400,"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743872,"/size":400,"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695776,"/size":48,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":588304,"/size":32,"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":530336,"/size":1136,"@id":"?Ndr64SimpleStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":479300,"/size":56,"@id":"?SetActivityIDFromThread@CALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":552160,"/size":368,"@id":"NdrMesTypeFree2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520672,"/size":1472,"@id":"NdrPointerUnmarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862748,"/size":392,"@id":"_resetstkoflw_static"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710656,"/size":100,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862732,"/size":392,"@id":"_resetstkoflw_static"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710816,"/size":100,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

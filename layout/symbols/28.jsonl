@@ -1,6 +1,6 @@
 {"/rva":137824,"/size":140,"/vaddr":6442588768,"@id":"??1SECURITY_CONTEXT@@QEAA@XZ"}
 {"/rva":973016,"/size":0,"/vaddr":6443423960,"@id":"??_C@_1CK@MJKJCGIC@?$AAP?$AAa?$AAg?$AAe?$AAH?$AAe?$AAa?$AAp?$AAF?$AAa?$AAu?$AAl?$AAt?$AAT?$AAi@"}
-{"/rva":778560,"/size":80,"/vaddr":6443229504,"@id":"?AllocateCellSection@CellHeap@@AEAAJH@Z"}
+{"/rva":778544,"/size":80,"/vaddr":6443229488,"@id":"?AllocateCellSection@CellHeap@@AEAAJH@Z"}
 {"/rva":169364,"/size":2904,"/vaddr":6442620308,"@id":"?AssociationRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z"}
 {"/rva":233300,"/size":712,"/vaddr":6442684244,"@id":"?FetchViewsForFreeing@LRPC_VIEW_CACHE_BASE@@QEAAXHPEAU_LIST_ENTRY@@@Z"}
 {"/rva":505032,"/size":32,"/vaddr":6442955976,"@id":"?GetAuthLevel@OSF_SCALL@@QEAAKXZ"}
@@ -8,11 +8,11 @@
 {"/rva":872480,"/size":3024,"/vaddr":6443323424,"@id":"?Ndr64StubWorker@@YAJPEAX0PEAU_RPC_MESSAGE@@PEAU_MIDL_SERVER_INFO_@@PEBQ6AJXZPEAU_MIDL_SYNTAX_INFO@@PEAK@Z"}
 {"/rva":489480,"/size":128,"/vaddr":6442940424,"@id":"?RpcpErrorAddRecord@@YAXKJGKFK@Z"}
 {"/rva":613088,"/size":1648,"/vaddr":6443064032,"@id":"?SendReservedMessage@LRPC_CASSOCIATION@@AEAAXXZ"}
-{"/rva":755472,"/size":64,"/vaddr":6443206416,"@id":"?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"}
+{"/rva":755456,"/size":64,"/vaddr":6443206400,"@id":"?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":179696,"/size":80,"/vaddr":6442630640,"@id":"?TrySubmitWork@RPC_THREAD_POOL@@SAJP6AXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z1@Z"}
 {"/rva":187748,"/size":796,"/vaddr":6442638692,"@id":"?WS_ClientBind@@YAJ_KPEATWS_SOCKADDR@@H@Z"}
 {"/rva":890000,"/size":176,"/vaddr":6443340944,"@id":"Ndr64ClientInitializeContext"}
-{"/rva":832144,"/size":32,"/vaddr":6443283088,"@id":"NdrpNsSendReceive"}
+{"/rva":832128,"/size":32,"/vaddr":6443283072,"@id":"NdrpNsSendReceive"}
 {"/rva":387440,"/size":240,"/vaddr":6442838384,"@id":"RpcAsyncCancelCall"}
 {"/rva":384336,"/size":256,"/vaddr":6442835280,"@id":"RpcMgmtInqServerPrincNameW"}
 {"/rva":706099,"/size":18,"/vaddr":6443157043,"@id":"__imp_load_GetAddrInfoW"}

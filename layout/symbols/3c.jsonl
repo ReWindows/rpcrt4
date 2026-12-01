@@ -7,8 +7,8 @@
 {"/rva":689952,"/size":32,"/vaddr":6443140896,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/rva":135716,"/size":36,"/vaddr":6442586660,"@id":"?UnregisterCallForCancels@OSF_CCALL@@AEAAXXZ"}
 {"/rva":635040,"/size":48,"/vaddr":6443085984,"@id":"?WS_CONNECTION__Receive@@YAJPEAVWS_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":1066068,"/size":0,"/vaddr":6443517012,"@id":"?g_SBSqmEnabled@@3HA"}
+{"/rva":1066060,"/size":0,"/vaddr":6443517004,"@id":"?g_SBSqmEnabled@@3HA"}
 {"/rva":287600,"/size":736,"/vaddr":6442738544,"@id":"NdrGetBuffer"}
 {"/rva":606864,"/size":64,"/vaddr":6443057808,"@id":"RpcFreeAuthorizationContext"}
-{"/rva":796096,"/size":16,"/vaddr":6443247040,"@id":"VerifySignature"}
-{"/procedure_size":85,"/rva":871599,"/size":85,"/vaddr":6443322543,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/rva":796080,"/size":16,"/vaddr":6443247024,"@id":"VerifySignature"}
+{"/procedure_size":85,"/rva":871583,"/size":85,"/vaddr":6443322527,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

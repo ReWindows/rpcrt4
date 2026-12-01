@@ -12,9 +12,8 @@
 {"/rva":609872,"/size":128,"/vaddr":6443060816,"@id":"?Ndr64SupplementBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":689040,"/size":32,"/vaddr":6443139984,"@id":"?Receive@WS_SAN_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":198120,"/size":136,"/vaddr":6442649064,"@id":"?RpcpErrorAddRecord@@YAXKJGK_KK@Z"}
-{"/rva":1025520,"/size":0,"/vaddr":6443476464,"@id":"Feature_Servicing_RpcBufferAuditing__private_descriptor"}
-{"/rva":1025632,"/size":0,"/vaddr":6443476576,"@id":"Feature_Servicing_WfpRpcFiltersAuthIssue__private_descriptor"}
-{"/rva":719392,"/size":192,"/vaddr":6443170336,"@id":"RpcMgmtInqIfIds"}
+{"/rva":1025504,"/size":0,"/vaddr":6443476448,"@id":"Feature_Servicing_RpcBufferAuditing__private_descriptor"}
+{"/rva":719472,"/size":192,"/vaddr":6443170416,"@id":"RpcMgmtInqIfIds"}
 {"/rva":381216,"/size":96,"/vaddr":6442832160,"@id":"RpcRevertToSelf"}
 {"/rva":556800,"/size":128,"/vaddr":6443007744,"@id":"RpcSsDestroyClientContext"}
 {"/rva":1110480,"/size":0,"/vaddr":6443561424,"@id":"__imp_AuthziLogAuditEvent"}

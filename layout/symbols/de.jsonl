@@ -12,7 +12,7 @@
 {"/rva":294192,"/size":2304,"/vaddr":6442745136,"@id":"?SetAuthInformation@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/rva":188996,"/size":172,"/vaddr":6442639940,"@id":"?ShiftRecordBy@LRPC_SCROLLING_RECORD@@IEAAHKH@Z"}
 {"/rva":136736,"/size":128,"/vaddr":6442587680,"@id":"?TransAsyncReceive@OSF_SCONNECTION@@UEAAJXZ"}
-{"/rva":815408,"/size":112,"/vaddr":6443266352,"@id":"NdrStubInitializeMarshall"}
-{"/rva":1048236,"/size":0,"/vaddr":6443499180,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
+{"/rva":815392,"/size":112,"/vaddr":6443266336,"@id":"NdrStubInitializeMarshall"}
+{"/rva":1048156,"/size":0,"/vaddr":6443499100,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-io-l1-1-0"}
 {"/rva":703809,"/size":18,"/vaddr":6443154753,"@id":"__imp_load_SspiGetComputerNameForSPN"}
-{"/procedure_size":57,"/rva":871788,"/size":57,"/vaddr":6443322732,"@id":"`NdrReadPipeElements'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":871772,"/size":57,"/vaddr":6443322716,"@id":"`NdrReadPipeElements'::`1'::filt$0"}

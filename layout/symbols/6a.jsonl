@@ -6,12 +6,12 @@
 {"/rva":489068,"/size":48,"/vaddr":6442940012,"@id":"?AsyncSendFailureAndAbort@LRPC_SCALL@@QEAAXJ@Z"}
 {"/rva":174340,"/size":124,"/vaddr":6442625284,"@id":"?CanPContextBeAdded@OSF_SCONNECTION@@AEAAHGPEAVRPC_INTERFACE@@HPEAH@Z"}
 {"/rva":389252,"/size":316,"/vaddr":6442840196,"@id":"?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ"}
-{"/rva":783504,"/size":384,"/vaddr":6443234448,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/rva":783488,"/size":384,"/vaddr":6443234432,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/rva":127332,"/size":676,"/vaddr":6442578276,"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z"}
 {"/rva":33888,"/size":576,"/vaddr":6442484832,"@id":"?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
 {"/rva":115976,"/size":104,"/vaddr":6442566920,"@id":"?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":486004,"/size":212,"/vaddr":6442936948,"@id":"?ProcessCausalFlowGapSingle@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOW_ELEMENT@@HPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/rva":477172,"/size":116,"/vaddr":6442928116,"@id":"?SupportedPContext@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
-{"/rva":760528,"/size":656,"/vaddr":6443211472,"@id":"I_RpcSystemFunction001"}
+{"/rva":760512,"/size":656,"/vaddr":6443211456,"@id":"I_RpcSystemFunction001"}
 {"/rva":94640,"/size":3248,"/vaddr":6442545584,"@id":"NdrStubCall2"}
 {"/rva":953928,"/size":0,"/vaddr":6443404872,"@id":"__imp_GetCurrentThread"}

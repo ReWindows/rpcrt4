@@ -4,11 +4,11 @@
 {"/rva":604304,"/size":136,"/vaddr":6443055248,"@id":"?CompRpcpErrorAddRecord@@YAXKKG@Z"}
 {"/rva":1062844,"/size":0,"/vaddr":6443513788,"@id":"?DefaultAuthLevel@@3KA"}
 {"/rva":649172,"/size":124,"/vaddr":6443100116,"@id":"?IsMyAssocGroupId@OSF_ASSOCIATION@@QEAAHKPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
-{"/rva":859616,"/size":80,"/vaddr":6443310560,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":859600,"/size":80,"/vaddr":6443310544,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":341604,"/size":324,"/vaddr":6442792548,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
 {"/rva":58352,"/size":32,"/vaddr":6442509296,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
-{"/rva":1065964,"/size":0,"/vaddr":6443516908,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
-{"/rva":1065752,"/size":0,"/vaddr":6443516696,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
+{"/rva":1065956,"/size":0,"/vaddr":6443516900,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
+{"/rva":1065744,"/size":0,"/vaddr":6443516688,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
 {"/rva":383408,"/size":328,"/vaddr":6442834352,"@id":"MesHandleFree"}
 {"/rva":1110432,"/size":0,"/vaddr":6443561376,"@id":"__imp_ConvertSecurityDescriptorToStringSecurityDescriptorW"}
 {"/rva":955760,"/size":0,"/vaddr":6443406704,"@id":"__imp_RtlGetNtProductType"}

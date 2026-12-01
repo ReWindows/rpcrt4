@@ -10,5 +10,5 @@
 {"/rva":616692,"/size":348,"/vaddr":6443067636,"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"}
 {"/rva":142984,"/size":144,"/vaddr":6442593928,"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"}
 {"/rva":1064532,"/size":0,"/vaddr":6443515476,"@id":"?gfRpcVerifierCorruptionExpected@@3HA"}
-{"/rva":1048376,"/size":0,"/vaddr":6443499320,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
-{"/rva":1065232,"/size":0,"/vaddr":6443516176,"@id":"g_wil_details_pfnFeatureLoggingHook"}
+{"/rva":1048296,"/size":0,"/vaddr":6443499240,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-namedpipe-l1-1-0"}
+{"/rva":1065264,"/size":0,"/vaddr":6443516208,"@id":"g_wil_details_pfnFeatureLoggingHook"}
