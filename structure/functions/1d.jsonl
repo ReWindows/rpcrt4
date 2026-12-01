@@ -1,7 +1,6 @@
 {"@id":"??_GRPC_THREAD_POOL_TIMER@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_THREAD_POOL_TIMER@@QEAAPEAXI@Z"]}
-{"@id":"?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","OSF_SCALL::AsyncSend"]}
 {"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ","symbol_ids":["?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ","RPC_INTERFACE::EndNullManagerCall"]}
-{"@id":"?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z","symbol_ids":["?GetValueFromSemaphore@SemaphoreValue@details_abi@wil@@CAJPEAXPEAJ@Z"]}
 {"@id":"?NextIndex@@YAKPEAPEAD@Z","symbol_ids":["?NextIndex@@YAKPEAPEAD@Z"]}
 {"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z","symbol_ids":["?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z","OSF_SCONNECTION::TransSend"]}
 {"@id":"McTemplateU0q_EtwEventWriteTransfer","symbol_ids":["McTemplateU0q_EtwEventWriteTransfer"]}

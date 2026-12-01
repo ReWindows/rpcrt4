@@ -11,7 +11,7 @@
 {"@id":"?ObjectUuidCompose@DCE_BINDING@@QEAAPEAGPEAJ@Z","symbol_ids":["?ObjectUuidCompose@DCE_BINDING@@QEAAPEAGPEAJ@Z","DCE_BINDING::ObjectUuidCompose"]}
 {"@id":"?TestAndAddNotification@NotificationSubscriptionInformation@@QEAAXW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAVSCALL@@@Z","symbol_ids":["?TestAndAddNotification@NotificationSubscriptionInformation@@QEAAXW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAVSCALL@@@Z","NotificationSubscriptionInformation::TestAndAddNotification"]}
 {"@id":"?UnsubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@PEAK@Z","symbol_ids":["?UnsubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@PEAK@Z","SCALL::UnsubscribeForNotification"]}
+{"@id":"DecryptMessage","symbol_ids":["DecryptMessage","UnsealMessage","VerifySignature"]}
 {"@id":"I_RpcSNCHOption","symbol_ids":["I_RpcSNCHOption"]}
 {"@id":"NdrConformantStructMarshall","symbol_ids":["NdrConformantStructMarshall"]}
 {"@id":"`Ndr64MesTypeEncode'::`1'::fin$0","symbol_ids":["`Ndr64MesTypeEncode'::`1'::fin$0"]}
-{"@id":"wil_details_StagingConfig_QueryFeatureState","symbol_ids":["wil_details_StagingConfig_QueryFeatureState"]}

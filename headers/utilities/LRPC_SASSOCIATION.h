@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 45 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 46 member(s).
 class LRPC_SASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -58,6 +58,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z
     long HandlePipeAckOrPull(_PORT_MESSAGE * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?HandleRequest@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KHPEAVRPCP_ALPC_TOKEN_ATTR@@PEAVRPCP_ALPC_HANDLE_ATTR@@PEAVRPCP_ALPC_WORK_ON_BEHALF_ATTR@@@Z
+    void HandleRequest(_PORT_MESSAGE *, _PORT_MESSAGE *, void *, uint64_t, int, RPCP_ALPC_TOKEN_ATTR *, RPCP_ALPC_HANDLE_ATTR *, RPCP_ALPC_WORK_ON_BEHALF_ATTR *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleRumpMessage@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCALL@@@Z
     void HandleRumpMessage(LRPC_SCALL *);

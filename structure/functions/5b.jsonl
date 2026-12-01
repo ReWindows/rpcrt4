@@ -1,4 +1,3 @@
-{"@id":"?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KI@Z","symbol_ids":["?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KI@Z"]}
 {"@id":"?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ","symbol_ids":["?BindingHandleIsDestroyed@LRPC_BASE_CCALL@@UEAAXXZ"]}
 {"@id":"?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z","symbol_ids":["?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z","LRPC_CASSOCIATION::DropMsgAttributes"]}
 {"@id":"?FreeSecurityQOSThunk@@YAXPEAU_RPC_SECURITY_QOS_V5_W@@@Z","symbol_ids":["?FreeSecurityQOSThunk@@YAXPEAU_RPC_SECURITY_QOS_V5_W@@@Z"]}
@@ -6,9 +5,10 @@
 {"@id":"?LrpcMapRpcStatus@@YAJJ@Z","symbol_ids":["?LrpcMapRpcStatus@@YAJJ@Z"]}
 {"@id":"?MarshallChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z","symbol_ids":["?MarshallChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"]}
 {"@id":"?Ndr64XmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","symbol_ids":["?Ndr64XmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"]}
+{"@id":"?PrepareBindingHandle@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z","symbol_ids":["?PrepareBindingHandle@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"]}
 {"@id":"?Send@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?Send@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","?Send@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","?Send@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?SendReceive@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
-{"@id":"?TCP_QueryLocalAddress@@YAJPEAX0PEAK1@Z","symbol_ids":["?TCP_QueryLocalAddress@@YAJPEAX0PEAK1@Z"]}
+{"@id":"?TCP_QueryLocalAddress@@YAJPEAX0PEAK1@Z","symbol_ids":["?TCP_QueryLocalAddress@@YAJPEAX0PEAK1@Z","TCP_QueryLocalAddress"]}
 {"@id":"?WS_TurnOnOffKeepAlivesOpt@@YAJPEAXW4KAWorkerOption@@HHKK@Z","symbol_ids":["?WS_TurnOnOffKeepAlivesOpt@@YAJPEAXW4KAWorkerOption@@HHKK@Z"]}
 {"@id":"FreeEEInfoChain","symbol_ids":["FreeEEInfoChain"]}
 {"@id":"I_RpcServerUseProtseq2W","symbol_ids":["I_RpcServerUseProtseq2W"]}

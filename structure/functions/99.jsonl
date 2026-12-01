@@ -4,4 +4,3 @@
 {"@id":"?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z","symbol_ids":["?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z"]}
 {"@id":"I_RpcServerIsClientDisconnected","symbol_ids":["I_RpcServerIsClientDisconnected"]}
 {"@id":"NdrUserMarshalUnmarshall","symbol_ids":["NdrUserMarshalUnmarshall"]}
-{"@id":"`Ndr64StubWorker'::`1'::filt$2","symbol_ids":["`Ndr64StubWorker'::`1'::filt$2"]}

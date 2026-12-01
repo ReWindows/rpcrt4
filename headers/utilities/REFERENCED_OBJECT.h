@@ -16,7 +16,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeObject@REFERENCED_OBJECT@@UEAAXXZ
     virtual void FreeObject();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z
     virtual void ProcessSendComplete(long, unsigned char *);
     // Category: Method | Source: PDB Internal

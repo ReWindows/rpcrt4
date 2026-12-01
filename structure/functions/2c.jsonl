@@ -5,14 +5,14 @@
 {"@id":"?CompleteListen@LRPC_ADDRESS@@UEAAJXZ","symbol_ids":["?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"]}
 {"@id":"?DealWithCallback@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z","symbol_ids":["?DealWithCallback@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?DriveStateForwardAsyncCallback@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@JH@Z","symbol_ids":["?DriveStateForwardAsyncCallback@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@JH@Z"]}
+{"@id":"?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z","symbol_ids":["?FreeAPCInfo@CALL@@UEAAXPEAURPC_APC_INFO@@@Z"]}
 {"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z","symbol_ids":["?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"]}
 {"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
 {"@id":"?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z","symbol_ids":["?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z","LRPC_BASE_CCALL::InitializeRequestAndAttributes"]}
 {"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z","symbol_ids":["?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"]}
 {"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z","symbol_ids":["?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"]}
 {"@id":"?Next@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAPEAVLRPC_SCAUSAL_FLOW@@E@Z","symbol_ids":["?Next@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAPEAVLRPC_SCAUSAL_FLOW@@E@Z"]}
+{"@id":"?PostDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z","symbol_ids":["?PostDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"]}
 {"@id":"?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z","symbol_ids":["?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z"]}
 {"@id":"?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z","symbol_ids":["?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z"]}
-{"@id":"?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z","symbol_ids":["?Swap@RawUsageIndex@details_abi@wil@@QEAAXAEAV123@@Z"]}
-{"@id":"?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","symbol_ids":["?_FailFastImmediate_Unexpected@in1diag3@details@wil@@YAXXZ","?__throw_bad_function_call@wistd@@YAXXZ"]}
 {"@id":"__imp_load_WSASend","symbol_ids":["__imp_load_WSASend"]}

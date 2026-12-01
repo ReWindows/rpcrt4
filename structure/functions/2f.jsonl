@@ -1,9 +1,9 @@
 {"@id":"??0BCache2@@QEAA@XZ","symbol_ids":["??0BCache2@@QEAA@XZ"]}
 {"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z","symbol_ids":["?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"]}
 {"@id":"?CancelCall@THREAD@@QEAAJHJ@Z","symbol_ids":["?CancelCall@THREAD@@QEAAJHJ@Z"]}
+{"@id":"?EnableLrpcSecurityCacheCleanup@@YAJXZ","symbol_ids":["?EnableLrpcSecurityCacheCleanup@@YAJXZ"]}
 {"@id":"?FwRtEpAdd@@YAXPEAT_FwCommandData@@@Z","symbol_ids":["?FwRtEpAdd@@YAXPEAT_FwCommandData@@@Z"]}
 {"@id":"?NdrpEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
-{"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z","symbol_ids":["?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"]}
 {"@id":"?RpcpSetEEInfoUnsafe@@YAXPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?RpcpSetEEInfoUnsafe@@YAXPEAUtagExtendedErrorInfo@@@Z","RpcpSetEEInfoUnsafe"]}
 {"@id":"?SetStateToLoadedAndMonitorProtocolIfNecessary@TransportProtocol@@AEAAXH@Z","symbol_ids":["?SetStateToLoadedAndMonitorProtocolIfNecessary@TransportProtocol@@AEAAXH@Z"]}
 {"@id":"NdrClientZeroOut","symbol_ids":["NdrClientZeroOut"]}

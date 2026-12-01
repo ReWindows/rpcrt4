@@ -10,4 +10,7 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0LRPC_C_IN_OUT_PIPE@@QEAA@PEAJ@Z
     LRPC_C_IN_OUT_PIPE(long *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1LRPC_C_IN_OUT_PIPE@@QEAA@XZ
+    ~LRPC_C_IN_OUT_PIPE();
 };

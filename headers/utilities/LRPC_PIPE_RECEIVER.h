@@ -14,7 +14,7 @@ public:
     // Symbol: ?RequestBufferReceived@LRPC_PIPE_RECEIVER@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAXKPEAU_PORT_MESSAGE@@PEAH3@Z
     long RequestBufferReceived(_LRPC_REQUEST_MESSAGE *, void *, unsigned long, _PORT_MESSAGE *, int *, int *);
 private:
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsClientReceiver@LRPC_PIPE_RECEIVER@@EEAAHXZ
     virtual int IsClientReceiver();
     // Category: Method | Source: PDB Internal

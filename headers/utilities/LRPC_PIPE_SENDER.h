@@ -24,7 +24,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocateSentPipeChunkInfo@LRPC_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z
     virtual LRPC_SENT_PIPE_BUFFER_INFO * AllocateSentPipeChunkInfo(uint64_t, unsigned long, void *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?HandlePipeAckBuffer@LRPC_PIPE_SENDER@@EEAAJPEAU_LRPC_PIPE_ACK@@@Z
     virtual long HandlePipeAckBuffer(_LRPC_PIPE_ACK *);
     // Category: Accessor | Source: PDB Internal

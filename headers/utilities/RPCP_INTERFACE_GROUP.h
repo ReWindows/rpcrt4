@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 12 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 13 member(s).
 class RPCP_INTERFACE_GROUP {
 public:
     // Category: Method | Source: PDB Internal
@@ -28,6 +28,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RestartIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ
     void RestartIdleTimer();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1RPCP_INTERFACE_GROUP@@UEAA@XZ
+    virtual ~RPCP_INTERFACE_GROUP();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Cleanup@RPCP_INTERFACE_GROUP@@AEAAXXZ

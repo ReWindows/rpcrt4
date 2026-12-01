@@ -3,9 +3,10 @@
 {"@id":"?InquireInterfaceId@RPC_INTERFACE@@QEAAPEAU_RPC_IF_ID@@XZ","symbol_ids":["?InquireInterfaceId@RPC_INTERFACE@@QEAAPEAU_RPC_IF_ID@@XZ"]}
 {"@id":"?LookupNotifyRoutine@EP_LOOKUP_DATA@@QEAAXXZ","symbol_ids":["?LookupNotifyRoutine@EP_LOOKUP_DATA@@QEAAXXZ","EP_LOOKUP_DATA::LookupNotifyRoutine"]}
 {"@id":"?NMP_CommitDeactivateAddress@@YAXPEAX@Z","symbol_ids":["?NMP_CommitDeactivateAddress@@YAXPEAX@Z"]}
-{"@id":"?NdrpUnionMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrpUnionMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
-{"@id":"?SANSend@SAN_CONNECTION@@QEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?SANSend@SAN_CONNECTION@@QEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"]}
-{"@id":"?SelectTransferSyntax@RPC_INTERFACE@@QEAAIPEAU_RPC_SYNTAX_IDENTIFIER@@I0PEAH11@Z","symbol_ids":["?SelectTransferSyntax@RPC_INTERFACE@@QEAAIPEAU_RPC_SYNTAX_IDENTIFIER@@I0PEAH11@Z","RPC_INTERFACE::SelectTransferSyntax"]}
+{"@id":"?NdrpUnionMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrpUnionMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","NdrpUnionMemorySize"]}
+{"@id":"?SANSend@SAN_CONNECTION@@QEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?SANSend@SAN_CONNECTION@@QEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","SAN_CONNECTION::SANSend"]}
+{"@id":"?SelectTransferSyntax@RPC_INTERFACE@@QEAAIPEAU_RPC_SYNTAX_IDENTIFIER@@I0PEAH11@Z","symbol_ids":["?SelectTransferSyntax@RPC_INTERFACE@@QEAAIPEAU_RPC_SYNTAX_IDENTIFIER@@I0PEAH11@Z"]}
+{"@id":"?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?WS_Initialize@@YAJPEAXPEAG1H@Z","symbol_ids":["?WS_Initialize@@YAJPEAXPEAG1H@Z"]}
 {"@id":"I_RpcTransServerNewConnection","symbol_ids":["I_RpcTransServerNewConnection"]}
 {"@id":"NDRSContextUnmarshall","symbol_ids":["NDRSContextUnmarshall"]}
@@ -14,4 +15,3 @@
 {"@id":"RpcErrorLoadErrorInfo","symbol_ids":["RpcErrorLoadErrorInfo"]}
 {"@id":"RpcServerUseAllProtseqs","symbol_ids":["RpcServerUseAllProtseqs"]}
 {"@id":"SafeAllocaInitialize","symbol_ids":["SafeAllocaInitialize"]}
-{"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}

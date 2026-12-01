@@ -9,5 +9,6 @@
 {"@id":"NdrComplexArrayMarshall","symbol_ids":["NdrComplexArrayMarshall"]}
 {"@id":"NdrConformantArrayMemorySize","symbol_ids":["NdrConformantArrayMemorySize"]}
 {"@id":"NdrRpcSsDefaultAllocate","symbol_ids":["NdrRpcSsDefaultAllocate"]}
+{"@id":"RpcAsyncRegisterInfo","symbol_ids":["RpcAsyncRegisterInfo"]}
 {"@id":"RpcServerInqIf","symbol_ids":["RpcServerInqIf"]}
 {"@id":"rpc_mgmt_inq_if_ids","symbol_ids":["rpc_mgmt_inq_if_ids"]}

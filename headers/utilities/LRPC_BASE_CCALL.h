@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 62 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 61 member(s).
 class LRPC_BASE_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -109,7 +109,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z
     virtual long SetSystemHandle(void *, unsigned char, unsigned long, unsigned long *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ
     virtual void UnregisterCallForCancels();
     // Category: Dtor | Source: PDB Internal
@@ -138,9 +138,6 @@ protected:
     // Symbol: ?FreeAlpcSectionAndView@LRPC_BASE_CCALL@@IEAAXH@Z
     void FreeAlpcSectionAndView(int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FreeAlpcView@LRPC_BASE_CCALL@@IEAAXXZ
-    void FreeAlpcView();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?FreePipeChunk@LRPC_BASE_CCALL@@IEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KH@Z
     void FreePipeChunk(_LRPC_REQUEST_MESSAGE *, void *, void *, unsigned long, int);
     // Category: Method | Source: PDB Internal
@@ -149,7 +146,7 @@ protected:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ
     virtual int GetPresentationContext();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long HandleCallbackSequence(_RPC_MESSAGE *);
     // Category: Method | Source: PDB Internal
@@ -170,10 +167,10 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z
     long InitializeRequestAndAttributes(int);
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ
     virtual int IsCallbackDataPresent();
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ
     virtual int PrepareCallForCaching();
     // Category: Method | Source: PDB Internal

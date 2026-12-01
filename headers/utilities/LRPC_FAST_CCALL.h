@@ -35,7 +35,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z
     virtual long HandleSendReceiveFailure(long);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?NotifyPreStateChange@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@@Z
     virtual void NotifyPreStateChange(int);
     // Category: Method | Source: PDB Internal

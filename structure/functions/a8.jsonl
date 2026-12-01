@@ -4,6 +4,6 @@
 {"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ","symbol_ids":["?FreeObject@OSF_SCALL@@UEAAXXZ","OSF_SCALL::FreeObject"]}
 {"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z","symbol_ids":["?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"]}
 {"@id":"I_RpcGetPortAllocationData","symbol_ids":["I_RpcGetPortAllocationData"]}
-{"@id":"I_RpcNsBindingSetEntryNameW","symbol_ids":["I_RpcNsBindingSetEntryNameW","I_RpcNsInterfaceExported","I_RpcNsInterfaceUnexported","RpcNsBindingInqEntryNameW"]}
+{"@id":"I_RpcNsBindingSetEntryNameW","symbol_ids":["I_RpcNsBindingSetEntryNameW"]}
 {"@id":"RpcEpResolveBinding","symbol_ids":["RpcEpResolveBinding"]}
 {"@id":"__imp_load_AuthziInitializeAuditParams","symbol_ids":["__imp_load_AuthziInitializeAuditParams"]}

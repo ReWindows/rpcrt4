@@ -1,13 +1,13 @@
 {"@id":"??0LRPC_CASSOCIATION@@QEAA@PEAGHW4tagLrpcImpersonationType@@W4tagLrpcIdentityTracking@@HPEAJ@Z","symbol_ids":["??0LRPC_CASSOCIATION@@QEAA@PEAGHW4tagLrpcImpersonationType@@W4tagLrpcIdentityTracking@@HPEAJ@Z","LRPC_CASSOCIATION::LRPC_CASSOCIATION"]}
 {"@id":"??0LRPC_VIEW_CACHE_BASE@@QEAA@PEAVMUTEX@@@Z","symbol_ids":["??0LRPC_VIEW_CACHE_BASE@@QEAA@PEAVMUTEX@@@Z"]}
 {"@id":"??_ELRPC_CASSOCIATION@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_CASSOCIATION@@UEAAPEAXI@Z","??_GLRPC_CASSOCIATION@@UEAAPEAXI@Z"]}
-{"@id":"?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ","symbol_ids":["?FlushUsage@FeatureStateManager@details@wil@@QEAAXXZ"]}
 {"@id":"?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreePipeBuffer@LRPC_BASE_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?GetRpcVerifierSettings@@YAPEAU_tRpcVerifierSettings@@XZ","symbol_ids":["?GetRpcVerifierSettings@@YAPEAU_tRpcVerifierSettings@@XZ"]}
 {"@id":"?Increment@WAITABLE_INTERLOCKED_INTEGER@@QEAAJXZ","symbol_ids":["?Increment@WAITABLE_INTERLOCKED_INTEGER@@QEAAJXZ","WAITABLE_INTERLOCKED_INTEGER::Increment"]}
 {"@id":"?NdrpValidateCorrelatedValue@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE_JH@Z","symbol_ids":["?NdrpValidateCorrelatedValue@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE_JH@Z","NdrpValidateCorrelatedValue"]}
 {"@id":"?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z","symbol_ids":["?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"]}
-{"@id":"?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"]}
+{"@id":"?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","OSF_SCALL::SetAsyncHandle"]}
+{"@id":"FreeContextBuffer","symbol_ids":["FreeContextBuffer"]}
 {"@id":"NdrByteCountPointerFree","symbol_ids":["NdrByteCountPointerFree"]}
 {"@id":"NdrServerContextUnmarshall","symbol_ids":["NdrServerContextUnmarshall"]}
 {"@id":"RpcMgmtIsServerListening","symbol_ids":["RpcMgmtIsServerListening"]}

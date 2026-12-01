@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 35 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
 class LRPC_BASE_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,7 +25,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompleteOnePart@LRPC_BASE_BINDING_HANDLE@@QEAAXJJPEAVLRPC_CLIENT_IO@@HHPEAG@Z
     void CompleteOnePart(long, long, LRPC_CLIENT_IO *, int, int, unsigned short *);
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CopyBindingHandleWithoutFailurePath@LRPC_BASE_BINDING_HANDLE@@UEAAXPEAV1@@Z
     virtual void CopyBindingHandleWithoutFailurePath(LRPC_BASE_BINDING_HANDLE *);
     // Category: Method | Source: PDB Internal
@@ -40,7 +40,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ
     virtual void FreeObject();
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetBindingOptions@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ
     virtual unsigned short * const GetBindingOptions();
     // Category: Accessor | Source: PDB Internal
@@ -49,7 +49,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ
     virtual long GetCallStatus();
-    // Category: Accessor | Source: PE Export
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ
     virtual unsigned short * const GetNetworkAddress();
     // Category: Accessor | Source: PDB Internal
@@ -91,13 +91,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SubmitResolveEndpointRequest@LRPC_BASE_BINDING_HANDLE@@QEAAJHPEAUCLIENT_AUTH_INFO@@PEAVRPC_UUID@@PEAU_RPC_CLIENT_INTERFACE@@KPEAPEAG@Z
     long SubmitResolveEndpointRequest(int, CLIENT_AUTH_INFO *, RPC_UUID *, _RPC_CLIENT_INTERFACE *, unsigned long, unsigned short * *);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1LRPC_BASE_BINDING_HANDLE@@UEAA@XZ
-    virtual ~LRPC_BASE_BINDING_HANDLE();
 protected:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FreeCachedCalls@LRPC_BASE_BINDING_HANDLE@@IEAAXXZ
-    void FreeCachedCalls();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCachedCall@LRPC_BASE_BINDING_HANDLE@@IEAAPEAVLRPC_BASE_CCALL@@W4_LrpcCachedCallTypes@@@Z
     LRPC_BASE_CCALL * GetCachedCall(int);

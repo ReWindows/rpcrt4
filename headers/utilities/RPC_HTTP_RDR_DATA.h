@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 7 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 8 member(s).
 class RPC_HTTP_RDR_DATA {
 public:
     // Category: Accessor | Source: PDB Internal
@@ -19,6 +19,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z
     long SetSessionId(_GUID const *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1RPC_HTTP_RDR_DATA@@QEAA@XZ
+    ~RPC_HTTP_RDR_DATA();
 private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CommonConstructor@RPC_HTTP_RDR_DATA@@AEAAJPEBU_GUID@@PEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@0H@Z

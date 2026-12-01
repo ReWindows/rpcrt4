@@ -13,8 +13,10 @@
 {"@id":"?PipeAckReceived@LRPC_PIPE_SENDER@@QEAAJPEAU_LRPC_PIPE_ACK@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@PEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@PEA_KPEAH@Z","symbol_ids":["?PipeAckReceived@LRPC_PIPE_SENDER@@QEAAJPEAU_LRPC_PIPE_ACK@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@PEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@PEA_KPEAH@Z"]}
 {"@id":"?ReplyWithPipeFault@LRPC_SCALL@@AEAAJPEAU_LRPC_FAULT_MESSAGE@@HJ@Z","symbol_ids":["?ReplyWithPipeFault@LRPC_SCALL@@AEAAJPEAU_LRPC_FAULT_MESSAGE@@HJ@Z"]}
 {"@id":"?ValidateHeader@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@K@Z","symbol_ids":["?ValidateHeader@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@K@Z","OSF_CCONNECTION::ValidateHeader"]}
+{"@id":"I_RpcNsInterfaceExported","symbol_ids":["I_RpcNsInterfaceExported","I_RpcNsInterfaceUnexported"]}
 {"@id":"Invoke","symbol_ids":["Invoke"]}
 {"@id":"NdrRpcSsDisableAllocate","symbol_ids":["NdrRpcSsDisableAllocate"]}
 {"@id":"NdrpSizing","symbol_ids":["NdrpSizing"]}
+{"@id":"QuerySecurityContextToken","symbol_ids":["QuerySecurityContextToken"]}
 {"@id":"RpcCertGeneratePrincipalNameA","symbol_ids":["RpcCertGeneratePrincipalNameA"]}
 {"@id":"RpcProtseqVectorFreeA","symbol_ids":["RpcProtseqVectorFreeA"]}

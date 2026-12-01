@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 11 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 10 member(s).
 class THREAD {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LrpcCancelThread@THREAD@@SAJPEAXJ@Z
     static long LrpcCancelThread(void *, long);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetThreadPoolCallbackInstance@THREAD@@QEAAXPEAU_TP_CALLBACK_INSTANCE@@@Z
-    void SetThreadPoolCallbackInstance(_TP_CALLBACK_INSTANCE *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0THREAD@@QEAA@PEAJ@Z
     THREAD(long *);

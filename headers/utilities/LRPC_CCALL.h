@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 29 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 30 member(s).
 class LRPC_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -55,6 +55,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long SendReceive(_RPC_MESSAGE *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?SyncCancelCallback@LRPC_CCALL@@QEAAXXZ
+    void SyncCancelCallback();
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ
     virtual void UnregisterCallForCancels();

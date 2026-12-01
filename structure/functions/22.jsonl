@@ -10,5 +10,6 @@
 {"@id":"?RestoreOldThreadToken@@YAXPEAX@Z","symbol_ids":["?RestoreOldThreadToken@@YAXPEAX@Z","RestoreOldThreadToken"]}
 {"@id":"?TransOpen@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAG111PEAXHK@Z","symbol_ids":["?TransOpen@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAG111PEAXHK@Z","OSF_CCONNECTION::TransOpen"]}
 {"@id":"?W2AAttachHelper@@YAJPEBGPEAPEAD@Z","symbol_ids":["?W2AAttachHelper@@YAJPEBGPEAPEAD@Z"]}
+{"@id":"I_RpcServerSubscribeForDisconnectNotification","symbol_ids":["I_RpcServerSubscribeForDisconnectNotification"]}
 {"@id":"NdrUnmarshallBasetypeInline","symbol_ids":["NdrUnmarshallBasetypeInline"]}
 {"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0","symbol_ids":["`NdrpEnquePointerUnmarshall'::`1'::fin$0"]}

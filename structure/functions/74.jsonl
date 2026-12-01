@@ -4,10 +4,10 @@
 {"@id":"?GetAssociationContextCollection@ASSOCIATION_HANDLE@@QEAAJPEAPEAVContextCollection@@@Z","symbol_ids":["?GetAssociationContextCollection@ASSOCIATION_HANDLE@@QEAAJPEAPEAVContextCollection@@@Z"]}
 {"@id":"?I_RpcInitFwImports@@YAXPEAU_RPC_HELPER_FW_FUNCTION_TABLE@@@Z","symbol_ids":["?I_RpcInitFwImports@@YAXPEAU_RPC_HELPER_FW_FUNCTION_TABLE@@@Z","I_RpcInitFwImports"]}
 {"@id":"?InqTransportType@OSF_SCALL@@UEAAXPEAI@Z","symbol_ids":["?InqTransportType@OSF_SCALL@@UEAAXPEAI@Z"]}
+{"@id":"?IsClientReceiver@LRPC_PIPE_RECEIVER@@EEAAHXZ","symbol_ids":["?IsClientReceiver@LRPC_PIPE_RECEIVER@@EEAAHXZ"]}
 {"@id":"?MessageReceived@LRPC_SASSOCIATION@@QEAAXXZ","symbol_ids":["?MessageReceived@LRPC_SASSOCIATION@@QEAAXXZ","LRPC_SASSOCIATION::MessageReceived"]}
 {"@id":"?PurgeBucket@BCache2Cache@@QEAAXI@Z","symbol_ids":["?PurgeBucket@BCache2Cache@@QEAAXI@Z"]}
-{"@id":"?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RpcBufferAuditing@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z","symbol_ids":["?ReportUsage@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RpcBufferAuditing@@@details@wil@@QEAAX_NW4ReportingKind@3@_K@Z"]}
-{"@id":"?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z","symbol_ids":["?TryGetValueInternal@SemaphoreValue@details_abi@wil@@CAJPEBG_NPEA_KPEA_N@Z"]}
+{"@id":"?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"I_RpcGetBuffer","symbol_ids":["I_RpcGetBuffer"]}
 {"@id":"I_RpcGetCurrentCallHandle","symbol_ids":["I_RpcGetCurrentCallHandle"]}
 {"@id":"I_RpcServerRegisterForwardFunction","symbol_ids":["I_RpcServerRegisterForwardFunction"]}

@@ -4,7 +4,7 @@
 // Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
 class CCALL {
 public:
-    // Category: Method | Source: PE Export
+    // Category: Method | Source: PDB Internal
     // Symbol: ?BindingHandleIsDestroyed@CCALL@@UEAAXXZ
     virtual void BindingHandleIsDestroyed();
     // Category: Method | Source: PDB Internal

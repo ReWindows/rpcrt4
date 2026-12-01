@@ -1,4 +1,5 @@
 {"@id":"?BaseBindingCopy@LRPC_BASE_BINDING_HANDLE@@QEAAJPEAV1@@Z","symbol_ids":["?BaseBindingCopy@LRPC_BASE_BINDING_HANDLE@@QEAAJPEAV1@@Z","LRPC_BASE_BINDING_HANDLE::BaseBindingCopy"]}
+{"@id":"?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z","symbol_ids":["?BindingCopy@MESSAGE_OBJECT@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"]}
 {"@id":"?Cancel@CLIENT_IO_PROVIDER@@QEAA?AW4tagLrpcCancelCleansing@@PEAVMUTEX@@PEAVLRPC_CLIENT_IO@@@Z","symbol_ids":["?Cancel@CLIENT_IO_PROVIDER@@QEAA?AW4tagLrpcCancelCleansing@@PEAVMUTEX@@PEAVLRPC_CLIENT_IO@@@Z"]}
 {"@id":"?DereferenceToken@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z","symbol_ids":["?DereferenceToken@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z","OSF_CASSOCIATION::DereferenceToken"]}
 {"@id":"?EnumerateAndCallEachAssociation@LRPC_ADDRESS@@AEAAXW4AssociationCallbackType@1@PEAX@Z","symbol_ids":["?EnumerateAndCallEachAssociation@LRPC_ADDRESS@@AEAAXW4AssociationCallbackType@1@PEAX@Z","LRPC_ADDRESS::EnumerateAndCallEachAssociation"]}
@@ -8,6 +9,8 @@
 {"@id":"?InitializeServerSideCellHeapIfNecessary@@YAJXZ","symbol_ids":["?InitializeServerSideCellHeapIfNecessary@@YAJXZ","InitializeServerSideCellHeapIfNecessary"]}
 {"@id":"?NdrpConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBE@Z","symbol_ids":["?NdrpConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBE@Z","NdrpConformanceRangeSizeCheck"]}
 {"@id":"?NdrpGetLHBackwardCompatOption@@YAKK@Z","symbol_ids":["?NdrpGetLHBackwardCompatOption@@YAKK@Z"]}
+{"@id":"?NotifyPreStateChange@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@@Z","symbol_ids":["?NotifyPreStateChange@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"]}
+{"@id":"?NullAddressChangeFn@@YAXPEAX@Z","symbol_ids":["?NullAddressChangeFn@@YAXPEAX@Z","I_RpcTransVerifyClientRuntimeCallFromContext","I_RpcTransVerifyServerRuntimeCallFromContext"]}
 {"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
 {"@id":"?RpcpConvertToLongRunning@@YAJXZ","symbol_ids":["?RpcpConvertToLongRunning@@YAJXZ","RpcpConvertToLongRunning"]}
 {"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ","symbol_ids":["?RpcpSetThreadHoldsParentLock@@YAXXZ"]}

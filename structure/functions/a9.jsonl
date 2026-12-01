@@ -1,5 +1,6 @@
 {"@id":"??_I@YAXPEAX_K1P6AX0@Z@Z","symbol_ids":["??_I@YAXPEAX_K1P6AX0@Z@Z"]}
 {"@id":"?CancelConnect@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z","symbol_ids":["?CancelConnect@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"]}
+{"@id":"?CloneEEInfoParam@@YAJPEAUtagParam@@0@Z","symbol_ids":["?CloneEEInfoParam@@YAJPEAUtagParam@@0@Z","CloneEEInfoParam"]}
 {"@id":"?DeleteConnection@OSF_CCONNECTION@@QEAAXXZ","symbol_ids":["?DeleteConnection@OSF_CCONNECTION@@QEAAXXZ"]}
 {"@id":"?ImpersonateClientContainer@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z","symbol_ids":["?ImpersonateClientContainer@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"]}
 {"@id":"?Ndr64EmbeddedUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64EmbeddedUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}
@@ -11,4 +12,3 @@
 {"@id":"NdrXmitOrRepAsMemorySize$fin$0","symbol_ids":["NdrXmitOrRepAsMemorySize$fin$0"]}
 {"@id":"RpcBindingInqAuthInfoExW","symbol_ids":["RpcBindingInqAuthInfoExW"]}
 {"@id":"RpcpReportFatalErrorExceptionFilter","symbol_ids":["RpcpReportFatalErrorExceptionFilter"]}
-{"@id":"wil_details_FeatureReporting_ReportUsageToService","symbol_ids":["wil_details_FeatureReporting_ReportUsageToService"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 7 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 8 member(s).
 class SECURITY_CREDENTIALS {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,4 +22,7 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0SECURITY_CREDENTIALS@@QEAA@XZ
     SECURITY_CREDENTIALS();
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1SECURITY_CREDENTIALS@@QEAA@XZ
+    ~SECURITY_CREDENTIALS();
 };
