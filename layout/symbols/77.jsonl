@@ -1,13 +1,13 @@
-{"/rva":408000,"/size":0,"/vaddr":6442858944,"@id":"??_ENORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
+{"/rva":408080,"/size":0,"/vaddr":6442859024,"@id":"??_ENORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
 {"/rva":322848,"/size":0,"/vaddr":6442773792,"@id":"?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
 {"/rva":352976,"/size":384,"/vaddr":6442803920,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
 {"/rva":245232,"/size":0,"/vaddr":6442696176,"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"}
-{"/rva":433520,"/size":60,"/vaddr":6442884464,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
-{"/rva":718208,"/size":32,"/vaddr":6443169152,"@id":"I_RpcEnableWmiTrace"}
+{"/rva":433600,"/size":60,"/vaddr":6442884544,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
+{"/rva":718288,"/size":32,"/vaddr":6443169232,"@id":"I_RpcEnableWmiTrace"}
 {"/procedure_size":412,"/rva":354072,"/size":412,"/vaddr":6442805016,"@id":"LRPC_ADDRESS::ShutdownAddress"}
 {"/rva":93632,"/size":736,"/vaddr":6442544576,"@id":"MulNdrpInitializeContextFromProc"}
 {"/procedure_size":165,"/rva":27040,"/size":165,"/vaddr":6442477984,"@id":"Ndr64EmbeddedPointerMemorySize"}
-{"/rva":404288,"/size":208,"/vaddr":6442855232,"@id":"NdrGetUserMarshalInfo"}
+{"/rva":404368,"/size":208,"/vaddr":6442855312,"@id":"NdrGetUserMarshalInfo"}
 {"/procedure_size":211,"/rva":273008,"/size":211,"/vaddr":6442723952,"@id":"OSF_CCALL::ActivateCallWithConnection"}
 {"/procedure_size":323,"/rva":225700,"/size":323,"/vaddr":6442676644,"@id":"OSF_SCALL::DispatchRPCCall"}
 {"/rva":979512,"/size":0,"/vaddr":6443430456,"@id":"__imp_NtAlpcCreateSectionView"}

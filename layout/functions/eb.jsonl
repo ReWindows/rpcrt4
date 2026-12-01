@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":369600,"/size":203,"@id":"??0THREAD@@QEAA@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":790784,"/size":48,"@id":"??_ELRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691604,"/size":364,"@id":"?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803392,"/size":64,"@id":"?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790864,"/size":48,"@id":"??_ELRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691684,"/size":364,"@id":"?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803472,"/size":64,"@id":"?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":292848,"/size":64,"@id":"?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":284160,"/size":193,"@id":"?DuplicateString@@YAPEAGPEBG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443456,"/size":16,"@id":"?NMP_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443536,"/size":16,"@id":"?NMP_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29424,"/size":223,"@id":"?Ndr64ConformantStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16528,"/size":168,"@id":"?SetPrivateOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":443760,"/size":158,"@id":"?TransReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAPEAXPEAIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771664,"/size":92,"@id":"DispatchToStubInCAvrf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443840,"/size":158,"@id":"?TransReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAPEAXPEAIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771744,"/size":92,"@id":"DispatchToStubInCAvrf"}

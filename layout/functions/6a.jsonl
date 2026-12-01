@@ -2,12 +2,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":280784,"/size":226,"@id":"?AcquireCredentialsForTokenIfNecessary@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":348000,"/size":272,"@id":"?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370692,"/size":92,"@id":"?CheckForSpaceInCache@LRPC_VIEW_CACHE_BASE@@IEAAHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772944,"/size":408,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":434736,"/size":712,"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":422928,"/size":48,"@id":"?MergeContext@STORAGE@NDR_POINTER_QUEUE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773024,"/size":408,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434816,"/size":712,"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423008,"/size":48,"@id":"?MergeContext@STORAGE@NDR_POINTER_QUEUE@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":31088,"/size":834,"@id":"?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155404,"/size":400,"@id":"?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709332,"/size":204,"@id":"?ProcessCausalFlowGapSingle@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOW_ELEMENT@@HPEAVLRPC_SCAUSAL_FLOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709412,"/size":204,"@id":"?ProcessCausalFlowGapSingle@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOW_ELEMENT@@HPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":267520,"/size":115,"@id":"?SupportedPContext@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483200,"/size":192,"@id":"I_RpcSystemFunction001"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483280,"/size":192,"@id":"I_RpcSystemFunction001"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103104,"/size":4208,"@id":"NdrStubCall2"}
