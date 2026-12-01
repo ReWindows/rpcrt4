@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":373228,"/size":127,"@id":"?NMP_ConnectNamedPipe@@YAJPEAUNMP_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90240,"/size":220,"@id":"?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412664,"/size":74,"@id":"?NdrExtGetCallMethod@@YAXPEAXPEAPEAU_MIDL_SERVER_INFO_@@PEAPEBQ6AJXZ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504576,"/size":16,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504592,"/size":16,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391264,"/size":352,"@id":"I_RpcServerAllocateIpPort"}
 {"/cfg_edges":[],"/instructions":[],"/rva":804306,"/size":57,"@id":"MesInqProcEncodingId$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790272,"/size":144,"@id":"NdrEncapsulatedUnionMarshall"}

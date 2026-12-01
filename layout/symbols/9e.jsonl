@@ -11,7 +11,7 @@
 {"/rva":815280,"/size":416,"/vaddr":6443266224,"@id":"?NdrConformantStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":501792,"/size":160,"/vaddr":6442952736,"@id":"?NdrpEmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":322948,"/size":0,"/vaddr":6442773892,"@id":"?ProcessRequestOrResponse@OSF_CCALL@@AEAAJPEAUrpcconn_request@@IHPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"ImportSecurityContextW"}
+{"/rva":504800,"/size":0,"/vaddr":6442955744,"@id":"ImportSecurityContextW"}
 {"/procedure_size":120,"/rva":177664,"/size":120,"/vaddr":6442628608,"@id":"LRPC_CCALL::CallBound"}
 {"/rva":801136,"/size":80,"/vaddr":6443252080,"@id":"NdrCreateServerInterfaceFromStub"}
 {"/rva":808496,"/size":128,"/vaddr":6443259440,"@id":"NdrSendReceive"}

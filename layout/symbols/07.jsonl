@@ -3,7 +3,7 @@
 {"/rva":204784,"/size":16,"/vaddr":6442655728,"@id":"?CommitBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}
 {"/rva":225408,"/size":16,"/vaddr":6442676352,"@id":"?CommitDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":1081560,"/size":0,"/vaddr":6443532504,"@id":"?DummyResourceManager@@3PEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@EA"}
-{"/rva":504816,"/size":16,"/vaddr":6442955760,"@id":"?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
+{"/rva":504832,"/size":16,"/vaddr":6442955776,"@id":"?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
 {"/rva":680896,"/size":28,"/vaddr":6443131840,"@id":"?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":704660,"/size":92,"/vaddr":6443155604,"@id":"?KeepConnectionOnAccessDenied@OSF_CCONNECTION@@QEAAHXZ"}
 {"/rva":783744,"/size":112,"/vaddr":6443234688,"@id":"?LrpcRetryEpResolve@@YAXPEAX@Z"}

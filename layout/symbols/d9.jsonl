@@ -4,7 +4,7 @@
 {"/rva":777104,"/size":32,"/vaddr":6443228048,"@id":"?FwRtEpAddOn@@YAXPEAT_FwCommandData@@@Z"}
 {"/rva":770512,"/size":96,"/vaddr":6443221456,"@id":"?GetBuffer@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":326608,"/size":48,"/vaddr":6442777552,"@id":"?GetNetworkAddress@OSF_BINDING_HANDLE@@UEAAQEAGXZ"}
-{"/rva":504704,"/size":0,"/vaddr":6442955648,"@id":"?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"}
+{"/rva":504512,"/size":0,"/vaddr":6442955456,"@id":"?HandleReinitSecurityAttributes@LRPC_BASE_CCALL@@MEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z"}
 {"/rva":9532,"/size":0,"/vaddr":6442460476,"@id":"?NdrAsyncSend@@YAXPEAU_MIDL_STUB_MESSAGE@@H@Z"}
 {"/rva":820944,"/size":192,"/vaddr":6443271888,"@id":"?NdrpPointerConvertInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":499504,"/size":0,"/vaddr":6442950448,"@id":"?PreDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}

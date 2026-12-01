@@ -12,7 +12,7 @@
 {"/rva":1080908,"/size":0,"/vaddr":6443531852,"@id":"?g_fRestrictRemoteClients@@3IA"}
 {"/rva":1081152,"/size":0,"/vaddr":6443532096,"@id":"?hRpcssContext@@3PEAXEA"}
 {"/procedure_size":120,"/rva":209928,"/size":120,"/vaddr":6442660872,"@id":"CaptureThreadToken"}
-{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"FreeCredentialsHandle"}
+{"/rva":504800,"/size":0,"/vaddr":6442955744,"@id":"FreeCredentialsHandle"}
 {"/rva":398128,"/size":64,"/vaddr":6442849072,"@id":"NdrOleAllocate"}
 {"/procedure_size":38,"/rva":187024,"/size":38,"/vaddr":6442637968,"@id":"REFERENCED_OBJECT::SingleThreadedAddReference"}
 {"/rva":691808,"/size":80,"/vaddr":6443142752,"@id":"RpcServerUseProtseqIfW"}

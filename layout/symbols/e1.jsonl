@@ -8,7 +8,7 @@
 {"/rva":766648,"/size":124,"/vaddr":6443217592,"@id":"?ProcessComplexTSend@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":845360,"/size":32,"/vaddr":6443296304,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
 {"/rva":786384,"/size":32,"/vaddr":6443237328,"@id":"?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"}
-{"/rva":504480,"/size":0,"/vaddr":6442955424,"@id":"?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"}
+{"/rva":504368,"/size":0,"/vaddr":6442955312,"@id":"?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"}
 {"/procedure_size":683,"/rva":357152,"/size":683,"/vaddr":6442808096,"@id":"BindingAndIfToTower"}
 {"/procedure_size":39,"/rva":337344,"/size":39,"/vaddr":6442788288,"@id":"CheckOsfBindingForDestruction"}
 {"/procedure_size":87,"/rva":245948,"/size":87,"/vaddr":6442696892,"@id":"LRPC_SASSOCIATION::MessageReceived"}

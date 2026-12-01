@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":505104,"/size":16,"@id":"?HasChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505312,"/size":22,"@id":"?HasChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":373072,"/size":150,"@id":"?NMP_SubmitConnect@@YAXPEAUBASE_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":835104,"/size":304,"@id":"?NdrPipePull@@YAXPEADPEAXKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329892,"/size":60,"@id":"?ReleaseBindingListWithException@@YAXPEAVOSF_BINDING@@0@Z"}

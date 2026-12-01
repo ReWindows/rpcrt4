@@ -9,7 +9,7 @@
 {"/rva":298512,"/size":1592,"/vaddr":6442749456,"@id":"?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z"}
 {"/rva":225140,"/size":220,"/vaddr":6442676084,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
 {"/rva":187124,"/size":0,"/vaddr":6442638068,"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"}
-{"/rva":504480,"/size":0,"/vaddr":6442955424,"@id":"I_RpcTransDatagramAllocate2"}
+{"/rva":504368,"/size":0,"/vaddr":6442955312,"@id":"I_RpcTransDatagramAllocate2"}
 {"/procedure_size":155,"/rva":417576,"/size":155,"/vaddr":6442868520,"@id":"LRPC_SCAUSAL_FLOW::FailQueuedCalls"}
 {"/rva":1081544,"/size":0,"/vaddr":6443532488,"@id":"Microsoft_Windows_RPCHandle"}
 {"/procedure_size":280,"/rva":477980,"/size":280,"/vaddr":6442928924,"@id":"SECURITY_CREDENTIALS::AcquireCredentialsForClient"}

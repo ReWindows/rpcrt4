@@ -12,7 +12,7 @@
 {"/procedure_size":107,"/rva":398256,"/size":107,"/vaddr":6442849200,"@id":"I_RpcBindingInqCurrentModifiedId"}
 {"/rva":374512,"/size":144,"/vaddr":6442825456,"@id":"I_RpcTransServerNewConnection"}
 {"/rva":787440,"/size":64,"/vaddr":6443238384,"@id":"NDRSContextUnmarshall"}
-{"/rva":501952,"/size":176,"/vaddr":6442952896,"@id":"NdrInterfacePointerUnmarshall"}
+{"/rva":501952,"/size":164,"/vaddr":6442952896,"@id":"NdrInterfacePointerUnmarshall"}
 {"/rva":340592,"/size":296,"/vaddr":6442791536,"@id":"ResolveEndpointWithEpMapper"}
 {"/rva":736576,"/size":64,"/vaddr":6443187520,"@id":"RpcErrorLoadErrorInfo"}
 {"/rva":690736,"/size":48,"/vaddr":6443141680,"@id":"RpcServerUseAllProtseqs"}

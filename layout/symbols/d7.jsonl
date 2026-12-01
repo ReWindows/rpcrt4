@@ -11,9 +11,9 @@
 {"/rva":169824,"/size":0,"/vaddr":6442620768,"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":426464,"/size":80,"/vaddr":6442877408,"@id":"?ValidateSubscribeArguments@@YAJPEAXW4_RPC_NOTIFICATIONS@@PEAPEAVSCALL@@@Z"}
 {"/rva":468172,"/size":0,"/vaddr":6442919116,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
-{"/rva":504480,"/size":0,"/vaddr":6442955424,"@id":"I_RpcBindingInqDynamicEndpointA"}
+{"/rva":504368,"/size":0,"/vaddr":6442955312,"@id":"I_RpcBindingInqDynamicEndpointA"}
 {"/rva":724016,"/size":64,"/vaddr":6443174960,"@id":"I_RpcGetExtendedError"}
-{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"ImpersonateSecurityContext"}
+{"/rva":504800,"/size":0,"/vaddr":6442955744,"@id":"ImpersonateSecurityContext"}
 {"/procedure_size":1884,"/rva":192992,"/size":1884,"/vaddr":6442643936,"@id":"LRPC_BASE_BINDING_HANDLE::DriveStateForward"}
 {"/rva":393136,"/size":372,"/vaddr":6442844080,"@id":"MesBufferHandleReset"}
 {"/procedure_size":243,"/rva":463328,"/size":243,"/vaddr":6442914272,"@id":"OSF_SCALL::GetAuthorizationContext"}
