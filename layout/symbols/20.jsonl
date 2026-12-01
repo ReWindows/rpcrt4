@@ -15,10 +15,10 @@
 {"/rva":1081968,"/size":0,"/vaddr":6443532912,"@id":"?LastEventStackTrace@@3PAPEAXA"}
 {"/rva":33464,"/size":392,"/vaddr":6442484408,"@id":"?Ndr64pEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
 {"/rva":23376,"/size":40,"/vaddr":6442474320,"@id":"?NdrUDTSimpleTypeUnmarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
-{"/rva":519456,"/size":0,"/vaddr":6442970400,"@id":"?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"?NegotiateTransferSyntax@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":736132,"/size":380,"/vaddr":6443187076,"@id":"?SendFault@OSF_SCONNECTION@@QEAAXJHKG@Z"}
 {"/rva":761892,"/size":104,"/vaddr":6443212836,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
-{"/rva":855472,"/size":320,"/vaddr":6443306416,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
+{"/rva":855552,"/size":320,"/vaddr":6443306496,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
 {"/rva":497136,"/size":112,"/vaddr":6442948080,"@id":"I_RpcBindingInqSecurityContext"}
 {"/rva":1081560,"/size":0,"/vaddr":6443532504,"@id":"Microsoft_Windows_Networking_CorrelationHandle"}
 {"/procedure_size":407,"/rva":439392,"/size":407,"/vaddr":6442890336,"@id":"Ndr64ConformantStringMarshall"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":519376,"/size":16,"@id":"?TestCancel@OSF_SCALL@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":17412,"/size":276,"@id":"?TransSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIHHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366012,"/size":71,"@id":"?UnlockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838352,"/size":16,"@id":"NdrRpcSsDefaultFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838432,"/size":16,"@id":"NdrRpcSsDefaultFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":738960,"/size":80,"@id":"RpcCancelThread"}
 {"/cfg_edges":[],"/instructions":[],"/rva":751840,"/size":48,"@id":"RpcErrorGetNumberOfRecords"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841274,"/size":57,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841354,"/size":57,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

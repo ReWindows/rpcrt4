@@ -6,7 +6,7 @@
 {"/rva":36736,"/size":0,"/vaddr":6442487680,"@id":"?Ndr64FixedArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":74512,"/size":0,"/vaddr":6442525456,"@id":"?Ndr64pLateCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/rva":775220,"/size":160,"/vaddr":6443226164,"@id":"?ProcessComplexTSend@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
-{"/rva":853104,"/size":32,"/vaddr":6443304048,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
+{"/rva":853184,"/size":32,"/vaddr":6443304128,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
 {"/rva":796432,"/size":32,"/vaddr":6443247376,"@id":"?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"}
 {"/rva":519056,"/size":0,"/vaddr":6442970000,"@id":"?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z"}
 {"/procedure_size":683,"/rva":352240,"/size":683,"/vaddr":6442803184,"@id":"BindingAndIfToTower"}

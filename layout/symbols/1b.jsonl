@@ -11,7 +11,7 @@
 {"/procedure_size":1350,"/rva":175444,"/size":1350,"/vaddr":6442626388,"@id":"LRPC_BASE_BINDING_HANDLE::BaseBindingCopy"}
 {"/procedure_size":33,"/rva":124928,"/size":33,"/vaddr":6442575872,"@id":"LRPC_SCALL::ReleaseCacheEntry"}
 {"/rva":895536,"/size":788,"/vaddr":6443346480,"@id":"Ndr64pFreeParams"}
-{"/rva":803760,"/size":352,"/vaddr":6443254704,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/rva":803840,"/size":352,"/vaddr":6443254784,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/procedure_size":239,"/rva":304960,"/size":239,"/vaddr":6442755904,"@id":"OSF_SCALL::FreeBuffer"}
 {"/procedure_size":496,"/rva":319580,"/size":496,"/vaddr":6442770524,"@id":"RPC_SERVER::CreateInterfaceGroup"}
 {"/rva":513904,"/size":32,"/vaddr":6442964848,"@id":"__imp_load_htons"}

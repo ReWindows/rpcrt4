@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":498392,"/size":240,"@id":"RpcpInitializeExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504816,"/size":112,"@id":"UuidCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520783,"/size":37,"@id":"`Ndr64pGetAllocateAllNodesContext'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842571,"/size":29,"@id":"`NdrPipeAlloc'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842651,"/size":29,"@id":"`NdrPipeAlloc'::`1'::filt$0"}

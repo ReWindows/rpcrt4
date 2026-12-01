@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":84720,"/size":121,"@id":"?SetThreadPoolCallbackInstance@THREAD@@QEAAXPEAU_TP_CALLBACK_INSTANCE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81088,"/size":500,"@id":"NDRSContextMarshall2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":256672,"/size":1240,"@id":"NdrComplexStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":824944,"/size":254,"@id":"NdrXmitOrRepAsMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837312,"/size":210,"@id":"NdrpDisableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825024,"/size":254,"@id":"NdrXmitOrRepAsMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837392,"/size":210,"@id":"NdrpDisableAllocate"}

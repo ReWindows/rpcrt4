@@ -8,6 +8,6 @@
 {"/rva":790860,"/size":536,"/vaddr":6443241804,"@id":"?RpcpGenerateInboundRpcCallAudit@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXH@Z"}
 {"/rva":1080836,"/size":0,"/vaddr":6443531780,"@id":"?fBufferCacheInitialized@@3HA"}
 {"/rva":899872,"/size":12,"/vaddr":6443350816,"@id":"Ndr64pClientExceptionHandling"}
-{"/rva":834784,"/size":96,"/vaddr":6443285728,"@id":"NdrUserMarshalSimpleTypeConvert"}
+{"/rva":834864,"/size":96,"/vaddr":6443285808,"@id":"NdrUserMarshalSimpleTypeConvert"}
 {"/procedure_size":94,"/rva":343024,"/size":94,"/vaddr":6442793968,"@id":"OSF_BINDING_HANDLE::ToStringBinding"}
 {"/rva":513552,"/size":32,"/vaddr":6442964496,"@id":"__imp_load_closesocket"}

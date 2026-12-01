@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":870696,"/size":172,"@id":"?PutOnFrontOfQueue@QUEUE@@QEAAHPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338504,"/size":40,"@id":"?ReinitCommon@LRPC_CLIENT_IO@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":185372,"/size":157,"@id":"?ResetBindState@LRPC_FAST_BINDING_HANDLE@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854580,"/size":140,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854660,"/size":140,"@id":"?RtlStringCchPrintfW@@YAJPEAG_KPEBGZZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258576,"/size":576,"@id":"NdrSimpleTypeUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350976,"/size":1020,"@id":"RpcBindingSetAuthInfoExW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":698096,"/size":96,"@id":"RpcServerCompleteSecurityCallback"}

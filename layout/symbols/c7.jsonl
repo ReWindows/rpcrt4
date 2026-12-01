@@ -7,7 +7,7 @@
 {"/rva":519552,"/size":0,"/vaddr":6442970496,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/rva":485204,"/size":92,"/vaddr":6442936148,"@id":"?NDRSConvertUserContextToContextHandle@@YAPEAVServerContextHandle@@PEAVSCALL@@PEAX@Z"}
 {"/rva":194896,"/size":1040,"/vaddr":6442645840,"@id":"?Ndr64ConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":834880,"/size":240,"/vaddr":6443285824,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
+{"/rva":834960,"/size":240,"/vaddr":6443285904,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
 {"/rva":722300,"/size":304,"/vaddr":6443173244,"@id":"?SendAlterContextPDU@OSF_CCALL@@AEAAJXZ"}
 {"/rva":332624,"/size":64,"/vaddr":6442783568,"@id":"I_RpcServerGetAssociationID"}
 {"/rva":728384,"/size":96,"/vaddr":6443179328,"@id":"I_RpcTransGetRdrData"}
@@ -15,7 +15,7 @@
 {"/procedure_size":274,"/rva":143984,"/size":274,"/vaddr":6442594928,"@id":"LRPC_BINDING_HANDLE::LRPC_BINDING_HANDLE"}
 {"/procedure_size":392,"/rva":26208,"/size":392,"/vaddr":6442477152,"@id":"LrpcIoComplete"}
 {"/rva":872752,"/size":16,"/vaddr":6443323696,"@id":"Ndr64AsyncServerCallAll"}
-{"/rva":809984,"/size":256,"/vaddr":6443260928,"@id":"NdrEncapsulatedUnionUnmarshall"}
+{"/rva":810064,"/size":256,"/vaddr":6443261008,"@id":"NdrEncapsulatedUnionUnmarshall"}
 {"/procedure_size":63,"/rva":522496,"/size":63,"/vaddr":6442973440,"@id":"NdrMesTypeAlignSize2$fin$0"}
 {"/rva":491360,"/size":296,"/vaddr":6442942304,"@id":"NdrVaryingArrayBufferSize"}
 {"/procedure_size":141,"/rva":421948,"/size":141,"/vaddr":6442872892,"@id":"RPCP_INTERFACE_GROUP::BeginActivity"}

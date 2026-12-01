@@ -2,10 +2,10 @@
 {"/rva":1081468,"/size":0,"/vaddr":6443532412,"@id":"?AsyncCallsReceived@@3KA"}
 {"/rva":708440,"/size":472,"/vaddr":6443159384,"@id":"?ConnectionAborted@OSF_CCONNECTION@@QEAAXJH@Z"}
 {"/rva":59824,"/size":0,"/vaddr":6442510768,"@id":"?EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEBX@Z"}
-{"/rva":779344,"/size":0,"/vaddr":6443230288,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":779264,"/size":0,"/vaddr":6443230208,"@id":"?GetBuffer@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":368848,"/size":0,"/vaddr":6442819792,"@id":"?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":24916,"/size":0,"/vaddr":6442475860,"@id":"?Ndr64UserMarshallPointeeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
-{"/rva":841232,"/size":42,"/vaddr":6443292176,"@id":"?NdrAsyncPipePush@@YAJPEADPEAXK@Z"}
+{"/rva":841312,"/size":42,"/vaddr":6443292256,"@id":"?NdrAsyncPipePush@@YAJPEADPEAXK@Z"}
 {"/rva":371136,"/size":24,"/vaddr":6442822080,"@id":"?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":151696,"/size":32,"/vaddr":6442602640,"@id":"?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z"}
 {"/rva":137440,"/size":0,"/vaddr":6442588384,"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z"}
@@ -13,7 +13,7 @@
 {"/rva":389920,"/size":0,"/vaddr":6442840864,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
 {"/rva":519056,"/size":0,"/vaddr":6442970000,"@id":"I_RpcBindingInqDynamicEndpointA"}
 {"/rva":738896,"/size":64,"/vaddr":6443189840,"@id":"I_RpcGetExtendedError"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"ImpersonateSecurityContext"}
+{"/rva":519696,"/size":0,"/vaddr":6442970640,"@id":"ImpersonateSecurityContext"}
 {"/procedure_size":2104,"/rva":167088,"/size":2104,"/vaddr":6442618032,"@id":"LRPC_BASE_BINDING_HANDLE::DriveStateForward"}
 {"/rva":436176,"/size":372,"/vaddr":6442887120,"@id":"MesBufferHandleReset"}
 {"/procedure_size":243,"/rva":297376,"/size":243,"/vaddr":6442748320,"@id":"OSF_SCALL::GetAuthorizationContext"}

@@ -13,7 +13,7 @@
 {"/rva":458384,"/size":64,"/vaddr":6442909328,"@id":"IUnknown_Release_Proxy"}
 {"/rva":511488,"/size":44,"/vaddr":6442962432,"@id":"I_RpcServerCheckClientRestriction"}
 {"/rva":728480,"/size":64,"/vaddr":6443179424,"@id":"I_RpcTransIoCancelled"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"InitializeSecurityContextW"}
+{"/rva":519696,"/size":0,"/vaddr":6442970640,"@id":"InitializeSecurityContextW"}
 {"/procedure_size":345,"/rva":30448,"/size":345,"/vaddr":6442481392,"@id":"Ndr64ConformantArrayFree"}
 {"/procedure_size":389,"/rva":368248,"/size":389,"/vaddr":6442819192,"@id":"OSF_CCALL::FreeCCall"}
 {"/rva":906800,"/size":0,"/vaddr":6443357744,"@id":"__imp_NtRevertContainerImpersonation"}

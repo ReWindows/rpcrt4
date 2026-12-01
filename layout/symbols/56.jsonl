@@ -7,7 +7,7 @@
 {"/rva":489152,"/size":64,"/vaddr":6442940096,"@id":"?ReplaceToken@@YAHPEAX@Z"}
 {"/rva":793984,"/size":28,"/vaddr":6443244928,"@id":"?RollbackBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAX@Z"}
 {"/rva":735748,"/size":316,"/vaddr":6443186692,"@id":"?SendBindNak@OSF_SCONNECTION@@QEAAHGK@Z"}
-{"/rva":858644,"/size":172,"/vaddr":6443309588,"@id":"?VerifyProtocolIsFunctional@TransportProtocol@@AEAAHH@Z"}
+{"/rva":858724,"/size":172,"/vaddr":6443309668,"@id":"?VerifyProtocolIsFunctional@TransportProtocol@@AEAAHH@Z"}
 {"/rva":695052,"/size":116,"/vaddr":6443145996,"@id":"I_RpcClntChkSystemHandleLeak"}
 {"/rva":737552,"/size":180,"/vaddr":6443188496,"@id":"I_RpcFilterDCOMActivation"}
 {"/procedure_size":153,"/rva":112556,"/size":153,"/vaddr":6442563500,"@id":"LRPC_CASSOCIATION::TriggerCloseClientPort"}

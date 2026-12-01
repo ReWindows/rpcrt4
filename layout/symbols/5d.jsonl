@@ -7,7 +7,7 @@
 {"/rva":278416,"/size":0,"/vaddr":6442729360,"@id":"?NMP_ConnectionQueryClientAddress@@YAJPEAXPEAPEAG@Z"}
 {"/rva":487132,"/size":0,"/vaddr":6442938076,"@id":"?NMP_FlushPipe@@YAJPEAVNMP_PIPE_INSTANCE@@PEAUNMP_ADDRESS@@@Z"}
 {"/rva":674608,"/size":48,"/vaddr":6443125552,"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"}
-{"/rva":853296,"/size":16,"/vaddr":6443304240,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/rva":853376,"/size":16,"/vaddr":6443304320,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":865036,"/size":36,"/vaddr":6443315980,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
 {"/procedure_size":242,"/rva":337992,"/size":242,"/vaddr":6442788936,"@id":"LRPC_BIND_CCALL::BaseBind"}
 {"/procedure_size":276,"/rva":17412,"/size":276,"/vaddr":6442468356,"@id":"OSF_CCONNECTION::TransSend"}

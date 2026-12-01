@@ -2,7 +2,7 @@
 {"/rva":681136,"/size":0,"/vaddr":6443132080,"@id":"??_GLRPC_SCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":307668,"/size":0,"/vaddr":6442758612,"@id":"?EnforceInterfaceSecurityDescriptor@RPC_INTERFACE@@QEAAJPEAX@Z"}
 {"/rva":509648,"/size":16,"/vaddr":6442960592,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SASSOCIATION@@EEAAJJ@Z"}
-{"/rva":519440,"/size":16,"/vaddr":6442970384,"@id":"?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"}
+{"/rva":519456,"/size":16,"/vaddr":6442970400,"@id":"?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"}
 {"/rva":977784,"/size":0,"/vaddr":6443428728,"@id":"?NullUuid@@3U_GUID@@B"}
 {"/rva":15640,"/size":0,"/vaddr":6442466584,"@id":"?SetDebugClientCallInformation@CCALL@@IEAAJPEAPEAUtagDebugClientCallInfo@@PEAHPEAPEAUtagDebugCallTargetInfo@@1PEAU_RPC_MESSAGE@@PEAUtagDebugThreadInfo@@H@Z"}
 {"/rva":346196,"/size":68,"/vaddr":6442797140,"@id":"?SetObjectUuid@BINDING_HANDLE@@QEAAXPEAVRPC_UUID@@@Z"}
@@ -13,12 +13,12 @@
 {"/procedure_size":294,"/rva":138316,"/size":294,"/vaddr":6442589260,"@id":"LRPC_BASE_CCALL::CancelCall"}
 {"/procedure_size":380,"/rva":134072,"/size":380,"/vaddr":6442585016,"@id":"LRPC_SCALL::LRPC_SCALL"}
 {"/rva":797920,"/size":240,"/vaddr":6443248864,"@id":"NdrFullPointerInsertRefId"}
-{"/rva":835808,"/size":36,"/vaddr":6443286752,"@id":"NdrPartialIgnoreServerInitialize"}
+{"/rva":835888,"/size":36,"/vaddr":6443286832,"@id":"NdrPartialIgnoreServerInitialize"}
 {"/procedure_size":41,"/rva":385380,"/size":41,"/vaddr":6442836324,"@id":"OSF_CCONNECTION::TransInitComplete"}
 {"/procedure_size":242,"/rva":297088,"/size":242,"/vaddr":6442748032,"@id":"OSF_SCALL::FindOrCreateCacheEntry"}
 {"/procedure_size":194,"/rva":297760,"/size":194,"/vaddr":6442748704,"@id":"OSF_SCALL::ImpersonateClient"}
 {"/procedure_size":146,"/rva":315460,"/size":146,"/vaddr":6442766404,"@id":"RPC_SERVER::AcquireCredentials"}
-{"/rva":838816,"/size":32,"/vaddr":6443289760,"@id":"RpcSmSetClientAllocFree"}
+{"/rva":838896,"/size":32,"/vaddr":6443289840,"@id":"RpcSmSetClientAllocFree"}
 {"/procedure_size":63,"/rva":418040,"/size":63,"/vaddr":6442868984,"@id":"TransportProtocol::MirrorProtocolState"}
 {"/rva":461920,"/size":80,"/vaddr":6442912864,"@id":"UuidCreate"}
 {"/rva":1139192,"/size":0,"/vaddr":6443590136,"@id":"__imp_AuthzFreeResourceManager"}

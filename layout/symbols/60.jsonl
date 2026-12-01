@@ -1,4 +1,4 @@
-{"/rva":519244,"/size":36,"/vaddr":6442970188,"@id":"?ByteSwapUuid@@YAXPEAVRPC_UUID@@@Z"}
+{"/rva":519276,"/size":36,"/vaddr":6442970220,"@id":"?ByteSwapUuid@@YAXPEAVRPC_UUID@@@Z"}
 {"/rva":422936,"/size":72,"/vaddr":6442873880,"@id":"?CancelIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":353696,"/size":624,"/vaddr":6442804640,"@id":"?ConvertToString@RPC_UUID@@QEAAPEAGPEAG@Z"}
 {"/rva":306688,"/size":36,"/vaddr":6442757632,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
@@ -15,7 +15,7 @@
 {"/rva":728576,"/size":144,"/vaddr":6443179520,"@id":"I_RpcBindingToStaticStringBindingW"}
 {"/procedure_size":236,"/rva":112996,"/size":236,"/vaddr":6442563940,"@id":"LRPC_CASSOCIATION::EnableAsync"}
 {"/procedure_size":393,"/rva":65968,"/size":393,"/vaddr":6442516912,"@id":"NDR_POINTER_QUEUE::Dispatch"}
-{"/rva":813856,"/size":96,"/vaddr":6443264800,"@id":"NdrStubGetBuffer"}
+{"/rva":813936,"/size":96,"/vaddr":6443264880,"@id":"NdrStubGetBuffer"}
 {"/procedure_size":370,"/rva":407824,"/size":370,"/vaddr":6442858768,"@id":"SID_CACHE::Add"}
 {"/rva":1138888,"/size":0,"/vaddr":6443589832,"@id":"__imp_WSAEnumProtocolsW"}
 {"/rva":1139224,"/size":0,"/vaddr":6443590168,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLA"}

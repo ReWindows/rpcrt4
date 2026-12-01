@@ -5,19 +5,19 @@
 {"/rva":299296,"/size":0,"/vaddr":6442750240,"@id":"?DispatchHelper@OSF_SCALL@@QEAAXXZ"}
 {"/rva":713968,"/size":48,"/vaddr":6443164912,"@id":"?GetEndpointUnsafe@OSF_BINDING_HANDLE@@UEAAPEAGXZ"}
 {"/rva":27104,"/size":0,"/vaddr":6442478048,"@id":"?Ndr64pCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
-{"/rva":832288,"/size":228,"/vaddr":6443283232,"@id":"?NdrpConformantVaryingArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":832368,"/size":228,"/vaddr":6443283312,"@id":"?NdrpConformantVaryingArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":116800,"/size":0,"/vaddr":6442567744,"@id":"?RemoveReference@LRPC_CASSOCIATION@@UEAAXXZ"}
 {"/rva":749316,"/size":248,"/vaddr":6443200260,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG000@Z"}
 {"/rva":339968,"/size":0,"/vaddr":6442790912,"@id":"?SameEndpointAndProtocolSequence@RPC_ADDRESS@@QEAAHPEAG00@Z"}
 {"/rva":515616,"/size":0,"/vaddr":6442966560,"@id":"?UnregisterCallForCancels@LRPC_BASE_CCALL@@UEAAXXZ"}
 {"/rva":1080520,"/size":0,"/vaddr":6443531464,"@id":"?gPhysicalMemorySize@@3_KA"}
-{"/procedure_size":64,"/rva":836624,"/size":64,"/vaddr":6443287568,"@id":"DefaultFree"}
+{"/procedure_size":64,"/rva":836704,"/size":64,"/vaddr":6443287648,"@id":"DefaultFree"}
 {"/procedure_size":238,"/rva":393340,"/size":238,"/vaddr":6442844284,"@id":"GenericTable<ServerContextHandle,4,&DefaultCompareKeys<WIRE_CONTEXT> >::SwitchToTree"}
 {"/procedure_size":332,"/rva":337652,"/size":332,"/vaddr":6442788596,"@id":"LRPC_BIND_CCALL::NotifyBHStateChange"}
 {"/procedure_size":530,"/rva":117880,"/size":530,"/vaddr":6442568824,"@id":"LRPC_CASSOCIATION::LRPC_CASSOCIATION"}
 {"/procedure_size":108,"/rva":459588,"/size":108,"/vaddr":6442910532,"@id":"LRPC_CAUSAL_FLOW::AddToFlow"}
 {"/procedure_size":170,"/rva":105096,"/size":170,"/vaddr":6442556040,"@id":"LRPC_VIEW_CACHE_BASE::InsertView"}
-{"/rva":808320,"/size":1664,"/vaddr":6443259264,"@id":"NdrConformantVaryingStructUnmarshall"}
+{"/rva":808400,"/size":1664,"/vaddr":6443259344,"@id":"NdrConformantVaryingStructUnmarshall"}
 {"/procedure_size":229,"/rva":18856,"/size":229,"/vaddr":6442469800,"@id":"NdrpProcHeaderMarshallAll"}
 {"/rva":697840,"/size":112,"/vaddr":6443148784,"@id":"RpcObjectInqType"}
 {"/procedure_size":184,"/rva":81588,"/size":184,"/vaddr":6442532532,"@id":"SCALL::UnsubscribeForNotification"}

@@ -1,5 +1,5 @@
-{"/rva":778288,"/size":88,"/vaddr":6443229232,"@id":"?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":519120,"/size":16,"/vaddr":6442970064,"@id":"?Cancel@OSF_CCALL@@UEAAJPEAX@Z"}
+{"/rva":778208,"/size":88,"/vaddr":6443229152,"@id":"?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":519168,"/size":16,"/vaddr":6442970112,"@id":"?Cancel@OSF_CCALL@@UEAAJPEAX@Z"}
 {"/rva":437824,"/size":0,"/vaddr":6442888768,"@id":"?FreeWrapper@@YAXPEAX@Z"}
 {"/rva":100156,"/size":0,"/vaddr":6442551100,"@id":"?ImpersonateClient@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
 {"/rva":744788,"/size":68,"/vaddr":6443195732,"@id":"?LinkToInterfaceIfNecessary@RPC_ADDRESS@@QEAAHPEAVMTMLinkSymmetric@@@Z"}

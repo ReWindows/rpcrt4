@@ -18,7 +18,7 @@
 {"/rva":904192,"/size":112,"/vaddr":6443355136,"@id":"Ndr64ClientZeroOut"}
 {"/procedure_size":1174,"/rva":40128,"/size":1174,"/vaddr":6442491072,"@id":"Ndr64ComplexStructFree"}
 {"/rva":246016,"/size":68,"/vaddr":6442696960,"@id":"NdrConformantArrayFree"}
-{"/rva":824560,"/size":304,"/vaddr":6443275504,"@id":"NdrNonConformantStringMemorySize"}
+{"/rva":824640,"/size":304,"/vaddr":6443275584,"@id":"NdrNonConformantStringMemorySize"}
 {"/procedure_size":265,"/rva":16448,"/size":265,"/vaddr":6442467392,"@id":"OSF_SCALL::SendReceive"}
 {"/rva":487072,"/size":60,"/vaddr":6442938016,"@id":"__delayLoadHelper2"}
 {"/rva":907280,"/size":0,"/vaddr":6443358224,"@id":"__imp_RtlInitializeCriticalSectionAndSpinCount"}

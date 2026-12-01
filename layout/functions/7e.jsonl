@@ -5,12 +5,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130272,"/size":3616,"@id":"?HandleRequest@LRPC_SCALL@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356320,"/size":224,"@id":"?LrpcTowerConstruct@@YAJPEADPEFAGPEFAKPEFAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":490572,"/size":68,"@id":"?Ndr64pExprGetVar@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841340,"/size":196,"@id":"?NdrGetPartialBuffer@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836256,"/size":176,"@id":"?NdrpCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841420,"/size":196,"@id":"?NdrGetPartialBuffer@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836336,"/size":176,"@id":"?NdrpCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":870484,"/size":104,"@id":"?RPC_STATUSFromHRESULT@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":170476,"/size":592,"@id":"?ResolveEndpoint@LRPC_BASE_BINDING_HANDLE@@QEAAJPEAVLRPC_CLIENT_IO@@PEAU_RPC_CLIENT_INTERFACE@@HK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":395088,"/size":20,"@id":"?SafeAllocAllocateProc@@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122672,"/size":170,"@id":"?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763008,"/size":52,"@id":"?UpdateDataPoint@@YAXPECKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":330496,"/size":144,"@id":"RpcAsyncGetCallStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838592,"/size":32,"@id":"RpcSmClientFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838672,"/size":32,"@id":"RpcSmClientFree"}

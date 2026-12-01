@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":775380,"/size":100,"@id":"?ProcessConnectionClientReceiveEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485296,"/size":288,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":750352,"/size":492,"@id":"?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851492,"/size":156,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851572,"/size":156,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729008,"/size":32,"@id":"I_RpcDeleteMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406692,"/size":84,"@id":"InitializeEPMapperClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":800176,"/size":112,"@id":"NdrConformantStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860384,"/size":368,"@id":"NdrMesSimpleTypeDecodeAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860464,"/size":368,"@id":"NdrMesSimpleTypeDecodeAll"}

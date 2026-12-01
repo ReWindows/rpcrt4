@@ -1,5 +1,5 @@
 {"/rva":968912,"/size":0,"/vaddr":6443419856,"@id":"??_C@_0BK@BAMLPMAB@VerifierQueryRuntimeFlags?$AA@"}
-{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/rva":519424,"/size":0,"/vaddr":6442970368,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":793648,"/size":32,"/vaddr":6443244592,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":26208,"/size":0,"/vaddr":6442477152,"@id":"?LrpcIoComplete@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_ALPC@@1@Z"}
 {"/rva":80172,"/size":0,"/vaddr":6442531116,"@id":"?LrpcTowerExplode@@YAJPEFAU_FLOOR_234@@PEAEKPEAPEAD22@Z"}
@@ -19,7 +19,7 @@
 {"/procedure_size":296,"/rva":448220,"/size":296,"/vaddr":6442899164,"@id":"NdrpCheckClientTopLevelConformance"}
 {"/procedure_size":96,"/rva":362124,"/size":96,"/vaddr":6442813068,"@id":"OSF_CASSOCIATION::NotifyConnectionBindCompleted"}
 {"/procedure_size":719,"/rva":390244,"/size":719,"/vaddr":6442841188,"@id":"SECURITY_CONTEXT::InitializeFirstTime"}
-{"/rva":821228,"/size":228,"/vaddr":6443272172,"@id":"Template_zzjd"}
+{"/rva":821308,"/size":228,"/vaddr":6443272252,"@id":"Template_zzjd"}
 {"/rva":906408,"/size":0,"/vaddr":6443357352,"@id":"__imp_GetTokenInformation"}
 {"/rva":1043488,"/size":0,"/vaddr":6443494432,"@id":"g_Feature_2705739071_47124406_FeatureDescriptorDetails"}
 {"/rva":1139064,"/size":0,"/vaddr":6443590008,"@id":"WS2_32_NULL_THUNK_DATA_DLA"}

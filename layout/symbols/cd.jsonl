@@ -1,7 +1,7 @@
 {"/rva":156352,"/size":0,"/vaddr":6442607296,"@id":"??_ELRPC_CCALL@@UEAAPEAXI@Z"}
 {"/rva":352240,"/size":0,"/vaddr":6442803184,"@id":"?BindingAndIfToTower@@YAJPEAX0PEAPEAU_twr_t@@@Z"}
 {"/rva":758996,"/size":188,"/vaddr":6443209940,"@id":"?CaptureModifiedId@@YAJPEAU_LUID@@@Z"}
-{"/rva":857132,"/size":284,"/vaddr":6443308076,"@id":"?ConvertAndSaveHelper@@YAHPEAUVER_INDICES_SETTINGS@@PEAU_MIB_IPADDRTABLE@@@Z"}
+{"/rva":857212,"/size":284,"/vaddr":6443308156,"@id":"?ConvertAndSaveHelper@@YAHPEAUVER_INDICES_SETTINGS@@PEAU_MIB_IPADDRTABLE@@@Z"}
 {"/rva":360040,"/size":0,"/vaddr":6442810984,"@id":"?DestroyBinding@OSF_CASSOCIATION@@QEAAXPEAVOSF_BINDING@@@Z"}
 {"/rva":974884,"/size":0,"/vaddr":6443425828,"@id":"?EtwEventSubjectFilter@?1??LogEventToEtw@@YAXEE_J00@Z@4QBEB"}
 {"/rva":297760,"/size":0,"/vaddr":6442748704,"@id":"?ImpersonateClient@OSF_SCALL@@UEAAJK@Z"}
@@ -15,7 +15,7 @@
 {"/rva":433728,"/size":352,"/vaddr":6442884672,"@id":"I_RpcServerAllocateIpPort"}
 {"/rva":512220,"/size":0,"/vaddr":6442963164,"@id":"IsMatchPrincipalNamePresent"}
 {"/procedure_size":196,"/rva":187136,"/size":196,"/vaddr":6442638080,"@id":"LRPC_FAST_BINDING_HANDLE::SetAuthInformation"}
-{"/procedure_size":57,"/rva":815970,"/size":57,"/vaddr":6443266914,"@id":"MesInqProcEncodingId$filt$0"}
+{"/procedure_size":57,"/rva":816050,"/size":57,"/vaddr":6443266994,"@id":"MesInqProcEncodingId$filt$0"}
 {"/rva":801664,"/size":144,"/vaddr":6443252608,"@id":"NdrEncapsulatedUnionMarshall"}
 {"/rva":493040,"/size":264,"/vaddr":6442943984,"@id":"NdrVaryingArrayMarshall"}
 {"/procedure_size":137,"/rva":319092,"/size":137,"/vaddr":6442770036,"@id":"RPC_SERVER::InquirePrincipalName"}

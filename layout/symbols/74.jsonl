@@ -8,7 +8,7 @@
 {"/rva":519552,"/size":0,"/vaddr":6442970496,"@id":"?IsClientReceiver@LRPC_PIPE_RECEIVER@@EEAAHXZ"}
 {"/rva":103932,"/size":0,"/vaddr":6442554876,"@id":"?MessageReceived@LRPC_SASSOCIATION@@QEAAXXZ"}
 {"/rva":792388,"/size":60,"/vaddr":6443243332,"@id":"?PurgeBucket@BCache2Cache@@QEAAXI@Z"}
-{"/rva":519456,"/size":0,"/vaddr":6442970400,"@id":"?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/procedure_size":279,"/rva":477680,"/size":279,"/vaddr":6442928624,"@id":"ConvertPrivateEEInfoToPublicEEInfo"}
 {"/rva":464352,"/size":16,"/vaddr":6442915296,"@id":"I_RpcGetBuffer"}
 {"/rva":501968,"/size":12,"/vaddr":6442952912,"@id":"I_RpcGetCurrentCallHandle"}

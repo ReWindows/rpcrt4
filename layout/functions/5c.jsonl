@@ -5,9 +5,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":760284,"/size":92,"@id":"?GetDecryptedAuthIdentity@BINDING_HANDLE@@KAJPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279232,"/size":54,"@id":"?NMP_ConnectionImpersonateClient@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505296,"/size":52,"@id":"?Ndr64ContextHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":828960,"/size":136,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829040,"/size":136,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143648,"/size":164,"@id":"?PrepareForCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726592,"/size":332,"@id":"?TransAsyncSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXI1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855984,"/size":128,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856064,"/size":128,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499152,"/size":128,"@id":"I_RpcTransConnectionReallocPacket"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835360,"/size":32,"@id":"NdrGetSimpleTypeBufferAlignment"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835440,"/size":32,"@id":"NdrGetSimpleTypeBufferAlignment"}
