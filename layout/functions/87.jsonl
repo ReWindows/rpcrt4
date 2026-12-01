@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":339032,"/size":52,"@id":"?DeleteItemByBruteForce@SIMPLE_DICT@@QEAAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246840,"/size":80,"@id":"?GetListNetworkAddress@RPC_ADDRESS@@QEAAPEAGI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":160732,"/size":184,"@id":"?IncreaseNumberOfItemsInCache@LRPC_VIEW_CACHE_BASE@@IEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":383952,"/size":120,"@id":"?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861312,"/size":112,"@id":"?InternalAllocate@NONOICF_POINTER_QUEUE_STATE@@AEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":457600,"/size":160,"@id":"?TCP_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384032,"/size":120,"@id":"?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861392,"/size":112,"@id":"?InternalAllocate@NONOICF_POINTER_QUEUE_STATE@@AEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457680,"/size":160,"@id":"?TCP_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":322768,"/size":64,"@id":"?TransClose@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307696,"/size":575,"@id":"?UpdateRpcInterfaceInformation@RPC_INTERFACE@@QEAAJPEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":493161,"/size":52,"@id":"I_RpcSystemFunction001$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849168,"/size":32,"@id":"NdrRpcSmSetClientToOsf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":470064,"/size":380,"@id":"OsfTowerConstruct"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493241,"/size":52,"@id":"I_RpcSystemFunction001$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849248,"/size":32,"@id":"NdrRpcSmSetClientToOsf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470144,"/size":380,"@id":"OsfTowerConstruct"}
