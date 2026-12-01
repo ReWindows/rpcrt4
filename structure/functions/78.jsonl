@@ -15,3 +15,4 @@
 {"@id":"RpcIfIdVectorFree","symbol_ids":["RpcIfIdVectorFree"]}
 {"@id":"__imp_load_getnameinfo","symbol_ids":["__imp_load_getnameinfo"]}
 {"@id":"__security_init_cookie","symbol_ids":["__security_init_cookie"]}
+{"@id":"`NdrStubCall2Heap'::`1'::fin$1","symbol_ids":["`NdrStubCall2Heap'::`1'::fin$1"]}
