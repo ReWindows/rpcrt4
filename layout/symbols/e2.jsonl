@@ -10,6 +10,5 @@
 {"/rva":264048,"/size":736,"/vaddr":6442714992,"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":848816,"/size":64,"/vaddr":6443299760,"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
 {"/rva":306544,"/size":864,"/vaddr":6442757488,"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"}
-{"/rva":974892,"/size":0,"/vaddr":6443425836,"@id":"Feature_PerfImpTest_logged_traits"}
 {"/rva":820768,"/size":32,"/vaddr":6443271712,"@id":"NdrServerInitializeUnmarshall"}
-{"/rva":945112,"/size":0,"/vaddr":6443396056,"@id":"pfnFreeRoutines"}
+{"/rva":945088,"/size":0,"/vaddr":6443396032,"@id":"pfnFreeRoutines"}

@@ -1,5 +1,5 @@
 {"/rva":938520,"/size":0,"/vaddr":6443389464,"@id":"??_7LRPC_C_IN_PIPE@@6B@"}
-{"/rva":975864,"/size":0,"/vaddr":6443426808,"@id":"??_C@_0BB@FLMDOLBE@?$CFs?5?3?5type?5?$CI0x?$CFx?$CJ@"}
+{"/rva":975832,"/size":0,"/vaddr":6443426776,"@id":"??_C@_0BB@FLMDOLBE@?$CFs?5?3?5type?5?$CI0x?$CFx?$CJ@"}
 {"/rva":158616,"/size":316,"/vaddr":6442609560,"@id":"?BindCompleteNotify@OSF_CCALL@@QEAAJPEAUp_result_t@@HPEAPEAVOSF_BINDING@@@Z"}
 {"/rva":221520,"/size":304,"/vaddr":6442672464,"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z"}
 {"/rva":861456,"/size":32,"/vaddr":6443312400,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
@@ -11,13 +11,12 @@
 {"/rva":755360,"/size":96,"/vaddr":6443206304,"@id":"?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
 {"/rva":226128,"/size":460,"/vaddr":6442677072,"@id":"?UnregisterManagerEpv@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@I@Z"}
 {"/rva":860880,"/size":128,"/vaddr":6443311824,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
-{"/rva":944936,"/size":0,"/vaddr":6443395880,"@id":"Feature_TestLabVal__private_requiresFeatures"}
 {"/rva":604112,"/size":0,"/vaddr":6443055056,"@id":"I_RpcFree"}
 {"/rva":702892,"/size":0,"/vaddr":6443153836,"@id":"IsGetLocalEndPointMapperCrossVmPipeNamePresent"}
-{"/rva":967768,"/size":0,"/vaddr":6443418712,"@id":"NDR64_TRANSFER_SYNTAX"}
+{"/rva":967736,"/size":0,"/vaddr":6443418680,"@id":"NDR64_TRANSFER_SYNTAX"}
 {"/procedure_size":44,"/rva":870044,"/size":44,"/vaddr":6443320988,"@id":"NDRCContextBinding$filt$0"}
 {"/procedure_size":440,"/rva":62612,"/size":440,"/vaddr":6442513556,"@id":"Ndr64pPointerLayoutMarshallCallback"}
 {"/procedure_size":344,"/rva":692112,"/size":344,"/vaddr":6443143056,"@id":"NdrpEnableAllocate"}
-{"/rva":954224,"/size":0,"/vaddr":6443405168,"@id":"__imp_CompareStringW"}
-{"/rva":955528,"/size":0,"/vaddr":6443406472,"@id":"__imp_EtwEventActivityIdControl"}
+{"/rva":954192,"/size":0,"/vaddr":6443405136,"@id":"__imp_CompareStringW"}
+{"/rva":955496,"/size":0,"/vaddr":6443406440,"@id":"__imp_EtwEventActivityIdControl"}
 {"/rva":1110584,"/size":0,"/vaddr":6443561528,"@id":"__imp_GetLocalEndPointMapperCrossVmPipeName"}

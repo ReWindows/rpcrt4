@@ -3,9 +3,9 @@
 {"/rva":346704,"/size":108,"/vaddr":6442797648,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":1065352,"/size":0,"/vaddr":6443516296,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
 {"/rva":461136,"/size":176,"/vaddr":6442912080,"@id":"NdrFreeBuffer"}
-{"/rva":968336,"/size":0,"/vaddr":6443419280,"@id":"NdrTypeFlags"}
+{"/rva":968304,"/size":0,"/vaddr":6443419248,"@id":"NdrTypeFlags"}
 {"/rva":686752,"/size":40,"/vaddr":6443137696,"@id":"RpcMgmtWaitServerListen"}
-{"/rva":1048928,"/size":0,"/vaddr":6443499872,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
-{"/rva":955616,"/size":0,"/vaddr":6443406560,"@id":"__imp_RtlIntegerToUnicodeString"}
+{"/rva":1048688,"/size":0,"/vaddr":6443499632,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":955584,"/size":0,"/vaddr":6443406528,"@id":"__imp_RtlIntegerToUnicodeString"}
 {"/rva":704184,"/size":18,"/vaddr":6443155128,"@id":"__imp_load_ntohs"}
 {"/procedure_size":52,"/rva":868560,"/size":52,"/vaddr":6443319504,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

@@ -20,7 +20,7 @@
 {"/rva":397312,"/size":48,"/vaddr":6442848256,"@id":"RpcBindingSetAuthInfoW"}
 {"/rva":381072,"/size":88,"/vaddr":6442832016,"@id":"RpcBindingSetObject"}
 {"/rva":634704,"/size":64,"/vaddr":6443085648,"@id":"RpcErrorEndEnumeration"}
-{"/rva":954576,"/size":0,"/vaddr":6443405520,"@id":"__imp_CloseThreadpool"}
-{"/rva":955632,"/size":0,"/vaddr":6443406576,"@id":"__imp_NtOpenKey"}
-{"/rva":955280,"/size":0,"/vaddr":6443406224,"@id":"__imp_NtSetInformationThread"}
+{"/rva":954544,"/size":0,"/vaddr":6443405488,"@id":"__imp_CloseThreadpool"}
+{"/rva":955600,"/size":0,"/vaddr":6443406544,"@id":"__imp_NtOpenKey"}
+{"/rva":955248,"/size":0,"/vaddr":6443406192,"@id":"__imp_NtSetInformationThread"}
 {"/rva":704292,"/size":18,"/vaddr":6443155236,"@id":"__imp_load_getsockopt"}

@@ -1,5 +1,5 @@
 {"/rva":468928,"/size":108,"/vaddr":6442919872,"@id":"??1LRPC_CCALLBACK@@QEAA@XZ"}
-{"/rva":970608,"/size":0,"/vaddr":6443421552,"@id":"??_C@_1FG@EGMNBABE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
+{"/rva":970576,"/size":0,"/vaddr":6443421520,"@id":"??_C@_1FG@EGMNBABE@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAP?$AAo?$AAl?$AAi?$AAc?$AAi@"}
 {"/rva":610440,"/size":316,"/vaddr":6443061384,"@id":"?ActualCancelCall@LRPC_BIND_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/rva":218304,"/size":112,"/vaddr":6442669248,"@id":"?DoesAsyncCallHavePipe@@YAHPEAD@Z"}
 {"/rva":238944,"/size":1440,"/vaddr":6442689888,"@id":"?Ndr64MarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -12,8 +12,8 @@
 {"/rva":344896,"/size":80,"/vaddr":6442795840,"@id":"I_RpcGetAndSetNDRSlot"}
 {"/rva":757616,"/size":64,"/vaddr":6443208560,"@id":"I_RpcServerInqTransportType"}
 {"/rva":660096,"/size":32,"/vaddr":6443111040,"@id":"NdrGetSimpleTypeMemorySize"}
-{"/rva":955864,"/size":0,"/vaddr":6443406808,"@id":"__imp_NtQuerySystemInformation"}
-{"/rva":955080,"/size":0,"/vaddr":6443406024,"@id":"__imp_wcschr"}
+{"/rva":955832,"/size":0,"/vaddr":6443406776,"@id":"__imp_NtQuerySystemInformation"}
+{"/rva":955048,"/size":0,"/vaddr":6443405992,"@id":"__imp_wcschr"}
 {"/procedure_size":68,"/rva":870381,"/size":68,"/vaddr":6443321325,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/procedure_size":334,"/rva":897672,"/size":334,"/vaddr":6443348616,"@id":"`Ndr64StubWorker'::`1'::fin$3"}
 {"/rva":865659,"/size":12,"/vaddr":6443316603,"@id":"memcmp"}
