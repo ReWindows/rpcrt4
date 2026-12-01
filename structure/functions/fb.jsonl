@@ -5,7 +5,7 @@
 {"@id":"?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z","symbol_ids":["?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z","CellHeap::FreeCell"]}
 {"@id":"?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z","symbol_ids":["?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z","NMP_Open"]}
 {"@id":"?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrComplexStructComputeConformanceSetup"]}
-{"@id":"?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z","symbol_ids":["?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z","RpcpCreateResourceManager"]}
+{"@id":"?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z","symbol_ids":["?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z"]}
 {"@id":"IUnknown_AddRef_Proxy","symbol_ids":["IUnknown_AddRef_Proxy"]}
 {"@id":"NDRCContextUnmarshall","symbol_ids":["NDRCContextUnmarshall"]}
 {"@id":"NdrRpcSsEnableAllocate","symbol_ids":["NdrRpcSsEnableAllocate"]}

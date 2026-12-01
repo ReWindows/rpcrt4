@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 16 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 18 member(s).
 class SCALL {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddToActiveContextHandles@SCALL@@QEAAJPEAVServerContextHandle@@@Z
+    long AddToActiveContextHandles(ServerContextHandle *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompleteAsyncSecurityCallback@SCALL@@QEAAXJ@Z
     void CompleteAsyncSecurityCallback(long);
@@ -11,8 +14,8 @@ public:
     // Symbol: ?DoPostDispatchProcessing@SCALL@@QEAAXXZ
     void DoPostDispatchProcessing();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
-    virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
+    // Symbol: ?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z
+    virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, AuditCacheEntry * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ImpersonateClientContainer@SCALL@@UEAAJXZ
     virtual long ImpersonateClientContainer();
@@ -23,11 +26,14 @@ public:
     // Symbol: ?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z
     virtual int IssueNotification(int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z
-    virtual void ReleaseAuditCacheEntry(SecurityCacheEntry *);
+    // Symbol: ?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z
+    virtual void ReleaseAuditCacheEntry(AuditCacheEntry *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z
     virtual void ReleaseCacheEntry(SecurityCacheEntry *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RemoveFromActiveContextHandles@SCALL@@QEAAPEAVServerContextHandle@@PEAV2@@Z
+    ServerContextHandle * RemoveFromActiveContextHandles(ServerContextHandle *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?RevertContainerImpersonation@SCALL@@UEAAJXZ
     virtual long RevertContainerImpersonation();

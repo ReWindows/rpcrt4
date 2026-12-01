@@ -1,0 +1,1 @@
+{"@id":"LRPC_FAST_CCALL","confidence":"certain","evidence_symbol":"LRPC_CASSOCIATION::AllocateCall","identity":"constructor","kind":"allocation-size-evidence","name":"LRPC_FAST_CCALL","size":640,"source":"pe-allocation-constructor-dataflow"}

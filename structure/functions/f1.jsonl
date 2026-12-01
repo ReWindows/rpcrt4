@@ -1,7 +1,8 @@
-{"@id":"??1LRPC_CCALL@@UEAA@XZ","symbol_ids":["??1LRPC_CCALL@@UEAA@XZ"]}
+{"@id":"??1LRPC_CCALL@@UEAA@XZ","symbol_ids":["??1LRPC_CCALL@@UEAA@XZ","LRPC_CCALL::~LRPC_CCALL"]}
 {"@id":"?InitSecurityFunctionTable@@YAXPEAU_SECURITY_FUNCTION_TABLE_W@@0PEAVDLL@@@Z","symbol_ids":["?InitSecurityFunctionTable@@YAXPEAU_SECURITY_FUNCTION_TABLE_W@@0PEAVDLL@@@Z","InitSecurityFunctionTable"]}
 {"@id":"?NMP_IsLocalAlias@@YAHQEAG@Z","symbol_ids":["?NMP_IsLocalAlias@@YAHQEAG@Z","NMP_IsLocalAlias"]}
 {"@id":"?Ndr64pRangeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64pRangeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?NdrpConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpConformantStringMarshall"]}
 {"@id":"?PullData@LRPC_PIPE_RECEIVER@@QEAAJKPEAKPEAPEAX0PEAHPEAU_LIST_ENTRY@@@Z","symbol_ids":["?PullData@LRPC_PIPE_RECEIVER@@QEAAJKPEAKPEAPEAX0PEAHPEAU_LIST_ENTRY@@@Z"]}
 {"@id":"I_RpcSystemFunction001$filt$1","symbol_ids":["I_RpcSystemFunction001$filt$1"]}
+{"@id":"NdrStubCall2$fin$2","symbol_ids":["NdrStubCall2$fin$2"]}

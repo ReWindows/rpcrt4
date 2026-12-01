@@ -2,7 +2,7 @@
 {"@id":"?NdrpXmitOrRepAsPtrUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z","symbol_ids":["?NdrpXmitOrRepAsPtrUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"]}
 {"@id":"?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z","symbol_ids":["?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"]}
 {"@id":"?RpcpErrorAddRecord@@YAXKJGPEAGK@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGPEAGK@Z"]}
-{"@id":"?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","LRPC_SCALL::SetAsyncHandle"]}
+{"@id":"?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"]}
 {"@id":"ExportSecurityContext","symbol_ids":["ExportSecurityContext"]}
 {"@id":"I_RpcBindingHandleToAsyncHandle","symbol_ids":["I_RpcBindingHandleToAsyncHandle"]}
 {"@id":"I_RpcServerSubscribeForDisconnectNotification2$filt$0","symbol_ids":["I_RpcServerSubscribeForDisconnectNotification2$filt$0"]}

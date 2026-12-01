@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 46 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 43 member(s).
 class LRPC_SASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -11,17 +11,11 @@ public:
     // Symbol: ?AddBinding@LRPC_SASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@@Z
     long AddBinding(_LRPC_BIND_MESSAGE *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AlpcAllocateSectionAndView@LRPC_SASSOCIATION@@QEAAJ_KU_CLIENT_ID@@PEAPEAX2PEA_K@Z
-    long AlpcAllocateSectionAndView(uint64_t, _CLIENT_ID, void * *, void * *, uint64_t *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcFreeCallbackSection@LRPC_SASSOCIATION@@QEAAXPEAX@Z
     void AlpcFreeCallbackSection(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z
     void AlpcFreeCallbackView(void *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AlpcFreeSection@LRPC_SASSOCIATION@@QEAAXPEAX_KU_CLIENT_ID@@@Z
-    void AlpcFreeSection(void *, uint64_t, _CLIENT_ID);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcSendWaitReceivePort@LRPC_SASSOCIATION@@QEAAJKPEAU_PORT_MESSAGE@@PEAU_ALPC_MESSAGE_ATTRIBUTES@@0PEA_K1PEAT_LARGE_INTEGER@@@Z
     long AlpcSendWaitReceivePort(unsigned long, _PORT_MESSAGE *, _ALPC_MESSAGE_ATTRIBUTES *, _PORT_MESSAGE *, uint64_t *, _ALPC_MESSAGE_ATTRIBUTES *, _LARGE_INTEGER *);
@@ -97,9 +91,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveFromAddressDictionary@LRPC_SASSOCIATION@@QEAAXXZ
     void RemoveFromAddressDictionary();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TrimCachedSections@LRPC_SASSOCIATION@@QEAAXH@Z
-    void TrimCachedSections(int);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1LRPC_SASSOCIATION@@UEAA@XZ
     virtual ~LRPC_SASSOCIATION();

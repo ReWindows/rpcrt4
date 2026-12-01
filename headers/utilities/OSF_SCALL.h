@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 80 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 81 member(s).
 class OSF_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,6 +25,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z
     int BeginRpcCall(rpcconn_common *, unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CalculateSendLength@OSF_SCALL@@QEAAKXZ
+    unsigned long CalculateSendLength();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Cancel@OSF_SCALL@@UEAAJPEAX@Z
     virtual long Cancel(void *);
@@ -59,8 +62,8 @@ public:
     // Symbol: ?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z
     long EatAuthInfoFromPacket(rpcconn_request *, unsigned long *, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
-    virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
+    // Symbol: ?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z
+    virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, AuditCacheEntry * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
     virtual long FindOrCreateCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);

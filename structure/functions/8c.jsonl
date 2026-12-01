@@ -3,9 +3,8 @@
 {"@id":"?EndpointToPortNumber@@YAJPEAGAEAG@Z","symbol_ids":["?EndpointToPortNumber@@YAJPEAGAEAG@Z"]}
 {"@id":"?FindSecurityPackage@@YAJKKPEAI0@Z","symbol_ids":["?FindSecurityPackage@@YAJKKPEAI0@Z","FindSecurityPackage"]}
 {"@id":"?FwRtSyncInterfaceFiltering@@YAXXZ","symbol_ids":["?FwRtSyncInterfaceFiltering@@YAXXZ"]}
-{"@id":"?HVSOCKET_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z","symbol_ids":["?HVSOCKET_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"]}
 {"@id":"?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z","symbol_ids":["?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"]}
-{"@id":"?NMP_ServerAbortListen@@YAXPEAX@Z","symbol_ids":["?NMP_ServerAbortListen@@YAXPEAX@Z","NMP_ServerAbortListen"]}
+{"@id":"?NMP_ServerAbortListen@@YAXPEAX@Z","symbol_ids":["?NMP_ServerAbortListen@@YAXPEAX@Z"]}
 {"@id":"?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ","symbol_ids":["?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"]}
 {"@id":"?RemoveRecursiveCall@OSF_BINDING_HANDLE@@QEAAXPEAVOSF_CCALL@@@Z","symbol_ids":["?RemoveRecursiveCall@OSF_BINDING_HANDLE@@QEAAXPEAVOSF_CCALL@@@Z"]}

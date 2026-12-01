@@ -1,4 +1,4 @@
-{"@id":"??1OSF_ADDRESS@@UEAA@XZ","symbol_ids":["??1OSF_ADDRESS@@UEAA@XZ","OSF_ADDRESS::~OSF_ADDRESS"]}
+{"@id":"??1OSF_ADDRESS@@UEAA@XZ","symbol_ids":["??1OSF_ADDRESS@@UEAA@XZ"]}
 {"@id":"?AddReference@REFERENCED_OBJECT@@QEAAHXZ","symbol_ids":["?AddReference@REFERENCED_OBJECT@@QEAAHXZ","REFERENCED_OBJECT::AddReference"]}
 {"@id":"?AttemptConvertToLongRunning@THREAD@@QEAAJXZ","symbol_ids":["?AttemptConvertToLongRunning@THREAD@@QEAAJXZ","THREAD::AttemptConvertToLongRunning"]}
 {"@id":"?CopyLargeDataIfNecessary@LRPC_CCALL@@UEAAJXZ","symbol_ids":["?CopyLargeDataIfNecessary@LRPC_CCALL@@UEAAJXZ","LRPC_CCALL::CopyLargeDataIfNecessary"]}

@@ -206,6 +206,9 @@ pub struct LRPC_FAST_CCALL { _opaque: [u8; 0] }
 pub struct LRPC_FAST_CCALL_AVRF { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct LRPC_PIPE_CHUNK_SEND_CONTEXT { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct LRPC_PIPE_ERROR_INFO { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -243,9 +246,6 @@ pub struct LRPC_SCONTEXT { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct LRPC_SCROLLING_RECORD { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct LRPC_SECTION_CACHE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct LRPC_SERVER_PIPE_SENDER { _opaque: [u8; 0] }
@@ -510,9 +510,6 @@ pub struct SWMRLock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SecurityCacheEntry { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct SecurityCacheEntry_DICT2 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ServerContextHandle { _opaque: [u8; 0] }

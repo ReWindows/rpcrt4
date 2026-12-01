@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 53 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 55 member(s).
 class LRPC_CASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,6 +13,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z
     long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_BINDING_HANDLE *, LRPC_CAUSAL_FLOW *, LRPC_CCALL * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_FAST_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@PEAPEAVLRPC_FAST_CCALL@@@Z
+    long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_FAST_BINDING_HANDLE *, LRPC_FAST_CAUSAL_FLOW *, LRPC_FAST_CCALL * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z
     long AlpcAllocateSectionAndView(uint64_t, void * *, void * *, uint64_t *);
@@ -88,6 +91,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LrpcTrimCachedViews@LRPC_CASSOCIATION@@SAXXZ
     static void LrpcTrimCachedViews();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?OpenSecurityContext@LRPC_CASSOCIATION@@QEAAJW4tagLrpcIdentityTracking@@W4tagLrpcImpersonationType@@HPEAVLRPC_C_SECURITY_CONTEXT@@PEAX@Z
+    long OpenSecurityContext(int, int, int, LRPC_C_SECURITY_CONTEXT *, void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenSecurityContextWorker@LRPC_CASSOCIATION@@QEAAJW4tagLrpcImpersonationType@@HPEAVLRPC_C_SECURITY_CONTEXT@@PEAX@Z
     long OpenSecurityContextWorker(int, int, LRPC_C_SECURITY_CONTEXT *, void *);

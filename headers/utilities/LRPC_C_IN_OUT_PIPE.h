@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 3 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
 class LRPC_C_IN_OUT_PIPE {
 public:
     // Category: Method | Source: PDB Internal

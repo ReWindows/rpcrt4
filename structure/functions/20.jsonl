@@ -3,7 +3,7 @@
 {"@id":"?AlpcPipeSend@LRPC_SCALL@@AEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KH@Z","symbol_ids":["?AlpcPipeSend@LRPC_SCALL@@AEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KH@Z"]}
 {"@id":"?BindingHandleIsDestroyed@CCALL@@UEAAXXZ","symbol_ids":["?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"]}
 {"@id":"?CO_SubmitSyncRead@@YAJPEAVBASE_CONNECTION@@PEAPEAEPEAI@Z","symbol_ids":["?CO_SubmitSyncRead@@YAJPEAVBASE_CONNECTION@@PEAPEAEPEAI@Z","CO_SubmitSyncRead"]}
-{"@id":"?CloseCapturedToken@@YAXPEAX@Z","symbol_ids":["?CloseCapturedToken@@YAXPEAX@Z","CloseCapturedToken"]}
+{"@id":"?CloseCapturedToken@@YAXPEAX@Z","symbol_ids":["?CloseCapturedToken@@YAXPEAX@Z"]}
 {"@id":"?ConvertPrivateEEInfoToPublicEEInfo@@YAJPEAUtagExtendedErrorInfo@@HPEAUtagRPC_EXTENDED_ERROR_INFO@@@Z","symbol_ids":["?ConvertPrivateEEInfoToPublicEEInfo@@YAJPEAUtagExtendedErrorInfo@@HPEAUtagRPC_EXTENDED_ERROR_INFO@@@Z","ConvertPrivateEEInfoToPublicEEInfo"]}
 {"@id":"?EnumerateAndCallEachInterface@RPC_SERVER@@QEAAJW4InterfaceCallbackType@1@@Z","symbol_ids":["?EnumerateAndCallEachInterface@RPC_SERVER@@QEAAJW4InterfaceCallbackType@1@@Z"]}
 {"@id":"?IsServerLocal@BINDING_HANDLE@@UEAAJPEAI@Z","symbol_ids":["?IsServerLocal@BINDING_HANDLE@@UEAAJPEAI@Z"]}

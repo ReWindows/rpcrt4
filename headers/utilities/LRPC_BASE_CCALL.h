@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 61 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 62 member(s).
 class LRPC_BASE_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -122,6 +122,9 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AsyncPipeReceive@LRPC_BASE_CCALL@@IEAAJPEAU_RPC_MESSAGE@@I@Z
     long AsyncPipeReceive(_RPC_MESSAGE *, unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?BasePrepareCallForCaching@LRPC_BASE_CCALL@@IEAAHXZ
+    int BasePrepareCallForCaching();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ
     void CancelCall();

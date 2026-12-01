@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 3 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
 class QUEUE {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,4 +13,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TakeOffQueue@QUEUE@@QEAAPEAXPEAI@Z
     void * TakeOffQueue(unsigned int *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1QUEUE@@QEAA@XZ
+    ~QUEUE();
 };

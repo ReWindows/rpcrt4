@@ -2,7 +2,7 @@
 {"@id":"?Delete@REFERENCED_OBJECT@@QEAAXXZ","symbol_ids":["?Delete@REFERENCED_OBJECT@@QEAAXXZ","REFERENCED_OBJECT::Delete"]}
 {"@id":"?DispatchCallback@@YAJPEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@PEAJ@Z","symbol_ids":["?DispatchCallback@@YAJPEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@PEAJ@Z"]}
 {"@id":"?FreeObject@LRPC_SCALL@@UEAAXXZ","symbol_ids":["?FreeObject@LRPC_SCALL@@UEAAXXZ","LRPC_SCALL::FreeObject"]}
-{"@id":"?GetLoadedClientTransportInfoFromId@@YAPEAVTRANS_INFO@@G@Z","symbol_ids":["?GetLoadedClientTransportInfoFromId@@YAPEAVTRANS_INFO@@G@Z"]}
+{"@id":"?GetLoadedClientTransportInfoFromId@@YAPEAVTRANS_INFO@@G@Z","symbol_ids":["?GetLoadedClientTransportInfoFromId@@YAPEAVTRANS_INFO@@G@Z","GetLoadedClientTransportInfoFromId"]}
 {"@id":"?HandleRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@0H@Z","symbol_ids":["?HandleRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@0H@Z","LRPC_ADDRESS::HandleRequest"]}
 {"@id":"?IsSecurityCallbackReqd@RPC_INTERFACE@@QEAAHPEAX@Z","symbol_ids":["?IsSecurityCallbackReqd@RPC_INTERFACE@@QEAAHPEAX@Z"]}
 {"@id":"?Ndr64ComplexArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64ComplexArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","Ndr64ComplexArrayMemorySize"]}

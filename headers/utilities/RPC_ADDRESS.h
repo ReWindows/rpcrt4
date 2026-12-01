@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 18 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 16 member(s).
 class RPC_ADDRESS {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckCompletionListUsage@RPC_ADDRESS@@UEAAXXZ
     virtual void CheckCompletionListUsage();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CleanupCachedSections@RPC_ADDRESS@@UEAAXXZ
-    virtual void CleanupCachedSections();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CleanupIdleSContexts@RPC_ADDRESS@@UEAAXXZ
     virtual void CleanupIdleSContexts();
@@ -22,9 +19,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?EquivalentDynamicEndpoint@RPC_ADDRESS@@QEAAJPEAG0PEAU_SECURITY_DESCRIPTOR@@KPEAVRPCP_INTERFACE_GROUP@@IPEAH@Z
     long EquivalentDynamicEndpoint(unsigned short *, unsigned short *, _SECURITY_DESCRIPTOR *, unsigned long, RPCP_INTERFACE_GROUP *, unsigned int, int *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetListNetworkAddress@RPC_ADDRESS@@QEAAPEAGI@Z
-    unsigned short * GetListNetworkAddress(unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ
     virtual long InqNumberOfActiveCalls();

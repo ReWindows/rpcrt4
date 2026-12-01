@@ -83,14 +83,14 @@ public:
     // Symbol: ?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z
     void TransQueryClientIpAddress(RPC_CLIENT_IP_ADDRESS *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?TransQueryClientNetworkAddress@OSF_SCONNECTION@@QEAAJPEAPEAG@Z
-    long TransQueryClientNetworkAddress(unsigned short * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z
     int TransQueryClientProcess(RPC_CLIENT_PROCESS_IDENTIFIER *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z
     virtual long TransSend(void *, unsigned int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TransSetSendBufferSize@OSF_SCONNECTION@@QEAAJK@Z
+    long TransSetSendBufferSize(unsigned long);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1OSF_SCONNECTION@@UEAA@XZ
     virtual ~OSF_SCONNECTION();

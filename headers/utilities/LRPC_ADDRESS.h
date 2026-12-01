@@ -49,6 +49,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleFailureNoAssociation@LRPC_ADDRESS@@QEAAXJPEAU_PORT_MESSAGE@@HHH@Z
     void HandleFailureNoAssociation(long, _PORT_MESSAGE *, int, int, int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsBufferInCompletionList@LRPC_ADDRESS@@QEAAHPEAX@Z
+    int IsBufferInCompletionList(void *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0LRPC_ADDRESS@@QEAA@PEAJ@Z
     LRPC_ADDRESS(long *);
@@ -86,9 +89,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ
     void AddAddressToLrpcAddressList();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CleanupCachedSections@LRPC_ADDRESS@@EEAAXXZ
-    virtual void CleanupCachedSections();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CleanupIdleSContexts@LRPC_ADDRESS@@EEAAXXZ
     virtual void CleanupIdleSContexts();

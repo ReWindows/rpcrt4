@@ -158,8 +158,8 @@ public:
     // Symbol: ?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long Send(_RPC_MESSAGE *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?SendDeferredReply@LRPC_SCALL@@QEAAXXZ
-    void SendDeferredReply();
+    // Symbol: ?SendDeferredReply@LRPC_SCALL@@QEAAXPEAK@Z
+    void SendDeferredReply(unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long SendReceive(_RPC_MESSAGE *);

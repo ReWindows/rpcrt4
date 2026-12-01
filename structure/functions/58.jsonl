@@ -1,4 +1,3 @@
-{"@id":"?HVSOCKET_GetLocalNetworkAddress@@YAJPEAPEAG@Z","symbol_ids":["?HVSOCKET_GetLocalNetworkAddress@@YAJPEAPEAG@Z","HVSOCKET_GetLocalNetworkAddress"]}
 {"@id":"?Ndr64ConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64ConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64ConformantStringMarshall"]}
 {"@id":"?PrepareIterationInternal@LPC_NORMALIZED_SID@@AEAAJPEAV1@PEAVLRPC_CASSOCIATION@@HPEAVLRPC_CLIENT_IO@@K@Z","symbol_ids":["?PrepareIterationInternal@LPC_NORMALIZED_SID@@AEAAJPEAV1@PEAVLRPC_CASSOCIATION@@HPEAVLRPC_CLIENT_IO@@K@Z"]}
 {"@id":"I_RpcBindingCopy","symbol_ids":["I_RpcBindingCopy"]}

@@ -13,14 +13,13 @@
 {"@id":"?IsFastBindingHandle@LRPC_BINDING_HANDLE@@UEAAHXZ","symbol_ids":["?IsFastBindingHandle@LRPC_BINDING_HANDLE@@UEAAHXZ"]}
 {"@id":"?IsInterfaceNegotiated@LRPC_BINDING@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z","symbol_ids":["?IsInterfaceNegotiated@LRPC_BINDING@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"]}
 {"@id":"?LoadHttpExtensionIfNecessary@@YAJXZ","symbol_ids":["?LoadHttpExtensionIfNecessary@@YAJXZ"]}
-{"@id":"?Ndr64ConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","symbol_ids":["?Ndr64ConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","Ndr64ConformantStringComputeConformanceSetup"]}
+{"@id":"?Ndr64ConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","symbol_ids":["?Ndr64ConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"]}
 {"@id":"?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
 {"@id":"?NdrSystemHandleUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z","symbol_ids":["?NdrSystemHandleUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z","NdrSystemHandleUnmarshall"]}
 {"@id":"?NdrpSimpleTypeShortMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z","symbol_ids":["?NdrpSimpleTypeShortMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"]}
 {"@id":"?PrepareForCallbackIfNecessary@LRPC_CCALL@@AEAAJXZ","symbol_ids":["?PrepareForCallbackIfNecessary@LRPC_CCALL@@AEAAJXZ"]}
 {"@id":"?RpcpErrorAddRecord@@YAXKJGKKK@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGKKK@Z"]}
 {"@id":"?SendReceive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","LRPC_BASE_CCALL::SendReceive"]}
-{"@id":"?TrimCachedSections@LRPC_SASSOCIATION@@QEAAXH@Z","symbol_ids":["?TrimCachedSections@LRPC_SASSOCIATION@@QEAAXH@Z"]}
 {"@id":"?UploadAllSqmData@@YAXXZ","symbol_ids":["?UploadAllSqmData@@YAXXZ"]}
 {"@id":"?WS_SetSocketSendBuffersize@@YAJPEAXK@Z","symbol_ids":["?WS_SetSocketSendBuffersize@@YAJPEAXK@Z","WS_SetSocketSendBuffersize"]}
 {"@id":"?WaitForValue@WAITABLE_INTERLOCKED_INTEGER@@QEAAXJ@Z","symbol_ids":["?WaitForValue@WAITABLE_INTERLOCKED_INTEGER@@QEAAXJ@Z"]}
