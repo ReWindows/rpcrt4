@@ -13,14 +13,14 @@
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"?TransportProtocol__AssertProtocolListIntegrity@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":282064,"/size":644,"/vaddr":6442733008,"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"}
 {"/rva":1081976,"/size":0,"/vaddr":6443532920,"@id":"?gHttpExtensionState@@3W4HttpExtensionState@@A"}
-{"/rva":749184,"/size":32,"/vaddr":6443200128,"@id":"I_RpcTransGetThreadEvent"}
+{"/rva":749200,"/size":32,"/vaddr":6443200144,"@id":"I_RpcTransGetThreadEvent"}
 {"/procedure_size":641,"/rva":314600,"/size":641,"/vaddr":6442765544,"@id":"LRPC_BASE_BINDING_HANDLE::SubmitResolveEndpointRequest"}
 {"/rva":506368,"/size":192,"/vaddr":6442957312,"@id":"McGenControlCallbackV2"}
 {"/procedure_size":72,"/rva":879544,"/size":72,"/vaddr":6443330488,"@id":"Ndr64GetBuffer"}
 {"/procedure_size":145,"/rva":521344,"/size":145,"/vaddr":6442972288,"@id":"NdrSystemHandleUnmarshall"}
 {"/procedure_size":161,"/rva":200104,"/size":161,"/vaddr":6442651048,"@id":"ParseAndCopyEndpointField"}
 {"/procedure_size":340,"/rva":54264,"/size":340,"/vaddr":6442505208,"@id":"RPC_SERVER::InquireBindings"}
-{"/rva":749296,"/size":80,"/vaddr":6443200240,"@id":"RpcCancelThreadEx"}
+{"/rva":749312,"/size":80,"/vaddr":6443200256,"@id":"RpcCancelThreadEx"}
 {"/rva":910608,"/size":0,"/vaddr":6443361552,"@id":"__imp_WinSqmIsOptedIn"}
 {"/rva":574976,"/size":32,"/vaddr":6443025920,"@id":"__imp_load_WSAGetLastError"}
 {"/rva":1134888,"/size":0,"/vaddr":6443585832,"@id":"__imp_setsockopt"}

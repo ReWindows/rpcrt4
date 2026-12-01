@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":75360,"/size":90,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342032,"/size":720,"@id":"?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502796,"/size":92,"@id":"?IsPortWithSharedSection@@YAHPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779660,"/size":784,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779676,"/size":784,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":144680,"/size":120,"@id":"?MinPacketLength@@YAIPEAUrpcconn_common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503200,"/size":60,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":528684,"/size":118,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}

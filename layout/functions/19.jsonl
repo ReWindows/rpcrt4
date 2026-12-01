@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":47084,"/size":370,"@id":"?Add@SID_CACHE@@QEAAJPEBGPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286176,"/size":137,"@id":"?BindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":801360,"/size":48,"@id":"?BindingReset@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796636,"/size":412,"@id":"?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":801376,"/size":48,"@id":"?BindingReset@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796652,"/size":412,"@id":"?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215916,"/size":37,"@id":"?EnableGCOnCounter@@YAJKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357696,"/size":115,"@id":"?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755456,"/size":252,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748176,"/size":112,"@id":"I_RpcReallocPipeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755472,"/size":252,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748192,"/size":112,"@id":"I_RpcReallocPipeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477424,"/size":544,"@id":"MesEncodeFixedBufferHandleCreate"}

@@ -16,7 +16,7 @@
 {"/rva":858684,"/size":308,"/vaddr":6443309628,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
 {"/rva":524336,"/size":416,"/vaddr":6442975280,"@id":"I_RpcServerUseProtseq2A"}
 {"/procedure_size":115,"/rva":357696,"/size":115,"/vaddr":6442808640,"@id":"LRPC_BASE_CCALL::RemoveFromCausalFlowNotify"}
-{"/rva":807568,"/size":48,"/vaddr":6443258512,"@id":"NdrPartialIgnoreClientMarshall"}
+{"/rva":807584,"/size":48,"/vaddr":6443258528,"@id":"NdrPartialIgnoreClientMarshall"}
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"NdrServerInitializeMarshall"}
-{"/rva":763744,"/size":64,"/vaddr":6443214688,"@id":"RpcBindingInqAuthInfoA"}
+{"/rva":763760,"/size":64,"/vaddr":6443214704,"@id":"RpcBindingInqAuthInfoA"}
 {"/rva":575296,"/size":32,"/vaddr":6443026240,"@id":"__imp_load_WSARecv"}

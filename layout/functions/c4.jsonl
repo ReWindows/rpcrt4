@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":149856,"/size":150,"@id":"?CO_NmpThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":538688,"/size":173,"@id":"?FindAssociation@OSF_ADDRESS@@QEAAPEAVOSF_ASSOCIATION@@KPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":167744,"/size":117,"@id":"?FreeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780444,"/size":104,"@id":"?LogEEInfoToEtw@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780460,"/size":104,"@id":"?LogEEInfoToEtw@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":864976,"/size":112,"@id":"?Ndr64ContextHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465236,"/size":288,"@id":"?Ndr64UserMarshallMarshallInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":579164,"/size":282,"@id":"?Ndr64pPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":741600,"/size":32,"@id":"FreeTokenFromTransportIfNecessary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":879632,"/size":848,"@id":"Ndr64AsyncClientCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":570752,"/size":48,"@id":"RpcServerUseProtseqExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843584,"/size":176,"@id":"RpcSsSetThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843600,"/size":176,"@id":"RpcSsSetThreadHandle"}

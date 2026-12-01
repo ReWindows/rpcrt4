@@ -5,11 +5,11 @@
 {"/rva":144288,"/size":16,"/vaddr":6442595232,"@id":"?InqTransportType@OSF_SCONNECTION@@UEAAXPEAI@Z"}
 {"/rva":865104,"/size":64,"/vaddr":6443316048,"@id":"?Ndr64SupplementMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":516208,"/size":40,"/vaddr":6442967152,"@id":"?Ndr64SystemHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":846704,"/size":160,"/vaddr":6443297648,"@id":"?NdrPartialSend@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":854784,"/size":112,"/vaddr":6443305728,"@id":"?NdrSimpleStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":813832,"/size":188,"/vaddr":6443264776,"@id":"?NdrpUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":846720,"/size":160,"/vaddr":6443297664,"@id":"?NdrPartialSend@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":854800,"/size":112,"/vaddr":6443305744,"@id":"?NdrSimpleStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":813848,"/size":188,"/vaddr":6443264792,"@id":"?NdrpUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":580160,"/size":16,"/vaddr":6443031104,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":775240,"/size":124,"/vaddr":6443226184,"@id":"?SignalBrokenPipe@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BROKEN_PIPE_DATA@@@Z"}
+{"/rva":775256,"/size":124,"/vaddr":6443226200,"@id":"?SignalBrokenPipe@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BROKEN_PIPE_DATA@@@Z"}
 {"/rva":711108,"/size":236,"/vaddr":6443162052,"@id":"?TrimIfNecessaryAndSetImmediateBuffer@@YAXPEAU_LRPC_FAULT_MESSAGE@@J_KPEAUtagExtendedErrorInfo@@HH@Z"}
 {"/rva":581056,"/size":16,"/vaddr":6443032000,"@id":"?WS_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}
 {"/rva":1080744,"/size":0,"/vaddr":6443531688,"@id":"?fMaybeLsa@@3HA"}
@@ -20,8 +20,8 @@
 {"/procedure_size":352,"/rva":357336,"/size":352,"/vaddr":6442808280,"@id":"LRPC_BASE_CCALL::LRPC_BASE_CCALL"}
 {"/rva":6880,"/size":820,"/vaddr":6442457824,"@id":"NdrAsyncClientCall"}
 {"/rva":362768,"/size":4048,"/vaddr":6442813712,"@id":"NdrComplexStructMarshall"}
-{"/rva":807424,"/size":144,"/vaddr":6443258368,"@id":"NdrInterfacePointerMarshall"}
-{"/rva":819920,"/size":144,"/vaddr":6443270864,"@id":"NdrStubInitialize"}
+{"/rva":807440,"/size":144,"/vaddr":6443258384,"@id":"NdrInterfacePointerMarshall"}
+{"/rva":819936,"/size":144,"/vaddr":6443270880,"@id":"NdrStubInitialize"}
 {"/procedure_size":37,"/rva":176112,"/size":37,"/vaddr":6442627056,"@id":"OSF_CCALL::GetCallSecurityContext"}
 {"/procedure_size":180,"/rva":121264,"/size":180,"/vaddr":6442572208,"@id":"OSF_SCALL::ConvertToServerBinding"}
 {"/rva":178624,"/size":112,"/vaddr":6442629568,"@id":"RpcMgmtSetComTimeout"}

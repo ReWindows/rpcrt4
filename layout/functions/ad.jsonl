@@ -2,4 +2,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":225616,"/size":200,"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":733232,"/size":240,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500336,"/size":160,"@id":"NdrFixedArrayMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842912,"/size":48,"@id":"RpcSmDisableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842928,"/size":48,"@id":"RpcSmDisableAllocate"}

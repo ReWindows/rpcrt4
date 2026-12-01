@@ -6,7 +6,7 @@
 {"/rva":705696,"/size":168,"/vaddr":6443156640,"@id":"?ImpersonateClient@LRPC_SCALL_AVRF@@UEAAJK@Z"}
 {"/rva":580368,"/size":0,"/vaddr":6443031312,"@id":"?InqClientTransportIdentity@SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"}
 {"/rva":384352,"/size":176,"/vaddr":6442835296,"@id":"?NdrPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":828576,"/size":32,"/vaddr":6443279520,"@id":"?NdrTypeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":828592,"/size":32,"/vaddr":6443279536,"@id":"?NdrTypeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":250224,"/size":0,"/vaddr":6442701168,"@id":"?NdrpUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEPEAK@Z"}
 {"/rva":536784,"/size":0,"/vaddr":6442987728,"@id":"?PrepareCaching@BCache2@@IEAAHXZ"}
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"}
@@ -18,6 +18,6 @@
 {"/procedure_size":136,"/rva":97084,"/size":136,"/vaddr":6442548028,"@id":"LRPC_SCALL::NotifyAssociationClosePending"}
 {"/rva":5952,"/size":928,"/vaddr":6442456896,"@id":"NdrAsyncServerCall"}
 {"/procedure_size":28,"/rva":560224,"/size":28,"/vaddr":6443011168,"@id":"NdrCheckAsyncPipeStatus"}
-{"/rva":839120,"/size":272,"/vaddr":6443290064,"@id":"NdrConvert"}
+{"/rva":839136,"/size":272,"/vaddr":6443290080,"@id":"NdrConvert"}
 {"/rva":62784,"/size":672,"/vaddr":6442513728,"@id":"NdrMesTypeAlignSize2"}
 {"/rva":918944,"/size":0,"/vaddr":6443369888,"@id":"g_SbModuleTable_AeNamespace"}

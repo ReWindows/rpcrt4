@@ -14,9 +14,9 @@
 {"/rva":543936,"/size":16,"/vaddr":6442994880,"@id":"NdrRpcSsDefaultFree"}
 {"/procedure_size":145,"/rva":18036,"/size":145,"/vaddr":6442468980,"@id":"ProcessFaultPacket"}
 {"/procedure_size":171,"/rva":216452,"/size":171,"/vaddr":6442667396,"@id":"RPC_THREAD_POOL::CreateAlpc"}
-{"/rva":749216,"/size":80,"/vaddr":6443200160,"@id":"RpcCancelThread"}
-{"/rva":761792,"/size":48,"/vaddr":6443212736,"@id":"RpcErrorGetNumberOfRecords"}
+{"/rva":749232,"/size":80,"/vaddr":6443200176,"@id":"RpcCancelThread"}
+{"/rva":761808,"/size":48,"/vaddr":6443212752,"@id":"RpcErrorGetNumberOfRecords"}
 {"/procedure_size":190,"/rva":28492,"/size":190,"/vaddr":6442479436,"@id":"WS_ClientBind"}
 {"/rva":1078936,"/size":0,"/vaddr":6443529880,"@id":"__hmod__IPHLPAPI_DLL"}
 {"/rva":911488,"/size":0,"/vaddr":6443362432,"@id":"__imp_wcsncpy_s"}
-{"/procedure_size":57,"/rva":845754,"/size":57,"/vaddr":6443296698,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":845770,"/size":57,"/vaddr":6443296714,"@id":"`NdrAsyncPipePush'::`1'::filt$0"}

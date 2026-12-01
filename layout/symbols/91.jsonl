@@ -7,14 +7,14 @@
 {"/rva":703632,"/size":0,"/vaddr":6443154576,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS_AVRF@@EEAAJJ@Z"}
 {"/rva":113164,"/size":0,"/vaddr":6442564108,"@id":"?InterfaceExported@RPC_INTERFACE@@QEAAJPEAU_UUID_VECTOR@@PEAEH@Z"}
 {"/rva":456760,"/size":0,"/vaddr":6442907704,"@id":"?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
-{"/rva":792304,"/size":256,"/vaddr":6443243248,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
+{"/rva":792320,"/size":256,"/vaddr":6443243264,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
 {"/rva":531116,"/size":0,"/vaddr":6442982060,"@id":"?SetStackSize@RPC_THREAD_POOL@@SAJ_K0@Z"}
 {"/rva":741744,"/size":128,"/vaddr":6443192688,"@id":"I_RpcBindingInqMarshalledTargetInfo"}
 {"/rva":713520,"/size":48,"/vaddr":6443164464,"@id":"I_RpcMgmtEnableDedicatedThreadPool"}
 {"/procedure_size":63,"/rva":344912,"/size":63,"/vaddr":6442795856,"@id":"LRPC_CCALL::CopyLargeDataIfNecessary"}
 {"/rva":580624,"/size":0,"/vaddr":6443031568,"@id":"MakeSignature"}
 {"/rva":240304,"/size":80,"/vaddr":6442691248,"@id":"NdrVaryingArrayFree"}
-{"/rva":820192,"/size":144,"/vaddr":6443271136,"@id":"NdrpCreateProxy"}
+{"/rva":820208,"/size":144,"/vaddr":6443271152,"@id":"NdrpCreateProxy"}
 {"/procedure_size":55,"/rva":18268,"/size":55,"/vaddr":6442469212,"@id":"SIMPLE_DICT2::Delete"}
 {"/rva":911424,"/size":0,"/vaddr":6443362368,"@id":"__imp_NtCreateNamedPipeFile"}
 {"/rva":924880,"/size":0,"/vaddr":6443375824,"@id":"__sz_SspiCli_dll"}

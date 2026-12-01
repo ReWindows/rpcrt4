@@ -8,7 +8,7 @@
 {"/rva":132016,"/size":76,"/vaddr":6442582960,"@id":"?SetSecurityContext@OSF_SCALL@@QEAAXPEAVSSECURITY_CONTEXT@@@Z"}
 {"/rva":1080448,"/size":0,"/vaddr":6443531392,"@id":"?gfServerPlatform@@3HA"}
 {"/rva":871824,"/size":100,"/vaddr":6443322768,"@id":"I_RpcTransValidateRpcHttpBindOrAlterContext"}
-{"/rva":766528,"/size":154,"/vaddr":6443217472,"@id":"RpcMgmtEpEltInqDone"}
+{"/rva":766544,"/size":154,"/vaddr":6443217488,"@id":"RpcMgmtEpEltInqDone"}
 {"/procedure_size":148,"/rva":31316,"/size":148,"/vaddr":6442482260,"@id":"UTIL_WriteFile"}
 {"/rva":910064,"/size":0,"/vaddr":6443361008,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":910464,"/size":0,"/vaddr":6443361408,"@id":"__imp_GetSecurityDescriptorLength"}

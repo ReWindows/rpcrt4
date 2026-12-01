@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":184320,"/size":93,"@id":"?AcquireTokenForTransport@OSF_BINDING_HANDLE@@QEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784828,"/size":336,"@id":"?AlpcPipeSend@LRPC_BASE_CCALL@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KHHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784844,"/size":336,"@id":"?AlpcPipeSend@LRPC_BASE_CCALL@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KHHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":701632,"/size":668,"@id":"?AsyncReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233304,"/size":56,"@id":"?IsEEInfoEtwEnabled@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695152,"/size":84,"@id":"?ListFind@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAPEAVHashedSecurityCacheEntry@@AEAU_LUID@@@Z"}
@@ -8,4 +8,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":416208,"/size":196,"@id":"NdrNonEncapsulatedUnionUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720080,"/size":128,"@id":"RpcBindingInqAuthInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":577104,"/size":32,"@id":"__imp_load_ProcessPrng"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768336,"/size":176,"@id":"rpc_mgmt_inq_stats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768352,"/size":176,"@id":"rpc_mgmt_inq_stats"}

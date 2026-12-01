@@ -7,7 +7,7 @@
 {"/rva":866128,"/size":48,"/vaddr":6443317072,"@id":"?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/rva":81088,"/size":3456,"/vaddr":6442532032,"@id":"?ProcessIO@LRPC_ADDRESS@@QEAAXPEAX@Z"}
 {"/rva":97228,"/size":0,"/vaddr":6442548172,"@id":"?ReplyWithLargeData@LRPC_SCALL@@QEAAJXZ"}
-{"/rva":803424,"/size":96,"/vaddr":6443254368,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
+{"/rva":803440,"/size":96,"/vaddr":6443254384,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
 {"/rva":580576,"/size":0,"/vaddr":6443031520,"@id":"?TestCancel@CALL@@UEAAIXZ"}
 {"/rva":577360,"/size":12,"/vaddr":6443028304,"@id":"DelayLoadFailureHook"}
 {"/procedure_size":259,"/rva":468160,"/size":259,"/vaddr":6442919104,"@id":"Ndr64pPointerLayoutMemorySize"}

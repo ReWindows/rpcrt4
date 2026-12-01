@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":830148,"/size":308,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830164,"/size":308,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":694808,"/size":156,"@id":"?AbortQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328896,"/size":64,"@id":"?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149568,"/size":203,"@id":"?CO_AddressThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":307448,"/size":156,"@id":"?MessageReceived@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":520568,"/size":766,"@id":"?NMP_BuildDefaultDaclForPipe@@YAJPEAXPEAPEAU_ACL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":445088,"/size":1456,"@id":"?Ndr64EmbeddedPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831936,"/size":112,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":782464,"/size":32,"@id":"?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771116,"/size":264,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831952,"/size":112,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782480,"/size":32,"@id":"?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771132,"/size":264,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":871400,"/size":184,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":392128,"/size":1840,"@id":"NdrComplexStructBufferSize"}

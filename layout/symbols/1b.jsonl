@@ -10,6 +10,6 @@
 {"/procedure_size":567,"/rva":369200,"/size":567,"/vaddr":6442820144,"@id":"EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>"}
 {"/procedure_size":33,"/rva":97856,"/size":33,"/vaddr":6442548800,"@id":"LRPC_SCALL::ReleaseCacheEntry"}
 {"/rva":901712,"/size":800,"/vaddr":6443352656,"@id":"Ndr64pFreeParams"}
-{"/rva":810576,"/size":256,"/vaddr":6443261520,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/rva":810592,"/size":256,"/vaddr":6443261536,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/rva":575136,"/size":32,"/vaddr":6443026080,"@id":"__imp_load_htons"}
 {"/procedure_size":85,"/rva":584169,"/size":85,"/vaddr":6443035113,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

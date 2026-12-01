@@ -10,11 +10,11 @@
 {"/rva":544952,"/size":40,"/vaddr":6442995896,"@id":"?SetExtendedError@@YAXJ@Z"}
 {"/procedure_size":139,"/rva":879012,"/size":139,"/vaddr":6443329956,"@id":"Ndr64SetupClientContextVtbl"}
 {"/procedure_size":211,"/rva":257916,"/size":211,"/vaddr":6442708860,"@id":"NdrReceive"}
-{"/procedure_size":45,"/rva":811498,"/size":45,"/vaddr":6443262442,"@id":"NdrXmitOrRepAsBufferSize$fin$0"}
-{"/rva":840688,"/size":80,"/vaddr":6443291632,"@id":"NdrpAsyncClientExceptionHandling"}
+{"/procedure_size":45,"/rva":811514,"/size":45,"/vaddr":6443262458,"@id":"NdrXmitOrRepAsBufferSize$fin$0"}
+{"/rva":840704,"/size":80,"/vaddr":6443291648,"@id":"NdrpAsyncClientExceptionHandling"}
 {"/procedure_size":209,"/rva":172824,"/size":209,"/vaddr":6442623768,"@id":"OSF_CCALL::SendReceiveHelper"}
 {"/rva":266656,"/size":160,"/vaddr":6442717600,"@id":"RpcImpersonateClient2"}
-{"/procedure_size":70,"/rva":767983,"/size":70,"/vaddr":6443218927,"@id":"RpcMgmtEpEltInqNextA$filt$0"}
+{"/procedure_size":70,"/rva":767999,"/size":70,"/vaddr":6443218943,"@id":"RpcMgmtEpEltInqNextA$filt$0"}
 {"/rva":534928,"/size":96,"/vaddr":6442985872,"@id":"RpcMgmtStopServerListening"}
 {"/rva":519120,"/size":700,"/vaddr":6442970064,"@id":"RpcStringBindingComposeA"}
 {"/procedure_size":272,"/rva":23920,"/size":272,"/vaddr":6442474864,"@id":"WS_Bind"}

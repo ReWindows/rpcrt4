@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":508216,"/size":80,"@id":"??0LRPC_CCALLBACK@@QEAA@PEAJPEAVLRPC_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784116,"/size":60,"@id":"??_GLRPC_C_IN_OUT_PIPE@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":548400,"/size":182,"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784132,"/size":60,"@id":"??_GLRPC_C_IN_OUT_PIPE@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":548404,"/size":182,"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":580592,"/size":16,"@id":"?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463568,"/size":167,"@id":"?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456400,"/size":271,"@id":"?Ndr64pCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}

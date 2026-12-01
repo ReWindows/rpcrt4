@@ -3,7 +3,7 @@
 {"/rva":516948,"/size":0,"/vaddr":6442967892,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
 {"/rva":8236,"/size":36,"/vaddr":6442459180,"@id":"?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z"}
 {"/rva":229344,"/size":64,"/vaddr":6442680288,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/rva":774988,"/size":56,"/vaddr":6443225932,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
+{"/rva":775004,"/size":56,"/vaddr":6443225948,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
 {"/rva":718672,"/size":144,"/vaddr":6443169616,"@id":"I_RpcTransCertMatchPrincipalName"}
 {"/procedure_size":181,"/rva":537680,"/size":181,"/vaddr":6442988624,"@id":"Ndr64MesTypeAlignSize"}
 {"/rva":490016,"/size":284,"/vaddr":6442940960,"@id":"NdrComplexArrayMemorySize"}

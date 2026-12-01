@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":277564,"/size":212,"@id":"??0EP_LOOKUP_DATA@@QEAA@P6AXPEAVEP_LOOKUP@@@ZPEAXPEAUCLIENT_AUTH_INFO@@HPEAU_GUID@@PEAG5PEAU_RPC_CLIENT_INTERFACE@@PEAVMUTEX@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":282976,"/size":2112,"@id":"??0LRPC_FAST_BINDING_HANDLE@@QEAA@PEAU_RPC_BINDING_HANDLE_TEMPLATE_V1_W@@PEAU_RPC_BINDING_HANDLE_SECURITY_V1_W@@PEAU_RPC_BINDING_HANDLE_OPTIONS_V1@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775664,"/size":96,"@id":"?AllocateSentPipeChunkInfo@LRPC_SERVER_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775680,"/size":96,"@id":"?AllocateSentPipeChunkInfo@LRPC_SERVER_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505536,"/size":27,"@id":"?AsyncCliCallStateTransition@@YAHPEAU_RPC_ASYNC_STATE@@W4_CLI_ASYNC_CALL_STATE@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503424,"/size":88,"@id":"?Bind@LRPC_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336096,"/size":16,"@id":"?CommitBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":581008,"/size":16,"@id":"?ConvertRuntimeTimeoutToWSTimeout@@YAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800968,"/size":328,"@id":"?ConvertToShared@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800984,"/size":328,"@id":"?ConvertToShared@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236884,"/size":259,"@id":"?GenericHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":557736,"/size":137,"@id":"?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169544,"/size":183,"@id":"?GetBufferWithoutCleanup@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}

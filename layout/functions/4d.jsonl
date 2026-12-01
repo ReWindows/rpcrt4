@@ -4,5 +4,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":368880,"/size":48,"@id":"?NdrpSimpleTypeLongMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18036,"/size":145,"@id":"?ProcessFaultPacket@@YAJPEAUrpcconn_fault@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863792,"/size":96,"@id":"?ValidateMesSimpleTypeAll@@YAXPEBU_MIDL_STUBLESS_PROXY_INFO@@W4MIDL_ES_CODE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":763808,"/size":176,"@id":"RpcBindingInqAuthInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763824,"/size":176,"@id":"RpcBindingInqAuthInfoExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":575168,"/size":32,"@id":"__imp_load_getsockname"}

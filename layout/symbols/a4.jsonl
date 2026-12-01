@@ -5,12 +5,12 @@
 {"/rva":346128,"/size":136,"/vaddr":6442797072,"@id":"?FreeObject@REFERENCED_OBJECT@@UEAAXXZ"}
 {"/rva":530472,"/size":40,"/vaddr":6442981416,"@id":"?FreeWaiter@SWMRLock@@CAXPEAVSWMRWaiter@@@Z"}
 {"/rva":185048,"/size":68,"/vaddr":6442635992,"@id":"?GetImpersonationLevel@BINDING_HANDLE@@QEAAKXZ"}
-{"/rva":772248,"/size":136,"/vaddr":6443223192,"@id":"?LrpcCreateBindingHandle@@YAJPEAPEAVBINDING_HANDLE@@@Z"}
+{"/rva":772264,"/size":136,"/vaddr":6443223208,"@id":"?LrpcCreateBindingHandle@@YAJPEAPEAVBINDING_HANDLE@@@Z"}
 {"/rva":923704,"/size":0,"/vaddr":6443374648,"@id":"?MgmtIf@@3U_GUID@@B"}
 {"/rva":865088,"/size":16,"/vaddr":6443316032,"@id":"?Ndr64EmbeddedXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":456048,"/size":0,"/vaddr":6442906992,"@id":"?Ndr64SimpleStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":69872,"/size":0,"/vaddr":6442520816,"@id":"?NdrMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":820780,"/size":236,"/vaddr":6443271724,"@id":"?NdrpProcHeaderMarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":820796,"/size":236,"/vaddr":6443271740,"@id":"?NdrpProcHeaderMarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":525372,"/size":0,"/vaddr":6442976316,"@id":"?RpcpDuplicateTokenEx@@YAJPEAXW4_SECURITY_IMPERSONATION_LEVEL@@EHPEAPEAX@Z"}
 {"/rva":145376,"/size":0,"/vaddr":6442596320,"@id":"?UTIL_ReadFile@@YAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":1081680,"/size":0,"/vaddr":6443532624,"@id":"?g_pMachineAccountSid@@3PEAXEA"}

@@ -1,4 +1,4 @@
-{"/rva":844592,"/size":160,"/vaddr":6443295536,"@id":"?BufferSizeType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/rva":844608,"/size":160,"/vaddr":6443295552,"@id":"?BufferSizeType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/rva":303580,"/size":720,"/vaddr":6442754524,"@id":"?CompleteOnePart@LRPC_CASSOCIATION@@QEAAXJJPEAVLRPC_CLIENT_IO@@HH@Z"}
 {"/rva":695480,"/size":340,"/vaddr":6443146424,"@id":"?CreateBindingHandle@DCE_BINDING@@QEAAPEAVBINDING_HANDLE@@PEAJ@Z"}
 {"/rva":254544,"/size":48,"/vaddr":6442705488,"@id":"?FullReinitSync@LRPC_CLIENT_IO@@QEAAXXZ"}
@@ -14,6 +14,6 @@
 {"/rva":898416,"/size":3296,"/vaddr":6443349360,"@id":"Ndr64pServerUnMarshal"}
 {"/procedure_size":373,"/rva":178240,"/size":373,"/vaddr":6442629184,"@id":"RPC_ADDRESS::InquireBinding"}
 {"/procedure_size":161,"/rva":146552,"/size":161,"/vaddr":6442597496,"@id":"SECURITY_CONTEXT::DeleteSecurityContext"}
-{"/rva":765376,"/size":80,"/vaddr":6443216320,"@id":"UuidHash"}
+{"/rva":765392,"/size":80,"/vaddr":6443216336,"@id":"UuidHash"}
 {"/rva":575232,"/size":32,"/vaddr":6443026176,"@id":"__imp_load_GetNameInfoW"}
 {"/rva":575392,"/size":32,"/vaddr":6443026336,"@id":"__imp_load_getaddrinfo"}

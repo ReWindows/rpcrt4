@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":866352,"/size":80,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491504,"/size":253,"@id":"?NdrpRecordCustomUnmarshal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":336320,"/size":672,"@id":"?PrepareBindingHandle@LRPC_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797208,"/size":36,"@id":"?RpcpClearEEInfo@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797224,"/size":36,"@id":"?RpcpClearEEInfo@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516592,"/size":120,"@id":"NdrByteCountPointerMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248000,"/size":720,"@id":"NdrComplexArrayFree"}

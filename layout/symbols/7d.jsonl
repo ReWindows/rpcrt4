@@ -1,5 +1,5 @@
-{"/rva":775364,"/size":60,"/vaddr":6443226308,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
-{"/rva":753032,"/size":240,"/vaddr":6443203976,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
+{"/rva":775380,"/size":60,"/vaddr":6443226324,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
+{"/rva":753048,"/size":240,"/vaddr":6443203992,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
 {"/rva":727264,"/size":1320,"/vaddr":6443178208,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":291376,"/size":0,"/vaddr":6442742320,"@id":"?IsSupportedAuthInfo@CLIENT_AUTH_INFO@@QEBAJPEBU1@W4tagNamedPipeType@@HPEAH@Z"}
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"?LockUnlockMachineAccountProvider@@YAXHPEAX@Z"}
@@ -11,6 +11,6 @@
 {"/procedure_size":114,"/rva":121712,"/size":114,"/vaddr":6442572656,"@id":"OSF_SCALL::RevertToSelf"}
 {"/procedure_size":184,"/rva":568428,"/size":184,"/vaddr":6443019372,"@id":"RpcConfigInquireProtocolSequences"}
 {"/rva":974632,"/size":0,"/vaddr":6443425576,"@id":"RpcHttpLogEventStartEvent"}
-{"/rva":755928,"/size":140,"/vaddr":6443206872,"@id":"Template_jjqq"}
+{"/rva":755944,"/size":140,"/vaddr":6443206888,"@id":"Template_jjqq"}
 {"/rva":1134928,"/size":0,"/vaddr":6443585872,"@id":"__imp_bind"}
 {"/rva":573152,"/size":128,"/vaddr":6443024096,"@id":"__tailMerge_ext_ms_win_core_winrt_remote_l1_1_0_dll"}

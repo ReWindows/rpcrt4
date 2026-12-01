@@ -1,7 +1,7 @@
 {"/rva":977480,"/size":0,"/vaddr":6443428424,"@id":"??_7LRPC_C_OUT_PIPE@@6B@"}
 {"/rva":529504,"/size":32,"/vaddr":6442980448,"@id":"??_GLRPC_C_SECURITY_CONTEXT@@QEAAPEAXI@Z"}
 {"/rva":59200,"/size":732,"/vaddr":6442510144,"@id":"?ActivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXH@Z"}
-{"/rva":803620,"/size":308,"/vaddr":6443254564,"@id":"?FindAndAddRefContextHandle@@YAPEAVServerContextHandle@@PEAVContextCollection@@PEAVWIRE_CONTEXT@@PEAXPEAH@Z"}
+{"/rva":803636,"/size":308,"/vaddr":6443254580,"@id":"?FindAndAddRefContextHandle@@YAPEAVServerContextHandle@@PEAVContextCollection@@PEAVWIRE_CONTEXT@@PEAXPEAH@Z"}
 {"/rva":527212,"/size":0,"/vaddr":6442978156,"@id":"?GetCurrentUserSid@@YAJPEAPEAX@Z"}
 {"/rva":33144,"/size":0,"/vaddr":6442484088,"@id":"?IsAddressChangeMonitoringOn@TransportProtocol@@AEAAHH@Z"}
 {"/rva":481184,"/size":0,"/vaddr":6442932128,"@id":"?Ndr64ComplexArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
@@ -9,12 +9,12 @@
 {"/rva":570548,"/size":204,"/vaddr":6443021492,"@id":"?RpcpErrorAddRecord@@YAXKJGKKPEAGK@Z"}
 {"/rva":264544,"/size":44,"/vaddr":6442715488,"@id":"?RpcpPurgeEEInfoFromThreadIfNecessary@@YAXPEAVTHREAD@@@Z"}
 {"/rva":739032,"/size":632,"/vaddr":6443189976,"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"}
-{"/rva":762408,"/size":44,"/vaddr":6443213352,"@id":"?SqmPortAllocation@@YAXXZ"}
+{"/rva":762424,"/size":44,"/vaddr":6443213368,"@id":"?SqmPortAllocation@@YAXXZ"}
 {"/rva":299624,"/size":184,"/vaddr":6442750568,"@id":"?TriggerCloseClientPort@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/procedure_size":52,"/rva":584458,"/size":52,"/vaddr":6443035402,"@id":"NdrGetUserMarshalInfo$filt$0"}
 {"/procedure_size":132,"/rva":178816,"/size":132,"/vaddr":6442629760,"@id":"OSF_BINDING_HANDLE::SetTransportOption"}
 {"/procedure_size":146,"/rva":168496,"/size":146,"/vaddr":6442619440,"@id":"OSF_CCALL::SizeVerificationTrailer"}
-{"/rva":843040,"/size":64,"/vaddr":6443293984,"@id":"RpcSmGetThreadHandle"}
+{"/rva":843056,"/size":64,"/vaddr":6443294000,"@id":"RpcSmGetThreadHandle"}
 {"/procedure_size":57,"/rva":268368,"/size":57,"/vaddr":6442719312,"@id":"RpcpConvertToLongRunning"}
 {"/rva":910512,"/size":0,"/vaddr":6443361456,"@id":"__imp_EqualSid"}
 {"/rva":911552,"/size":0,"/vaddr":6443362496,"@id":"__imp_TpWaitForAlpcCompletion"}

@@ -1,10 +1,10 @@
 {"/rva":925456,"/size":0,"/vaddr":6443376400,"@id":"??_7LRPC_FAST_CCALL@@6B@"}
 {"/rva":177204,"/size":76,"/vaddr":6442628148,"@id":"?Attach@CHeapUnicode@@QEAAJPEAD@Z"}
 {"/rva":478112,"/size":48,"/vaddr":6442929056,"@id":"?Compare@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
-{"/rva":756584,"/size":112,"/vaddr":6443207528,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"}
+{"/rva":756600,"/size":112,"/vaddr":6443207544,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"}
 {"/rva":59932,"/size":580,"/vaddr":6442510876,"@id":"?DeactivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXHHH@Z"}
 {"/rva":128140,"/size":1540,"/vaddr":6442579084,"@id":"?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z"}
-{"/rva":841416,"/size":160,"/vaddr":6443292360,"@id":"?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
+{"/rva":841432,"/size":160,"/vaddr":6443292376,"@id":"?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
 {"/rva":132000,"/size":16,"/vaddr":6442582944,"@id":"?InquireProcNum@OSF_SCALL@@UEAAGXZ"}
 {"/rva":576848,"/size":0,"/vaddr":6443027792,"@id":"?MarshallChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":145264,"/size":0,"/vaddr":6442596208,"@id":"?NMP_ConnectionRevertToSelf@@YAJPEAX@Z"}
@@ -12,7 +12,7 @@
 {"/procedure_size":144,"/rva":460496,"/size":144,"/vaddr":6442911440,"@id":"Ndr64UDTSimpleTypeMemorySize"}
 {"/procedure_size":331,"/rva":60572,"/size":331,"/vaddr":6442511516,"@id":"RPC_SERVER::DeactivateInterfaceGroupEndpoints"}
 {"/rva":523232,"/size":140,"/vaddr":6442974176,"@id":"RpcBindingVectorFree"}
-{"/rva":764736,"/size":128,"/vaddr":6443215680,"@id":"RpcNsBindingInqEntryNameA"}
+{"/rva":764752,"/size":128,"/vaddr":6443215696,"@id":"RpcNsBindingInqEntryNameA"}
 {"/rva":215184,"/size":288,"/vaddr":6442666128,"@id":"TowerExplode"}
 {"/rva":910992,"/size":0,"/vaddr":6443361936,"@id":"__imp_AlpcUnregisterCompletionList"}
 {"/rva":910920,"/size":0,"/vaddr":6443361864,"@id":"__imp_NtAlpcOpenSenderProcess"}
