@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":768020,"/size":64,"@id":"??0RPC_HTTP_RDR_DATA@@QEAA@PEBV0@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":203800,"/size":100,"@id":"?FreeAllBindings@OSF_CASSOCIATION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":358044,"/size":164,"@id":"?FreeAlpcSectionAndView@LRPC_BASE_CCALL@@IEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227000,"/size":48,"@id":"?GetBucketIndex@LRPC_VIEW_CACHE_BASE@@QEAAK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789732,"/size":544,"@id":"?InitializeInPipeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579200,"/size":16,"@id":"?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":475232,"/size":16,"@id":"?Ndr64EmbeddedUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452752,"/size":290,"@id":"?Ndr64SimpleStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464416,"/size":16,"@id":"?Ndr64TopLevelUserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579456,"/size":32,"@id":"?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745952,"/size":100,"@id":"?RevertDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300948,"/size":199,"@id":"?SendCausalFlowListForCleanup@LRPC_CASSOCIATION@@QEAAXPEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48816,"/size":32,"@id":"?ServerStartingToListen@OSF_ADDRESS@@UEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214080,"/size":48,"@id":"NdrClientGetSupportedSyntaxes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":243824,"/size":688,"@id":"NdrPointerMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11834,"/size":29,"@id":"RpcAsyncAbortCall$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763776,"/size":368,"@id":"RpcNetworkIsProtseqValidA"}

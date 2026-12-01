@@ -1,0 +1,17 @@
+{"/rva":702360,"/size":276,"/vaddr":6443153304,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
+{"/rva":874916,"/size":0,"/vaddr":6443325860,"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"}
+{"/rva":830480,"/size":160,"/vaddr":6443281424,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":832400,"/size":192,"/vaddr":6443283344,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":241564,"/size":0,"/vaddr":6442692508,"@id":"?NdrMesTypeFree@@YAXPEAXPEBU_MIDL_STUB_DESC@@PEBE0@Z"}
+{"/rva":833104,"/size":48,"/vaddr":6443284048,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":579728,"/size":32,"/vaddr":6443030672,"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":77820,"/size":516,"/vaddr":6442528764,"@id":"?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/rva":200232,"/size":0,"/vaddr":6442651176,"@id":"?ParseAndCopyEndpointField@@YAJPEAPEAGPEAG@Z"}
+{"/rva":499712,"/size":0,"/vaddr":6442950656,"@id":"?RestoreOldThreadToken@@YAXPEAX@Z"}
+{"/rva":165176,"/size":0,"/vaddr":6442616120,"@id":"?TransOpen@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAG111PEAXHK@Z"}
+{"/rva":177164,"/size":168,"/vaddr":6442628108,"@id":"?W2AAttachHelper@@YAJPEBGPEAPEAD@Z"}
+{"/rva":520432,"/size":160,"/vaddr":6442971376,"@id":"I_RpcServerSubscribeForDisconnectNotification"}
+{"/rva":843296,"/size":256,"/vaddr":6443294240,"@id":"NdrUnmarshallBasetypeInline"}
+{"/rva":905520,"/size":0,"/vaddr":6443356464,"@id":"__imp_FormatMessageW"}
+{"/rva":907144,"/size":0,"/vaddr":6443358088,"@id":"__imp_RtlCheckForOrphanedCriticalSections"}
+{"/procedure_size":85,"/rva":813048,"/size":85,"/vaddr":6443263992,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}

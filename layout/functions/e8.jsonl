@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":261776,"/size":88,"@id":"??1ASSOCIATION_HANDLE@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217872,"/size":160,"@id":"?DereferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":457280,"/size":380,"@id":"?Dispatch@NDR_POINTER_QUEUE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":56112,"/size":508,"@id":"?EnumerateAndCallEachAddress@RPC_SERVER@@QEAAJW4AddressCallbackType@1@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729456,"/size":1345,"@id":"?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":149264,"/size":153,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":50016,"/size":287,"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870612,"/size":196,"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543880,"/size":40,"@id":"?SetExtendedError@@YAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810906,"/size":45,"@id":"NdrXmitOrRepAsBufferSize$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840096,"/size":80,"@id":"NdrpAsyncClientExceptionHandling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":266784,"/size":160,"@id":"RpcImpersonateClient2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767391,"/size":70,"@id":"RpcMgmtEpEltInqNextA$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":533856,"/size":96,"@id":"RpcMgmtStopServerListening"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519120,"/size":700,"@id":"RpcStringBindingComposeA"}

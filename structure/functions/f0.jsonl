@@ -1,0 +1,12 @@
+{"@id":"?CreateAndSetActivityId@CALL@@QEAAXXZ","symbol_ids":["?CreateAndSetActivityId@CALL@@QEAAXXZ","CALL::CreateAndSetActivityId"]}
+{"@id":"?FastSendReceive@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAH@Z","symbol_ids":["?FastSendReceive@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAH@Z","OSF_CCALL::FastSendReceive"]}
+{"@id":"?Ndr64pEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Ndr64pEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?ReadPolicySettings@@YAJXZ","symbol_ids":["?ReadPolicySettings@@YAJXZ","ReadPolicySettings"]}
+{"@id":"?ReleasePartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ","symbol_ids":["?ReleasePartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ","BASE_CONNECTION::ReleasePartialReceiveQuotaIfNecessary"]}
+{"@id":"?RpcpAddEEInfoToChain@@YAXPEAPEAUtagExtendedErrorInfo@@PEAU1@@Z","symbol_ids":["?RpcpAddEEInfoToChain@@YAXPEAPEAUtagExtendedErrorInfo@@PEAU1@@Z"]}
+{"@id":"?TransAbortConnection@OSF_CCONNECTION@@QEAAXXZ","symbol_ids":["?TransAbortConnection@OSF_CCONNECTION@@QEAAXXZ"]}
+{"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z","symbol_ids":["?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"]}
+{"@id":"I_RpcTransGetThreadEvent","symbol_ids":["I_RpcTransGetThreadEvent"]}
+{"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
+{"@id":"RpcCancelThreadEx","symbol_ids":["RpcCancelThreadEx"]}
+{"@id":"__imp_load_WSAGetLastError","symbol_ids":["__imp_load_WSAGetLastError"]}

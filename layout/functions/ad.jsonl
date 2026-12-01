@@ -1,0 +1,5 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":553068,"/size":36,"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":225744,"/size":200,"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732864,"/size":240,"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500464,"/size":160,"@id":"NdrFixedArrayMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842320,"/size":48,"@id":"RpcSmDisableAllocate"}

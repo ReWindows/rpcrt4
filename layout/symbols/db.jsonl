@@ -1,0 +1,13 @@
+{"/rva":916712,"/size":0,"/vaddr":6443367656,"@id":"??_7LRPC_CAUSAL_FLOW@@6B@"}
+{"/rva":914544,"/size":0,"/vaddr":6443365488,"@id":"??_C@_19FKLFLPMF@?$AAt?$AAr?$AAu?$AAe?$AA?$AA@"}
+{"/rva":482192,"/size":0,"/vaddr":6442933136,"@id":"?AsyncSend@LRPC_FAST_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":794912,"/size":32,"/vaddr":6443245856,"@id":"?FwRtEpDelete@@YAXPEAT_FwCommandData@@@Z"}
+{"/rva":520896,"/size":0,"/vaddr":6442971840,"@id":"?GlobalMutexClear@@YAXXZ"}
+{"/rva":1076584,"/size":0,"/vaddr":6443527528,"@id":"?LrpcCachedSCallsCap@@3KA"}
+{"/rva":39556,"/size":152,"/vaddr":6442490500,"@id":"?Ndr64pMesTypeInit@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PROC_CONTEXT@@PEBU_MIDL_STUB_DESC@@@Z"}
+{"/rva":824720,"/size":264,"/vaddr":6443275664,"@id":"?NdrpLogIIDMisMatchEvent@@YAXPEFAU_GUID@@PEAU1@@Z"}
+{"/rva":575744,"/size":0,"/vaddr":6443026688,"@id":"?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"}
+{"/rva":1077728,"/size":0,"/vaddr":6443528672,"@id":"?RpcVerifierFlags@@3KA"}
+{"/rva":750684,"/size":68,"/vaddr":6443201628,"@id":"?ShouldSkipLogging@@YAHK@Z"}
+{"/procedure_size":203,"/rva":149792,"/size":203,"/vaddr":6442600736,"@id":"CO_AddressThreadPoolCallback"}
+{"/rva":977512,"/size":0,"/vaddr":6443428456,"@id":"RpcPacketReceivedEvent"}

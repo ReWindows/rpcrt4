@@ -1,0 +1,11 @@
+{"@id":"?Bind@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z","symbol_ids":["?Bind@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"]}
+{"@id":"?CheckForFailedThirdLeg@SECURITY_CONTEXT@@QEAAJXZ","symbol_ids":["?CheckForFailedThirdLeg@SECURITY_CONTEXT@@QEAAJXZ","SECURITY_CONTEXT::CheckForFailedThirdLeg"]}
+{"@id":"?EtwEx_tidActivityInfoTransfer@@YAK_KPEBU_EVENT_DESCRIPTOR@@PEBU_GUID@@2E2K@Z","symbol_ids":["?EtwEx_tidActivityInfoTransfer@@YAK_KPEBU_EVENT_DESCRIPTOR@@PEBU_GUID@@2E2K@Z"]}
+{"@id":"?GetCoalescedBuffer@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?GetCoalescedBuffer@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ","symbol_ids":["?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"]}
+{"@id":"?ProcessIO@LRPC_ADDRESS@@QEAAXPEAX@Z","symbol_ids":["?ProcessIO@LRPC_ADDRESS@@QEAAXPEAX@Z"]}
+{"@id":"?ReplyWithLargeData@LRPC_SCALL@@QEAAJXZ","symbol_ids":["?ReplyWithLargeData@LRPC_SCALL@@QEAAJXZ","LRPC_SCALL::ReplyWithLargeData"]}
+{"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z","symbol_ids":["?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"]}
+{"@id":"DelayLoadFailureHook","symbol_ids":["DelayLoadFailureHook"]}
+{"@id":"RpcErrorStartEnumeration","symbol_ids":["RpcErrorStartEnumeration"]}
+{"@id":"RpcMgmtSetCancelTimeout","symbol_ids":["RpcMgmtSetCancelTimeout"]}

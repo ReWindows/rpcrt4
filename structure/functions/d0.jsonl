@@ -1,0 +1,12 @@
+{"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z","symbol_ids":["??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z","??_GRPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"]}
+{"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z","symbol_ids":["?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"]}
+{"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"]}
+{"@id":"?IntLogBase2@@YAII@Z","symbol_ids":["?IntLogBase2@@YAII@Z"]}
+{"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z","symbol_ids":["?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z","Ndr64SimpleTypeUnmarshall"]}
+{"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpConformantVaryingArrayBufferSize"]}
+{"@id":"?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z","symbol_ids":["?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z"]}
+{"@id":"?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z","symbol_ids":["?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z","LRPC_BASE_BINDING_HANDLE::ResolveEndpointComplete"]}
+{"@id":"?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z","symbol_ids":["?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z","EP_LOOKUP_DATA::ReturnLookupValues"]}
+{"@id":"?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ","GenericTable<LRPC_SCAUSAL_FLOW,4,&LRPC_SCAUSAL_FLOW::CompareFlowId>::SwitchToTree"]}
+{"@id":"NdrSimpleStructMarshall","symbol_ids":["NdrSimpleStructMarshall"]}
+{"@id":"RpcBindingCreateW","symbol_ids":["RpcBindingCreateW"]}

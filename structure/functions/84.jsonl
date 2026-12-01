@@ -1,0 +1,14 @@
+{"@id":"?CompletionListNeedsActivating@LRPC_ADDRESS@@QEAAXXZ","symbol_ids":["?CompletionListNeedsActivating@LRPC_ADDRESS@@QEAAXXZ","LRPC_ADDRESS::CompletionListNeedsActivating"]}
+{"@id":"?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ","symbol_ids":["?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ","LRPC_BASE_BINDING_HANDLE::FreeObject"]}
+{"@id":"?IsClientLocal@OSF_SCONNECTION@@QEAAJPEAI@Z","symbol_ids":["?IsClientLocal@OSF_SCONNECTION@@QEAAJPEAI@Z"]}
+{"@id":"?IsRefCountZero@OSF_BINDING@@QEAAHXZ","symbol_ids":["?IsRefCountZero@OSF_BINDING@@QEAAHXZ"]}
+{"@id":"?LrpcBHDriveStateForwardRoutine@@YAXPEAVLRPC_CLIENT_IO@@@Z","symbol_ids":["?LrpcBHDriveStateForwardRoutine@@YAXPEAVLRPC_CLIENT_IO@@@Z"]}
+{"@id":"?ProcessConnectionClientReceiveEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z","symbol_ids":["?ProcessConnectionClientReceiveEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"]}
+{"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"]}
+{"@id":"?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z","symbol_ids":["?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"]}
+{"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z","symbol_ids":["?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"]}
+{"@id":"I_RpcDeleteMutex","symbol_ids":["I_RpcDeleteMutex"]}
+{"@id":"InitializeEPMapperClient","symbol_ids":["InitializeEPMapperClient"]}
+{"@id":"Ndr64pPointerLayoutUnmarshallCallback","symbol_ids":["Ndr64pPointerLayoutUnmarshallCallback"]}
+{"@id":"NdrConformantStructFree","symbol_ids":["NdrConformantStructFree"]}
+{"@id":"NdrMesSimpleTypeDecodeAll","symbol_ids":["NdrMesSimpleTypeDecodeAll"]}

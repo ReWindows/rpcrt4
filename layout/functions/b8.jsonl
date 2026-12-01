@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":34088,"/size":56,"@id":"??_GRPC_THREAD_POOL_IO@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":308176,"/size":256,"@id":"?AlpcSendWaitReceivePort@LRPC_CASSOCIATION@@QEAAJKPEAU_PORT_MESSAGE@@PEAU_ALPC_MESSAGE_ATTRIBUTES@@0PEA_K1PEAT_LARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261120,"/size":227,"@id":"?Init@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867312,"/size":32,"@id":"?Ndr64EmbeddedXmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461616,"/size":369,"@id":"?Ndr64TopLevelPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":265436,"/size":65,"@id":"?RpcpSystemHandleTypeSpecificWork@@YAJPEAPEAXW4_system_handle_t@@1W4LRPC_SYSTEM_HANDLE_MARSHAL_DIRECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502112,"/size":40,"@id":"?SanitizeErrorCodeFromServer@@YAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":55796,"/size":309,"@id":"?UnregisterIf@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@IPEAVRPCP_INTERFACE_GROUP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740944,"/size":64,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":222320,"/size":176,"@id":"RpcServerInqDefaultPrincNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573456,"/size":32,"@id":"__imp_load_SspiEncodeAuthIdentityAsStrings"}

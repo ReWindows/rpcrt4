@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":228580,"/size":140,"@id":"??0LRPC_CAUSAL_FLOW@@QEAA@PEAVLRPC_BINDING_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":339244,"/size":140,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":326384,"/size":32,"@id":"?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":26176,"/size":224,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":778980,"/size":88,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712960,"/size":128,"@id":"I_RpcBindingIsServerLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":878416,"/size":400,"@id":"Ndr64pClientFinally"}
+{"/cfg_edges":[],"/instructions":[],"/rva":241840,"/size":48,"@id":"NdrConformantVaryingArrayMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408976,"/size":1520,"@id":"NdrpServerUnMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851594,"/size":66,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}

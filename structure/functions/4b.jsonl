@@ -1,0 +1,12 @@
+{"@id":"?AlpcConnect@LRPC_CASSOCIATION@@AEAAJHKHPEAXPEAH@Z","symbol_ids":["?AlpcConnect@LRPC_CASSOCIATION@@AEAAJHKHPEAXPEAH@Z"]}
+{"@id":"?AutoRetryCall@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@HPEAVOSF_BINDING_HANDLE@@JPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?AutoRetryCall@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@HPEAVOSF_BINDING_HANDLE@@JPEAU_RPC_ASYNC_STATE@@@Z"]}
+{"@id":"?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ","symbol_ids":["?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ","?GetDefaultIdentityTracking@LRPC_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ","?IsClientReceiver@LRPC_CLIENT_PIPE_RECEIVER@@UEAAHXZ","?IsClientSender@LRPC_PIPE_SENDER@@EEAAHXZ","?IsFastBindingHandle@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ","?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"]}
+{"@id":"?HandleConnectionClose@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleConnectionClose@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
+{"@id":"?ImpersonateClientEx@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z","symbol_ids":["?ImpersonateClientEx@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z","LRPC_SASSOCIATION::ImpersonateClientEx"]}
+{"@id":"?NdrpConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","NdrpConformantArrayMarshall"]}
+{"@id":"?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?ReallocPipeBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
+{"@id":"?RpcpCloneCurrentEEInfoChain@@YAPEAUtagExtendedErrorInfo@@XZ","symbol_ids":["?RpcpCloneCurrentEEInfoChain@@YAPEAUtagExtendedErrorInfo@@XZ"]}
+{"@id":"?SwapToken@OSF_BINDING_HANDLE@@QEAAHPEAPEAX@Z","symbol_ids":["?SwapToken@OSF_BINDING_HANDLE@@QEAAHPEAPEAX@Z"]}
+{"@id":"?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ"]}
+{"@id":"NdrGetSimpleTypeBufferSize","symbol_ids":["NdrGetSimpleTypeBufferSize"]}
+{"@id":"RpcStringBindingParseW","symbol_ids":["RpcStringBindingParseW"]}

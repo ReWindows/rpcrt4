@@ -1,0 +1,12 @@
+{"/rva":116044,"/size":392,"/vaddr":6442566988,"@id":"??0RPC_INTERFACE@@QEAA@PEAU_RPC_SERVER_INTERFACE@@PEAVRPC_SERVER@@IIIP6AJPEAX2@Z2PEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
+{"/rva":79512,"/size":456,"/vaddr":6442530456,"@id":"?ActuallySetupAddress@LRPC_ADDRESS@@AEAAJPEAGPEAX@Z"}
+{"/rva":482544,"/size":176,"/vaddr":6442933488,"@id":"?AllocWrapper@@YAPEAX_K@Z"}
+{"/rva":1074712,"/size":0,"/vaddr":6443525656,"@id":"?DefaultAuthLevel@@3KA"}
+{"/rva":865152,"/size":96,"/vaddr":6443316096,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":266044,"/size":316,"/vaddr":6442716988,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
+{"/rva":1076936,"/size":0,"/vaddr":6443527880,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
+{"/procedure_size":281,"/rva":78488,"/size":281,"/vaddr":6442529432,"@id":"LRPC_ADDRESS::EnumerateAndCallEachAssociation"}
+{"/rva":484192,"/size":192,"/vaddr":6442935136,"@id":"MesHandleFree"}
+{"/procedure_size":209,"/rva":369744,"/size":209,"/vaddr":6442820688,"@id":"OICF_POINTER_QUEUE_STATE::Allocate"}
+{"/rva":907520,"/size":0,"/vaddr":6443358464,"@id":"__imp_RtlGetNtProductType"}
+{"/rva":1130664,"/size":0,"/vaddr":6443581608,"@id":"__imp_WSAStartup"}

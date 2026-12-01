@@ -1,0 +1,15 @@
+{"@id":"?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z","symbol_ids":["?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z","LRPC_CASSOCIATION::AllocateCall"]}
+{"@id":"?CanSendThisBuffer@LRPC_PIPE_SENDER@@MEAAHK@Z","symbol_ids":["?CanSendThisBuffer@LRPC_PIPE_SENDER@@MEAAHK@Z"]}
+{"@id":"?ConvertFromString@RPC_UUID@@QEAAHPEAG@Z","symbol_ids":["?ConvertFromString@RPC_UUID@@QEAAHPEAG@Z"]}
+{"@id":"?ListFind@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAPEAVOBJECT_ENTRY@@AEAVRPC_UUID@@@Z","symbol_ids":["?ListFind@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAPEAVOBJECT_ENTRY@@AEAVRPC_UUID@@@Z"]}
+{"@id":"?LockUnlockAssociationConnectParameters@@YAXHPEAX@Z","symbol_ids":["?LockUnlockAssociationConnectParameters@@YAXHPEAX@Z"]}
+{"@id":"?LrpcCancelThread@THREAD@@SAJPEAXJ@Z","symbol_ids":["?LrpcCancelThread@THREAD@@SAJPEAXJ@Z"]}
+{"@id":"?Ndr64MesTypeAlignSize@@YA_KPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBEPEBX@Z","symbol_ids":["?Ndr64MesTypeAlignSize@@YA_KPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBEPEBX@Z","Ndr64MesTypeAlignSize"]}
+{"@id":"?Ndr64UDTSimpleTypeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64UDTSimpleTypeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","Ndr64UDTSimpleTypeMemorySize"]}
+{"@id":"?Ndr64pEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?Ndr64pEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","Ndr64pEmbeddedPointerComputeConformanceSetup"]}
+{"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGPEAG@Z"]}
+{"@id":"?SetRdrData@OSF_BINDING_HANDLE@@QEAAJPEBVRPC_HTTP_RDR_DATA@@@Z","symbol_ids":["?SetRdrData@OSF_BINDING_HANDLE@@QEAAJPEBVRPC_HTTP_RDR_DATA@@@Z"]}
+{"@id":"?ToStringBinding@LRPC_BINDING_HANDLE@@UEAAJPEAPEAG@Z","symbol_ids":["?ToStringBinding@LRPC_BINDING_HANDLE@@UEAAJPEAPEAG@Z"]}
+{"@id":"NdrDllCanUnloadNow","symbol_ids":["NdrDllCanUnloadNow"]}
+{"@id":"RpcBindingBind","symbol_ids":["RpcBindingBind"]}
+{"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1","symbol_ids":["`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1"]}

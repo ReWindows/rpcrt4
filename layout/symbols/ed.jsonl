@@ -1,0 +1,17 @@
+{"/rva":853820,"/size":68,"/vaddr":6443304764,"@id":"??2NDR_MINICOMPUTE_QUEUE_ELEMENT@@SAPEAX_KPEAVNDR_MINICOMPUTE_QUEUE@@@Z"}
+{"/rva":801548,"/size":40,"/vaddr":6443252492,"@id":"??_GLRPC_CLIENT_IO@@QEAAPEAXI@Z"}
+{"/rva":295372,"/size":144,"/vaddr":6442746316,"@id":"?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z"}
+{"/rva":188176,"/size":0,"/vaddr":6442639120,"@id":"?BaseClone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
+{"/rva":324544,"/size":800,"/vaddr":6442775488,"@id":"?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"}
+{"/rva":701948,"/size":100,"/vaddr":6443152892,"@id":"?CFCallDispatchFailure@LRPC_SASSOCIATION@@QEAAHPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/rva":751984,"/size":128,"/vaddr":6443202928,"@id":"?DelayedDispatch@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":181120,"/size":356,"/vaddr":6442632064,"@id":"?InitCCallWithAssociation@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCALL@@H@Z"}
+{"/rva":498588,"/size":64,"/vaddr":6442949532,"@id":"?ListFind@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAPEAVServerContextHandle@@AEAVWIRE_CONTEXT@@@Z"}
+{"/rva":72560,"/size":0,"/vaddr":6442523504,"@id":"?NdrFullPointerQueryPointer@@YAHPEAU_FULL_PTR_XLAT_TABLES@@PEAXEPEAK@Z"}
+{"/rva":495920,"/size":96,"/vaddr":6442946864,"@id":"?NdrSupplementBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":244784,"/size":96,"/vaddr":6442695728,"@id":"?NdrSupplementMarshal@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":781632,"/size":240,"/vaddr":6443232576,"@id":"?ReplyWithLargeData@LRPC_CCALLBACK@@UEAAJI@Z"}
+{"/rva":35296,"/size":96,"/vaddr":6442486240,"@id":"?RpcpIsWellKnownSid@@YAHPEAX@Z"}
+{"/rva":769676,"/size":104,"/vaddr":6443220620,"@id":"?SetResourceTypeUuid@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
+{"/procedure_size":124,"/rva":227720,"/size":124,"/vaddr":6442678664,"@id":"LRPC_CAUSAL_FLOW::CancelCallIfThere"}
+{"/rva":61344,"/size":1664,"/vaddr":6442512288,"@id":"NdrMesTypeDecode2"}

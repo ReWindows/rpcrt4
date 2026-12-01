@@ -1,0 +1,14 @@
+{"/rva":804224,"/size":316,"/vaddr":6443255168,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":506188,"/size":0,"/vaddr":6442957132,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
+{"/rva":69836,"/size":96,"/vaddr":6442520780,"@id":"??0SCALL@@QEAA@XZ"}
+{"/rva":579520,"/size":0,"/vaddr":6443030464,"@id":"?GetNetworkAddress@SVR_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/rva":569356,"/size":44,"/vaddr":6443020300,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
+{"/rva":487344,"/size":112,"/vaddr":6442938288,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":809188,"/size":244,"/vaddr":6443260132,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
+{"/rva":708688,"/size":576,"/vaddr":6443159632,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":1077108,"/size":0,"/vaddr":6443528052,"@id":"?SChannelCallsReceived@@3KA"}
+{"/rva":929984,"/size":0,"/vaddr":6443380928,"@id":"?SyncDceClient@@3U_SYNTAX_DISPATCH_TABLE@@B"}
+{"/rva":482720,"/size":208,"/vaddr":6442933664,"@id":"I_RpcBindingInqTransportType"}
+{"/rva":501520,"/size":16,"/vaddr":6442952464,"@id":"I_RpcClearMutex"}
+{"/procedure_size":572,"/rva":429504,"/size":572,"/vaddr":6442880448,"@id":"Ndr64pEarlyCheckCorrelation"}
+{"/rva":907440,"/size":0,"/vaddr":6443358384,"@id":"__imp_RtlVirtualUnwind"}

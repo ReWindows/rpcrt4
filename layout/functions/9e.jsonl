@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":804648,"/size":232,"@id":"??0?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783400,"/size":124,"@id":"??0LRPC_C_IN_OUT_PIPE@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720224,"/size":56,"@id":"??_EOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68684,"/size":142,"@id":"?AddToActiveContextHandles@SCALL@@QEAAJPEAVServerContextHandle@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501812,"/size":94,"@id":"?Insert@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAXPEAVHashedSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19968,"/size":396,"@id":"?NMP_SyncSendRecv@@YAJPEAXIPEAEPEAIPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864704,"/size":16,"@id":"?Ndr64TopLevelXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453408,"/size":351,"@id":"?Ndr64pFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831568,"/size":432,"@id":"?NdrConformantStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":576268,"/size":148,"@id":"?NdrpEmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":172588,"/size":319,"@id":"?ProcessRequestOrResponse@OSF_CCALL@@AEAAJPEAUrpcconn_request@@IHPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":478636,"/size":180,"@id":"?UnlockShared@SWMRLock@@QEAAXPEAPEAVSWMRWaiter@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817984,"/size":96,"@id":"NdrCreateServerInterfaceFromStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825440,"/size":128,"@id":"NdrSendReceive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581960,"/size":355,"@id":"NdrStubCall2$fin$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534768,"/size":68,"@id":"NdrpReleaseTypeFormatString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":573744,"/size":32,"@id":"__imp_load_WSAProviderConfigChange"}

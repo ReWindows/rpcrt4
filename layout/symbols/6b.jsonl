@@ -1,0 +1,16 @@
+{"/rva":808184,"/size":292,"/vaddr":6443259128,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":918864,"/size":0,"/vaddr":6443369808,"@id":"??_C@_1O@IPFBFMHG@?$AAs?$AAt?$AAa?$AAt?$AAi?$AAc?$AA?$AA@"}
+{"/rva":575744,"/size":0,"/vaddr":6443026688,"@id":"?Free@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
+{"/rva":957456,"/size":0,"/vaddr":6443408400,"@id":"?Ndr64EmbeddedMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
+{"/rva":813428,"/size":461,"/vaddr":6443264372,"@id":"?NdrpXmitOrRepAsPtrUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
+{"/rva":708076,"/size":276,"/vaddr":6443159020,"@id":"?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
+{"/rva":44140,"/size":132,"/vaddr":6442495084,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAGK@Z"}
+{"/rva":96928,"/size":380,"/vaddr":6442547872,"@id":"?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/rva":579504,"/size":0,"/vaddr":6443030448,"@id":"ExportSecurityContext"}
+{"/rva":741040,"/size":112,"/vaddr":6443191984,"@id":"I_RpcBindingHandleToAsyncHandle"}
+{"/rva":490560,"/size":64,"/vaddr":6442941504,"@id":"I_RpcSetNDRSlot"}
+{"/procedure_size":101,"/rva":76416,"/size":101,"/vaddr":6442527360,"@id":"LRPC_ADDRESS::PrepareDeactivateAddress"}
+{"/rva":495136,"/size":240,"/vaddr":6442946080,"@id":"NdrConformantStructBufferSize"}
+{"/rva":214392,"/size":232,"/vaddr":6442665336,"@id":"OsfTowerExplode"}
+{"/rva":1059672,"/size":0,"/vaddr":6443510616,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-registry-l1-1-0"}
+{"/rva":521888,"/size":112,"/vaddr":6442972832,"@id":"rpc_mgmt_is_server_listening"}

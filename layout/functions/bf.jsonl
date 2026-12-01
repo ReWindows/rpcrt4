@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":800816,"/size":256,"@id":"?BindingReset@LRPC_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":77504,"/size":217,"@id":"?HandleBindRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":524960,"/size":32,"@id":"?I_RpcMgmtQueryDedicatedThreadPool@@YAEXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37900,"/size":86,"@id":"?IsBindTimeFeatureNegotiationDisabled@@YAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773776,"/size":128,"@id":"?LockUnlockAssociation@@YAXHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423232,"/size":580,"@id":"?Ndr64UnionMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":486192,"/size":214,"@id":"?NdrConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836756,"/size":180,"@id":"?NdrpEmbeddedPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":331632,"/size":4528,"@id":"?NegotiateTransferSyntax@LRPC_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710088,"/size":208,"@id":"?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857232,"/size":16,"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840208,"/size":64,"@id":"DefaultAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505824,"/size":48,"@id":"I_RpcAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825168,"/size":16,"@id":"NdrAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":499280,"/size":192,"@id":"ResolveEndpointWithoutEpMapper"}

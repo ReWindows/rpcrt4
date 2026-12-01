@@ -1,0 +1,16 @@
+{"/rva":968496,"/size":0,"/vaddr":6443419440,"@id":"??_C@_0BB@LBEKIFNI@CorruptionInject?$AA@"}
+{"/rva":756352,"/size":212,"/vaddr":6443207296,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
+{"/rva":579520,"/size":0,"/vaddr":6443030464,"@id":"?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"}
+{"/rva":86408,"/size":0,"/vaddr":6442537352,"@id":"?HandleAckOrNackCallback@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
+{"/rva":564768,"/size":0,"/vaddr":6443015712,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
+{"/rva":869840,"/size":80,"/vaddr":6443320784,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
+{"/rva":1076416,"/size":0,"/vaddr":6443527360,"@id":"?UuidCachedValues@@3U_UUID_CACHED_VALUES_STRUCT@@A"}
+{"/procedure_size":178,"/rva":188176,"/size":178,"/vaddr":6442639120,"@id":"BINDING_HANDLE::BaseClone"}
+{"/rva":571964,"/size":0,"/vaddr":6443022908,"@id":"IsGetEndPointMapperCrossVmPipeNamespacePresent"}
+{"/rva":8800,"/size":2736,"/vaddr":6442459744,"@id":"NdrpClientCall2"}
+{"/procedure_size":346,"/rva":159676,"/size":346,"/vaddr":6442610620,"@id":"OSF_CCONNECTION::FinishSecurityContextSetup"}
+{"/rva":915584,"/size":0,"/vaddr":6443366528,"@id":"RpcGeneralDebugEvent"}
+{"/rva":716032,"/size":416,"/vaddr":6443166976,"@id":"RpcServerUseAllProtseqsEx"}
+{"/rva":907336,"/size":0,"/vaddr":6443358280,"@id":"__imp_RtlDosPathNameToNtPathName_U"}
+{"/rva":907432,"/size":0,"/vaddr":6443358376,"@id":"__imp_RtlLookupFunctionEntry"}
+{"/procedure_size":52,"/rva":757203,"/size":52,"/vaddr":6443208147,"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0"}

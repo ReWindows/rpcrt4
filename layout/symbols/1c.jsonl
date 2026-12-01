@@ -1,0 +1,16 @@
+{"/rva":977560,"/size":0,"/vaddr":6443428504,"@id":"??_C@_1BC@FCJNIDNL@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$AA@"}
+{"/rva":783632,"/size":96,"/vaddr":6443234576,"@id":"?AbortCall@LRPC_FAST_BIND_CCALL@@UEAAXJ@Z"}
+{"/rva":578928,"/size":0,"/vaddr":6443029872,"@id":"?Allocate@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
+{"/rva":725088,"/size":116,"/vaddr":6443176032,"@id":"?ConstructSPN@OSF_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":579840,"/size":16,"/vaddr":6443030784,"@id":"?HasChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/rva":843764,"/size":88,"/vaddr":6443294708,"@id":"?NdrpSkipPointerLayout@@YAPEBEPEBE@Z"}
+{"/rva":314728,"/size":0,"/vaddr":6442765672,"@id":"?SubmitResolveEndpointRequest@LRPC_BASE_BINDING_HANDLE@@QEAAJHPEAUCLIENT_AUTH_INFO@@PEAVRPC_UUID@@PEAU_RPC_CLIENT_INTERFACE@@KPEAPEAG@Z"}
+{"/rva":793624,"/size":712,"/vaddr":6443244568,"@id":"?UnpackPipeChunk@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX_KPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/rva":857936,"/size":156,"/vaddr":6443308880,"@id":"?WS_CommitDeactivateAddress@@YAXPEAX@Z"}
+{"/rva":858880,"/size":192,"/vaddr":6443309824,"@id":"?WS_ReactivateAddress@@YAJPEAUWS_ADDRESS@@@Z"}
+{"/rva":21108,"/size":140,"/vaddr":6442472052,"@id":"DoFirewallInit"}
+{"/procedure_size":226,"/rva":462000,"/size":226,"/vaddr":6442912944,"@id":"Ndr64ConformantStringBufferSize"}
+{"/procedure_size":51,"/rva":817059,"/size":51,"/vaddr":6443268003,"@id":"NdrXmitOrRepAsUnmarshall$fin$0"}
+{"/procedure_size":130,"/rva":531652,"/size":130,"/vaddr":6442982596,"@id":"NdrpPointerBufferSize"}
+{"/rva":741856,"/size":144,"/vaddr":6443192800,"@id":"RpcMgmtInqDefaultProtectLevel"}
+{"/rva":1060032,"/size":0,"/vaddr":6443510976,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":781536,"/size":64,"@id":"?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":46552,"/size":72,"@id":"?InitializeServerDLL@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698780,"/size":432,"@id":"?LoadRpcShim@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867872,"/size":160,"@id":"?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467948,"/size":68,"@id":"?Ndr64pPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504292,"/size":524,"@id":"?NotifyBHStateChange@LRPC_BIND_CCALL@@QEAAJW4tagLrpcBHStates@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749888,"/size":796,"@id":"?ReadPackageLegInfo@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":502152,"/size":56,"@id":"?RpcpIsFatalError@@YAHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737140,"/size":1524,"@id":"?SendHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346392,"/size":104,"@id":"?SingleThreadedAddReference@REFERENCED_OBJECT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197600,"/size":112,"@id":"?StringCopyEscapeCharacters@@YAPEAGPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579504,"/size":16,"@id":"AcceptSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":571920,"/size":32,"@id":"SwapTokenFromTransportIfNecessary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829864,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

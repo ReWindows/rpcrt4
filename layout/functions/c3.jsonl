@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":720096,"/size":40,"@id":"??0OSF_CCALL_AVRF@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227492,"/size":108,"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":151580,"/size":60,"@id":"?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98128,"/size":672,"@id":"?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":121680,"/size":242,"@id":"?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36088,"/size":24,"@id":"?GetEntryPoint@DLL@@QEAAPEAXPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":462240,"/size":1445,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452688,"/size":64,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4868,"/size":156,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":739296,"/size":160,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}

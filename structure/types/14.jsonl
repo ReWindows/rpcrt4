@@ -1,0 +1,1 @@
+{"@id":"LRPC_FAST_BIND_CCALL_AVRF","confidence":"certain","evidence_symbol":"?Bind@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_FAST_BIND_CCALL_AVRF","size":800,"source":"pe-allocation-vftable-dataflow"}
