@@ -3,7 +3,7 @@
 {"/rva":296380,"/size":0,"/vaddr":6442747324,"@id":"?CompleteOnePart@LRPC_CASSOCIATION@@QEAAXJJPEAVLRPC_CLIENT_IO@@HH@Z"}
 {"/rva":305208,"/size":0,"/vaddr":6442756152,"@id":"?CreateBindingHandle@DCE_BINDING@@QEAAPEAVBINDING_HANDLE@@PEAJ@Z"}
 {"/rva":259884,"/size":48,"/vaddr":6442710828,"@id":"?FullReinitSync@LRPC_CLIENT_IO@@QEAAXXZ"}
-{"/rva":505376,"/size":0,"/vaddr":6442956320,"@id":"?GetBindingOptions@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"?GetBindingOptions@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/rva":847344,"/size":64,"/vaddr":6443298288,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER64@@UEAAGXZ"}
 {"/rva":31072,"/size":96,"/vaddr":6442482016,"@id":"?Ndr64UDTSimpleTypeMarshall1@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":151016,"/size":0,"/vaddr":6442601960,"@id":"?NdrpCastExprValueToExprValue@@YA?AUDCE_EXPR_VALUE@@DU1@@Z"}

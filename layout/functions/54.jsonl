@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":706392,"/size":1500,"@id":"?SendHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359920,"/size":38,"@id":"?SingleThreadedAddReference@REFERENCED_OBJECT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306528,"/size":112,"@id":"?StringCopyEscapeCharacters@@YAPEAGPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":505584,"/size":16,"@id":"AcceptSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505568,"/size":16,"@id":"AcceptSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497312,"/size":24,"@id":"SwapTokenFromTransportIfNecessary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809513,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

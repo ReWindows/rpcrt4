@@ -12,7 +12,7 @@
 {"/rva":388220,"/size":52,"/vaddr":6442839164,"@id":"EpFreeLookupHandle"}
 {"/procedure_size":182,"/rva":209640,"/size":182,"/vaddr":6442660584,"@id":"IP_BuildAddressVector"}
 {"/procedure_size":154,"/rva":444128,"/size":154,"/vaddr":6442895072,"@id":"NMP_ConnectionQueryClientId"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"QueryCredentialsAttributesW"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"QueryCredentialsAttributesW"}
 {"/procedure_size":137,"/rva":492692,"/size":137,"/vaddr":6442943636,"@id":"RpcpCopyUuidVector"}
 {"/rva":1126576,"/size":0,"/vaddr":6443577520,"@id":"__imp_WSARecv"}
 {"/procedure_size":52,"/rva":729260,"/size":52,"/vaddr":6443180204,"@id":"`TrimEEInfoToLengthByRemovingRecords'::`1'::filt$0"}

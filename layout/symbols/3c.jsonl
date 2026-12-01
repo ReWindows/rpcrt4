@@ -17,5 +17,5 @@
 {"/rva":316128,"/size":560,"/vaddr":6442767072,"@id":"NdrGetBuffer"}
 {"/procedure_size":167,"/rva":239832,"/size":167,"/vaddr":6442690776,"@id":"OSF_CCALL::ReserveSpaceForSecurityIfNecessary"}
 {"/rva":200128,"/size":64,"/vaddr":6442651072,"@id":"RpcFreeAuthorizationContext"}
-{"/rva":505584,"/size":16,"/vaddr":6442956528,"@id":"VerifySignature"}
+{"/rva":505568,"/size":16,"/vaddr":6442956512,"@id":"VerifySignature"}
 {"/procedure_size":85,"/rva":809890,"/size":85,"/vaddr":6443260834,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

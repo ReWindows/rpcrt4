@@ -3,7 +3,7 @@
 {"/rva":380280,"/size":0,"/vaddr":6442831224,"@id":"?Add@SID_CACHE@@QEAAJPEBGPEAXH@Z"}
 {"/rva":312864,"/size":0,"/vaddr":6442763808,"@id":"?BindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
 {"/rva":776800,"/size":48,"/vaddr":6443227744,"@id":"?BindingReset@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
-{"/rva":505280,"/size":0,"/vaddr":6442956224,"@id":"?CallBound@LRPC_FAST_CCALL@@UEAAJH@Z"}
+{"/rva":505504,"/size":0,"/vaddr":6442956448,"@id":"?CallBound@LRPC_FAST_CCALL@@UEAAJH@Z"}
 {"/rva":350192,"/size":0,"/vaddr":6442801136,"@id":"?CleanupSystemHandles@LRPC_SYSTEM_HANDLE_DATA@@QEAAHK@Z"}
 {"/rva":771976,"/size":400,"/vaddr":6443222920,"@id":"?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z"}
 {"/rva":190460,"/size":0,"/vaddr":6442641404,"@id":"?EnableGCOnCounter@@YAJKPEAK@Z"}

@@ -1,5 +1,5 @@
 {"/rva":967400,"/size":0,"/vaddr":6443418344,"@id":"??_C@_0CM@KLGFBMJA@RPC?3?5Listening?5on?5protseq?3?5?$CFS?5en@"}
-{"/rva":505280,"/size":0,"/vaddr":6442956224,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":505504,"/size":0,"/vaddr":6442956448,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1070216,"/size":0,"/vaddr":6443521160,"@id":"?DefaultSecurityDLLRead@@3HA"}
 {"/rva":203664,"/size":0,"/vaddr":6442654608,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":672772,"/size":1108,"/vaddr":6443123716,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}

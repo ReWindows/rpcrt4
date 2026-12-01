@@ -21,7 +21,7 @@
 {"/procedure_size":216,"/rva":150720,"/size":216,"/vaddr":6442601664,"@id":"NdrComplexArrayComputeConformanceSetup"}
 {"/procedure_size":96,"/rva":506969,"/size":96,"/vaddr":6442957913,"@id":"NdrMesTypeDecode2$fin$1"}
 {"/rva":157312,"/size":992,"/vaddr":6442608256,"@id":"NdrNonEncapsulatedUnionBufferSize"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"QuerySecurityPackageInfoW"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"QuerySecurityPackageInfoW"}
 {"/rva":967864,"/size":0,"/vaddr":6443418808,"@id":"RpcPacketSentEvent"}
 {"/rva":822368,"/size":16,"/vaddr":6443273312,"@id":"RpcSsDisableAllocate"}
 {"/rva":842168,"/size":144,"/vaddr":6443293112,"@id":"UnpickleEEInfo"}

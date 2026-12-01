@@ -6,7 +6,7 @@
 {"/rva":676908,"/size":260,"/vaddr":6443127852,"@id":"?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/rva":399296,"/size":132,"/vaddr":6442850240,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAGK@Z"}
 {"/rva":330800,"/size":0,"/vaddr":6442781744,"@id":"?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"ExportSecurityContext"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"ExportSecurityContext"}
 {"/rva":710384,"/size":112,"/vaddr":6443161328,"@id":"I_RpcBindingHandleToAsyncHandle"}
 {"/rva":157200,"/size":112,"/vaddr":6442608144,"@id":"I_RpcSetNDRSlot"}
 {"/procedure_size":101,"/rva":264928,"/size":101,"/vaddr":6442715872,"@id":"LRPC_ADDRESS::PrepareDeactivateAddress"}

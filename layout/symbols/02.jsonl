@@ -24,5 +24,5 @@
 {"/procedure_size":289,"/rva":230996,"/size":289,"/vaddr":6442681940,"@id":"OSF_CCONNECTION::TransOpen"}
 {"/rva":966888,"/size":0,"/vaddr":6443417832,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
 {"/rva":189584,"/size":80,"/vaddr":6442640528,"@id":"RpcServerUseProtseqEpW"}
-{"/rva":504556,"/size":156,"/vaddr":6442955500,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":504568,"/size":156,"/vaddr":6442955512,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":501264,"/size":12,"/vaddr":6442952208,"@id":"_guard_check_icall_nop"}

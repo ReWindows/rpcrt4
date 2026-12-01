@@ -13,7 +13,7 @@
 {"/rva":681696,"/size":48,"/vaddr":6443132640,"@id":"I_RpcMgmtEnableDedicatedThreadPool"}
 {"/procedure_size":63,"/rva":357456,"/size":63,"/vaddr":6442808400,"@id":"LRPC_CCALL::CopyLargeDataIfNecessary"}
 {"/procedure_size":192,"/rva":310356,"/size":192,"/vaddr":6442761300,"@id":"LRPC_FAST_BINDING_HANDLE::ResetBindState"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"MakeSignature"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"MakeSignature"}
 {"/rva":199664,"/size":80,"/vaddr":6442650608,"@id":"NdrVaryingArrayFree"}
 {"/rva":798304,"/size":128,"/vaddr":6443249248,"@id":"NdrpCreateProxy"}
 {"/procedure_size":55,"/rva":17080,"/size":55,"/vaddr":6442468024,"@id":"SIMPLE_DICT2::Delete"}

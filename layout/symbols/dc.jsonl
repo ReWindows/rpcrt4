@@ -16,4 +16,4 @@
 {"/rva":821984,"/size":48,"/vaddr":6443272928,"@id":"RpcSmEnableAllocate"}
 {"/rva":680100,"/size":172,"/vaddr":6443131044,"@id":"Template_ccxxx"}
 {"/procedure_size":252,"/rva":484864,"/size":252,"/vaddr":6442935808,"@id":"WS_SetSocketSendBuffersize"}
-{"/rva":504748,"/size":36,"/vaddr":6442955692,"@id":"wcscmp"}
+{"/rva":504760,"/size":24,"/vaddr":6442955704,"@id":"wcscmp"}

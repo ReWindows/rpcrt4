@@ -8,7 +8,7 @@
 {"/rva":217564,"/size":0,"/vaddr":6442668508,"@id":"?NMP_ConnectNamedPipe@@YAJPEAUNMP_ADDRESS@@@Z"}
 {"/rva":137776,"/size":0,"/vaddr":6442588720,"@id":"?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":501264,"/size":0,"/vaddr":6442952208,"@id":"?ProcessEvent@CALL@@UEAAXXZ"}
-{"/rva":505360,"/size":16,"/vaddr":6442956304,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
+{"/rva":505376,"/size":16,"/vaddr":6442956320,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
 {"/rva":1069320,"/size":0,"/vaddr":6443520264,"@id":"?TCPCallsMade@@3KA"}
 {"/procedure_size":29,"/rva":363912,"/size":29,"/vaddr":6442814856,"@id":"CALL::SetActivityIDFromThread"}
 {"/rva":680656,"/size":160,"/vaddr":6443131600,"@id":"I_RpcFixTransferSyntax"}

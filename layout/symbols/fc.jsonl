@@ -12,7 +12,7 @@
 {"/rva":708768,"/size":144,"/vaddr":6443159712,"@id":"?SetAsyncHandle@OSF_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":475440,"/size":32,"/vaddr":6442926384,"@id":"?TCP_QueryClientAddress@@YAJPEAXPEAPEAG@Z"}
 {"/rva":1069032,"/size":0,"/vaddr":6443519976,"@id":"?ViewCacheLimits@@3PAKA"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"AddCredentialsW"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"AddCredentialsW"}
 {"/procedure_size":41,"/rva":216736,"/size":41,"/vaddr":6442667680,"@id":"CSECURITY_CONTEXT::Lock"}
 {"/procedure_size":25,"/rva":253088,"/size":25,"/vaddr":6442704032,"@id":"CStackUnicode::~CStackUnicode"}
 {"/rva":681024,"/size":16,"/vaddr":6443131968,"@id":"I_RpcPauseExecution"}

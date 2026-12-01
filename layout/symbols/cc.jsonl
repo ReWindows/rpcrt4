@@ -4,7 +4,7 @@
 {"/rva":713584,"/size":32,"/vaddr":6443164528,"@id":"?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":881264,"/size":0,"/vaddr":6443332208,"@id":"?Ndr64ServerInitialize@@YAPEAEPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"}
 {"/rva":77788,"/size":148,"/vaddr":6442528732,"@id":"?NdrFreeTypeMemory@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/rva":505280,"/size":0,"/vaddr":6442956224,"@id":"?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":505504,"/size":0,"/vaddr":6442956448,"@id":"?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":760584,"/size":348,"/vaddr":6443211528,"@id":"?RpcpLookupAccountSid@@YAJPEAXPEAPEAG@Z"}
 {"/rva":899712,"/size":0,"/vaddr":6443350656,"@id":"?SyncDcomDceClient@@3U_SYNTAX_DISPATCH_TABLE@@B"}
 {"/rva":795952,"/size":96,"/vaddr":6443246896,"@id":"CStdStubBuffer_Connect"}

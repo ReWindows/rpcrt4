@@ -2,7 +2,7 @@
 {"/rva":963664,"/size":0,"/vaddr":6443414608,"@id":"??_C@_1EI@BHOEKOEP@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb?$AAS?$AAe?$AAc?$AAu?$AAr?$AAe?$AAD?$AAa?$AAt?$AAa?$AAC?$AAo?$AAr?$AAr?$AAu?$AAp?$AAt@"}
 {"/rva":171600,"/size":0,"/vaddr":6442622544,"@id":"??_ELRPC_SCAUSAL_FLOW@@UEAAPEAXI@Z"}
 {"/rva":395760,"/size":180,"/vaddr":6442846704,"@id":"?GetBasicSystemInfo@@YAHPEAUtagBasicSystemInfo@@@Z"}
-{"/rva":505264,"/size":16,"/vaddr":6442956208,"@id":"?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"}
+{"/rva":505296,"/size":16,"/vaddr":6442956240,"@id":"?InqNumberOfActiveCalls@RPC_ADDRESS@@UEAAJXZ"}
 {"/rva":376208,"/size":16,"/vaddr":6442827152,"@id":"?InquireAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
 {"/rva":444128,"/size":0,"/vaddr":6442895072,"@id":"?NMP_ConnectionQueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/rva":700240,"/size":48,"/vaddr":6443151184,"@id":"?OsfBindToServer@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}

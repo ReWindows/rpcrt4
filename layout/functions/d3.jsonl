@@ -9,4 +9,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":255904,"/size":80,"@id":"InternalVerifyStackAvailable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201120,"/size":80,"@id":"RpcServerInterfaceGroupDeactivate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":401840,"/size":168,"@id":"RpcServerRegisterIf3"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504456,"/size":100,"@id":"__GSHandlerCheckCommon"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504468,"/size":100,"@id":"__GSHandlerCheckCommon"}

@@ -1,6 +1,6 @@
 {"/rva":968000,"/size":0,"/vaddr":6443418944,"@id":"??_C@_1BC@FCJNIDNL@?$AAS?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$AA@"}
 {"/rva":761104,"/size":84,"/vaddr":6443212048,"@id":"?AbortCall@LRPC_FAST_BIND_CCALL@@UEAAXJ@Z"}
-{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"?Allocate@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
+{"/rva":504992,"/size":0,"/vaddr":6442955936,"@id":"?Allocate@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
 {"/rva":693904,"/size":116,"/vaddr":6443144848,"@id":"?ConstructSPN@OSF_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":505856,"/size":16,"/vaddr":6442956800,"@id":"?HasChunkTailCounter@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/rva":823112,"/size":88,"/vaddr":6443274056,"@id":"?NdrpSkipPointerLayout@@YAPEBEPEBE@Z"}

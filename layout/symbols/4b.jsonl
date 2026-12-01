@@ -1,7 +1,7 @@
 {"/rva":351376,"/size":0,"/vaddr":6442802320,"@id":"??_GLRPC_CCALL@@UEAAPEAXI@Z"}
 {"/rva":294724,"/size":0,"/vaddr":6442745668,"@id":"?AlpcConnect@LRPC_CASSOCIATION@@AEAAJHKHPEAXPEAH@Z"}
 {"/rva":691668,"/size":316,"/vaddr":6443142612,"@id":"?AutoRetryCall@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@HPEAVOSF_BINDING_HANDLE@@JPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":505392,"/size":0,"/vaddr":6442956336,"@id":"?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
+{"/rva":505632,"/size":0,"/vaddr":6442956576,"@id":"?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":267640,"/size":92,"/vaddr":6442718584,"@id":"?HandleConnectionClose@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":282204,"/size":0,"/vaddr":6442733148,"@id":"?ImpersonateClientEx@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
 {"/rva":180256,"/size":0,"/vaddr":6442631200,"@id":"?NdrpConformantArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}

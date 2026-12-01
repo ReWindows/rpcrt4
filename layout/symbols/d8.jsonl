@@ -11,7 +11,7 @@
 {"/rva":257856,"/size":48,"/vaddr":6442708800,"@id":"?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ"}
 {"/rva":230288,"/size":0,"/vaddr":6442681232,"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z"}
 {"/procedure_size":422,"/rva":375776,"/size":422,"/vaddr":6442826720,"@id":"BINDING_HANDLE::~BINDING_HANDLE"}
-{"/rva":505584,"/size":0,"/vaddr":6442956528,"@id":"CompleteAuthToken"}
+{"/rva":505568,"/size":0,"/vaddr":6442956512,"@id":"CompleteAuthToken"}
 {"/procedure_size":123,"/rva":367284,"/size":123,"/vaddr":6442818228,"@id":"LRPC_BASE_BINDING_HANDLE::EnableAsyncIfNecessary"}
 {"/rva":381952,"/size":192,"/vaddr":6442832896,"@id":"NdrFullPointerXlatFree"}
 {"/rva":103616,"/size":1232,"/vaddr":6442554560,"@id":"NdrpClientMarshal"}

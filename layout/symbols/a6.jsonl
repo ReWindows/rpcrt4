@@ -1,7 +1,7 @@
 {"/rva":273896,"/size":0,"/vaddr":6442724840,"@id":"??0LRPC_ADDRESS@@QEAA@PEAJ@Z"}
 {"/rva":690616,"/size":288,"/vaddr":6443141560,"@id":"?AllocateCCall@OSF_CCONNECTION@@QEAAJPEAPEAVOSF_CCALL@@@Z"}
 {"/rva":419704,"/size":72,"/vaddr":6442870648,"@id":"?EndCall@RPC_INTERFACE@@QEAAXIH@Z"}
-{"/rva":505872,"/size":16,"/vaddr":6442956816,"@id":"?Free@NONOICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"}
+{"/rva":505888,"/size":16,"/vaddr":6442956832,"@id":"?Free@NONOICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"}
 {"/rva":286700,"/size":0,"/vaddr":6442737644,"@id":"?Insert@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/rva":69584,"/size":168,"/vaddr":6442520528,"@id":"?Ndr64UDTSimpleTypeUnmarshall1@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":883576,"/size":0,"/vaddr":6443334520,"@id":"?Ndr64pCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
