@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":384696,"/size":36,"@id":"?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384704,"/size":36,"@id":"?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504600,"/size":44,"@id":"?IsGetMachineAccountErrorFatal@@YAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183768,"/size":32,"@id":"?IsNullEndpoint@DCE_BINDING@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378256,"/size":52,"@id":"?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z"}

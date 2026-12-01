@@ -13,7 +13,7 @@
 {"/rva":355040,"/size":0,"/vaddr":6442805984,"@id":"?NotifyConnectionBindCompleted@OSF_CASSOCIATION@@QEAAXXZ"}
 {"/rva":491676,"/size":0,"/vaddr":6442942620,"@id":"?ObjectSetType@@YAJPEAVRPC_UUID@@0@Z"}
 {"/rva":332496,"/size":60,"/vaddr":6442783440,"@id":"?RpcpAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
-{"/rva":384432,"/size":0,"/vaddr":6442835376,"@id":"?SignOrSeal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@@Z"}
+{"/rva":384440,"/size":0,"/vaddr":6442835384,"@id":"?SignOrSeal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@@Z"}
 {"/procedure_size":248,"/rva":275160,"/size":248,"/vaddr":6442726104,"@id":"CO_SubmitSyncRead"}
 {"/rva":472384,"/size":128,"/vaddr":6442923328,"@id":"CreateProxyFromTypeInfo"}
 {"/procedure_size":41,"/rva":401532,"/size":41,"/vaddr":6442852476,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Find"}

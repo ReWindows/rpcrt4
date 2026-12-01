@@ -1,5 +1,5 @@
 {"/rva":339768,"/size":200,"/vaddr":6442790712,"@id":"??0BINDING_HANDLE@@QEAA@XZ"}
-{"/rva":385040,"/size":0,"/vaddr":6442835984,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
+{"/rva":385048,"/size":0,"/vaddr":6442835992,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
 {"/rva":993672,"/size":0,"/vaddr":6443444616,"@id":"??_7LRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@6B@"}
 {"/rva":723444,"/size":44,"/vaddr":6443174388,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
 {"/rva":1105940,"/size":0,"/vaddr":6443556884,"@id":"?AsyncPipeCallsReceived@@3KA"}

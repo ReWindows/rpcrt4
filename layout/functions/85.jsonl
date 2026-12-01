@@ -12,6 +12,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":355040,"/size":96,"@id":"?NotifyConnectionBindCompleted@OSF_CASSOCIATION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491676,"/size":279,"@id":"?ObjectSetType@@YAJPEAVRPC_UUID@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":332496,"/size":60,"@id":"?RpcpAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":384432,"/size":256,"@id":"?SignOrSeal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384440,"/size":256,"@id":"?SignOrSeal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472384,"/size":128,"@id":"CreateProxyFromTypeInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818400,"/size":160,"@id":"NdrConformantVaryingStructFree"}

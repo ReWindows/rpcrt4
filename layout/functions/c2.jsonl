@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":141872,"/size":427,"@id":"??0LRPC_BASE_CCALL@@QEAA@PEAJPEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460896,"/size":138,"@id":"?CloneEEInfoChain@@YAJPEAUtagExtendedErrorInfo@@KPEAPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":385108,"/size":32,"@id":"?DestroyContextHandlesForInterface@ASSOCIATION_HANDLE@@QEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":385116,"/size":32,"@id":"?DestroyContextHandlesForInterface@ASSOCIATION_HANDLE@@QEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809616,"/size":200,"@id":"?EnableAuditPrivilege@@YAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125072,"/size":241,"@id":"?GetAuthorizationContext@LRPC_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":208000,"/size":1276,"@id":"?Ndr64ConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}

@@ -1,7 +1,7 @@
 {"/rva":141872,"/size":0,"/vaddr":6442592816,"@id":"??0LRPC_BASE_CCALL@@QEAA@PEAJPEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHK@Z"}
 {"/rva":964488,"/size":0,"/vaddr":6443415432,"@id":"??_C@_1DG@KPLAEAEH@?$AAR?$AAp?$AAc?$AAT?$AAh?$AAr?$AAe?$AAa?$AAd?$AAP?$AAo?$AAo?$AAl?$AAC?$AAu?$AAr?$AAr?$AAe?$AAn?$AAt?$AAB?$AAr?$AAa?$AAn?$AAc?$AAh?$AA?$AA@"}
 {"/rva":460896,"/size":0,"/vaddr":6442911840,"@id":"?CloneEEInfoChain@@YAJPEAUtagExtendedErrorInfo@@KPEAPEAU1@@Z"}
-{"/rva":385108,"/size":32,"/vaddr":6442836052,"@id":"?DestroyContextHandlesForInterface@ASSOCIATION_HANDLE@@QEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
+{"/rva":385116,"/size":32,"/vaddr":6442836060,"@id":"?DestroyContextHandlesForInterface@ASSOCIATION_HANDLE@@QEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
 {"/rva":809616,"/size":200,"/vaddr":6443260560,"@id":"?EnableAuditPrivilege@@YAHH@Z"}
 {"/rva":125072,"/size":0,"/vaddr":6442576016,"@id":"?GetAuthorizationContext@LRPC_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"}
 {"/rva":208000,"/size":0,"/vaddr":6442658944,"@id":"?Ndr64ConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}

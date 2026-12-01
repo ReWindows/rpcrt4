@@ -17,6 +17,6 @@
 {"/procedure_size":77,"/rva":12567,"/size":77,"/vaddr":6442463511,"@id":"NdrAsyncServerCall$filt$1"}
 {"/rva":455888,"/size":80,"/vaddr":6442906832,"@id":"NdrpProxySendReceive"}
 {"/procedure_size":88,"/rva":289672,"/size":88,"/vaddr":6442740616,"@id":"OSF_SCONNECTION::TransQueryClientProcess"}
-{"/procedure_size":104,"/rva":384928,"/size":104,"/vaddr":6442835872,"@id":"SIMPLE_DICT2::Insert"}
+{"/procedure_size":104,"/rva":384936,"/size":104,"/vaddr":6442835880,"@id":"SIMPLE_DICT2::Insert"}
 {"/rva":926600,"/size":0,"/vaddr":6443377544,"@id":"__imp_CloseThreadpoolWork"}
 {"/rva":943968,"/size":0,"/vaddr":6443394912,"@id":"__sz_bcryptPrimitives_dll"}

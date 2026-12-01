@@ -1,7 +1,7 @@
 {"/rva":995856,"/size":0,"/vaddr":6443446800,"@id":"??_C@_0DG@DOLCCMDA@RPC?3?5Protocol?3?5?$CFS?5NetworkAddress@"}
 {"/rva":700816,"/size":0,"/vaddr":6443151760,"@id":"??_ELRPC_ADDRESS_AVRF@@UEAAPEAXI@Z"}
 {"/rva":388032,"/size":0,"/vaddr":6442838976,"@id":"??_GOSF_ASSOCIATION@@UEAAPEAXI@Z"}
-{"/rva":385304,"/size":156,"/vaddr":6442836248,"@id":"?BlockForcedRundownOnContextCollection@@YAXPEAX@Z"}
+{"/rva":385312,"/size":156,"/vaddr":6442836256,"@id":"?BlockForcedRundownOnContextCollection@@YAXPEAX@Z"}
 {"/rva":310588,"/size":432,"/vaddr":6442761532,"@id":"?FindInterfaceTransfer@RPC_SERVER@@QEAAJPEAU_RPC_SYNTAX_IDENTIFIER@@0I0PEAPEAVRPC_INTERFACE@@PEAH22@Z"}
 {"/rva":183728,"/size":40,"/vaddr":6442634672,"@id":"?IsHttpTransport@DCE_BINDING@@QEAAHXZ"}
 {"/rva":870528,"/size":16,"/vaddr":6443321472,"@id":"?NMP_CONNECTION__Abort@@YAJPEAVNMP_CONNECTION@@@Z"}
