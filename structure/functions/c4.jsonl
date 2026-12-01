@@ -7,7 +7,7 @@
 {"@id":"?Ndr64pPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64pPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?NdrpSimpleTypeEnum16Marshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z","symbol_ids":["?NdrpSimpleTypeEnum16Marshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z","NdrpSimpleTypeEnum16Marshall"]}
 {"@id":"?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ","SECURITY_CONTEXT::RevertToSelf"]}
-{"@id":"?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","?WS_CONNECTION__Send@@YAJPEAVWS_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"]}
+{"@id":"?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","?WS_CONNECTION__Send@@YAJPEAVWS_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","WS_CONNECTION__Send"]}
 {"@id":"?SendReceiveHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z","symbol_ids":["?SendReceiveHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z","OSF_CCALL::SendReceiveHelper"]}
 {"@id":"FreeTokenFromTransportIfNecessary","symbol_ids":["FreeTokenFromTransportIfNecessary"]}
 {"@id":"Ndr64AsyncClientCall","symbol_ids":["Ndr64AsyncClientCall"]}

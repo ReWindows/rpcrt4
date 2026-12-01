@@ -17,7 +17,7 @@
 {"/rva":423392,"/size":1452,"/vaddr":6442874336,"@id":"?TCPOrHTTP_Open@@YAJPEAVWS_CONNECTION@@PEAGGIIIPEAVTCPResolverHint@@HKHP6AJ11K@Z@Z"}
 {"/rva":769728,"/size":112,"/vaddr":6443220672,"@id":"?TrimEEInfoToLength@@YAX_KPEA_K@Z"}
 {"/rva":770656,"/size":80,"/vaddr":6443221600,"@id":"?UnpickleEEInfoFromBuffer@@YAXPEAX_K@Z"}
-{"/rva":698096,"/size":52,"/vaddr":6443149040,"@id":"?WS_CONNECTION__Send@@YAJPEAVWS_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":698096,"/size":0,"/vaddr":6443149040,"@id":"?WS_CONNECTION__Send@@YAJPEAVWS_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":771988,"/size":144,"/vaddr":6443222932,"@id":"EpGetEpmapperEndpoint"}
 {"/procedure_size":103,"/rva":99064,"/size":103,"/vaddr":6442550008,"@id":"LRPC_ADDRESS::RpcFreeLrpcAddressBuffer"}
 {"/procedure_size":92,"/rva":125328,"/size":92,"/vaddr":6442576272,"@id":"LRPC_SCALL::RevertToSelf"}
