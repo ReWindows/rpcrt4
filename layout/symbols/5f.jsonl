@@ -25,5 +25,5 @@
 {"/procedure_size":354,"/rva":397492,"/size":354,"/vaddr":6442848436,"@id":"SECURITY_CONTEXT::VerifyOrUnseal"}
 {"/rva":1098008,"/size":0,"/vaddr":6443548952,"@id":"__imp_WSAIoctl"}
 {"/rva":926096,"/size":0,"/vaddr":6443377040,"@id":"__imp_wcsrchr"}
-{"/rva":948896,"/size":0,"/vaddr":6443399840,"@id":"__real@40af400000000000"}
+{"/rva":948912,"/size":0,"/vaddr":6443399856,"@id":"__real@40af400000000000"}
 {"/rva":415004,"/size":0,"/vaddr":6442865948,"@id":"__tailMerge_ext_ms_win_rpc_ssl_l1_1_0_dll"}

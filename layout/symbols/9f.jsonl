@@ -18,4 +18,4 @@
 {"/rva":959400,"/size":0,"/vaddr":6443410344,"@id":"RpcUnregisterEvent"}
 {"/procedure_size":22,"/rva":603988,"/size":22,"/vaddr":6443054932,"@id":"RpcpReportFatalError$filt$0"}
 {"/rva":926960,"/size":0,"/vaddr":6443377904,"@id":"__imp_LdrQueryImageFileExecutionOptions"}
-{"/rva":948888,"/size":0,"/vaddr":6443399832,"@id":"__real@3fe0000000000000"}
+{"/rva":948904,"/size":0,"/vaddr":6443399848,"@id":"__real@3fe0000000000000"}

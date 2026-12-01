@@ -3,7 +3,7 @@
 What `rpcrt4` looks like in every Windows build since Windows 10: its classes,
 functions, types and vtables, recovered by [Windissect](https://github.com/razecrs/windissect).
 
-275 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
+276 distinct binaries so far. Each is one commit, tagged `bin-<key>`.
 `windows.json` lists every Windows build and the binary it shipped.
 
 Commits follow build numbers, not release dates. Windows 10 kept getting updates after
@@ -318,3 +318,4 @@ Binaries and PDBs come from Microsoft's symbol server, found through
 | `73100306-D327616D17E9929B859BA88C1B7D8623-1` | Windows 10.0.22621.3810 | 3 |
 | `4098789816-3148FAB995AE32D8DDF825F077E6EBDC-1` | Windows 10.0.22621.4249 | 3 |
 | `3495882551-2E717858246315564A2C0C0D24FE9CA7-1` | Windows 10.0.22621.5126 | 3 |
+| `3041224789-173425EFE768902EC220D587AC25A041-1` | Windows 10.0.22621.5413 | 3 |
