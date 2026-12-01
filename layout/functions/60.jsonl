@@ -3,12 +3,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":465588,"/size":36,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417740,"/size":374,"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238608,"/size":676,"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779568,"/size":96,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861736,"/size":156,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682736,"/size":16,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779584,"/size":96,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861752,"/size":156,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682752,"/size":16,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8592,"/size":372,"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158012,"/size":125,"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306624,"/size":44,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":370572,"/size":165,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717168,"/size":128,"@id":"I_RpcBindingToStaticStringBindingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802240,"/size":96,"@id":"NdrStubGetBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717184,"/size":128,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802256,"/size":96,"@id":"NdrStubGetBuffer"}

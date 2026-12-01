@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":377920,"/size":238,"@id":"?CO_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":431300,"/size":64,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEUString@@HPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810288,"/size":672,"@id":"?Dispatch@NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":719664,"/size":176,"@id":"?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810304,"/size":672,"@id":"?Dispatch@NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719680,"/size":176,"@id":"?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVAuditCacheEntry@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329744,"/size":32,"@id":"?GetDceBinding@OSF_BINDING_HANDLE@@AEAAPEAVDCE_BINDING@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432288,"/size":73,"@id":"?LrpcBaseProviderComplete@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477392,"/size":32,"@id":"?MapAuthenticationLevel@OSF_BINDING_HANDLE@@UEAAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818704,"/size":84,"@id":"?NdrXmitOrRepAsConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":760732,"/size":164,"@id":"?NotifyAssociationClosePendingForCallback@LRPC_SCALL@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818720,"/size":84,"@id":"?NdrXmitOrRepAsConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760748,"/size":164,"@id":"?NotifyAssociationClosePendingForCallback@LRPC_SCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304452,"/size":77,"@id":"?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497184,"/size":32,"@id":"__imp_load_SspiValidateAuthIdentity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12541,"/size":52,"@id":"`NdrpFreeAsyncMsg'::`1'::filt$0"}

@@ -1,10 +1,10 @@
 {"/rva":909536,"/size":0,"/vaddr":6443360480,"@id":"??_7OSF_CASSOCIATION@@6B@"}
 {"/rva":979816,"/size":0,"/vaddr":6443430760,"@id":"??_C@_00CNPNBAHC@?$AA@"}
 {"/rva":965560,"/size":0,"/vaddr":6443416504,"@id":"??_C@_0BO@EELAKNPK@SbFilterProcedure_AeNamespace?$AA@"}
-{"/rva":747960,"/size":568,"/vaddr":6443198904,"@id":"?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z"}
+{"/rva":747976,"/size":568,"/vaddr":6443198920,"@id":"?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z"}
 {"/rva":327864,"/size":0,"/vaddr":6442778808,"@id":"?AllocateCCall@OSF_BINDING_HANDLE@@QEAAJPEAPEAVOSF_CCALL@@PEAU_RPC_MESSAGE@@PEAH@Z"}
-{"/rva":859424,"/size":32,"/vaddr":6443310368,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":701208,"/size":560,"/vaddr":6443152152,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
+{"/rva":859440,"/size":32,"/vaddr":6443310384,"@id":"?Dispatch@NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":701224,"/size":560,"/vaddr":6443152168,"@id":"?EpResolve@OSF_CCALL@@QEAAXXZ"}
 {"/rva":370356,"/size":104,"/vaddr":6442821300,"@id":"?GetRpcIdleTimerWindow@@YAKXZ"}
 {"/rva":339068,"/size":28,"/vaddr":6442790012,"@id":"?IsAuthenticationOn@@YAHPEAUCLIENT_AUTH_INFO@@@Z"}
 {"/rva":399488,"/size":0,"/vaddr":6442850432,"@id":"?Ndr64TopLevelUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -12,8 +12,8 @@
 {"/rva":347676,"/size":40,"/vaddr":6442798620,"@id":"EpFreeLookupHandle"}
 {"/procedure_size":182,"/rva":390772,"/size":182,"/vaddr":6442841716,"@id":"IP_BuildAddressVector"}
 {"/procedure_size":154,"/rva":307184,"/size":154,"/vaddr":6442758128,"@id":"NMP_ConnectionQueryClientId"}
-{"/rva":504800,"/size":0,"/vaddr":6442955744,"@id":"QueryCredentialsAttributesW"}
+{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"QueryCredentialsAttributesW"}
 {"/procedure_size":137,"/rva":490932,"/size":137,"/vaddr":6442941876,"@id":"RpcpCopyUuidVector"}
 {"/rva":1138864,"/size":0,"/vaddr":6443589808,"@id":"__imp_WSARecv"}
-{"/procedure_size":52,"/rva":735516,"/size":52,"/vaddr":6443186460,"@id":"`TrimEEInfoToLengthByRemovingRecords'::`1'::filt$0"}
-{"/rva":742960,"/size":68,"/vaddr":6443193904,"@id":"rpc_mgmt_stop_server_listening"}
+{"/procedure_size":52,"/rva":735532,"/size":52,"/vaddr":6443186476,"@id":"`TrimEEInfoToLengthByRemovingRecords'::`1'::filt$0"}
+{"/rva":742976,"/size":68,"/vaddr":6443193920,"@id":"rpc_mgmt_stop_server_listening"}

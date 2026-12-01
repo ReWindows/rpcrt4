@@ -5,7 +5,7 @@
 {"/rva":677316,"/size":268,"/vaddr":6443128260,"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"}
 {"/rva":469984,"/size":0,"/vaddr":6442920928,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
 {"/rva":428732,"/size":32,"/vaddr":6442879676,"@id":"?RpcpShouldFreeHandle@@YAHKK@Z"}
-{"/rva":504512,"/size":0,"/vaddr":6442955456,"@id":"?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/rva":504480,"/size":0,"/vaddr":6442955424,"@id":"?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/procedure_size":256,"/rva":471072,"/size":256,"/vaddr":6442922016,"@id":"CCALL::SetDebugClientCallInformation"}
 {"/procedure_size":79,"/rva":507424,"/size":79,"/vaddr":6442958368,"@id":"DispatchToStubInCNoAvrf$filt$0"}
 {"/procedure_size":618,"/rva":137600,"/size":618,"/vaddr":6442588544,"@id":"EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>"}
@@ -13,7 +13,7 @@
 {"/procedure_size":33,"/rva":158640,"/size":33,"/vaddr":6442609584,"@id":"LRPC_SCALL::ReleaseCacheEntry"}
 {"/procedure_size":1733,"/rva":77584,"/size":1733,"/vaddr":6442528528,"@id":"NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT::Dispatch"}
 {"/rva":874800,"/size":1424,"/vaddr":6443325744,"@id":"Ndr64pFreeParams"}
-{"/rva":792848,"/size":320,"/vaddr":6443243792,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/rva":792864,"/size":320,"/vaddr":6443243808,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/procedure_size":239,"/rva":293440,"/size":239,"/vaddr":6442744384,"@id":"OSF_SCALL::FreeBuffer"}
 {"/procedure_size":490,"/rva":274956,"/size":490,"/vaddr":6442725900,"@id":"RPC_SERVER::CreateInterfaceGroup"}
 {"/rva":497760,"/size":32,"/vaddr":6442948704,"@id":"__imp_load_htons"}

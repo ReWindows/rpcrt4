@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":202336,"/size":61,"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438432,"/size":32,"@id":"I_RpcTransGetThreadEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430160,"/size":192,"@id":"McGenControlCallbackV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":724144,"/size":80,"@id":"RpcCancelThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724160,"/size":80,"@id":"RpcCancelThreadEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497536,"/size":32,"@id":"__imp_load_WSAGetLastError"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831523,"/size":34,"@id":"`NdrStubCall2Stack'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831539,"/size":34,"@id":"`NdrStubCall2Stack'::`1'::filt$0"}

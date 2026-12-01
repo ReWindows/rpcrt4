@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":813684,"/size":270,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813700,"/size":270,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":329504,"/size":56,"@id":"??_EOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326528,"/size":64,"@id":"?GetBindingHandleTimeout@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":728528,"/size":184,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":728544,"/size":184,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264016,"/size":48,"@id":"?IsNullUuid@RPC_UUID@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857436,"/size":36,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857452,"/size":36,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":446036,"/size":296,"@id":"?NdrpPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432520,"/size":168,"@id":"?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166992,"/size":64,"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":356576,"/size":217,"@id":"?RpcFreeBuffer@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398128,"/size":64,"@id":"NdrOleAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691792,"/size":80,"@id":"RpcServerUseProtseqIfW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691808,"/size":80,"@id":"RpcServerUseProtseqIfW"}

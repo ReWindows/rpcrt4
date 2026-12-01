@@ -1,9 +1,9 @@
 {"/rva":975392,"/size":0,"/vaddr":6443426336,"@id":"??_C@_0BK@BAMLPMAB@VerifierQueryRuntimeFlags?$AA@"}
-{"/rva":504528,"/size":0,"/vaddr":6442955472,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
-{"/rva":783696,"/size":32,"/vaddr":6443234640,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/rva":504512,"/size":0,"/vaddr":6442955456,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/rva":783712,"/size":32,"/vaddr":6443234656,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":257520,"/size":0,"/vaddr":6442708464,"@id":"?LrpcIoComplete@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_ALPC@@1@Z"}
 {"/rva":351264,"/size":0,"/vaddr":6442802208,"@id":"?LrpcTowerExplode@@YAJPEFAU_FLOOR_234@@PEAEKPEAPEAD22@Z"}
-{"/rva":858912,"/size":16,"/vaddr":6443309856,"@id":"?Ndr64TopLevelXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":858928,"/size":16,"/vaddr":6443309872,"@id":"?Ndr64TopLevelXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":400832,"/size":0,"/vaddr":6442851776,"@id":"?NdrComplexArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":108880,"/size":0,"/vaddr":6442559824,"@id":"?NdrpComputeConformance@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":385404,"/size":60,"/vaddr":6442836348,"@id":"?PostIdleChangeNotification@RPCP_INTERFACE_GROUP@@AEAAXXZ"}
@@ -18,7 +18,7 @@
 {"/procedure_size":292,"/rva":405040,"/size":292,"/vaddr":6442855984,"@id":"NdrpCheckClientTopLevelConformance"}
 {"/procedure_size":96,"/rva":332452,"/size":96,"/vaddr":6442783396,"@id":"OSF_CASSOCIATION::NotifyConnectionBindCompleted"}
 {"/procedure_size":688,"/rva":468488,"/size":688,"/vaddr":6442919432,"@id":"SECURITY_CONTEXT::InitializeFirstTime"}
-{"/rva":809340,"/size":228,"/vaddr":6443260284,"@id":"Template_zzjd"}
+{"/rva":809356,"/size":228,"/vaddr":6443260300,"@id":"Template_zzjd"}
 {"/procedure_size":73,"/rva":257952,"/size":73,"/vaddr":6442708896,"@id":"ThreadSelf"}
 {"/rva":954080,"/size":0,"/vaddr":6443405024,"@id":"__imp_GetTokenInformation"}
 {"/rva":1139064,"/size":0,"/vaddr":6443590008,"@id":"WS2_32_NULL_THUNK_DATA_DLA"}

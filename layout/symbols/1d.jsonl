@@ -4,7 +4,7 @@
 {"/rva":1081128,"/size":0,"/vaddr":6443532072,"@id":"?BTFNOverrideState@@3W4_BindTimeFeatureNegotiationOverride@@A"}
 {"/rva":281464,"/size":0,"/vaddr":6442732408,"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/rva":1081604,"/size":0,"/vaddr":6443532548,"@id":"?NMPCallsMade@@3KA"}
-{"/rva":862008,"/size":48,"/vaddr":6443312952,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
+{"/rva":862024,"/size":48,"/vaddr":6443312968,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
 {"/rva":1081656,"/size":0,"/vaddr":6443532600,"@id":"?RawRpcCallsReceived@@3KA"}
 {"/rva":304672,"/size":0,"/vaddr":6442755616,"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"}
 {"/procedure_size":106,"/rva":417364,"/size":106,"/vaddr":6442868308,"@id":"FixWireRepForDComVerGTE54"}
@@ -17,4 +17,4 @@
 {"/rva":503636,"/size":12,"/vaddr":6442954580,"@id":"__C_specific_handler"}
 {"/rva":954920,"/size":0,"/vaddr":6443405864,"@id":"__imp_NtAlpcQueryInformationMessage"}
 {"/rva":497056,"/size":32,"/vaddr":6442948000,"@id":"__imp_load_SspiFreeAuthIdentity"}
-{"/procedure_size":84,"/rva":831992,"/size":84,"/vaddr":6443282936,"@id":"`NdrStubCall2Stack'::`1'::fin$1"}
+{"/procedure_size":84,"/rva":832008,"/size":84,"/vaddr":6443282952,"@id":"`NdrStubCall2Stack'::`1'::fin$1"}
