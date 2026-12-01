@@ -1,4 +1,4 @@
-{"/rva":970544,"/size":0,"/vaddr":6443421488,"@id":"??_C@_1BE@FPBDCMAD@?$AAl?$AAs?$AAa?$AAs?$AAs?$AA?4?$AAe?$AAx?$AAe@"}
+{"/rva":970512,"/size":0,"/vaddr":6443421456,"@id":"??_C@_1BE@FPBDCMAD@?$AAl?$AAs?$AAa?$AAs?$AAs?$AA?4?$AAe?$AAx?$AAe@"}
 {"/rva":633600,"/size":0,"/vaddr":6443084544,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
 {"/rva":256560,"/size":56,"/vaddr":6442707504,"@id":"??_GLRPC_SCALL_BROKEN_FLOW@@UEAAPEAXI@Z"}
 {"/rva":1066336,"/size":0,"/vaddr":6443517280,"@id":"?CallbackEnvironment@RPC_THREAD_POOL@@0REAU_TP_CALLBACK_ENVIRON_V3@@EA"}
@@ -11,7 +11,6 @@
 {"/rva":379680,"/size":392,"/vaddr":6442830624,"@id":"?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z"}
 {"/rva":378216,"/size":144,"/vaddr":6442829160,"@id":"?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z"}
 {"/rva":625584,"/size":272,"/vaddr":6443076528,"@id":"?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ"}
-{"/rva":944936,"/size":0,"/vaddr":6443395880,"@id":"Feature_TestConfNum__private_requiresFeatures"}
 {"/rva":70320,"/size":192,"/vaddr":6442521264,"@id":"NdrSimpleStructMarshall"}
 {"/rva":375968,"/size":420,"/vaddr":6442826912,"@id":"RpcBindingCreateW"}
-{"/rva":954432,"/size":0,"/vaddr":6443405376,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}
+{"/rva":954400,"/size":0,"/vaddr":6443405344,"@id":"api-ms-win-core-synch-l1-2-0_NULL_THUNK_DATA"}

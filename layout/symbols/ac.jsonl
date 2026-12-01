@@ -1,5 +1,5 @@
-{"/rva":972872,"/size":0,"/vaddr":6443423816,"@id":"??_C@_0CA@FJJCAGNI@RegisterThreadForPauseInjection@"}
-{"/rva":971880,"/size":0,"/vaddr":6443422824,"@id":"??_C@_1BI@GNILJHHA@?$AAT?$AAr?$AAu?$AAs?$AAt?$AAR?$AAi?$AAd?$AAD?$AAl?$AAl@"}
+{"/rva":972840,"/size":0,"/vaddr":6443423784,"@id":"??_C@_0CA@FJJCAGNI@RegisterThreadForPauseInjection@"}
+{"/rva":971848,"/size":0,"/vaddr":6443422792,"@id":"??_C@_1BI@GNILJHHA@?$AAT?$AAr?$AAu?$AAs?$AAt?$AAR?$AAi?$AAd?$AAD?$AAl?$AAl@"}
 {"/rva":607512,"/size":104,"/vaddr":6443058456,"@id":"?BasePrepareForRetry@LRPC_BASE_BINDING_HANDLE@@QEAAJJPEAVLRPC_BIND_CCALL@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
 {"/rva":728296,"/size":104,"/vaddr":6443179240,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":762656,"/size":68,"/vaddr":6443213600,"@id":"?DoAuditCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
@@ -14,6 +14,6 @@
 {"/rva":640024,"/size":56,"/vaddr":6443090968,"@id":"?TakeOffQueue@QUEUE@@QEAAPEAXPEAI@Z"}
 {"/rva":667808,"/size":48,"/vaddr":6443118752,"@id":"RpcBindingSetAuthInfoA"}
 {"/rva":773440,"/size":400,"/vaddr":6443224384,"@id":"RpcServerUseProtseqIfExA"}
-{"/rva":954216,"/size":0,"/vaddr":6443405160,"@id":"__imp_RegQueryInfoKeyA"}
+{"/rva":954184,"/size":0,"/vaddr":6443405128,"@id":"__imp_RegQueryInfoKeyA"}
 {"/rva":866096,"/size":16,"/vaddr":6443317040,"@id":"_guard_dispatch_icall"}
 {"/procedure_size":32,"/rva":870243,"/size":32,"/vaddr":6443321187,"@id":"`NdrSystemHandleFree'::`1'::filt$0"}

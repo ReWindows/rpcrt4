@@ -13,5 +13,5 @@
 {"/rva":201636,"/size":2300,"/vaddr":6442652580,"@id":"?WS_OpenEx@@YAJPEAVWS_CLIENT_CONNECTION@@PEATWS_SOCKADDR@@IIIKHK@Z"}
 {"/rva":603456,"/size":88,"/vaddr":6443054400,"@id":"RpcErrorStartEnumeration"}
 {"/rva":400256,"/size":64,"/vaddr":6442851200,"@id":"RpcMgmtSetCancelTimeout"}
-{"/rva":1049252,"/size":0,"/vaddr":6443500196,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
+{"/rva":1049140,"/size":0,"/vaddr":6443500084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
 {"/rva":1110152,"/size":0,"/vaddr":6443561096,"@id":"__imp_SspiGetComputerNameForSPN"}

@@ -13,9 +13,9 @@
 {"/rva":697968,"/size":92,"/vaddr":6443148912,"@id":"NdrRpcSsEnableAllocate"}
 {"/rva":449968,"/size":112,"/vaddr":6442900912,"@id":"NdrStubForwardingFunction"}
 {"/rva":48080,"/size":32,"/vaddr":6442499024,"@id":"RpcRaiseException"}
-{"/rva":954648,"/size":0,"/vaddr":6443405592,"@id":"__imp_CreateTimerQueueTimer"}
-{"/rva":955096,"/size":0,"/vaddr":6443406040,"@id":"__imp_NtQueryVolumeInformationFile"}
-{"/rva":954424,"/size":0,"/vaddr":6443405368,"@id":"__imp_WaitOnAddress"}
-{"/rva":953928,"/size":0,"/vaddr":6443404872,"@id":"__imp_lstrlenA"}
+{"/rva":954616,"/size":0,"/vaddr":6443405560,"@id":"__imp_CreateTimerQueueTimer"}
+{"/rva":955064,"/size":0,"/vaddr":6443406008,"@id":"__imp_NtQueryVolumeInformationFile"}
+{"/rva":954392,"/size":0,"/vaddr":6443405336,"@id":"__imp_WaitOnAddress"}
+{"/rva":953896,"/size":0,"/vaddr":6443404840,"@id":"__imp_lstrlenA"}
 {"/procedure_size":57,"/rva":869504,"/size":57,"/vaddr":6443320448,"@id":"`Ndr64MesTypeDecode'::`1'::filt$0"}
 {"/rva":710740,"/size":348,"/vaddr":6443161684,"@id":"wil_details_GetCurrentFeatureEnabledState"}

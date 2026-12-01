@@ -10,7 +10,7 @@
 {"/rva":846432,"/size":16,"/vaddr":6443297376,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/procedure_size":52,"/rva":870455,"/size":52,"/vaddr":6443321399,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/rva":681616,"/size":192,"/vaddr":6443132560,"@id":"RpcServerRegisterAuthInfoA"}
-{"/rva":955848,"/size":0,"/vaddr":6443406792,"@id":"__imp_NtWriteFile"}
-{"/rva":955312,"/size":0,"/vaddr":6443406256,"@id":"__imp_RtlEnumerateGenericTableAvl"}
+{"/rva":955816,"/size":0,"/vaddr":6443406760,"@id":"__imp_NtWriteFile"}
+{"/rva":955280,"/size":0,"/vaddr":6443406224,"@id":"__imp_RtlEnumerateGenericTableAvl"}
 {"/rva":704912,"/size":18,"/vaddr":6443155856,"@id":"__imp_load_AuthzInitializeResourceManager"}
 {"/rva":710368,"/size":272,"/vaddr":6443161312,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

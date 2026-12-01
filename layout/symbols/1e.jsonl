@@ -1,5 +1,5 @@
-{"/rva":967784,"/size":0,"/vaddr":6443418728,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension@"}
-{"/rva":965696,"/size":0,"/vaddr":6443416640,"@id":"??_C@_1BK@NHINDGCD@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_?$AAi?$AAp?$AA_?$AAu?$AAd?$AAp@"}
+{"/rva":967752,"/size":0,"/vaddr":6443418696,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension@"}
+{"/rva":965664,"/size":0,"/vaddr":6443416608,"@id":"??_C@_1BK@NHINDGCD@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_?$AAi?$AAp?$AA_?$AAu?$AAd?$AAp@"}
 {"/rva":549316,"/size":268,"/vaddr":6443000260,"@id":"?AddReference@ServerContextHandle@@QEAAXXZ"}
 {"/rva":780544,"/size":48,"/vaddr":6443231488,"@id":"?CanSendThisBuffer@LRPC_PIPE_SENDER@@MEAAHK@Z"}
 {"/rva":384780,"/size":1428,"/vaddr":6442835724,"@id":"?ConvertFromString@RPC_UUID@@QEAAHPEAG@Z"}
@@ -20,10 +20,10 @@
 {"/rva":1065944,"/size":0,"/vaddr":6443516888,"@id":"?gFwRtIfDictSourceType@@3W4FwRtIfDictSourceType@@A"}
 {"/rva":654128,"/size":16,"/vaddr":6443105072,"@id":"I_RpcTransConnectionFreePacket"}
 {"/rva":439888,"/size":96,"/vaddr":6442890832,"@id":"NdrDllCanUnloadNow"}
-{"/rva":977760,"/size":0,"/vaddr":6443428704,"@id":"RPC_EVENTLOG_NDR_MCCP_FAILURE"}
+{"/rva":977728,"/size":0,"/vaddr":6443428672,"@id":"RPC_EVENTLOG_NDR_MCCP_FAILURE"}
 {"/rva":397760,"/size":128,"/vaddr":6442848704,"@id":"RpcBindingBind"}
-{"/rva":954592,"/size":0,"/vaddr":6443405536,"@id":"__imp_CreateThreadpoolTimer"}
-{"/rva":953544,"/size":0,"/vaddr":6443404488,"@id":"__imp_DelayLoadFailureHook"}
+{"/rva":954560,"/size":0,"/vaddr":6443405504,"@id":"__imp_CreateThreadpoolTimer"}
+{"/rva":953512,"/size":0,"/vaddr":6443404456,"@id":"__imp_DelayLoadFailureHook"}
 {"/procedure_size":70,"/rva":870568,"/size":70,"/vaddr":6443321512,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1"}
 {"/rva":709608,"/size":388,"/vaddr":6443160552,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
-{"/rva":953712,"/size":0,"/vaddr":6443404656,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}
+{"/rva":953680,"/size":0,"/vaddr":6443404624,"@id":"api-ms-win-core-heap-l2-1-0_NULL_THUNK_DATA"}

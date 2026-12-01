@@ -5,7 +5,6 @@
 {"/rva":603800,"/size":40,"/vaddr":6443054744,"@id":"?RpcpShouldFreeHandle@@YAHKK@Z"}
 {"/rva":713392,"/size":0,"/vaddr":6443164336,"@id":"?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/procedure_size":67,"/rva":870094,"/size":67,"/vaddr":6443321038,"@id":"DispatchToStubInCNoAvrf$filt$0"}
-{"/rva":1025752,"/size":0,"/vaddr":6443476696,"@id":"Feature_Standalone_25_01_NonSec__private_descriptor"}
 {"/rva":878848,"/size":2144,"/vaddr":6443329792,"@id":"Ndr64pFreeParams"}
 {"/rva":807456,"/size":288,"/vaddr":6443258400,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/rva":704382,"/size":18,"/vaddr":6443155326,"@id":"__imp_load_htons"}

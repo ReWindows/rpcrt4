@@ -1,6 +1,6 @@
 {"/rva":130408,"/size":92,"/vaddr":6442581352,"@id":"??0CSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
-{"/rva":964752,"/size":0,"/vaddr":6443415696,"@id":"??_C@_0L@PBIADCOK@MaxRpcSize@"}
-{"/rva":978080,"/size":0,"/vaddr":6443429024,"@id":"??_C@_1CI@DMDKHNIO@?$AAA?$AAl?$AAg?$AAo?$AAr?$AAi?$AAt?$AAh?$AAm?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa@"}
+{"/rva":964720,"/size":0,"/vaddr":6443415664,"@id":"??_C@_0L@PBIADCOK@MaxRpcSize@"}
+{"/rva":978048,"/size":0,"/vaddr":6443428992,"@id":"??_C@_1CI@DMDKHNIO@?$AAA?$AAl?$AAg?$AAo?$AAr?$AAi?$AAt?$AAh?$AAm?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa@"}
 {"/rva":1065456,"/size":0,"/vaddr":6443516400,"@id":"?AssocDictMutex@@3PEAVMUTEX@@EA"}
 {"/rva":757824,"/size":48,"/vaddr":6443208768,"@id":"?CancelExAPCRoutine@@YAX_K@Z"}
 {"/rva":345888,"/size":768,"/vaddr":6442796832,"@id":"?Free@BCACHE@@QEAAXPEAX@Z"}
@@ -10,14 +10,14 @@
 {"/rva":370856,"/size":824,"/vaddr":6442821800,"@id":"?ResolveEndpoint@EP_LOOKUP_DATA@@QEAAJPEAG00IKKPEAVRPC_HTTP_RDR_DATA@@PEAPEAG@Z"}
 {"/rva":408720,"/size":100,"/vaddr":6442859664,"@id":"?TransSecondary@OSF_ADDRESS@@UEAAJPEAEI@Z"}
 {"/rva":496820,"/size":44,"/vaddr":6442947764,"@id":"?UnBlockNewCallsIfNecessary@OSF_SCALL@@QEAAXXZ"}
-{"/rva":966696,"/size":0,"/vaddr":6443417640,"@id":"ActivityTransfer"}
+{"/rva":966664,"/size":0,"/vaddr":6443417608,"@id":"ActivityTransfer"}
 {"/rva":724096,"/size":144,"/vaddr":6443175040,"@id":"DceErrorInqTextA"}
 {"/rva":439712,"/size":112,"/vaddr":6442890656,"@id":"IUnknown_QueryInterface_Proxy"}
 {"/rva":346656,"/size":48,"/vaddr":6442797600,"@id":"I_RpcBCacheAllocate"}
 {"/rva":820192,"/size":228,"/vaddr":6443271136,"@id":"McTemplateU0zzjd_EtwEventWriteTransfer"}
 {"/rva":724384,"/size":84,"/vaddr":6443175328,"@id":"RpcMgmtInqComTimeout"}
 {"/rva":1110512,"/size":0,"/vaddr":6443561456,"@id":"__imp_AuthzInitializeResourceManager"}
-{"/rva":955936,"/size":0,"/vaddr":6443406880,"@id":"__imp_atol"}
+{"/rva":955904,"/size":0,"/vaddr":6443406848,"@id":"__imp_atol"}
 {"/rva":703811,"/size":18,"/vaddr":6443154755,"@id":"__imp_load_SspiLocalFree"}
 {"/rva":704238,"/size":18,"/vaddr":6443155182,"@id":"__imp_load_setsockopt"}
-{"/rva":953760,"/size":0,"/vaddr":6443404704,"@id":"api-ms-win-core-interlocked-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":953728,"/size":0,"/vaddr":6443404672,"@id":"api-ms-win-core-interlocked-l1-1-0_NULL_THUNK_DATA"}

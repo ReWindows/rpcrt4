@@ -15,6 +15,6 @@
 {"/rva":833232,"/size":32,"/vaddr":6443284176,"@id":"RpcSmClientFree"}
 {"/rva":1062936,"/size":0,"/vaddr":6443513880,"@id":"__hmod__ext_ms_win_rpc_ssl_l1_1_0_dll"}
 {"/rva":1110256,"/size":0,"/vaddr":6443561200,"@id":"__imp_GetAddrInfoW"}
-{"/rva":955256,"/size":0,"/vaddr":6443406200,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
+{"/rva":955224,"/size":0,"/vaddr":6443406168,"@id":"__imp_RtlSubscribeWnfStateChangeNotification"}
 {"/rva":1110168,"/size":0,"/vaddr":6443561112,"@id":"__imp_SspiLocalFree"}
 {"/rva":1110248,"/size":0,"/vaddr":6443561192,"@id":"__imp_htonl"}

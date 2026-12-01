@@ -8,8 +8,8 @@
 {"/rva":738672,"/size":1508,"/vaddr":6443189616,"@id":"I_RpcGetPortAllocationData"}
 {"/rva":724960,"/size":0,"/vaddr":6443175904,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/rva":398400,"/size":112,"/vaddr":6442849344,"@id":"RpcEpResolveBinding"}
-{"/rva":979296,"/size":0,"/vaddr":6443430240,"@id":"SimpleTypeAlignment"}
-{"/rva":954824,"/size":0,"/vaddr":6443405768,"@id":"__imp_CheckTokenMembership"}
+{"/rva":979264,"/size":0,"/vaddr":6443430208,"@id":"SimpleTypeAlignment"}
+{"/rva":954792,"/size":0,"/vaddr":6443405736,"@id":"__imp_CheckTokenMembership"}
 {"/rva":705038,"/size":18,"/vaddr":6443155982,"@id":"__imp_load_AuthziInitializeAuditParams"}
-{"/rva":955136,"/size":0,"/vaddr":6443406080,"@id":"__imp_wcstol"}
+{"/rva":955104,"/size":0,"/vaddr":6443406048,"@id":"__imp_wcstol"}
 {"/rva":1110176,"/size":0,"/vaddr":6443561120,"@id":"SspiCli_NULL_THUNK_DATA_DLA"}

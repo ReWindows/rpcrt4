@@ -1,4 +1,4 @@
-{"/rva":966856,"/size":0,"/vaddr":6443417800,"@id":"??_C@_0BB@FFGPLLCP@DefaultAuthLevel@"}
+{"/rva":966824,"/size":0,"/vaddr":6443417768,"@id":"??_C@_0BB@FFGPLLCP@DefaultAuthLevel@"}
 {"/rva":305496,"/size":36,"/vaddr":6442756440,"@id":"?DeleteElement@HANDLE_TABLE@@QEAAXK@Z"}
 {"/rva":758688,"/size":80,"/vaddr":6443209632,"@id":"?DoesThisProcessCmdLineStartWithThisString@@YAHPEAG0@Z"}
 {"/rva":715216,"/size":12,"/vaddr":6443166160,"@id":"?LrpcServerHandleBrokenPipeMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_PIPE_MESSAGE@@@Z"}
@@ -12,13 +12,13 @@
 {"/rva":1066072,"/size":0,"/vaddr":6443517016,"@id":"?TcpTransInfo@@3PEAVTRANS_INFO@@EA"}
 {"/rva":642624,"/size":240,"/vaddr":6443093568,"@id":"?TransAsyncSend@OSF_SCONNECTION@@UEAAJPEAXI0@Z"}
 {"/rva":477856,"/size":48,"/vaddr":6442928800,"@id":"?Wait@SEMAPHORE_EVENT@@QEAAHJ@Z"}
-{"/rva":974940,"/size":0,"/vaddr":6443425884,"@id":"Feature_GatePerf_logged_traits"}
+{"/rva":974900,"/size":0,"/vaddr":6443425844,"@id":"Feature_GatePerf_logged_traits"}
 {"/rva":718608,"/size":64,"/vaddr":6443169552,"@id":"I_RpcGetDefaultSD"}
 {"/rva":717064,"/size":156,"/vaddr":6443168008,"@id":"McTemplateU0qqxx_EtwEventWriteTransfer"}
 {"/rva":832960,"/size":128,"/vaddr":6443283904,"@id":"NdrRpcSmClientFree"}
 {"/rva":568176,"/size":120,"/vaddr":6443019120,"@id":"NdrpSendReceive"}
-{"/rva":955440,"/size":0,"/vaddr":6443406384,"@id":"__imp_AlpcGetOutstandingCompletionListMessageCount"}
-{"/rva":953736,"/size":0,"/vaddr":6443404680,"@id":"__imp_InterlockedFlushSList"}
-{"/rva":953696,"/size":0,"/vaddr":6443404640,"@id":"__imp_LocalFree"}
-{"/rva":953936,"/size":0,"/vaddr":6443404880,"@id":"__imp_Sleep"}
+{"/rva":955408,"/size":0,"/vaddr":6443406352,"@id":"__imp_AlpcGetOutstandingCompletionListMessageCount"}
+{"/rva":953704,"/size":0,"/vaddr":6443404648,"@id":"__imp_InterlockedFlushSList"}
+{"/rva":953664,"/size":0,"/vaddr":6443404608,"@id":"__imp_LocalFree"}
+{"/rva":953904,"/size":0,"/vaddr":6443404848,"@id":"__imp_Sleep"}
 {"/rva":704580,"/size":139,"/vaddr":6443155524,"@id":"__imp_load_inet_ntoa"}

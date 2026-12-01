@@ -14,4 +14,4 @@
 {"/rva":304784,"/size":40,"/vaddr":6442755728,"@id":"FreeEEInfoChain"}
 {"/rva":420416,"/size":204,"/vaddr":6442871360,"@id":"I_RpcServerUseProtseq2W"}
 {"/rva":833840,"/size":112,"/vaddr":6443284784,"@id":"RpcSsSetClientAllocFree"}
-{"/rva":1026480,"/size":0,"/vaddr":6443477424,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
+{"/rva":1026368,"/size":0,"/vaddr":6443477312,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
