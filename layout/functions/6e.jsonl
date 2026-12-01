@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":863520,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863568,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30176,"/size":230,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8320,"/size":36,"@id":"?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":433232,"/size":64,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}

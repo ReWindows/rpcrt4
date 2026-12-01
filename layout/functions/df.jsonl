@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":112768,"/size":2297,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":880628,"/size":160,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":880676,"/size":160,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":917060,"/size":41,"@id":"?Ndr64ServerInitializePartial@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18000,"/size":69,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78552,"/size":259,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}

@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":37808,"/size":585,"@id":"?Ndr64ComplexArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":469008,"/size":32,"@id":"DefaultMgmtAuthorizationFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708704,"/size":160,"@id":"RpcImpersonateClientContainer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848064,"/size":144,"@id":"RpcSsAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848256,"/size":96,"@id":"RpcSsGetThreadHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848624,"/size":128,"@id":"RpcSsSwapClientAllocFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848112,"/size":144,"@id":"RpcSsAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848304,"/size":96,"@id":"RpcSsGetThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":848672,"/size":128,"@id":"RpcSsSwapClientAllocFree"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":126176,"/size":16,"@id":"?InquireProcNum@LRPC_SCALL@@UEAAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":510200,"/size":171,"@id":"?Ndr64pCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":443584,"/size":234,"@id":"?NdrConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838328,"/size":840,"@id":"?NdrSimpleTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838376,"/size":840,"@id":"?NdrSimpleTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@E@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406356,"/size":52,"@id":"?RpcpGetDefaultSecurityProviderInfo@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408232,"/size":83,"@id":"?Server2003NegotiateDisable@@YAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":910352,"/size":368,"@id":"Ndr64pServerMarshal"}

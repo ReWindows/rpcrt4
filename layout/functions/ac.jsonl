@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":31280,"/size":380,"@id":"?Ndr64ConformantStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449564,"/size":187,"@id":"?NdrpValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377208,"/size":167,"@id":"?ReserveSpaceForSecurityIfNecessary@OSF_CCALL@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805536,"/size":32,"@id":"?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805584,"/size":32,"@id":"?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389132,"/size":17,"@id":"?TakeOffQueue@QUEUE@@QEAAPEAXPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765664,"/size":48,"@id":"RpcBindingSetAuthInfoA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766624,"/size":400,"@id":"RpcServerUseProtseqIfExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765712,"/size":48,"@id":"RpcBindingSetAuthInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766672,"/size":400,"@id":"RpcServerUseProtseqIfExA"}

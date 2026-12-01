@@ -1,7 +1,7 @@
-{"/rva":810872,"/size":334,"/vaddr":6443261816,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":810920,"/size":334,"/vaddr":6443261864,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":522704,"/size":0,"/vaddr":6442973648,"@id":"?Cancel@CALL@@UEAAJPEAX@Z"}
 {"/rva":310400,"/size":0,"/vaddr":6442761344,"@id":"?CleanupPac@OSF_SCALL@@QEAAXXZ"}
-{"/rva":797824,"/size":208,"/vaddr":6443248768,"@id":"?FwRtUpdateIfDictCopy@@YAXXZ"}
+{"/rva":797872,"/size":208,"/vaddr":6443248816,"@id":"?FwRtUpdateIfDictCopy@@YAXXZ"}
 {"/rva":350960,"/size":88,"/vaddr":6442801904,"@id":"?GetAuthenticationService@BINDING_HANDLE@@QEAAKXZ"}
 {"/rva":522704,"/size":0,"/vaddr":6442973648,"@id":"?GetBindingOptions@SVR_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/rva":23344,"/size":0,"/vaddr":6442474288,"@id":"?GlobalMutexRequest@@YAXXZ"}
@@ -13,10 +13,10 @@
 {"/procedure_size":33,"/rva":523680,"/size":33,"/vaddr":6442974624,"@id":"NdrpClientUnMarshal$fin$0"}
 {"/procedure_size":1300,"/rva":504688,"/size":1300,"/vaddr":6442955632,"@id":"NdrpPointerUnmarshall"}
 {"/procedure_size":246,"/rva":300212,"/size":246,"/vaddr":6442751156,"@id":"OSF_SCALL::ProcessVerificationTrailer"}
-{"/rva":750608,"/size":80,"/vaddr":6443201552,"@id":"RpcServerYield"}
+{"/rva":750656,"/size":80,"/vaddr":6443201600,"@id":"RpcServerYield"}
 {"/rva":500920,"/size":240,"/vaddr":6442951864,"@id":"RpcpInitializeExtension"}
 {"/rva":507152,"/size":112,"/vaddr":6442958096,"@id":"UuidCompare"}
 {"/rva":917552,"/size":0,"/vaddr":6443368496,"@id":"__imp_UnhandledExceptionFilter"}
 {"/rva":918848,"/size":0,"/vaddr":6443369792,"@id":"__imp__itoa_s"}
 {"/procedure_size":37,"/rva":523237,"/size":37,"/vaddr":6442974181,"@id":"`Ndr64pGetAllocateAllNodesContext'::`1'::fin$0"}
-{"/procedure_size":29,"/rva":852027,"/size":29,"/vaddr":6443302971,"@id":"`NdrPipeAlloc'::`1'::filt$0"}
+{"/procedure_size":29,"/rva":852075,"/size":29,"/vaddr":6443303019,"@id":"`NdrPipeAlloc'::`1'::filt$0"}

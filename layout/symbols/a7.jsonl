@@ -6,7 +6,7 @@
 {"/rva":519792,"/size":0,"/vaddr":6442970736,"@id":"?EnsureNSLoaded@@YAXXZ"}
 {"/rva":370856,"/size":0,"/vaddr":6442821800,"@id":"?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/rva":696400,"/size":64,"/vaddr":6443147344,"@id":"?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":849856,"/size":64,"/vaddr":6443300800,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
+{"/rva":849904,"/size":64,"/vaddr":6443300848,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
 {"/rva":422172,"/size":0,"/vaddr":6442873116,"@id":"?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z"}
 {"/rva":101948,"/size":0,"/vaddr":6442552892,"@id":"?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/rva":30912,"/size":0,"/vaddr":6442481856,"@id":"?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -15,9 +15,9 @@
 {"/rva":1090720,"/size":0,"/vaddr":6443541664,"@id":"?g_SbTableEntry_RpcThreadPoolBranch_AeNamespace@@3U_SWITCHBRANCH_MODULE_TABLE_ENTRY@@A"}
 {"/rva":494384,"/size":20,"/vaddr":6442945328,"@id":"I_RpcInitNdrImports"}
 {"/procedure_size":331,"/rva":401872,"/size":331,"/vaddr":6442852816,"@id":"NMP_NewConnection"}
-{"/procedure_size":48,"/rva":821363,"/size":48,"/vaddr":6443272307,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
+{"/procedure_size":48,"/rva":821411,"/size":48,"/vaddr":6443272355,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
 {"/procedure_size":199,"/rva":14708,"/size":199,"/vaddr":6442465652,"@id":"OSF_BINDING_HANDLE::AddRecursiveEntry"}
 {"/procedure_size":61,"/rva":393340,"/size":61,"/vaddr":6442844284,"@id":"SECURITY_CONTEXT::UpdateAdditionalSpaceForSecurity"}
 {"/rva":919976,"/size":0,"/vaddr":6443370920,"@id":"__imp_RtlAnsiStringToUnicodeString"}
 {"/rva":919040,"/size":0,"/vaddr":6443369984,"@id":"__imp_RtlLookupElementGenericTableAvl"}
-{"/procedure_size":70,"/rva":727969,"/size":70,"/vaddr":6443178913,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}
+{"/procedure_size":70,"/rva":728001,"/size":70,"/vaddr":6443178945,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}

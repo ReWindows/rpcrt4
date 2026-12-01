@@ -5,11 +5,11 @@
 {"/rva":281572,"/size":0,"/vaddr":6442732516,"@id":"?NMP_AbortHelper@@YAJPEAXH@Z"}
 {"/rva":42640,"/size":0,"/vaddr":6442493584,"@id":"?Ndr64CalculateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR64_EXPR_OPERATOR@@PEAPEBX@Z"}
 {"/rva":263800,"/size":332,"/vaddr":6442714744,"@id":"?Ndr64pEnquePointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":731548,"/size":672,"/vaddr":6443182492,"@id":"?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
+{"/rva":731580,"/size":672,"/vaddr":6443182524,"@id":"?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
 {"/rva":87868,"/size":0,"/vaddr":6442538812,"@id":"?SetThreadPoolCallbackInstance@THREAD@@QEAAXPEAU_TP_CALLBACK_INSTANCE@@@Z"}
 {"/rva":84272,"/size":500,"/vaddr":6442535216,"@id":"NDRSContextMarshall2"}
 {"/rva":259088,"/size":1240,"/vaddr":6442710032,"@id":"NdrComplexStructFree"}
-{"/rva":834176,"/size":254,"/vaddr":6443285120,"@id":"NdrXmitOrRepAsMemorySize"}
-{"/procedure_size":210,"/rva":846464,"/size":210,"/vaddr":6443297408,"@id":"NdrpDisableAllocate"}
+{"/rva":834224,"/size":254,"/vaddr":6443285168,"@id":"NdrXmitOrRepAsMemorySize"}
+{"/procedure_size":210,"/rva":846512,"/size":210,"/vaddr":6443297456,"@id":"NdrpDisableAllocate"}
 {"/rva":918376,"/size":0,"/vaddr":6443369320,"@id":"__imp_GlobalMemoryStatusEx"}
 {"/rva":919488,"/size":0,"/vaddr":6443370432,"@id":"__imp_NtAlpcAcceptConnectPort"}

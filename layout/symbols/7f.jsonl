@@ -6,10 +6,10 @@
 {"/rva":299308,"/size":84,"/vaddr":6442750252,"@id":"?FindSecurityContext@OSF_SCONNECTION@@QEAAPEAVSSECURITY_CONTEXT@@KKK@Z"}
 {"/rva":496796,"/size":0,"/vaddr":6442947740,"@id":"?IsSecureClient@@YAJPEAX@Z"}
 {"/rva":169464,"/size":0,"/vaddr":6442620408,"@id":"?IssueNotificationMain@CALL@@IEAAXW4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@W4_RPC_ASYNC_EVENT@@@Z"}
-{"/rva":813200,"/size":112,"/vaddr":6443264144,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":813248,"/size":112,"/vaddr":6443264192,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":267736,"/size":0,"/vaddr":6442718680,"@id":"?NdrpUnionMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
 {"/rva":517504,"/size":0,"/vaddr":6442968448,"@id":"?PnpNotify@RPC_ADDRESS@@UEAAXXZ"}
-{"/rva":734220,"/size":176,"/vaddr":6443185164,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
+{"/rva":734252,"/size":176,"/vaddr":6443185196,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
 {"/procedure_size":121,"/rva":408012,"/size":121,"/vaddr":6442858956,"@id":"DLL::DLL"}
 {"/rva":932480,"/size":0,"/vaddr":6443383424,"@id":"Microsoft_Windows_Networking_CorrelationId"}
 {"/procedure_size":80,"/rva":912028,"/size":80,"/vaddr":6443362972,"@id":"Ndr64pCleanupServerContextHandles"}

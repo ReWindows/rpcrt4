@@ -1,9 +1,9 @@
 {"/rva":343708,"/size":156,"/vaddr":6442794652,"@id":"??1RPC_ADDRESS@@UEAA@XZ"}
 {"/rva":982224,"/size":0,"/vaddr":6443433168,"@id":"??_C@_1EA@GDFDKEGN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs?$AAe?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAP?$AAa?$AAu?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":753936,"/size":328,"/vaddr":6443204880,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
+{"/rva":753984,"/size":328,"/vaddr":6443204928,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
 {"/rva":109368,"/size":296,"/vaddr":6442560312,"@id":"?GarbageCollectionNeeded@@YAHHK@Z"}
-{"/rva":862384,"/size":48,"/vaddr":6443313328,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
-{"/rva":852368,"/size":664,"/vaddr":6443303312,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
+{"/rva":862432,"/size":48,"/vaddr":6443313376,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
+{"/rva":852416,"/size":664,"/vaddr":6443303360,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
 {"/rva":211460,"/size":0,"/vaddr":6442662404,"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"}
 {"/rva":395364,"/size":84,"/vaddr":6442846308,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
 {"/rva":522688,"/size":0,"/vaddr":6442973632,"@id":"?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
@@ -14,7 +14,7 @@
 {"/procedure_size":684,"/rva":368752,"/size":684,"/vaddr":6442819696,"@id":"OSF_CASSOCIATION::LookForExistingConnection"}
 {"/procedure_size":396,"/rva":299808,"/size":396,"/vaddr":6442750752,"@id":"OSF_SCALL::DoSecurityCallbackAndAccessCheck"}
 {"/rva":493232,"/size":316,"/vaddr":6442944176,"@id":"RpcGetAuthorizationContextForClient"}
-{"/rva":809184,"/size":128,"/vaddr":6443260128,"@id":"RpcSsContextLockShared"}
+{"/rva":809232,"/size":128,"/vaddr":6443260176,"@id":"RpcSsContextLockShared"}
 {"/procedure_size":118,"/rva":87996,"/size":118,"/vaddr":6442538940,"@id":"THREAD::AttemptConvertToLongRunning"}
 {"/rva":1151440,"/size":0,"/vaddr":6443602384,"@id":"__imp_AuthziInitializeAuditEvent"}
 {"/rva":919264,"/size":0,"/vaddr":6443370208,"@id":"__imp_RtlInitializeSRWLock"}

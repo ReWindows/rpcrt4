@@ -8,9 +8,9 @@
 {"/rva":318480,"/size":0,"/vaddr":6442769424,"@id":"?DoSyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
 {"/rva":522704,"/size":0,"/vaddr":6442973648,"@id":"?IsLargeBufferInGetBuffer@LRPC_CCALLBACK@@UEAAHXZ"}
 {"/rva":34512,"/size":2288,"/vaddr":6442485456,"@id":"?Ndr64pPointerLayoutUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE2@Z"}
-{"/rva":839360,"/size":272,"/vaddr":6443290304,"@id":"?NdrUserMarshalConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":839408,"/size":272,"/vaddr":6443290352,"@id":"?NdrUserMarshalConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":196544,"/size":112,"/vaddr":6442647488,"@id":"?NdrpSimpleTypeHyperMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/rva":781008,"/size":120,"/vaddr":6443231952,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/rva":781056,"/size":120,"/vaddr":6443232000,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/rva":342540,"/size":68,"/vaddr":6442793484,"@id":"?RpcpPurgeEEInfo@@YAXXZ"}
 {"/rva":945296,"/size":0,"/vaddr":6443396240,"@id":"?VarianceDescIncrements@?1??GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z@4QBEB"}
 {"/procedure_size":116,"/rva":190052,"/size":116,"/vaddr":6442640996,"@id":"LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE"}
@@ -18,7 +18,7 @@
 {"/procedure_size":76,"/rva":475904,"/size":76,"/vaddr":6442926848,"@id":"NdrSystemHandleMarshall"}
 {"/procedure_size":38,"/rva":76972,"/size":38,"/vaddr":6442527916,"@id":"NdrpCheckBound"}
 {"/rva":989640,"/size":0,"/vaddr":6443440584,"@id":"RPC_EVENTLOG_NDR_CONSTANT_IID_FAILURE"}
-{"/procedure_size":52,"/rva":763886,"/size":52,"/vaddr":6443214830,"@id":"RpcErrorSaveErrorInfo$filt$0"}
+{"/procedure_size":52,"/rva":763934,"/size":52,"/vaddr":6443214878,"@id":"RpcErrorSaveErrorInfo$filt$0"}
 {"/rva":456348,"/size":76,"/vaddr":6442907292,"@id":"RpcpRaiseException"}
 {"/rva":1078432,"/size":0,"/vaddr":6443529376,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-2-0"}
 {"/rva":1078512,"/size":0,"/vaddr":6443529456,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}

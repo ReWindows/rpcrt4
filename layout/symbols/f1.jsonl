@@ -5,7 +5,7 @@
 {"/rva":398284,"/size":0,"/vaddr":6442849228,"@id":"?NMP_IsLocalAlias@@YAHQEAG@Z"}
 {"/rva":197008,"/size":96,"/vaddr":6442647952,"@id":"?Ndr64pRangeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":267328,"/size":0,"/vaddr":6442718272,"@id":"?NdrpConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":781128,"/size":504,"/vaddr":6443232072,"@id":"?PullData@LRPC_PIPE_RECEIVER@@QEAAJKPEAKPEAPEAX0PEAHPEAU_LIST_ENTRY@@@Z"}
+{"/rva":781176,"/size":504,"/vaddr":6443232120,"@id":"?PullData@LRPC_PIPE_RECEIVER@@QEAAJKPEAKPEAPEAX0PEAHPEAU_LIST_ENTRY@@@Z"}
 {"/procedure_size":52,"/rva":526778,"/size":52,"/vaddr":6442977722,"@id":"I_RpcSystemFunction001$filt$1"}
 {"/procedure_size":180,"/rva":25312,"/size":180,"/vaddr":6442476256,"@id":"Ndr64ConformantStringComputeConformanceSetup"}
 {"/rva":917856,"/size":0,"/vaddr":6443368800,"@id":"__imp_UnmapViewOfFile"}

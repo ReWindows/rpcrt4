@@ -7,7 +7,7 @@
 {"/rva":60176,"/size":2624,"/vaddr":6442511120,"@id":"?Ndr64TopLevelPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":211600,"/size":0,"/vaddr":6442662544,"@id":"?Ndr64pRangedCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
 {"/rva":504464,"/size":0,"/vaddr":6442955408,"@id":"?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/rva":864000,"/size":20,"/vaddr":6443314944,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":864048,"/size":20,"/vaddr":6443314992,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":396432,"/size":44,"/vaddr":6442847376,"@id":"?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ"}
 {"/rva":297160,"/size":0,"/vaddr":6442748104,"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z"}
 {"/procedure_size":482,"/rva":349952,"/size":482,"/vaddr":6442800896,"@id":"BINDING_HANDLE::~BINDING_HANDLE"}

@@ -17,7 +17,7 @@
 {"/procedure_size":717,"/rva":373044,"/size":717,"/vaddr":6442823988,"@id":"OSF_CCALL::SendNextFragment"}
 {"/procedure_size":91,"/rva":498984,"/size":91,"/vaddr":6442949928,"@id":"OsfCreateRpcAddress"}
 {"/rva":932464,"/size":0,"/vaddr":6443383408,"@id":"RpcEtwGuid"}
-{"/rva":784208,"/size":176,"/vaddr":6443235152,"@id":"Template_jjqqqb"}
+{"/rva":784256,"/size":176,"/vaddr":6443235200,"@id":"Template_jjqqqb"}
 {"/rva":521456,"/size":36,"/vaddr":6442972400,"@id":"__GSHandlerCheck"}
 {"/rva":919904,"/size":0,"/vaddr":6443370848,"@id":"__imp_NtOpenThreadToken"}
 {"/rva":1151200,"/size":0,"/vaddr":6443602144,"@id":"__imp_inet_ntoa"}
