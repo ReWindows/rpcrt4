@@ -2,11 +2,11 @@
 {"/rva":31516,"/size":84,"/vaddr":6442482460,"@id":"?EndpointToPortNumber@@YAJPEAGAEAG@Z"}
 {"/rva":184876,"/size":0,"/vaddr":6442635820,"@id":"?FindSecurityPackage@@YAJKKPEAI0@Z"}
 {"/rva":479056,"/size":0,"/vaddr":6442930000,"@id":"?FixWireRepForDComVerGTE54@@YAKPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":794224,"/size":32,"/vaddr":6443245168,"@id":"?FwRtSyncInterfaceFiltering@@YAXXZ"}
-{"/rva":522784,"/size":16,"/vaddr":6442973728,"@id":"?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"}
+{"/rva":794208,"/size":32,"/vaddr":6443245152,"@id":"?FwRtSyncInterfaceFiltering@@YAXXZ"}
+{"/rva":523408,"/size":16,"/vaddr":6442974352,"@id":"?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z"}
 {"/rva":192368,"/size":0,"/vaddr":6442643312,"@id":"?NMP_ServerAbortListen@@YAXPEAX@Z"}
-{"/rva":860156,"/size":88,"/vaddr":6443311100,"@id":"?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":769088,"/size":396,"/vaddr":6443220032,"@id":"?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"}
+{"/rva":860140,"/size":88,"/vaddr":6443311084,"@id":"?NdrOiMarshallHandle@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":769072,"/size":396,"/vaddr":6443220016,"@id":"?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ"}
 {"/rva":15048,"/size":0,"/vaddr":6442465992,"@id":"?RemoveRecursiveCall@OSF_BINDING_HANDLE@@QEAAXPEAVOSF_CCALL@@@Z"}
 {"/rva":275572,"/size":84,"/vaddr":6442726516,"@id":"?RpcpAlpcInitializeMessageAttribute@@YAJKPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@_KPEA_K@Z"}
 {"/rva":258168,"/size":56,"/vaddr":6442709112,"@id":"?StoreOrFreeSpareWaiter@SWMRLock@@AEAAXPEAPEAVSWMRWaiter@@PEAV2@@Z"}
@@ -27,4 +27,4 @@
 {"/rva":918280,"/size":0,"/vaddr":6443369224,"@id":"__imp_WaitForSingleObject"}
 {"/procedure_size":94,"/rva":525552,"/size":94,"/vaddr":6442976496,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/procedure_size":92,"/rva":912166,"/size":92,"/vaddr":6443363110,"@id":"`Ndr64pCompleteAsyncClientCall'::`1'::filt$0"}
-{"/procedure_size":328,"/rva":847151,"/size":328,"/vaddr":6443298095,"@id":"`NdrStubCall2Heap'::`1'::fin$4"}
+{"/procedure_size":328,"/rva":847135,"/size":328,"/vaddr":6443298079,"@id":"`NdrStubCall2Heap'::`1'::fin$4"}

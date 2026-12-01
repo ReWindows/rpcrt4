@@ -10,7 +10,7 @@
 {"/rva":60960,"/size":0,"/vaddr":6442511904,"@id":"?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":522928,"/size":32,"/vaddr":6442973872,"@id":"?InquireIfUuid@OSF_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/rva":353264,"/size":40,"/vaddr":6442804208,"@id":"?IsNamedPipeTransport@DCE_BINDING@@QEAAHXZ"}
-{"/rva":776272,"/size":128,"/vaddr":6443227216,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
+{"/rva":776256,"/size":128,"/vaddr":6443227200,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
 {"/rva":518112,"/size":0,"/vaddr":6442969056,"@id":"?Ndr64VaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":355696,"/size":0,"/vaddr":6442806640,"@id":"?ObjectUuidCompose@DCE_BINDING@@QEAAPEAGPEAJ@Z"}
 {"/rva":1089824,"/size":0,"/vaddr":6443540768,"@id":"?PacketSizes@@3PAIA"}

@@ -1,7 +1,7 @@
 {"/rva":930952,"/size":0,"/vaddr":6443381896,"@id":"??_7LRPC_SCALL@@6B@"}
 {"/rva":935784,"/size":0,"/vaddr":6443386728,"@id":"??_7LRPC_S_IN_PIPE@@6B@"}
 {"/rva":928880,"/size":0,"/vaddr":6443379824,"@id":"??_C@_1CE@IMMKOAPG@?$AA?2?$AAR?$AAP?$AAC?$AA?5?$AAC?$AAo?$AAn?$AAt?$AAr?$AAo?$AAl?$AA?2?$AAD?$AAS?$AAE?$AAC?$AA?$AA@"}
-{"/rva":522672,"/size":0,"/vaddr":6442973616,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
+{"/rva":522688,"/size":0,"/vaddr":6442973632,"@id":"?AbortAsyncCall@MESSAGE_OBJECT@@UEAAJK@Z"}
 {"/rva":280560,"/size":2652,"/vaddr":6442731504,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
 {"/rva":881780,"/size":160,"/vaddr":6443332724,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
 {"/rva":1093316,"/size":0,"/vaddr":6443544260,"@id":"?LoadedProviders@@3KA"}

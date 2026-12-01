@@ -18,7 +18,7 @@
 {"/rva":1093340,"/size":0,"/vaddr":6443544284,"@id":"?g_NotifyRt@@3JA"}
 {"/rva":491120,"/size":176,"/vaddr":6442942064,"@id":"I_RpcServerUseProtseqEp2W"}
 {"/rva":420688,"/size":816,"/vaddr":6442871632,"@id":"NdrConformantStructUnmarshall"}
-{"/rva":843952,"/size":112,"/vaddr":6443294896,"@id":"NdrRpcSmClientAllocate"}
+{"/rva":843936,"/size":112,"/vaddr":6443294880,"@id":"NdrRpcSmClientAllocate"}
 {"/procedure_size":174,"/rva":17232,"/size":174,"/vaddr":6442468176,"@id":"OSF_CCONNECTION::TransReceive"}
 {"/rva":500384,"/size":88,"/vaddr":6442951328,"@id":"RpcServerListen"}
 {"/rva":469256,"/size":56,"/vaddr":6442920200,"@id":"RpcpfAttachListToEmptyHead"}

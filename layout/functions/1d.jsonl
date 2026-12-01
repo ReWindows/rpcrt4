@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":133488,"/size":297,"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":522052,"/size":12,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515664,"/size":32,"@id":"__imp_load_SspiFreeAuthIdentity"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849979,"/size":86,"@id":"`NdrStubCall2Stack'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849963,"/size":86,"@id":"`NdrStubCall2Stack'::`1'::fin$1"}

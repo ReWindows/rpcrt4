@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":159836,"/size":496,"@id":"?CreateInterfaceGroup@RPC_SERVER@@QEAAJPEAURPC_INTERFACE_TEMPLATEW@@KPEAURPC_ENDPOINT_TEMPLATEW@@KKP6AXPEAX2K@Z2PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270128,"/size":108,"@id":"?FreeAllCausalFlows@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":102888,"/size":41,"@id":"?IncrementCount@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523024,"/size":16,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523040,"/size":16,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":114688,"/size":84,"@id":"?NMP_Initialize@@YAJPEAXPEAG1H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":878384,"/size":528,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235536,"/size":226,"@id":"?Ndr64ConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852880,"/size":171,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852864,"/size":171,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":179848,"/size":214,"@id":"?OsfDeleteIdleConnections@OSF_CCONNECTION@@SAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25652,"/size":92,"@id":"?RPC_WSAStartup@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16420,"/size":433,"@id":"?SendRequestOrResponse@OSF_SCALL@@QEAAJPEAU_RPC_MESSAGE@@E@Z"}
@@ -15,7 +15,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":112512,"/size":28,"@id":"?TransSecondarySize@OSF_ADDRESS@@UEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481968,"/size":64,"@id":"CStdStubBuffer_Disconnect"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454688,"/size":144,"@id":"MesEncodeDynBufferHandleCreate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":818256,"/size":128,"@id":"Ndr64DcomAsyncClientCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":762176,"/size":240,"@id":"RpcBindingSetAuthInfoExA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844400,"/size":64,"@id":"RpcSmAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818240,"/size":128,"@id":"Ndr64DcomAsyncClientCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":762160,"/size":240,"@id":"RpcBindingSetAuthInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844384,"/size":64,"@id":"RpcSmAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514832,"/size":128,"@id":"__tailMerge_ext_ms_win_rpc_ssl_l1_1_0_dll"}

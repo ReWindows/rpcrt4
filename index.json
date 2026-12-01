@@ -143,6 +143,12 @@
       "first_windows": "10.0.10240.20162",
       "key": "1691550854-6C7BF71675E84230B8C0C23BFE650F9B-1",
       "sha256": "4f9c619556e0dceca52e5e95f1337362df4bdae3e84954587b415807f6059534"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.10240.20232",
+      "key": "1696537849-552D4C8387974A59A2703FC1219AD4AE-1",
+      "sha256": "86e1cc1246044bdb7380a2598cbd0cfc7e21c7174444a0f161ef09de0aedc6a9"
     }
   ],
   "format": 2,

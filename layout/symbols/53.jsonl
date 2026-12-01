@@ -3,7 +3,7 @@
 {"/rva":703936,"/size":112,"/vaddr":6443154880,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
 {"/rva":184316,"/size":0,"/vaddr":6442635260,"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/rva":329808,"/size":0,"/vaddr":6442780752,"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":851024,"/size":208,"/vaddr":6443301968,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":851008,"/size":208,"/vaddr":6443301952,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":144608,"/size":0,"/vaddr":6442595552,"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/rva":708740,"/size":60,"/vaddr":6443159684,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
 {"/rva":1093296,"/size":0,"/vaddr":6443544240,"@id":"?ObjectTable@@3PEAV?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@EA"}
@@ -15,7 +15,7 @@
 {"/rva":1092736,"/size":0,"/vaddr":6443543680,"@id":"Microsoft_Windows_Networking_ProviderId"}
 {"/procedure_size":183,"/rva":493964,"/size":183,"/vaddr":6442944908,"@id":"NMP_FlushPipe"}
 {"/procedure_size":14,"/rva":95492,"/size":14,"/vaddr":6442546436,"@id":"QUEUE::~QUEUE"}
-{"/rva":761072,"/size":816,"/vaddr":6443212016,"@id":"RpcBindingCreateA"}
+{"/rva":761056,"/size":816,"/vaddr":6443212000,"@id":"RpcBindingCreateA"}
 {"/rva":1078200,"/size":0,"/vaddr":6443529144,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-handle-l1-1-0"}
 {"/rva":919664,"/size":0,"/vaddr":6443370608,"@id":"__imp_NtQueryValueKey"}
 {"/rva":919872,"/size":0,"/vaddr":6443370816,"@id":"__imp_RtlUnicodeToMultiByteN"}

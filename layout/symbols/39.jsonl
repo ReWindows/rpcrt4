@@ -7,7 +7,7 @@
 {"/rva":306864,"/size":0,"/vaddr":6442757808,"@id":"?DoAsyncSend@LRPC_BASE_CCALL@@IEAAJH@Z"}
 {"/rva":328148,"/size":48,"/vaddr":6442779092,"@id":"?FreeCallbackData@LRPC_CCALL@@AEAAXXZ"}
 {"/rva":136900,"/size":0,"/vaddr":6442587844,"@id":"?GetServerPrincipalName@OSF_SCALL@@QEAAJKPEAPEAG@Z"}
-{"/rva":522672,"/size":0,"/vaddr":6442973616,"@id":"?ImpersonateClientContainer@SCALL@@UEAAJXZ"}
+{"/rva":522688,"/size":0,"/vaddr":6442973632,"@id":"?ImpersonateClientContainer@SCALL@@UEAAJXZ"}
 {"/rva":1093168,"/size":0,"/vaddr":6443544112,"@id":"?LrpcEmergencyMessage@@3PEAXEA"}
 {"/rva":1094464,"/size":0,"/vaddr":6443545408,"@id":"?MachineAccountLastFailureTickCount@@3KA"}
 {"/rva":195536,"/size":128,"/vaddr":6442646480,"@id":"?Ndr64SimpleStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
@@ -18,7 +18,7 @@
 {"/rva":495024,"/size":416,"/vaddr":6442945968,"@id":"I_RpcServerUseProtseq2A"}
 {"/procedure_size":115,"/rva":311668,"/size":115,"/vaddr":6442762612,"@id":"LRPC_BASE_CCALL::RemoveFromCausalFlowNotify"}
 {"/procedure_size":134,"/rva":269080,"/size":134,"/vaddr":6442720024,"@id":"LRPC_SASSOCIATION::AlpcSendWaitReceivePort"}
-{"/rva":808432,"/size":48,"/vaddr":6443259376,"@id":"NdrPartialIgnoreClientMarshall"}
+{"/rva":808416,"/size":48,"/vaddr":6443259360,"@id":"NdrPartialIgnoreClientMarshall"}
 {"/rva":518112,"/size":0,"/vaddr":6442969056,"@id":"NdrServerInitializeMarshall"}
-{"/rva":761888,"/size":64,"/vaddr":6443212832,"@id":"RpcBindingInqAuthInfoA"}
+{"/rva":761872,"/size":64,"/vaddr":6443212816,"@id":"RpcBindingInqAuthInfoA"}
 {"/rva":516560,"/size":32,"/vaddr":6442967504,"@id":"__imp_load_WSARecv"}

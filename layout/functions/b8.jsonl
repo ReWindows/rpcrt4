@@ -6,6 +6,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":50564,"/size":65,"@id":"?RpcpSystemHandleTypeSpecificWork@@YAJPEAPEAXW4_system_handle_t@@1W4LRPC_SYSTEM_HANDLE_MARSHAL_DIRECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481836,"/size":52,"@id":"?SanitizeErrorCodeFromServer@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":157156,"/size":309,"@id":"?UnregisterIf@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@IPEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735944,"/size":72,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735912,"/size":72,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186976,"/size":176,"@id":"RpcServerInqDefaultPrincNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515824,"/size":32,"@id":"__imp_load_SspiEncodeAuthIdentityAsStrings"}

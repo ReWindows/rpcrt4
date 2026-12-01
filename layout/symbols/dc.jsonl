@@ -3,11 +3,11 @@
 {"/rva":881940,"/size":184,"/vaddr":6443332884,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK_K@Z"}
 {"/rva":256732,"/size":0,"/vaddr":6442707676,"@id":"?ConvertToExclusive@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@@Z"}
 {"/rva":492020,"/size":0,"/vaddr":6442942964,"@id":"?DecrementPeriodicGarbageCollectItems@@YAXXZ"}
-{"/rva":787312,"/size":128,"/vaddr":6443238256,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
+{"/rva":787376,"/size":128,"/vaddr":6443238320,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
 {"/rva":318384,"/size":80,"/vaddr":6442769328,"@id":"?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
-{"/rva":864692,"/size":172,"/vaddr":6443315636,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z"}
+{"/rva":864676,"/size":172,"/vaddr":6443315620,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z"}
 {"/rva":700720,"/size":120,"/vaddr":6443151664,"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"}
-{"/rva":863728,"/size":16,"/vaddr":6443314672,"@id":"?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":865184,"/size":16,"/vaddr":6443316128,"@id":"?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":156216,"/size":0,"/vaddr":6442607160,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
 {"/rva":57616,"/size":144,"/vaddr":6442508560,"@id":"I_RpcBindingIsClientLocal"}
 {"/procedure_size":65,"/rva":499072,"/size":65,"/vaddr":6442950016,"@id":"ImplicitBindHandleMgr"}
@@ -15,7 +15,7 @@
 {"/procedure_size":142,"/rva":328336,"/size":142,"/vaddr":6442779280,"@id":"LRPC_CCALL::PrepareForCallbackIfNecessary"}
 {"/procedure_size":318,"/rva":189280,"/size":318,"/vaddr":6442640224,"@id":"NMP_CreateDisconnectPipe"}
 {"/procedure_size":108,"/rva":27104,"/size":108,"/vaddr":6442478048,"@id":"RPCP_INTERFACE_GROUP::EndActivity"}
-{"/rva":844544,"/size":48,"/vaddr":6443295488,"@id":"RpcSmEnableAllocate"}
+{"/rva":844528,"/size":48,"/vaddr":6443295472,"@id":"RpcSmEnableAllocate"}
 {"/procedure_size":210,"/rva":256732,"/size":210,"/vaddr":6442707676,"@id":"SWMRLock::ConvertToExclusive"}
 {"/rva":701764,"/size":172,"/vaddr":6443152708,"@id":"Template_ccxxx"}
 {"/procedure_size":252,"/rva":37136,"/size":252,"/vaddr":6442488080,"@id":"WS_SetSocketSendBuffersize"}

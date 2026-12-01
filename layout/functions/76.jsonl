@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":428048,"/size":567,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737072,"/size":64,"@id":"??_EOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737024,"/size":64,"@id":"??_EOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80056,"/size":508,"@id":"?ActuallyProcessPDU@OSF_CCALL@@AEAAJPEAUrpcconn_common@@IPEAU_RPC_MESSAGE@@HPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767552,"/size":416,"@id":"?ConvertAuthIdentity@@YAPEAU_SEC_WINNT_AUTH_IDENTITY_W@@PEAU_SEC_WINNT_AUTH_IDENTITY_A@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":755208,"/size":84,"@id":"?DuplicatePrivateString@@YAJPEAUtagEEAString@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767536,"/size":416,"@id":"?ConvertAuthIdentity@@YAPEAU_SEC_WINNT_AUTH_IDENTITY_W@@PEAU_SEC_WINNT_AUTH_IDENTITY_A@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":755192,"/size":84,"@id":"?DuplicatePrivateString@@YAJPEAUtagEEAString@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247660,"/size":197,"@id":"?FreeOldLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":137632,"/size":243,"@id":"?GetAuthorizationContext@OSF_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":145472,"/size":127,"@id":"?GetBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":448592,"/size":96,"@id":"?NdrSupplementUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508428,"/size":94,"@id":"?NdrpWritePicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@PEAE_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":359232,"/size":835,"@id":"?NegotiateTransferSyntax@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":744096,"/size":68,"@id":"?SendFault@OSF_SCALL@@QEAAXJH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810096,"/size":48,"@id":"?ULongMult@@YAJKKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":744048,"/size":68,"@id":"?SendFault@OSF_SCALL@@QEAAXJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810080,"/size":48,"@id":"?ULongMult@@YAJKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37440,"/size":94,"@id":"?WS_Close@@YAJPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14208,"/size":464,"@id":"I_RpcBindingCreateNP"}
