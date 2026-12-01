@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":230208,"/size":2070,"@id":"?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849980,"/size":160,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":100384,"/size":67,"@id":"?Ndr64VaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":43772,"/size":278,"@id":"?Ndr64pPointerLayoutMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":124252,"/size":1104,"@id":"?ProcessBindAckOrNak@OSF_CASSOCIATION@@AEAAJPEAUrpcconn_common@@IPEAVOSF_CCONNECTION@@PEAVOSF_CCALL@@PEAPEAVOSF_BINDING@@PEAW4FAILURE_COUNT_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":132872,"/size":137,"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136620,"/size":71,"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":619648,"/size":112,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10852,"/size":77,"@id":"NdrAsyncServerCall$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81920,"/size":64,"@id":"NdrpProxySendReceive"}

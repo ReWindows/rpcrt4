@@ -1,0 +1,14 @@
+{"@id":"??0?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["??0?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z","NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>::NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>"]}
+{"@id":"??1NORMALIZATION_SID_IO@@UEAA@XZ","symbol_ids":["??1NORMALIZATION_SID_IO@@UEAA@XZ"]}
+{"@id":"?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ","symbol_ids":["?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ","LRPC_CASSOCIATION::AlpcCreateReservedMessage"]}
+{"@id":"?DispatchToStubWithObject@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@PEAVRPC_UUID@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z","symbol_ids":["?DispatchToStubWithObject@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@PEAVRPC_UUID@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z","RPC_INTERFACE::DispatchToStubWithObject"]}
+{"@id":"?EncryptAuthIdentity@@YAJPEAX@Z","symbol_ids":["?EncryptAuthIdentity@@YAJPEAX@Z"]}
+{"@id":"?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z","symbol_ids":["?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"]}
+{"@id":"?InitOutPipeData@LRPC_SCALL@@AEAAJXZ","symbol_ids":["?InitOutPipeData@LRPC_SCALL@@AEAAJXZ"]}
+{"@id":"?KillPipe@LRPC_SERVER_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z","symbol_ids":["?KillPipe@LRPC_SERVER_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"]}
+{"@id":"?MapProtseq@@YAHPEBG@Z","symbol_ids":["?MapProtseq@@YAHPEBG@Z","MapProtseq"]}
+{"@id":"?NdrFullPointerFree@@YAHPEAU_FULL_PTR_XLAT_TABLES@@PEAX@Z","symbol_ids":["?NdrFullPointerFree@@YAHPEAU_FULL_PTR_XLAT_TABLES@@PEAX@Z","NdrFullPointerFree"]}
+{"@id":"?NdrpConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z","symbol_ids":["?NdrpConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z","NdrpConformantArrayUnmarshall"]}
+{"@id":"?SendNextFragment@OSF_CCALL@@AEAAJEHPEAPEAXPEAI@Z","symbol_ids":["?SendNextFragment@OSF_CCALL@@AEAAJEHPEAPEAXPEAI@Z","OSF_CCALL::SendNextFragment"]}
+{"@id":"EpAllocateLookupHandle","symbol_ids":["EpAllocateLookupHandle"]}
+{"@id":"NdrServerInitializePartial","symbol_ids":["NdrServerInitializePartial"]}

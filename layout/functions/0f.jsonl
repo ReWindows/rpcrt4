@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":728516,"/size":116,"@id":"?FreePipeChunk@LRPC_BASE_CCALL@@IEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377296,"/size":32,"@id":"?GetPresentationContext@LRPC_FAST_CCALL@@EEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":33552,"/size":451,"@id":"?NdrCalculateExpr@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_EXPR_OP_FORMAT@@PEAPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":239312,"/size":2850,"@id":"?NdrpComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":58728,"/size":506,"@id":"?NdrpLoadNdrOleExtension@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738092,"/size":52,"@id":"?UnLockIfDictIfNecessary@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410896,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661424,"/size":64,"@id":"I_RpcFreePipeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758240,"/size":64,"@id":"NdrInterfacePointerFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115376,"/size":32,"@id":"NdrTypeUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684352,"/size":64,"@id":"RpcServerUseProtseqEpExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411203,"/size":139,"@id":"__imp_load_LookupAccountSidLocalW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767516,"/size":53,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0"}

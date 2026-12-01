@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":727072,"/size":96,"@id":"?AsyncSend@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624768,"/size":352,"@id":"?CallFailed@OSF_CCALL@@AEAAXJHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":375680,"/size":32,"@id":"?Cancel@OSF_CCALL@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":47152,"/size":91,"@id":"?FreeWrapper@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":75520,"/size":32,"@id":"?GetSystemHandle@LRPC_SCALL@@UEAAJKEKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":600416,"/size":192,"@id":"?ImpersonateClient@LRPC_SASSOCIATION@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":670116,"/size":60,"@id":"?LinkToInterfaceIfNecessary@RPC_ADDRESS@@QEAAHPEAVMTMLinkSymmetric@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":143652,"/size":300,"@id":"?LrpcDeleteLingeringAssociations@LRPC_CASSOCIATION@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":14732,"/size":29,"@id":"?ThreadHandle@THREAD@@QEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":261744,"/size":992,"@id":"NdrpMemoryIncrement"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371344,"/size":44,"@id":"RpcServerInterfaceGroupClose"}
+{"/cfg_edges":[],"/instructions":[],"/rva":758753,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MRSHL_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

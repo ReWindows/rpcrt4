@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":707772,"/size":124,"@id":"?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815068,"/size":40,"@id":"?GenericHandleUnbind@@YAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":15760,"/size":489,"@id":"?GetBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348248,"/size":1665,"@id":"?InitializeRpcServer@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391860,"/size":136,"@id":"?InitializeServerSideCellHeap@CellHeap@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":296608,"/size":416,"@id":"?Ndr64ComplexArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688656,"/size":32,"@id":"DefaultMgmtAuthorizationFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":611216,"/size":288,"@id":"RpcImpersonateClientContainer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802368,"/size":160,"@id":"RpcSsAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802576,"/size":112,"@id":"RpcSsGetThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803024,"/size":128,"@id":"RpcSsSwapClientAllocFree"}

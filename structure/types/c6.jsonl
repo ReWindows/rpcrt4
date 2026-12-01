@@ -1,0 +1,1 @@
+{"@id":"LRPC_SCALL_BROKEN_FLOW","confidence":"certain","evidence_symbol":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_SCALL_BROKEN_FLOW","size":656,"source":"pe-allocation-vftable-dataflow"}

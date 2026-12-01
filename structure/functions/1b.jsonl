@@ -1,0 +1,10 @@
+{"@id":"?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z","symbol_ids":["?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z","OSF_CCALL::EatAuthInfoFromPacket"]}
+{"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z","symbol_ids":["?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"]}
+{"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z","symbol_ids":["?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z","NdrCheckAsyncPipeStatus"]}
+{"@id":"?RpcpShouldFreeHandle@@YAHKK@Z","symbol_ids":["?RpcpShouldFreeHandle@@YAHKK@Z"]}
+{"@id":"?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"]}
+{"@id":"DispatchToStubInCNoAvrf$filt$0","symbol_ids":["DispatchToStubInCNoAvrf$filt$0"]}
+{"@id":"Ndr64pFreeParams","symbol_ids":["Ndr64pFreeParams"]}
+{"@id":"NdrConformantVaryingStructBufferSize","symbol_ids":["NdrConformantVaryingStructBufferSize"]}
+{"@id":"__imp_load_htons","symbol_ids":["__imp_load_htons"]}
+{"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0","symbol_ids":["`Ndr64pEnquePointerMarshall'::`1'::fin$0"]}

@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":156852,"/size":200,"@id":"??0BINDING_HANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":162868,"/size":29,"@id":"??1SIMPLE_DICT2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620484,"/size":60,"@id":"??_GMUTEX@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371388,"/size":405,"@id":"?CloseInterfaceGroup@RPC_SERVER@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713732,"/size":96,"@id":"?HandleAckOrNackCallback@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":52880,"/size":103,"@id":"?HandleReply@LRPC_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209804,"/size":92,"@id":"?IsPortWithSharedSection@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704276,"/size":768,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":168808,"/size":92,"@id":"?MinPacketLength@@YAIPEAUrpcconn_common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37264,"/size":112,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798144,"/size":140,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":380880,"/size":138,"@id":"?RpcpCopyUuidVector@@YAJPEAPEAU_UUID_VECTOR@@PEBU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832144,"/size":112,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263024,"/size":1824,"@id":"NdrComplexStructMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357840,"/size":112,"@id":"RpcBindingToStringBindingA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874053,"/size":66,"@id":"`Ndr64AsyncServerWorker'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873905,"/size":75,"@id":"`Ndr64StubWorker'::`1'::fin$4"}

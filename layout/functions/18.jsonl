@@ -1,0 +1,4 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":725904,"/size":1008,"@id":"?AsyncPipeReceive@LRPC_BASE_CCALL@@IEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655192,"/size":96,"@id":"?CalculateSendLength@OSF_SCALL@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628532,"/size":528,"@id":"?EatAuthInfoFromDroppedPacket@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810016,"/size":276,"@id":"?NdrpPipeElementConvertAndUnmarshal@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAPEAEJPEAJ@Z"}

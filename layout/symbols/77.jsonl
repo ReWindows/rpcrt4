@@ -1,0 +1,17 @@
+{"/rva":961544,"/size":0,"/vaddr":6443412488,"@id":"??_C@_01EEMJAFIK@?6@"}
+{"/rva":962816,"/size":0,"/vaddr":6443413760,"@id":"??_C@_0GC@BNGCDJMF@Possible?5security?5threat?3?5Serve@"}
+{"/rva":748208,"/size":0,"/vaddr":6443199152,"@id":"??_ENORMALIZATION_SID_IO@@UEAAPEAXI@Z"}
+{"/rva":185792,"/size":0,"/vaddr":6442636736,"@id":"?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
+{"/rva":87708,"/size":0,"/vaddr":6442538652,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
+{"/rva":149392,"/size":36,"/vaddr":6442600336,"@id":"?IsIoStarting@BASE_CONNECTION@@QEAAHXZ"}
+{"/rva":76464,"/size":0,"/vaddr":6442527408,"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"}
+{"/rva":104320,"/size":80,"/vaddr":6442555264,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
+{"/rva":617056,"/size":32,"/vaddr":6443068000,"@id":"I_RpcEnableWmiTrace"}
+{"/procedure_size":453,"/rva":116056,"/size":453,"/vaddr":6442567000,"@id":"LRPC_ADDRESS::ShutdownAddress"}
+{"/rva":275856,"/size":736,"/vaddr":6442726800,"@id":"MulNdrpInitializeContextFromProc"}
+{"/procedure_size":183,"/rva":304896,"/size":183,"/vaddr":6442755840,"@id":"Ndr64EmbeddedPointerMemorySize"}
+{"/rva":49648,"/size":204,"/vaddr":6442500592,"@id":"NdrGetUserMarshalInfo"}
+{"/procedure_size":220,"/rva":141468,"/size":220,"/vaddr":6442592412,"@id":"OSF_CCALL::ActivateCallWithConnection"}
+{"/procedure_size":211,"/rva":164832,"/size":211,"/vaddr":6442615776,"@id":"OSF_SCALL::DispatchRPCCall"}
+{"/rva":930768,"/size":0,"/vaddr":6443381712,"@id":"__imp_NtAlpcCreateSectionView"}
+{"/rva":411372,"/size":0,"/vaddr":6442862316,"@id":"__tailMerge_sspicli_dll"}

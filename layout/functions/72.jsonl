@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":699188,"/size":204,"@id":"??1CellHeap@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364484,"/size":51,"@id":"??1LRPC_SCONTEXT@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836932,"/size":60,"@id":"?FixupFloorForMac@@YAJPEAE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":111264,"/size":16,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":272224,"/size":349,"@id":"?Ndr64SimpleStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97372,"/size":241,"@id":"?Ndr64pCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":604224,"/size":96,"@id":"?ProcessCausalFlowGapThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":48016,"/size":36,"@id":"?ReleaseCacheEntry@LRPC_SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":822960,"/size":128,"@id":"?RestoreKeepAlivesIfNecessary@WS_CONNECTION@@UEAAJPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94688,"/size":368,"@id":"?ServerSetupAddress@LRPC_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":137320,"/size":41,"@id":"?SwapTokenIfNecessary@@YAHPEAVOSF_BINDING_HANDLE@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":98144,"/size":12,"@id":"MIDL_user_allocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767584,"/size":96,"@id":"NdrClientContextUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":651056,"/size":144,"@id":"RpcBindingInqOption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":361008,"/size":116,"@id":"RpcServerUnregisterIfEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357952,"/size":472,"@id":"RpcStringBindingParseA"}

@@ -1,0 +1,16 @@
+{"/rva":884136,"/size":0,"/vaddr":6443335080,"@id":"??_7LRPC_FAST_BINDING_HANDLE@@6B@"}
+{"/rva":959224,"/size":0,"/vaddr":6443410168,"@id":"??_C@_1DM@PMKNFILJ@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
+{"/rva":125712,"/size":0,"/vaddr":6442576656,"@id":"?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIPEAHK@Z"}
+{"/rva":327940,"/size":0,"/vaddr":6442778884,"@id":"?Init@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAJXZ"}
+{"/rva":703896,"/size":128,"/vaddr":6443154840,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
+{"/rva":617088,"/size":0,"/vaddr":6443068032,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
+{"/rva":67728,"/size":0,"/vaddr":6442518672,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/rva":193264,"/size":96,"/vaddr":6442644208,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
+{"/procedure_size":235,"/rva":353712,"/size":235,"/vaddr":6442804656,"@id":"InitializeRpcAllocator"}
+{"/procedure_size":202,"/rva":136076,"/size":202,"/vaddr":6442587020,"@id":"OSF_CCALL::ActuallyProcessPDU"}
+{"/procedure_size":52,"/rva":418747,"/size":52,"/vaddr":6442869691,"@id":"RpcpEpReRaiseTriggers$filt$0"}
+{"/rva":1010980,"/size":0,"/vaddr":6443461924,"@id":"__DELAY_IMPORT_DESCRIPTOR_iphlpapi_dll"}
+{"/rva":1046536,"/size":0,"/vaddr":6443497480,"@id":"__hmod__api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":412636,"/size":18,"/vaddr":6442863580,"@id":"__imp_load_AuthzInitializeContextFromSid"}
+{"/rva":966216,"/size":0,"/vaddr":6443417160,"@id":"__pfnDefaultDliFailureHook2"}
+{"/rva":412976,"/size":36,"/vaddr":6442863920,"@id":"__security_check_cookie"}

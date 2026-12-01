@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":102084,"/size":108,"@id":"?BasePrepareForRetry@LRPC_BASE_BINDING_HANDLE@@QEAAJJPEAVLRPC_BIND_CCALL@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":626372,"/size":104,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99616,"/size":48,"@id":"?FreeEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":105352,"/size":33,"@id":"?InvokeCallback@LRPC_CLIENT_IO@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327056,"/size":71,"@id":"?Ndr64ConformantStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":324928,"/size":149,"@id":"?NdrpValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":136004,"/size":64,"@id":"?ReserveSpaceForSecurityIfNecessary@OSF_CCALL@@AEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749936,"/size":32,"@id":"?RollbackBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":123300,"/size":19,"@id":"?TakeOffQueue@QUEUE@@QEAAPEAXPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682736,"/size":48,"@id":"RpcBindingSetAuthInfoA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684544,"/size":416,"@id":"RpcServerUseProtseqIfExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":416033,"/size":32,"@id":"`NdrSystemHandleFree'::`1'::filt$0"}

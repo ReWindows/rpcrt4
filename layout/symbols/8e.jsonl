@@ -1,0 +1,13 @@
+{"/rva":374336,"/size":0,"/vaddr":6442825280,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
+{"/rva":838400,"/size":60,"/vaddr":6443289344,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":122684,"/size":68,"/vaddr":6442573628,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
+{"/rva":45584,"/size":0,"/vaddr":6442496528,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
+{"/rva":1048832,"/size":0,"/vaddr":6443499776,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
+{"/procedure_size":84,"/rva":108640,"/size":84,"/vaddr":6442559584,"@id":"Ndr64UserMarshalMemorySize"}
+{"/rva":46688,"/size":80,"/vaddr":6442497632,"@id":"NdrFreeBuffer"}
+{"/rva":946288,"/size":0,"/vaddr":6443397232,"@id":"NdrTypeFlags"}
+{"/rva":612672,"/size":48,"/vaddr":6443063616,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":1033088,"/size":0,"/vaddr":6443484032,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":931000,"/size":0,"/vaddr":6443381944,"@id":"__imp_RtlIntegerToUnicodeString"}
+{"/rva":411751,"/size":139,"/vaddr":6442862695,"@id":"__imp_load_ntohs"}
+{"/procedure_size":52,"/rva":416208,"/size":52,"/vaddr":6442867152,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

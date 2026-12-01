@@ -1,0 +1,14 @@
+{"@id":"?ConvertToServerBinding@OSF_SCALL@@UEAAJPEAPEAX@Z","symbol_ids":["?ConvertToServerBinding@OSF_SCALL@@UEAAJPEAPEAX@Z","OSF_SCALL::ConvertToServerBinding"]}
+{"@id":"?GetParamTypeFormat@NDR_PIPE_HELPER32@@UEAAPEBEXZ","symbol_ids":["?GetParamTypeFormat@NDR_PIPE_HELPER32@@UEAAPEBEXZ"]}
+{"@id":"?Ndr64ConformantVaryingArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64ConformantVaryingArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","Ndr64ConformantVaryingArrayMemorySize"]}
+{"@id":"?NdrpRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
+{"@id":"?OpenSecurityContextWorker@LRPC_CASSOCIATION@@QEAAJW4tagLrpcImpersonationType@@HPEAVLRPC_C_SECURITY_CONTEXT@@PEAX@Z","symbol_ids":["?OpenSecurityContextWorker@LRPC_CASSOCIATION@@QEAAJW4tagLrpcImpersonationType@@HPEAVLRPC_C_SECURITY_CONTEXT@@PEAX@Z","LRPC_CASSOCIATION::OpenSecurityContextWorker"]}
+{"@id":"?PrepareBindingHandle@OSF_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z","symbol_ids":["?PrepareBindingHandle@OSF_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z","OSF_BINDING_HANDLE::PrepareBindingHandle"]}
+{"@id":"?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ","symbol_ids":["?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ","LRPC_CCALL::PrepareCallForCaching"]}
+{"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
+{"@id":"?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z","symbol_ids":["?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z"]}
+{"@id":"?SyncCancelCallback@LRPC_CCALL@@QEAAXXZ","symbol_ids":["?SyncCancelCallback@LRPC_CCALL@@QEAAXXZ"]}
+{"@id":"NDRCContextMarshall$filt$0","symbol_ids":["NDRCContextMarshall$filt$0"]}
+{"@id":"RpcNetworkInqProtseqsA","symbol_ids":["RpcNetworkInqProtseqsA"]}
+{"@id":"RpcServerInterfaceGroupActivate","symbol_ids":["RpcServerInterfaceGroupActivate"]}
+{"@id":"RpcServerRegisterIf","symbol_ids":["RpcServerRegisterIf"]}

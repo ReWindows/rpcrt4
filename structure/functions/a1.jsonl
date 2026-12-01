@@ -1,0 +1,12 @@
+{"@id":"??0BCACHE@@QEAA@XZ","symbol_ids":["??0BCACHE@@QEAA@XZ"]}
+{"@id":"??0SIMPLE_DICT2@@QEAA@XZ","symbol_ids":["??0SIMPLE_DICT2@@QEAA@XZ"]}
+{"@id":"?AgeOldestCachedSContext@LRPC_SASSOCIATION@@AEAAXXZ","symbol_ids":["?AgeOldestCachedSContext@LRPC_SASSOCIATION@@AEAAXXZ"]}
+{"@id":"?BindingCopy@SVR_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z","symbol_ids":["?BindingCopy@SVR_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"]}
+{"@id":"?DeleteSecurityContext@SECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?DeleteSecurityContext@SECURITY_CONTEXT@@QEAAXXZ","SECURITY_CONTEXT::DeleteSecurityContext"]}
+{"@id":"?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?FatalLookupErrorEncountered@EP_LOOKUP_DATA@@QEAAJXZ","symbol_ids":["?FatalLookupErrorEncountered@EP_LOOKUP_DATA@@QEAAJXZ","EP_LOOKUP_DATA::FatalLookupErrorEncountered"]}
+{"@id":"?NMP_NewConnection@@YAJPEAUCO_ADDRESS@@PEAPEAVBASE_CONNECTION@@@Z","symbol_ids":["?NMP_NewConnection@@YAJPEAUCO_ADDRESS@@PEAPEAVBASE_CONNECTION@@@Z","NMP_NewConnection"]}
+{"@id":"?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64EmbeddedPointerFree"]}
+{"@id":"?NdrConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
+{"@id":"?UIntAdd@@YAJIIPEAI@Z","symbol_ids":["?UIntAdd@@YAJIIPEAI@Z"]}
+{"@id":"?WS_SetSockOptForConnection@@YAXPEBUWS_TRANS_INFO@@_K@Z","symbol_ids":["?WS_SetSockOptForConnection@@YAXPEBUWS_TRANS_INFO@@_K@Z","WS_SetSockOptForConnection"]}
