@@ -2,14 +2,14 @@
 {"/rva":194684,"/size":36,"/vaddr":6442645628,"@id":"?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ"}
 {"/rva":205076,"/size":36,"/vaddr":6442656020,"@id":"?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ"}
 {"/rva":432672,"/size":0,"/vaddr":6442883616,"@id":"?GetBuffer@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/rva":866352,"/size":320,"/vaddr":6443317296,"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/rva":866400,"/size":320,"/vaddr":6443317344,"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"}
 {"/rva":206752,"/size":32,"/vaddr":6442657696,"@id":"?IsNullEndpoint@DCE_BINDING@@QEAAHXZ"}
 {"/rva":204576,"/size":52,"/vaddr":6442655520,"@id":"?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z"}
 {"/rva":19728,"/size":16,"/vaddr":6442470672,"@id":"?Ndr64EmbeddedUserMarshallBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":396448,"/size":84,"/vaddr":6442847392,"@id":"?Ndr64SupplementUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":243340,"/size":0,"/vaddr":6442694284,"@id":"?Query@SID_CACHE@@QEAAJPEBGPEAPEAX@Z"}
-{"/rva":689844,"/size":476,"/vaddr":6443140788,"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"}
-{"/rva":727440,"/size":0,"/vaddr":6443178384,"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"}
+{"/rva":689876,"/size":476,"/vaddr":6443140820,"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"}
+{"/rva":727488,"/size":0,"/vaddr":6443178432,"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z"}
 {"/rva":1098624,"/size":0,"/vaddr":6443549568,"@id":"?gFwExtensionState@@3W4FwExtensionState@@A"}
 {"/rva":1097208,"/size":0,"/vaddr":6443548152,"@id":"?gPageSize@@3KA"}
 {"/procedure_size":58,"/rva":119028,"/size":58,"/vaddr":6442569972,"@id":"AsyncCliCallStateInCompletion"}
@@ -19,7 +19,7 @@
 {"/procedure_size":730,"/rva":201888,"/size":730,"/vaddr":6442652832,"@id":"OSF_CCALL::SendNextFragment"}
 {"/procedure_size":91,"/rva":339580,"/size":91,"/vaddr":6442790524,"@id":"OsfCreateRpcAddress"}
 {"/rva":976976,"/size":0,"/vaddr":6443427920,"@id":"RpcEtwGuid"}
-{"/rva":488976,"/size":36,"/vaddr":6442939920,"@id":"__GSHandlerCheck"}
+{"/rva":489008,"/size":36,"/vaddr":6442939952,"@id":"__GSHandlerCheck"}
 {"/rva":967720,"/size":0,"/vaddr":6443418664,"@id":"__imp_NtOpenThreadToken"}
 {"/rva":1155296,"/size":0,"/vaddr":6443606240,"@id":"__imp_inet_ntoa"}
 {"/rva":483034,"/size":18,"/vaddr":6442933978,"@id":"__imp_load_AuthziLogAuditEvent"}

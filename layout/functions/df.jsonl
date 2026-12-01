@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":326500,"/size":539,"@id":"?ProcessBindAckOrNak@OSF_CASSOCIATION@@AEAAJPEAUrpcconn_common@@IPEAVOSF_CCONNECTION@@PEAVOSF_CCALL@@PEAPEAVOSF_BINDING@@PEAW4FAILURE_COUNT_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213512,"/size":133,"@id":"?SendReceive@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAVOSF_BINDING_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204408,"/size":161,"@id":"?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":702880,"/size":96,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
+{"/cfg_edges":[],"/instructions":[],"/rva":702912,"/size":96,"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12273,"/size":77,"@id":"NdrAsyncServerCall$filt$1"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397424,"/size":48,"@id":"NdrpProxySendReceive"}

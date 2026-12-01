@@ -1,11 +1,11 @@
 {"/rva":994648,"/size":0,"/vaddr":6443445592,"@id":"??_C@_0CG@MAPKJADB@System?2CurrentControlSet?2Service@"}
 {"/rva":120992,"/size":0,"/vaddr":6442571936,"@id":"??_ELRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
-{"/rva":679500,"/size":192,"/vaddr":6443130444,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
+{"/rva":679532,"/size":192,"/vaddr":6443130476,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
 {"/rva":469424,"/size":0,"/vaddr":6442920368,"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ"}
-{"/rva":714492,"/size":40,"/vaddr":6443165436,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
-{"/rva":766048,"/size":32,"/vaddr":6443216992,"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"}
+{"/rva":714540,"/size":40,"/vaddr":6443165484,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
+{"/rva":766096,"/size":32,"/vaddr":6443217040,"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"}
 {"/rva":61600,"/size":0,"/vaddr":6442512544,"@id":"?Ndr64SimpleStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":825304,"/size":296,"/vaddr":6443276248,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":825352,"/size":296,"/vaddr":6443276296,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":470304,"/size":0,"/vaddr":6442921248,"@id":"?NextAddress@IP_ADDRESS_RESOLVER@@QEAAJPEAUsockaddr_storage@@@Z"}
 {"/rva":209268,"/size":0,"/vaddr":6442660212,"@id":"?SetActivityIDFromThread@CALL@@QEAAXXZ"}
 {"/procedure_size":44,"/rva":195920,"/size":44,"/vaddr":6442646864,"@id":"ClearThreadSecurityContext"}
@@ -20,4 +20,4 @@
 {"/procedure_size":100,"/rva":331236,"/size":100,"/vaddr":6442782180,"@id":"OSF_CASSOCIATION::FreeAllBindings"}
 {"/procedure_size":495,"/rva":211244,"/size":495,"/vaddr":6442662188,"@id":"OSF_CCALL::EatAuthInfoFromPacket"}
 {"/rva":966856,"/size":0,"/vaddr":6443417800,"@id":"__imp__wcsnicmp"}
-{"/rva":878416,"/size":368,"/vaddr":6443329360,"@id":"_resetstkoflw_static"}
+{"/rva":878464,"/size":368,"/vaddr":6443329408,"@id":"_resetstkoflw_static"}

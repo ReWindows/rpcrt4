@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":850672,"/size":176,"@id":"?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850720,"/size":176,"@id":"?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":155392,"/size":204,"@id":"?CopyAssociationDictionary@LRPC_ADDRESS@@AEAAJPEAVLRPC_SASSOCIATION_DICT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304512,"/size":138,"@id":"?ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":184068,"/size":167,"@id":"?FailQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXJH@Z"}
@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461936,"/size":424,"@id":"?NMP_CompleteListenAbort@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347988,"/size":29,"@id":"?NdrpRaisePipeException@@YAXPEAU_NDR_PIPE_DESC@@J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333084,"/size":63,"@id":"?ResetAssociation@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869472,"/size":336,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869520,"/size":336,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":435568,"/size":80,"@id":"I_RpcGetNDRClientHardeningOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":912875,"/size":84,"@id":"Ndr64AsyncClientCall$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":272880,"/size":1112,"@id":"NdrMesTypeEncode2"}

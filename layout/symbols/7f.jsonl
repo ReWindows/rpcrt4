@@ -1,5 +1,5 @@
 {"/rva":118248,"/size":0,"/vaddr":6442569192,"@id":"??0LRPC_CCALL@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
-{"/rva":703584,"/size":56,"/vaddr":6443154528,"@id":"??_GOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":703616,"/size":56,"/vaddr":6443154560,"@id":"??_GOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":312688,"/size":48,"/vaddr":6442763632,"@id":"?AddPrivateRecord@@YAJPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":143168,"/size":0,"/vaddr":6442594112,"@id":"?DoSecurityCallbackHelper@RPC_INTERFACE@@QEAAJPEAXPEAH@Z"}
 {"/rva":162596,"/size":0,"/vaddr":6442613540,"@id":"?DuplicateDceBinding@DCE_BINDING@@QEAAPEAV1@XZ"}
@@ -9,7 +9,7 @@
 {"/rva":422576,"/size":64,"/vaddr":6442873520,"@id":"?NdrUDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":302680,"/size":0,"/vaddr":6442753624,"@id":"?NdrpUnionMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJE@Z"}
 {"/rva":432256,"/size":0,"/vaddr":6442883200,"@id":"?PnpNotify@RPC_ADDRESS@@UEAAXXZ"}
-{"/rva":723432,"/size":176,"/vaddr":6443174376,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
+{"/rva":723480,"/size":176,"/vaddr":6443174424,"@id":"?SendCancelPDU@OSF_CCALL@@QEAAJXZ"}
 {"/procedure_size":133,"/rva":252032,"/size":133,"/vaddr":6442702976,"@id":"DLL::DLL"}
 {"/rva":976992,"/size":0,"/vaddr":6443427936,"@id":"Microsoft_Windows_Networking_CorrelationId"}
 {"/procedure_size":67,"/rva":911244,"/size":67,"/vaddr":6443362188,"@id":"Ndr64pCleanupServerContextHandles"}
@@ -17,5 +17,5 @@
 {"/rva":413440,"/size":44,"/vaddr":6442864384,"@id":"RpcNetworkInqProtseqsW"}
 {"/rva":993136,"/size":0,"/vaddr":6443444080,"@id":"RpcRaiseExceptionEvent"}
 {"/rva":340732,"/size":308,"/vaddr":6442791676,"@id":"TransportLoad"}
-{"/procedure_size":36,"/rva":489536,"/size":36,"/vaddr":6442940480,"@id":"`NdrMesProcEncode3'::`1'::fin$0"}
+{"/procedure_size":36,"/rva":489568,"/size":36,"/vaddr":6442940512,"@id":"`NdrMesProcEncode3'::`1'::fin$0"}
 {"/rva":1057488,"/size":0,"/vaddr":6443508432,"@id":"api-ms-win-security-lsalookup-l1-1-0_NULL_THUNK_DATA_DLN"}

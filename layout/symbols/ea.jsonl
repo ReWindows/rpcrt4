@@ -1,9 +1,9 @@
-{"/rva":678824,"/size":40,"/vaddr":6443129768,"@id":"??1LRPC_PIPE_ERROR_INFO@@QEAA@XZ"}
+{"/rva":678856,"/size":40,"/vaddr":6443129800,"@id":"??1LRPC_PIPE_ERROR_INFO@@QEAA@XZ"}
 {"/rva":994640,"/size":0,"/vaddr":6443445584,"@id":"??_C@_04BOBIPDML@Bind?$AA@"}
 {"/rva":471904,"/size":48,"/vaddr":6442922848,"@id":"?COMMON_ResubmitListenCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/rva":475884,"/size":0,"/vaddr":6442926828,"@id":"?MirrorProtocolState@TransportProtocol@@AEAAXH@Z"}
-{"/rva":760852,"/size":172,"/vaddr":6443211796,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
-{"/rva":717120,"/size":280,"/vaddr":6443168064,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":760900,"/size":172,"/vaddr":6443211844,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
+{"/rva":717168,"/size":280,"/vaddr":6443168112,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":1098856,"/size":0,"/vaddr":6443549800,"@id":"?SyncPipeCallsReceived@@3KA"}
 {"/rva":1098952,"/size":0,"/vaddr":6443549896,"@id":"?g_SBSqmOptInKeyRead@@3HA"}
 {"/rva":1097456,"/size":0,"/vaddr":6443548400,"@id":"?g_SqmEnabled@@3HA"}
