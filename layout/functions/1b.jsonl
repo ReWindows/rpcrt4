@@ -1,7 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":811248,"/size":285,"@id":"NdrConformantVaryingStructBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":280576,"/size":48,"@id":"sub_00044800"}
-{"/cfg_edges":[],"/instructions":[],"/rva":325260,"/size":1105,"@id":"sub_0004F68C"}
-{"/cfg_edges":[],"/instructions":[],"/rva":601416,"/size":659,"@id":"sub_00092D48"}
-{"/cfg_edges":[],"/instructions":[],"/rva":621184,"/size":8,"@id":"sub_00097A80"}
-{"/cfg_edges":[],"/instructions":[],"/rva":658608,"/size":134,"@id":"sub_000A0CB0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741200,"/size":8,"@id":"sub_000B4F50"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732312,"/size":2580,"@id":"?AllocateCCall@OSF_BINDING_HANDLE@@QEAAJPEAPEAVOSF_CCALL@@PEAU_RPC_MESSAGE@@PEAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":140984,"/size":504,"@id":"?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716932,"/size":236,"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608208,"/size":112,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":612708,"/size":44,"@id":"?RpcpShouldFreeHandle@@YAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872017,"/size":72,"@id":"DispatchToStubInCNoAvrf$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":889424,"/size":744,"@id":"Ndr64pFreeParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811360,"/size":304,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712671,"/size":18,"@id":"__imp_load_htons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868543,"/size":94,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

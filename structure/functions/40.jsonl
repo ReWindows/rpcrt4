@@ -1,11 +1,9 @@
+{"@id":"??1CStackUnicode@@QEAA@XZ","symbol_ids":["??1CStackUnicode@@QEAA@XZ"]}
+{"@id":"?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z","symbol_ids":["?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z"]}
+{"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z","symbol_ids":["?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"]}
+{"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ","symbol_ids":["?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"]}
+{"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"NdrAsyncServerCall$fin$2","symbol_ids":["NdrAsyncServerCall$fin$2"]}
 {"@id":"NdrByteCountPointerUnmarshall","symbol_ids":["NdrByteCountPointerUnmarshall"]}
 {"@id":"NdrServerContextNewMarshall","symbol_ids":["NdrServerContextNewMarshall"]}
 {"@id":"RpcMgmtSetAuthorizationFn","symbol_ids":["RpcMgmtSetAuthorizationFn"]}
-{"@id":"sub_00045570","symbol_ids":["sub_00045570"]}
-{"@id":"sub_000721D0","symbol_ids":["sub_000721D0"]}
-{"@id":"sub_00081FA0","symbol_ids":["sub_00081FA0"]}
-{"@id":"sub_0009054C","symbol_ids":["sub_0009054C"]}
-{"@id":"sub_000A5DE8","symbol_ids":["sub_000A5DE8"]}
-{"@id":"sub_000AE861","symbol_ids":["sub_000AE861"]}
-{"@id":"sub_000BBEB8","symbol_ids":["sub_000BBEB8"]}
-{"@id":"sub_000BF354","symbol_ids":["sub_000BF354"]}
