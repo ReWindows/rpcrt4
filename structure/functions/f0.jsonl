@@ -11,3 +11,4 @@
 {"@id":"McGenControlCallbackV2","symbol_ids":["McGenControlCallbackV2"]}
 {"@id":"RpcCancelThreadEx","symbol_ids":["RpcCancelThreadEx"]}
 {"@id":"__imp_load_WSAGetLastError","symbol_ids":["__imp_load_WSAGetLastError"]}
+{"@id":"`NdrStubCall2Stack'::`1'::filt$0","symbol_ids":["`NdrStubCall2Stack'::`1'::filt$0"]}
