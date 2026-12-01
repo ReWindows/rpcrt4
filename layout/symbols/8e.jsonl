@@ -9,8 +9,8 @@
 {"/procedure_size":84,"/rva":406608,"/size":84,"/vaddr":6442857552,"@id":"Ndr64UserMarshalMemorySize"}
 {"/rva":353232,"/size":80,"/vaddr":6442804176,"@id":"NdrFreeBuffer"}
 {"/rva":948384,"/size":0,"/vaddr":6443399328,"@id":"NdrTypeFlags"}
-{"/rva":665424,"/size":48,"/vaddr":6443116368,"@id":"RpcMgmtWaitServerListen"}
-{"/rva":1042652,"/size":0,"/vaddr":6443493596,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
-{"/rva":934000,"/size":0,"/vaddr":6443384944,"@id":"__imp_RtlIntegerToUnicodeString"}
+{"/rva":665440,"/size":48,"/vaddr":6443116384,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":1042668,"/size":0,"/vaddr":6443493612,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processthreads-l1-1-0"}
+{"/rva":934032,"/size":0,"/vaddr":6443384976,"@id":"__imp_RtlIntegerToUnicodeString"}
 {"/rva":481511,"/size":139,"/vaddr":6442932455,"@id":"__imp_load_ntohs"}
-{"/procedure_size":52,"/rva":493696,"/size":52,"/vaddr":6442944640,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/procedure_size":52,"/rva":493712,"/size":52,"/vaddr":6442944656,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

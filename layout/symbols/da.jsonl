@@ -12,8 +12,8 @@
 {"/rva":249860,"/size":0,"/vaddr":6442700804,"@id":"?SetSendBufferSizeIfNecessary@OSF_CCALL@@AEAAXXZ"}
 {"/rva":431568,"/size":0,"/vaddr":6442882512,"@id":"?ToStringBinding@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/procedure_size":120,"/rva":374092,"/size":120,"/vaddr":6442825036,"@id":"RPC_THREAD_POOL::CreateTimer"}
-{"/rva":671504,"/size":96,"/vaddr":6443122448,"@id":"RpcBindingReset"}
+{"/rva":671520,"/size":96,"/vaddr":6443122464,"@id":"RpcBindingReset"}
 {"/rva":482772,"/size":44,"/vaddr":6442933716,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":1042352,"/size":0,"/vaddr":6443493296,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1042892,"/size":0,"/vaddr":6443493836,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":1042368,"/size":0,"/vaddr":6443493312,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1042908,"/size":0,"/vaddr":6443493852,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":932768,"/size":0,"/vaddr":6443383712,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}
