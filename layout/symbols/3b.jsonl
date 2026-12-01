@@ -1,5 +1,5 @@
 {"/rva":469824,"/size":88,"/vaddr":6442920768,"@id":"??1UsageIndexes@details_abi@wil@@QEAA@XZ"}
-{"/rva":1004576,"/size":0,"/vaddr":6443455520,"@id":"??_C@_1EG@BKEFJKEF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
+{"/rva":1004560,"/size":0,"/vaddr":6443455504,"@id":"??_C@_1EG@BKEFJKEF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
 {"/rva":804596,"/size":92,"/vaddr":6443255540,"@id":"?CancelPrepareIteration@LPC_NORMALIZED_SID@@QEAA?AW4tagLrpcCancelCleansing@@PEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":398532,"/size":0,"/vaddr":6442849476,"@id":"?GetClientSid@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@PEAPEAX@Z"}
 {"/rva":420928,"/size":48,"/vaddr":6442871872,"@id":"?IsRetryErrorCode@LRPC_BASE_RETRY_THUNK@@QEAAHJ@Z"}
@@ -15,5 +15,5 @@
 {"/procedure_size":375,"/rva":388596,"/size":375,"/vaddr":6442839540,"@id":"LRPC_SYSTEM_HANDLE_DATA::AddSystemHandle"}
 {"/procedure_size":718,"/rva":39056,"/size":718,"/vaddr":6442490000,"@id":"Ndr64ConformantVaryingArrayMarshall"}
 {"/rva":419760,"/size":84,"/vaddr":6442870704,"@id":"RpcErrorGetNextRecord"}
-{"/rva":980184,"/size":0,"/vaddr":6443431128,"@id":"__imp_RtlImageNtHeader"}
+{"/rva":980168,"/size":0,"/vaddr":6443431112,"@id":"__imp_RtlImageNtHeader"}
 {"/rva":466491,"/size":0,"/vaddr":6442917435,"@id":"__tailMerge_ext_ms_win_authz_context_l1_1_0_dll"}

@@ -1,5 +1,5 @@
 {"/rva":208596,"/size":0,"/vaddr":6442659540,"@id":"??0OSF_ASSOCIATION@@QEAA@PEAVOSF_ADDRESS@@PEAVRPC_CLIENT_PROCESS_IDENTIFIER@@PEAJ@Z"}
-{"/rva":1005040,"/size":0,"/vaddr":6443455984,"@id":"??_C@_1FA@KIPHLEFI@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAS?$AAe?$AAn?$AAd@"}
+{"/rva":1005024,"/size":0,"/vaddr":6443455968,"@id":"??_C@_1FA@KIPHLEFI@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAS?$AAe?$AAn?$AAd@"}
 {"/rva":18912,"/size":0,"/vaddr":6442469856,"@id":"??_ELRPC_SCALL@@UEAAPEAXI@Z"}
 {"/rva":663712,"/size":112,"/vaddr":6443114656,"@id":"??_GLRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"}
 {"/rva":772352,"/size":284,"/vaddr":6443223296,"@id":"?HandleCallbackRequest@LRPC_CASSOCIATION@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
@@ -15,6 +15,6 @@
 {"/procedure_size":357,"/rva":318452,"/size":357,"/vaddr":6442769396,"@id":"OSF_CCALL::BindToServer"}
 {"/procedure_size":292,"/rva":322896,"/size":292,"/vaddr":6442773840,"@id":"SCALL::SubscribeForNotification"}
 {"/rva":383008,"/size":80,"/vaddr":6442833952,"@id":"UuidEqual"}
-{"/rva":980008,"/size":0,"/vaddr":6443430952,"@id":"__imp_AlpcFreeCompletionListMessage"}
-{"/rva":979928,"/size":0,"/vaddr":6443430872,"@id":"__imp_NtAlpcQueryInformation"}
+{"/rva":979992,"/size":0,"/vaddr":6443430936,"@id":"__imp_AlpcFreeCompletionListMessage"}
+{"/rva":979912,"/size":0,"/vaddr":6443430856,"@id":"__imp_NtAlpcQueryInformation"}
 {"/rva":1112144,"/size":0,"/vaddr":6443563088,"@id":"g_wil_details_apiUnsubscribeFeatureStateChangeNotification"}

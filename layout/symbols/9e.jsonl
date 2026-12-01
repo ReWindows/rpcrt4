@@ -1,6 +1,6 @@
 {"/rva":808568,"/size":232,"/vaddr":6443259512,"@id":"??0?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":780980,"/size":124,"/vaddr":6443231924,"@id":"??0LRPC_C_IN_OUT_PIPE@@QEAA@PEAJ@Z"}
-{"/rva":1004104,"/size":0,"/vaddr":6443455048,"@id":"??_C@_1DE@KGNNCOEJ@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
+{"/rva":1004088,"/size":0,"/vaddr":6443455032,"@id":"??_C@_1DE@KGNNCOEJ@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
 {"/rva":688576,"/size":0,"/vaddr":6443139520,"@id":"??_EOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":388596,"/size":0,"/vaddr":6442839540,"@id":"?AddSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXEKPEAK@Z"}
 {"/rva":508844,"/size":348,"/vaddr":6442959788,"@id":"?EquivalentDynamicEndpoint@RPC_ADDRESS@@QEAAJPEAG0PEAU_SECURITY_DESCRIPTOR@@KPEAVRPCP_INTERFACE_GROUP@@IPEAH@Z"}
@@ -18,7 +18,7 @@
 {"/rva":512560,"/size":128,"/vaddr":6442963504,"@id":"NdrSendReceive"}
 {"/procedure_size":383,"/rva":514696,"/size":383,"/vaddr":6442965640,"@id":"NdrStubCall2$fin$4"}
 {"/rva":826448,"/size":84,"/vaddr":6443277392,"@id":"NdrpReleaseTypeFormatString"}
-{"/rva":979096,"/size":0,"/vaddr":6443430040,"@id":"__imp_FreeSid"}
-{"/rva":978656,"/size":0,"/vaddr":6443429600,"@id":"__imp_WakeByAddressAll"}
+{"/rva":979080,"/size":0,"/vaddr":6443430024,"@id":"__imp_FreeSid"}
+{"/rva":978640,"/size":0,"/vaddr":6443429584,"@id":"__imp_WakeByAddressAll"}
 {"/rva":466196,"/size":18,"/vaddr":6442917140,"@id":"__imp_load_WSAProviderConfigChange"}
 {"/rva":1112208,"/size":0,"/vaddr":6443563152,"@id":"g_pfnThrowPlatformException"}

@@ -2,7 +2,7 @@
 {"/rva":781356,"/size":68,"/vaddr":6443232300,"@id":"??_GLRPC_C_IN_OUT_PIPE@@QEAAPEAXI@Z"}
 {"/rva":958336,"/size":0,"/vaddr":6443409280,"@id":"?ConvertRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEBEE@ZB"}
 {"/rva":447916,"/size":0,"/vaddr":6442898860,"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ"}
-{"/rva":1111372,"/size":0,"/vaddr":6443562316,"@id":"?EnableSparseLrpcSPipesCleanupCount@@3KA"}
+{"/rva":1111364,"/size":0,"/vaddr":6443562308,"@id":"?EnableSparseLrpcSPipesCleanupCount@@3KA"}
 {"/rva":437920,"/size":16,"/vaddr":6442888864,"@id":"?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ"}
 {"/rva":173568,"/size":212,"/vaddr":6442624512,"@id":"?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":888976,"/size":224,"/vaddr":6443339920,"@id":"?Ndr64pCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
@@ -21,4 +21,4 @@
 {"/rva":682368,"/size":96,"/vaddr":6443133312,"@id":"RpcServerCompleteSecurityCallback"}
 {"/rva":424000,"/size":64,"/vaddr":6442874944,"@id":"RpcSsGetContextBinding"}
 {"/procedure_size":162,"/rva":187604,"/size":162,"/vaddr":6442638548,"@id":"SECURITY_CREDENTIALS::InquireDefaultPrincName"}
-{"/rva":979576,"/size":0,"/vaddr":6443430520,"@id":"__imp_AlpcRegisterCompletionListWorkerThread"}
+{"/rva":979560,"/size":0,"/vaddr":6443430504,"@id":"__imp_AlpcRegisterCompletionListWorkerThread"}

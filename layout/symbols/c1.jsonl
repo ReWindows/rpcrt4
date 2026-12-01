@@ -9,7 +9,7 @@
 {"/rva":433264,"/size":0,"/vaddr":6442884208,"@id":"?PrepareDeactivateAddress@LRPC_ADDRESS@@UEAAJXZ"}
 {"/rva":242848,"/size":0,"/vaddr":6442693792,"@id":"?SetAuthInformation@LRPC_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/rva":218696,"/size":0,"/vaddr":6442669640,"@id":"?SetSendBufferSizeIfNecessary@OSF_SCALL@@QEAAXXZ"}
-{"/rva":1111336,"/size":0,"/vaddr":6443562280,"@id":"?TCPCallsReceived@@3KA"}
+{"/rva":1111328,"/size":0,"/vaddr":6443562272,"@id":"?TCPCallsReceived@@3KA"}
 {"/rva":1112000,"/size":0,"/vaddr":6443562944,"@id":"?gBCacheMode@@3W4BCacheMode@@A"}
 {"/rva":464512,"/size":22,"/vaddr":6442915456,"@id":"I_RpcServerSetAddressChangeFn"}
 {"/procedure_size":158,"/rva":11304,"/size":158,"/vaddr":6442462248,"@id":"NdrAsyncClientCall$fin$1"}
@@ -17,4 +17,4 @@
 {"/rva":825664,"/size":128,"/vaddr":6443276608,"@id":"NdrProxyInitialize"}
 {"/procedure_size":129,"/rva":448352,"/size":129,"/vaddr":6442899296,"@id":"OSF_SCALL::CleanupCallAndSendFault"}
 {"/procedure_size":454,"/rva":184056,"/size":454,"/vaddr":6442635000,"@id":"RPC_SERVER::RegisterAuthInfoHelper"}
-{"/rva":979704,"/size":0,"/vaddr":6443430648,"@id":"__imp_NtPrivilegeCheck"}
+{"/rva":979688,"/size":0,"/vaddr":6443430632,"@id":"__imp_NtPrivilegeCheck"}

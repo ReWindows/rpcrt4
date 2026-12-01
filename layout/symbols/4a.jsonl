@@ -9,13 +9,13 @@
 {"/rva":896048,"/size":164,"/vaddr":6443346992,"@id":"?Ndr64ConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":359504,"/size":76,"/vaddr":6442810448,"@id":"?NdrpValidateMesHandleReturnStatus@@YAJPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
 {"/rva":436656,"/size":0,"/vaddr":6442887600,"@id":"?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"}
-{"/rva":1106544,"/size":0,"/vaddr":6443557488,"@id":"?TCP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
+{"/rva":1106880,"/size":0,"/vaddr":6443557824,"@id":"?TCP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
 {"/rva":496744,"/size":40,"/vaddr":6442947688,"@id":"Feature_Servicing_RpcBufferAuditing__private_IsEnabledDeviceUsage"}
 {"/procedure_size":91,"/rva":395728,"/size":91,"/vaddr":6442846672,"@id":"LRPC_FAST_BINDING_HANDLE::CallStateChangeNotify"}
 {"/procedure_size":67,"/rva":405936,"/size":67,"/vaddr":6442856880,"@id":"Ndr64VaryingArrayFree"}
 {"/rva":385664,"/size":80,"/vaddr":6442836608,"@id":"NdrCStdStubBuffer2_Release"}
-{"/rva":993040,"/size":0,"/vaddr":6443443984,"@id":"RpcAuditEtwGuid"}
+{"/rva":993024,"/size":0,"/vaddr":6443443968,"@id":"RpcAuditEtwGuid"}
 {"/procedure_size":172,"/rva":458940,"/size":172,"/vaddr":6442909884,"@id":"TransportProtocol::SubmitAddressChangeQuery"}
-{"/rva":977880,"/size":0,"/vaddr":6443428824,"@id":"__imp_LocalAlloc"}
-{"/rva":979168,"/size":0,"/vaddr":6443430112,"@id":"__imp_NtDelayExecution"}
+{"/rva":977864,"/size":0,"/vaddr":6443428808,"@id":"__imp_LocalAlloc"}
+{"/rva":979152,"/size":0,"/vaddr":6443430096,"@id":"__imp_NtDelayExecution"}
 {"/procedure_size":28,"/rva":517294,"/size":28,"/vaddr":6442968238,"@id":"`Ndr64MesTypeDecode'::`1'::fin$1"}

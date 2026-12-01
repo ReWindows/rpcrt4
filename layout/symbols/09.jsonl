@@ -6,9 +6,9 @@
 {"/rva":206992,"/size":32,"/vaddr":6442657936,"@id":"?InqTransportOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":352620,"/size":0,"/vaddr":6442803564,"@id":"?NMP_CreateDisconnectPipe@@YAJPEAUNMP_ADDRESS@@@Z"}
 {"/rva":437200,"/size":32,"/vaddr":6442888144,"@id":"?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":1112524,"/size":0,"/vaddr":6443563468,"@id":"?UnknownSecCallsReceived@@3KA"}
+{"/rva":1112520,"/size":0,"/vaddr":6443563464,"@id":"?UnknownSecCallsReceived@@3KA"}
 {"/rva":486200,"/size":88,"/vaddr":6442937144,"@id":"?UpdateCount@UsageIndexProperty@details_abi@wil@@QEAAXI@Z"}
-{"/rva":993968,"/size":0,"/vaddr":6443444912,"@id":"?gCacheHints@@3QBUBUFFER_CACHE_HINTS@@B"}
+{"/rva":993952,"/size":0,"/vaddr":6443444896,"@id":"?gCacheHints@@3QBUBUFFER_CACHE_HINTS@@B"}
 {"/procedure_size":24,"/rva":393904,"/size":24,"/vaddr":6442844848,"@id":"CO_Recv"}
 {"/rva":436656,"/size":0,"/vaddr":6442887600,"@id":"I_RpcTransVerifyClientRuntimeCallFromContext"}
 {"/procedure_size":321,"/rva":334120,"/size":321,"/vaddr":6442785064,"@id":"InitializeDefaultSecurityDescriptor"}
@@ -18,7 +18,7 @@
 {"/rva":160752,"/size":260,"/vaddr":6442611696,"@id":"NdrFullPointerXlatInit"}
 {"/rva":436656,"/size":0,"/vaddr":6442887600,"@id":"NdrpNoopSizing"}
 {"/rva":1167880,"/size":0,"/vaddr":6443618824,"@id":"__imp_AuthzInitializeContextFromSid"}
-{"/rva":978696,"/size":0,"/vaddr":6443429640,"@id":"__imp_GetTickCount"}
-{"/rva":979208,"/size":0,"/vaddr":6443430152,"@id":"__imp_RtlIpv6StringToAddressW"}
-{"/rva":980560,"/size":0,"/vaddr":6443431504,"@id":"__imp_memmove"}
-{"/rva":993888,"/size":0,"/vaddr":6443444832,"@id":"__xmm@71717171717171717171717171717171"}
+{"/rva":978680,"/size":0,"/vaddr":6443429624,"@id":"__imp_GetTickCount"}
+{"/rva":979192,"/size":0,"/vaddr":6443430136,"@id":"__imp_RtlIpv6StringToAddressW"}
+{"/rva":980544,"/size":0,"/vaddr":6443431488,"@id":"__imp_memmove"}
+{"/rva":993872,"/size":0,"/vaddr":6443444816,"@id":"__xmm@71717171717171717171717171717171"}

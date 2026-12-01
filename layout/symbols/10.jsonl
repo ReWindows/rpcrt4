@@ -1,4 +1,4 @@
-{"/rva":988976,"/size":0,"/vaddr":6443439920,"@id":"??_C@_1BG@OHPGIPDH@?$AAr?$AAp?$AAc?$AAr?$AAt?$AA4?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":988960,"/size":0,"/vaddr":6443439904,"@id":"??_C@_1BG@OHPGIPDH@?$AAr?$AAp?$AAc?$AAr?$AAt?$AA4?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":663920,"/size":380,"/vaddr":6443114864,"@id":"?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z"}
 {"/rva":471088,"/size":48,"/vaddr":6442922032,"@id":"?CloseHandle@details@wil@@YAXPEAX@Z"}
 {"/rva":891792,"/size":32,"/vaddr":6443342736,"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
@@ -19,5 +19,5 @@
 {"/rva":442416,"/size":160,"/vaddr":6442893360,"@id":"RpcServerRegisterIf2"}
 {"/rva":426448,"/size":48,"/vaddr":6442877392,"@id":"RpcThreadPoolLegacyBranch"}
 {"/procedure_size":32,"/rva":516659,"/size":32,"/vaddr":6442967603,"@id":"VerifyStackAvailable$filt$0"}
-{"/rva":1010296,"/size":0,"/vaddr":6443461240,"@id":"__pfnDliFailureHook2"}
-{"/rva":977720,"/size":0,"/vaddr":6443428664,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":1010280,"/size":0,"/vaddr":6443461224,"@id":"__pfnDliFailureHook2"}
+{"/rva":977704,"/size":0,"/vaddr":6443428648,"@id":"api-ms-win-core-debug-l1-1-0_NULL_THUNK_DATA"}

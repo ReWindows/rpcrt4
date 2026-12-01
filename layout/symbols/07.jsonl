@@ -1,5 +1,5 @@
-{"/rva":988944,"/size":0,"/vaddr":6443439888,"@id":"??_C@_0BK@GNNALPKL@QueryContextAttributesExW@"}
-{"/rva":989584,"/size":0,"/vaddr":6443440528,"@id":"??_C@_1DI@JJLDNHAC@?$AAN?$AAT?$AA?5?$AAA?$AAu?$AAt?$AAh?$AAo?$AAr?$AAi?$AAt?$AAy?$AA?2?$AAN?$AAe@"}
+{"/rva":988928,"/size":0,"/vaddr":6443439872,"@id":"??_C@_0BK@GNNALPKL@QueryContextAttributesExW@"}
+{"/rva":989568,"/size":0,"/vaddr":6443440512,"@id":"??_C@_1DI@JJLDNHAC@?$AAN?$AAT?$AA?5?$AAA?$AAu?$AAt?$AAh?$AAo?$AAr?$AAi?$AAt?$AAy?$AA?2?$AAN?$AAe@"}
 {"/rva":854048,"/size":64,"/vaddr":6443304992,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":438048,"/size":16,"/vaddr":6442888992,"@id":"?CommitBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}
 {"/rva":179472,"/size":16,"/vaddr":6442630416,"@id":"?CommitDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
@@ -20,13 +20,13 @@
 {"/rva":288832,"/size":28,"/vaddr":6442739776,"@id":"?TransFreeBuffer@OSF_SCONNECTION@@UEAAXPEAX@Z"}
 {"/rva":388056,"/size":0,"/vaddr":6442839000,"@id":"?UTIL_WaitForSyncIO@@YAKPEAU_OVERLAPPED@@HK@Z"}
 {"/rva":421612,"/size":0,"/vaddr":6442872556,"@id":"?WaitForStopServerListening@RPC_SERVER@@QEAAJXZ"}
-{"/rva":1112584,"/size":0,"/vaddr":6443563528,"@id":"?gMaxSendBufferSizeLimit@@3KA"}
+{"/rva":1112588,"/size":0,"/vaddr":6443563532,"@id":"?gMaxSendBufferSizeLimit@@3KA"}
 {"/rva":1109744,"/size":0,"/vaddr":6443560688,"@id":"?gfAppVerifierEnabled@@3HA"}
 {"/rva":419376,"/size":112,"/vaddr":6442870320,"@id":"CreateStubFromTypeInfo"}
 {"/rva":897328,"/size":32,"/vaddr":6443348272,"@id":"Microsoft_Windows_Networking_Correlation_EtwEnableCallback"}
 {"/rva":345904,"/size":60,"/vaddr":6442796848,"@id":"RpcServerInqBindings"}
 {"/rva":747552,"/size":96,"/vaddr":6443198496,"@id":"RpcServerUseProtseqEpA"}
-{"/rva":980072,"/size":0,"/vaddr":6443431016,"@id":"__imp_RtlDosPathNameToRelativeNtPathName_U_WithStatus"}
-{"/rva":979288,"/size":0,"/vaddr":6443430232,"@id":"__imp_RtlValidSecurityDescriptor"}
+{"/rva":980056,"/size":0,"/vaddr":6443431000,"@id":"__imp_RtlDosPathNameToRelativeNtPathName_U_WithStatus"}
+{"/rva":979272,"/size":0,"/vaddr":6443430216,"@id":"__imp_RtlValidSecurityDescriptor"}
 {"/rva":466828,"/size":0,"/vaddr":6442917772,"@id":"__tailMerge_api_ms_win_security_sddl_l1_1_0_dll"}
 {"/procedure_size":85,"/rva":814007,"/size":85,"/vaddr":6443264951,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

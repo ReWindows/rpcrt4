@@ -1,5 +1,5 @@
-{"/rva":992560,"/size":0,"/vaddr":6443443504,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
-{"/rva":1008832,"/size":0,"/vaddr":6443459776,"@id":"??_C@_1DA@EKENACG@?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3@"}
+{"/rva":992544,"/size":0,"/vaddr":6443443488,"@id":"??_C@_0DC@CHMIAILF@RtlRegisterFeatureConfiguration@"}
+{"/rva":1008816,"/size":0,"/vaddr":6443459760,"@id":"??_C@_1DA@EKENACG@?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3?$AA?$CF?$AAX?$AA?3@"}
 {"/rva":781776,"/size":256,"/vaddr":6443232720,"@id":"?ActualCancelCall@LRPC_FAST_BIND_CCALL@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/rva":769516,"/size":128,"/vaddr":6443220460,"@id":"?AlpcFreeCallbackSection@LRPC_SASSOCIATION@@QEAAXPEAX@Z"}
 {"/rva":438112,"/size":32,"/vaddr":6442889056,"@id":"?GetEndpointUnsafe@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
@@ -15,8 +15,8 @@
 {"/rva":418432,"/size":336,"/vaddr":6442869376,"@id":"I_RpcServerSubscribeForDisconnectNotification2"}
 {"/procedure_size":212,"/rva":402272,"/size":212,"/vaddr":6442853216,"@id":"LRPC_BINDING_HANDLE::CleanupOrphanedCasaulFlowEntries"}
 {"/procedure_size":177,"/rva":430804,"/size":177,"/vaddr":6442881748,"@id":"OSF_ADDRESS::FindAssociation"}
-{"/rva":1005264,"/size":0,"/vaddr":6443456208,"@id":"RpcServerCallEndEvent"}
-{"/rva":979568,"/size":0,"/vaddr":6443430512,"@id":"__imp_AlpcGetMessageFromCompletionList"}
-{"/rva":979064,"/size":0,"/vaddr":6443430008,"@id":"__imp_DuplicateToken"}
-{"/rva":978976,"/size":0,"/vaddr":6443429920,"@id":"__imp_IsValidSid"}
-{"/rva":979464,"/size":0,"/vaddr":6443430408,"@id":"__imp_RtlClearThreadWorkOnBehalfTicket"}
+{"/rva":1005248,"/size":0,"/vaddr":6443456192,"@id":"RpcServerCallEndEvent"}
+{"/rva":979552,"/size":0,"/vaddr":6443430496,"@id":"__imp_AlpcGetMessageFromCompletionList"}
+{"/rva":979048,"/size":0,"/vaddr":6443429992,"@id":"__imp_DuplicateToken"}
+{"/rva":978960,"/size":0,"/vaddr":6443429904,"@id":"__imp_IsValidSid"}
+{"/rva":979448,"/size":0,"/vaddr":6443430392,"@id":"__imp_RtlClearThreadWorkOnBehalfTicket"}

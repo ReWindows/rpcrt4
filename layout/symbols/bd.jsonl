@@ -1,9 +1,9 @@
 {"/rva":509252,"/size":144,"/vaddr":6442960196,"@id":"??0SVR_BINDING_HANDLE@@QEAA@PEAVDCE_BINDING@@PEAGI@Z"}
 {"/rva":342536,"/size":36,"/vaddr":6442793480,"@id":"??1SecurityCacheEntry@@QEAA@XZ"}
 {"/rva":973792,"/size":0,"/vaddr":6443424736,"@id":"??_7NDR64_FREE_POINTER_QUEUE_ELEMENT@@6B@"}
-{"/rva":992036,"/size":0,"/vaddr":6443442980,"@id":"??_C@_05OILEHMGB@LogHr@"}
-{"/rva":1009000,"/size":0,"/vaddr":6443459944,"@id":"??_C@_1BC@IBGKKIOA@?$AAl?$AAo?$AAo?$AAp?$AAb?$AAa?$AAc?$AAk@"}
-{"/rva":1004800,"/size":0,"/vaddr":6443455744,"@id":"??_C@_1EE@BLIKEACN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
+{"/rva":992020,"/size":0,"/vaddr":6443442964,"@id":"??_C@_05OILEHMGB@LogHr@"}
+{"/rva":1008984,"/size":0,"/vaddr":6443459928,"@id":"??_C@_1BC@IBGKKIOA@?$AAl?$AAo?$AAo?$AAp?$AAb?$AAa?$AAc?$AAk@"}
+{"/rva":1004784,"/size":0,"/vaddr":6443455728,"@id":"??_C@_1EE@BLIKEACN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
 {"/rva":318452,"/size":0,"/vaddr":6442769396,"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z"}
 {"/rva":471732,"/size":76,"/vaddr":6442922676,"@id":"?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAXPEAU_TP_TIMER@@@Z"}
 {"/rva":384336,"/size":176,"/vaddr":6442835280,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
@@ -15,9 +15,9 @@
 {"/rva":1110472,"/size":0,"/vaddr":6443561416,"@id":"?fFirewallInited@@3HA"}
 {"/procedure_size":557,"/rva":304532,"/size":557,"/vaddr":6442755476,"@id":"DCE_BINDING::DuplicateDceBinding"}
 {"/procedure_size":37,"/rva":419624,"/size":37,"/vaddr":6442870568,"@id":"LRPC_CASSOCIATION::UnpickleEEInfoFromFault"}
-{"/rva":999888,"/size":0,"/vaddr":6443450832,"@id":"Microsoft_Windows_RPCKeywords"}
+{"/rva":999872,"/size":0,"/vaddr":6443450816,"@id":"Microsoft_Windows_RPCKeywords"}
 {"/rva":685312,"/size":96,"/vaddr":6443136256,"@id":"RpcCertMatchPrincipalName"}
-{"/rva":993232,"/size":0,"/vaddr":6443444176,"@id":"RpcClientCallStartEvent"}
-{"/rva":1093820,"/size":0,"/vaddr":6443544764,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
-{"/rva":991872,"/size":0,"/vaddr":6443442816,"@id":"__sz_IPHLPAPI_DLL"}
+{"/rva":993216,"/size":0,"/vaddr":6443444160,"@id":"RpcClientCallStartEvent"}
+{"/rva":1093804,"/size":0,"/vaddr":6443544748,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-synch-l1-2-0"}
+{"/rva":991856,"/size":0,"/vaddr":6443442800,"@id":"__sz_IPHLPAPI_DLL"}
 {"/procedure_size":57,"/rva":517391,"/size":57,"/vaddr":6442968335,"@id":"`Ndr64pValidateMesHandle'::`1'::filt$0"}

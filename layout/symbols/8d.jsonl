@@ -1,4 +1,4 @@
-{"/rva":993000,"/size":0,"/vaddr":6443443944,"@id":"??_C@_1CI@EOLMILME@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAd?$AA?3?$AA?$CF?$AAd@"}
+{"/rva":992984,"/size":0,"/vaddr":6443443928,"@id":"??_C@_1CI@EOLMILME@?$AAL?$AAo?$AAc?$AAa?$AAl?$AA?2?$AAS?$AAM?$AA0?$AA?3?$AA?$CF?$AAd?$AA?3?$AA?$CF?$AAd@"}
 {"/rva":241632,"/size":0,"/vaddr":6442692576,"@id":"??_ELRPC_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":763008,"/size":160,"/vaddr":6443213952,"@id":"?AllocateSentPipeChunkInfo@LRPC_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
 {"/rva":449472,"/size":48,"/vaddr":6442900416,"@id":"?CO_NmpDirectConnectThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
@@ -6,7 +6,7 @@
 {"/rva":436704,"/size":0,"/vaddr":6442887648,"@id":"?GetDefaultIdentityTracking@LRPC_FAST_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ"}
 {"/rva":436704,"/size":0,"/vaddr":6442887648,"@id":"?HandlePipeAckBuffer@LRPC_PIPE_SENDER@@EEAAJPEAU_LRPC_PIPE_ACK@@@Z"}
 {"/rva":185508,"/size":160,"/vaddr":6442636452,"@id":"?InsureSecuritySupportLoaded@@YAJXZ"}
-{"/rva":1111328,"/size":0,"/vaddr":6443562272,"@id":"?KLRPCCallsReceived@@3KA"}
+{"/rva":1111320,"/size":0,"/vaddr":6443562264,"@id":"?KLRPCCallsReceived@@3KA"}
 {"/rva":803344,"/size":160,"/vaddr":6443254288,"@id":"?LrpcRetryEpResolveFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/rva":373484,"/size":68,"/vaddr":6442824428,"@id":"?MatchSyntaxIdentifiers@@YAIPEAU_RPC_SYNTAX_IDENTIFIER@@0@Z"}
 {"/rva":846480,"/size":48,"/vaddr":6443297424,"@id":"?NdrpPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
@@ -17,7 +17,7 @@
 {"/rva":421980,"/size":44,"/vaddr":6442872924,"@id":"?Wait@EVENT@@QEAAHJ@Z"}
 {"/rva":507488,"/size":40,"/vaddr":6442958432,"@id":"Feature_Servicing_Opnum_Filter__private_IsEnabledDeviceUsage"}
 {"/rva":370736,"/size":64,"/vaddr":6442821680,"@id":"I_RpcMapWin32Status"}
-{"/rva":980320,"/size":0,"/vaddr":6443431264,"@id":"__imp_RtlClearAllBits"}
-{"/rva":980128,"/size":0,"/vaddr":6443431072,"@id":"__imp_RtlNtStatusToDosError"}
+{"/rva":980304,"/size":0,"/vaddr":6443431248,"@id":"__imp_RtlClearAllBits"}
+{"/rva":980112,"/size":0,"/vaddr":6443431056,"@id":"__imp_RtlNtStatusToDosError"}
 {"/rva":1167712,"/size":0,"/vaddr":6443618656,"@id":"__imp_WSAGetOverlappedResult"}
 {"/rva":1167720,"/size":0,"/vaddr":6443618664,"@id":"__imp_htons"}

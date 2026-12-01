@@ -5,7 +5,7 @@
 {"/rva":363040,"/size":48,"/vaddr":6442813984,"@id":"?NdrSystemHandleMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":71056,"/size":48,"/vaddr":6442522000,"@id":"?NdrpSimpleTypeLongMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":703496,"/size":204,"/vaddr":6443154440,"@id":"?ProcessFaultPacket@@YAJPEAUrpcconn_fault@@I@Z"}
-{"/rva":1112080,"/size":0,"/vaddr":6443563024,"@id":"?ReserveStackSize@RPC_THREAD_POOL@@0_KA"}
+{"/rva":1112088,"/size":0,"/vaddr":6443563032,"@id":"?ReserveStackSize@RPC_THREAD_POOL@@0_KA"}
 {"/rva":887944,"/size":88,"/vaddr":6443338888,"@id":"?ValidateMesSimpleTypeAll@@YAXPEBU_MIDL_STUBLESS_PROXY_INFO@@W4MIDL_ES_CODE@@@Z"}
 {"/rva":486836,"/size":60,"/vaddr":6442937780,"@id":"?WilApi_UnsubscribeFeatureStateChangeNotification@details@wil@@YAXPEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":1112600,"/size":0,"/vaddr":6443563544,"@id":"?gPartialReceiveAlloc@@3_KC"}
@@ -16,6 +16,6 @@
 {"/procedure_size":32,"/rva":7168,"/size":32,"/vaddr":6442458112,"@id":"NdrAsyncSend"}
 {"/procedure_size":1096,"/rva":136576,"/size":1096,"/vaddr":6442587520,"@id":"NdrUnmarshallHandle"}
 {"/rva":746320,"/size":176,"/vaddr":6443197264,"@id":"RpcBindingInqAuthInfoExA"}
-{"/rva":978576,"/size":0,"/vaddr":6443429520,"@id":"__imp_CreateMutexExW"}
-{"/rva":980440,"/size":0,"/vaddr":6443431384,"@id":"__imp_RtlMultiByteToUnicodeN"}
+{"/rva":978560,"/size":0,"/vaddr":6443429504,"@id":"__imp_CreateMutexExW"}
+{"/rva":980424,"/size":0,"/vaddr":6443431368,"@id":"__imp_RtlMultiByteToUnicodeN"}
 {"/rva":466088,"/size":18,"/vaddr":6442917032,"@id":"__imp_load_getsockname"}

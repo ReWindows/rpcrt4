@@ -1,4 +1,4 @@
-{"/rva":1002880,"/size":0,"/vaddr":6443453824,"@id":"??_C@_03BCDACGFI@135@"}
+{"/rva":1002864,"/size":0,"/vaddr":6443453808,"@id":"??_C@_03BCDACGFI@135@"}
 {"/rva":446676,"/size":0,"/vaddr":6442897620,"@id":"?AcceptThirdLeg@SECURITY_CONTEXT@@QEAAJKPEAU_SecBufferDesc@@0@Z"}
 {"/rva":722352,"/size":96,"/vaddr":6443173296,"@id":"?CommitDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":439216,"/size":16,"/vaddr":6442890160,"@id":"?GetParamTypeFormat@NDR_PIPE_HELPER64@@UEAAPEBEXZ"}
@@ -11,7 +11,7 @@
 {"/rva":440100,"/size":0,"/vaddr":6442891044,"@id":"?PrepareCaching@BCache2@@IEAAHXZ"}
 {"/rva":775408,"/size":192,"/vaddr":6443226352,"@id":"?ReplyWithSmallData@LRPC_CCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
 {"/rva":332096,"/size":148,"/vaddr":6442783040,"@id":"?SetEndpointAndStuff@RPC_ADDRESS@@QEAAJPEAG00IIPEAXKKPEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":1112408,"/size":0,"/vaddr":6443563352,"@id":"?gfRemoteProtseqRegistered@@3HA"}
+{"/rva":1112412,"/size":0,"/vaddr":6443563356,"@id":"?gfRemoteProtseqRegistered@@3HA"}
 {"/procedure_size":28,"/rva":192740,"/size":28,"/vaddr":6442643684,"@id":"AsyncCliCallStateTransition"}
 {"/procedure_size":126,"/rva":195800,"/size":126,"/vaddr":6442646744,"@id":"LRPC_SCALL::NotifyAssociationClosePending"}
 {"/rva":7696,"/size":920,"/vaddr":6442458640,"@id":"NdrAsyncServerCall"}

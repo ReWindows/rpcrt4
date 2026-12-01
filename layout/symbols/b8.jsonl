@@ -1,5 +1,5 @@
-{"/rva":1002840,"/size":0,"/vaddr":6443453784,"@id":"??_C@_0CF@KMBBCDMB@DA32E281?9383E?949A1?9900A?9AF3B74B@"}
-{"/rva":1007880,"/size":0,"/vaddr":6443458824,"@id":"??_C@_1O@NKNFADHA@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_@"}
+{"/rva":1002824,"/size":0,"/vaddr":6443453768,"@id":"??_C@_0CF@KMBBCDMB@DA32E281?9383E?949A1?9900A?9AF3B74B@"}
+{"/rva":1007864,"/size":0,"/vaddr":6443458808,"@id":"??_C@_1O@NKNFADHA@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_@"}
 {"/rva":431936,"/size":48,"/vaddr":6442882880,"@id":"??_GRPC_THREAD_POOL_IO@@QEAAPEAXI@Z"}
 {"/rva":760680,"/size":264,"/vaddr":6443211624,"@id":"?AlpcSendWaitReceivePort@LRPC_CASSOCIATION@@QEAAJKPEAU_PORT_MESSAGE@@PEAU_ALPC_MESSAGE_ATTRIBUTES@@0PEA_K1PEAT_LARGE_INTEGER@@@Z"}
 {"/rva":474784,"/size":244,"/vaddr":6442925728,"@id":"?GetModuleInformation@details@wil@@YA_NPEAXPEAIPEAD_K@Z"}
@@ -10,7 +10,7 @@
 {"/rva":388192,"/size":32,"/vaddr":6442839136,"@id":"?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"}
 {"/rva":144372,"/size":0,"/vaddr":6442595316,"@id":"?UnregisterIf@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@IPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/rva":717408,"/size":80,"/vaddr":6443168352,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
-{"/rva":1111368,"/size":0,"/vaddr":6443562312,"@id":"?fEnableLrpcSecurityCacheCleanup@@3KA"}
+{"/rva":1111372,"/size":0,"/vaddr":6443562316,"@id":"?fEnableLrpcSecurityCacheCleanup@@3KA"}
 {"/procedure_size":53,"/rva":292212,"/size":53,"/vaddr":6442743156,"@id":"CLIENT_IO_PROVIDER::CompleteOnePart"}
 {"/procedure_size":359,"/rva":16024,"/size":359,"/vaddr":6442466968,"@id":"LRPC_CASSOCIATION::AckCallsWithPendingBrokenFlowAck"}
 {"/procedure_size":111,"/rva":411440,"/size":111,"/vaddr":6442862384,"@id":"LRPC_CCALL::UnregisterCallForCancels"}
@@ -18,6 +18,6 @@
 {"/procedure_size":612,"/rva":148928,"/size":612,"/vaddr":6442599872,"@id":"RPC_SERVER::RegisterInterface"}
 {"/rva":183072,"/size":164,"/vaddr":6442634016,"@id":"RpcServerInqDefaultPrincNameW"}
 {"/procedure_size":134,"/rva":457248,"/size":134,"/vaddr":6442908192,"@id":"TransportProtocol::SetState"}
-{"/rva":979304,"/size":0,"/vaddr":6443430248,"@id":"__imp_RtlGetAppContainerNamedObjectPath"}
+{"/rva":979288,"/size":0,"/vaddr":6443430232,"@id":"__imp_RtlGetAppContainerNamedObjectPath"}
 {"/rva":465715,"/size":18,"/vaddr":6442916659,"@id":"__imp_load_SspiEncodeAuthIdentityAsStrings"}
 {"/rva":1109584,"/size":0,"/vaddr":6443560528,"@id":"g_pfnAllocate"}
