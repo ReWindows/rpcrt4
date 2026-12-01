@@ -1,17 +1,17 @@
-{"/rva":289316,"/size":0,"/vaddr":6442740260,"@id":"??0EP_LOOKUP_DATA@@QEAA@PEAV0@PEAVMUTEX@@PEAJ@Z"}
-{"/rva":993224,"/size":0,"/vaddr":6443444168,"@id":"??_C@_1CG@PMJOKJO@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd?$AAK?$AAr?$AAb?$AAH?$AAo@"}
-{"/rva":407536,"/size":0,"/vaddr":6442858480,"@id":"?CleanupCachedSections@LRPC_ADDRESS@@EEAAXXZ"}
-{"/rva":654720,"/size":104,"/vaddr":6443105664,"@id":"?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"}
-{"/rva":52720,"/size":0,"/vaddr":6442503664,"@id":"?InquireBinding@RPC_ADDRESS@@QEAAPEAVBINDING_HANDLE@@PEAG@Z"}
-{"/rva":787584,"/size":80,"/vaddr":6443238528,"@id":"?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":380272,"/size":192,"/vaddr":6442831216,"@id":"?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/rva":705856,"/size":0,"/vaddr":6443156800,"@id":"?TransConnectionAllocatePacket@@YAPEAEPEAXI@Z"}
-{"/rva":311220,"/size":0,"/vaddr":6442762164,"@id":"?UseRpcProtocolSequence@RPC_SERVER@@QEAAJPEAG0I0PEAXKKPEAPEAGHPEAVMTMLinkSymmetric@@PEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":812240,"/size":96,"/vaddr":6443263184,"@id":"CStdStubBuffer_CountRefs"}
-{"/procedure_size":93,"/rva":417116,"/size":93,"/vaddr":6442868060,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Remove"}
-{"/procedure_size":368,"/rva":400992,"/size":368,"/vaddr":6442851936,"@id":"LRPC_ADDRESS::ServerSetupAddress"}
-{"/procedure_size":224,"/rva":333264,"/size":224,"/vaddr":6442784208,"@id":"LRPC_CCALL::AsyncSend"}
-{"/procedure_size":407,"/rva":72288,"/size":407,"/vaddr":6442523232,"@id":"OSF_SCALL::Send"}
-{"/rva":289008,"/size":208,"/vaddr":6442739952,"@id":"RpcBindingServerFromClient"}
-{"/rva":842160,"/size":16,"/vaddr":6443293104,"@id":"RpcSsEnableAllocate"}
-{"/rva":966592,"/size":0,"/vaddr":6443417536,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
+{"/rva":289556,"/size":0,"/vaddr":6442740500,"@id":"??0EP_LOOKUP_DATA@@QEAA@PEAV0@PEAVMUTEX@@PEAJ@Z"}
+{"/rva":997384,"/size":0,"/vaddr":6443448328,"@id":"??_C@_1CG@PMJOKJO@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd?$AAK?$AAr?$AAb?$AAH?$AAo@"}
+{"/rva":407600,"/size":0,"/vaddr":6442858544,"@id":"?CleanupCachedSections@LRPC_ADDRESS@@EEAAXXZ"}
+{"/rva":658880,"/size":104,"/vaddr":6443109824,"@id":"?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"}
+{"/rva":53344,"/size":0,"/vaddr":6442504288,"@id":"?InquireBinding@RPC_ADDRESS@@QEAAPEAVBINDING_HANDLE@@PEAG@Z"}
+{"/rva":791856,"/size":80,"/vaddr":6443242800,"@id":"?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":380528,"/size":192,"/vaddr":6442831472,"@id":"?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/rva":710032,"/size":0,"/vaddr":6443160976,"@id":"?TransConnectionAllocatePacket@@YAPEAEPEAXI@Z"}
+{"/rva":311476,"/size":0,"/vaddr":6442762420,"@id":"?UseRpcProtocolSequence@RPC_SERVER@@QEAAJPEAG0I0PEAXKKPEAPEAGHPEAVMTMLinkSymmetric@@PEAVRPCP_INTERFACE_GROUP@@@Z"}
+{"/rva":815936,"/size":96,"/vaddr":6443266880,"@id":"CStdStubBuffer_CountRefs"}
+{"/procedure_size":93,"/rva":417180,"/size":93,"/vaddr":6442868124,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Remove"}
+{"/procedure_size":368,"/rva":401248,"/size":368,"/vaddr":6442852192,"@id":"LRPC_ADDRESS::ServerSetupAddress"}
+{"/procedure_size":224,"/rva":333520,"/size":224,"/vaddr":6442784464,"@id":"LRPC_CCALL::AsyncSend"}
+{"/procedure_size":407,"/rva":72688,"/size":407,"/vaddr":6442523632,"@id":"OSF_SCALL::Send"}
+{"/rva":289248,"/size":208,"/vaddr":6442740192,"@id":"RpcBindingServerFromClient"}
+{"/rva":845856,"/size":16,"/vaddr":6443296800,"@id":"RpcSsEnableAllocate"}
+{"/rva":970688,"/size":0,"/vaddr":6443421632,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 34 member(s).
 class OSF_SCONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -82,6 +82,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z
     void TransQueryClientIpAddress(RPC_CLIENT_IP_ADDRESS *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?TransQueryClientNetworkAddress@OSF_SCONNECTION@@QEAAJPEAPEAG@Z
+    long TransQueryClientNetworkAddress(unsigned short * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z
     int TransQueryClientProcess(RPC_CLIENT_PROCESS_IDENTIFIER *);
