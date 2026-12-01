@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":132444,"/size":121,"@id":"??1CALL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752672,"/size":64,"@id":"??_ELRPC_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756164,"/size":124,"@id":"?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754752,"/size":180,"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721400,"/size":200,"@id":"?MaybeQueueThisCall@OSF_SCONNECTION@@QEAAHPEAVOSF_SCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":228576,"/size":147,"@id":"?Ndr64FixedArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":788748,"/size":348,"@id":"?PrepareForAuditEvent@@YAHHPEAW4_AuditEventPrepareActions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":453808,"/size":216,"@id":"?ResolveBinding@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709388,"/size":392,"@id":"?Send@OSF_CLIENT_MESSAGE_SENDER@@CAJPEAU_RPC_MESSAGE@@PEAU_RPC_ASYNC_STATE@@PEAVOSF_BINDING_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177224,"/size":64,"@id":"?ValidatePacketBasic@@YAJPEAUrpcconn_common@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":812768,"/size":128,"@id":"Ndr64DcomAsyncStubCall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817984,"/size":240,"@id":"NdrMesSimpleTypeDecode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11380,"/size":52,"@id":"`NdrpCompleteAsyncServerCall'::`1'::filt$0"}

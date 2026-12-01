@@ -1,0 +1,17 @@
+{"@id":"??_EOSF_ASSOCIATION@@UEAAPEAXI@Z","symbol_ids":["??_EOSF_ASSOCIATION@@UEAAPEAXI@Z","??_GOSF_ASSOCIATION@@UEAAPEAXI@Z"]}
+{"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ","symbol_ids":["?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"]}
+{"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z","symbol_ids":["?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"]}
+{"@id":"?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch"]}
+{"@id":"?FindInterfaceManager@RPC_INTERFACE@@QEAAPEAVRPC_INTERFACE_MANAGER@@PEAVRPC_UUID@@@Z","symbol_ids":["?FindInterfaceManager@RPC_INTERFACE@@QEAAPEAVRPC_INTERFACE_MANAGER@@PEAVRPC_UUID@@@Z"]}
+{"@id":"?HandleConnectionClose@LRPC_CASSOCIATION@@AEAAXKH@Z","symbol_ids":["?HandleConnectionClose@LRPC_CASSOCIATION@@AEAAXKH@Z","LRPC_CASSOCIATION::HandleConnectionClose"]}
+{"@id":"?NMP_SetSecurity@@YAJPEAUNMP_ADDRESS@@PEAX@Z","symbol_ids":["?NMP_SetSecurity@@YAJPEAUNMP_ADDRESS@@PEAX@Z","NMP_SetSecurity"]}
+{"@id":"?Ndr64ConformantVaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64ConformantVaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","Ndr64ConformantVaryingArrayUnmarshall"]}
+{"@id":"?Ndr64SimpleStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64SimpleStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64SimpleStructFree"]}
+{"@id":"?NdrpValidateAsyncHandle@@YAJPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?NdrpValidateAsyncHandle@@YAJPEAU_RPC_ASYNC_STATE@@@Z","NdrpValidateAsyncHandle"]}
+{"@id":"I_RpcAsyncSetHandle","symbol_ids":["I_RpcAsyncSetHandle"]}
+{"@id":"I_RpcNegotiateTransferSyntax","symbol_ids":["I_RpcNegotiateTransferSyntax"]}
+{"@id":"NdrDllUnregisterProxy","symbol_ids":["NdrDllUnregisterProxy"]}
+{"@id":"NdrMapCommAndFaultStatus","symbol_ids":["NdrMapCommAndFaultStatus"]}
+{"@id":"NdrPartialIgnoreClientBufferSize","symbol_ids":["NdrPartialIgnoreClientBufferSize"]}
+{"@id":"NdrTypeMarshall","symbol_ids":["NdrTypeMarshall"]}
+{"@id":"__chkstk","symbol_ids":["__chkstk"]}

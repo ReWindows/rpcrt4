@@ -1,0 +1,9 @@
+{"@id":"?AutoRegisterAuthSvc@RPC_SERVER@@QEAAJPEAGK@Z","symbol_ids":["?AutoRegisterAuthSvc@RPC_SERVER@@QEAAJPEAGK@Z"]}
+{"@id":"?CommonInit@EP_LOOKUP_DATA@@AEAAXXZ","symbol_ids":["?CommonInit@EP_LOOKUP_DATA@@AEAAXXZ"]}
+{"@id":"?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ","symbol_ids":["?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"]}
+{"@id":"?LrpcClientHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z","symbol_ids":["?LrpcClientHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"]}
+{"@id":"?LrpcServerHandleDeleteFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_DELETE_FLOWS_MESSAGE@@@Z","symbol_ids":["?LrpcServerHandleDeleteFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_DELETE_FLOWS_MESSAGE@@@Z"]}
+{"@id":"?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z","symbol_ids":["?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z"]}
+{"@id":"?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z","symbol_ids":["?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z"]}
+{"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z","symbol_ids":["?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"]}
+{"@id":"RpcServerUnregisterIf","symbol_ids":["RpcServerUnregisterIf"]}

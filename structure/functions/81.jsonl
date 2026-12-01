@@ -1,0 +1,14 @@
+{"@id":"??_GRPC_HTTP_RDR_DATA@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_HTTP_RDR_DATA@@QEAAPEAXI@Z"]}
+{"@id":"??_GSECURITY_CREDENTIALS@@QEAAPEAXI@Z","symbol_ids":["??_GSECURITY_CREDENTIALS@@QEAAPEAXI@Z"]}
+{"@id":"?AdvanceToNextCall@OSF_CCONNECTION@@QEAAXXZ","symbol_ids":["?AdvanceToNextCall@OSF_CCONNECTION@@QEAAXXZ"]}
+{"@id":"?Dispatch@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?DoSecurityCallbackAndAccessCheck@OSF_SCALL@@QEAAJPEAUrpcconn_request@@@Z","symbol_ids":["?DoSecurityCallbackAndAccessCheck@OSF_SCALL@@QEAAJPEAUrpcconn_request@@@Z","OSF_SCALL::DoSecurityCallbackAndAccessCheck"]}
+{"@id":"?GetCallSecurityContext@OSF_CCALL@@QEAAPEAVCSECURITY_CONTEXT@@XZ","symbol_ids":["?GetCallSecurityContext@OSF_CCALL@@QEAAPEAVCSECURITY_CONTEXT@@XZ","OSF_CCALL::GetCallSecurityContext"]}
+{"@id":"?NMP_FreePipeInstance@@YAXPEAUNMP_ADDRESS@@PEAVNMP_PIPE_INSTANCE@@H@Z","symbol_ids":["?NMP_FreePipeInstance@@YAXPEAUNMP_ADDRESS@@PEAVNMP_PIPE_INSTANCE@@H@Z"]}
+{"@id":"?NdrpExprGetVar@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z","symbol_ids":["?NdrpExprGetVar@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"]}
+{"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z","symbol_ids":["?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"]}
+{"@id":"?SameSecurityDescriptor@RPC_ADDRESS@@QEAAHPEAX@Z","symbol_ids":["?SameSecurityDescriptor@RPC_ADDRESS@@QEAAHPEAX@Z","RPC_ADDRESS::SameSecurityDescriptor"]}
+{"@id":"?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z","symbol_ids":["?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z"]}
+{"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z","symbol_ids":["?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"]}
+{"@id":"I_RpcBindingSetPrivateOption","symbol_ids":["I_RpcBindingSetPrivateOption"]}
+{"@id":"NdrServerContextNewUnmarshall","symbol_ids":["NdrServerContextNewUnmarshall"]}

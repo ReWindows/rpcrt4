@@ -1,0 +1,7 @@
+{"@id":"?CreateOsfBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z","symbol_ids":["?CreateOsfBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z"]}
+{"@id":"?Ndr64EmbeddedPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64EmbeddedPointerMarshall"]}
+{"@id":"?SafeAllocFreeProc@@YAXPEAX@Z","symbol_ids":["?SafeAllocFreeProc@@YAXPEAX@Z","I_RpcFree"]}
+{"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z","symbol_ids":["?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"]}
+{"@id":"?UnregisterForCancels@THREAD@@QEAAXXZ","symbol_ids":["?UnregisterForCancels@THREAD@@QEAAXXZ"]}
+{"@id":"RpcServerUseProtseqW","symbol_ids":["RpcServerUseProtseqW"]}
+{"@id":"RpcpGenerateEpmGroupRegistrationId","symbol_ids":["RpcpGenerateEpmGroupRegistrationId"]}

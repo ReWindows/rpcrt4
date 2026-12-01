@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":792612,"/size":40,"@id":"??_GLRPC_CLIENT_IO@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377008,"/size":140,"@id":"?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":148072,"/size":178,"@id":"?BaseClone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366080,"/size":224,"@id":"?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":669780,"/size":108,"@id":"?CFCallDispatchFailure@LRPC_SASSOCIATION@@QEAAHPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":729856,"/size":100,"@id":"?DelayedDispatch@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":395108,"/size":76,"@id":"?ListFind@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAPEAVServerContextHandle@@AEAVWIRE_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":211648,"/size":476,"@id":"?NdrFullPointerQueryPointer@@YAHPEAU_FULL_PTR_XLAT_TABLES@@PEAXEPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32784,"/size":96,"@id":"?NdrSupplementBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":32384,"/size":96,"@id":"?NdrSupplementMarshal@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767360,"/size":240,"@id":"?ReplyWithLargeData@LRPC_CCALLBACK@@UEAAJI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320468,"/size":116,"@id":"?RpcpIsWellKnownSid@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749452,"/size":104,"@id":"?SetResourceTypeUuid@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":66896,"/size":1680,"@id":"NdrMesTypeDecode2"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":670240,"/size":276,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":878948,"/size":224,"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827552,"/size":160,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829376,"/size":208,"@id":"?NdrInterfacePointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":21156,"/size":166,"@id":"?NdrMesTypeFree@@YAXPEAXPEBU_MIDL_STUB_DESC@@PEBE0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830064,"/size":48,"@id":"?NdrNonEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":435776,"/size":48,"@id":"?NdrSystemHandleMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":185848,"/size":411,"@id":"?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":139712,"/size":316,"@id":"?ParseAndCopyEndpointField@@YAJPEAPEAGPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128356,"/size":108,"@id":"?RestoreOldThreadToken@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":292444,"/size":289,"@id":"?TransOpen@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAG111PEAXHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381032,"/size":180,"@id":"?W2AAttachHelper@@YAJPEBGPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377536,"/size":252,"@id":"NdrUnmarshallBasetypeInline"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807481,"/size":85,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}
