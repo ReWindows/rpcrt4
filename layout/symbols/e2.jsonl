@@ -1,8 +1,8 @@
 {"/rva":959800,"/size":0,"/vaddr":6443410744,"@id":"??_C@_0BB@FFGPLLCP@DefaultAuthLevel?$AA@"}
-{"/rva":781144,"/size":392,"/vaddr":6443232088,"@id":"?FwRtDoForAllInterfaces@@YAJW4FwRtDoForAllInterfacesAction@@PEAU_GUID@@PEAT_FwCommandData@@@Z"}
+{"/rva":781224,"/size":392,"/vaddr":6443232168,"@id":"?FwRtDoForAllInterfaces@@YAJW4FwRtDoForAllInterfacesAction@@PEAU_GUID@@PEAT_FwCommandData@@@Z"}
 {"/rva":478416,"/size":0,"/vaddr":6442929360,"@id":"?GetSelectedTransferSyntaxAndDispatchTable@RPC_INTERFACE@@QEAAXHPEAPEAU_RPC_SYNTAX_IDENTIFIER@@PEAPEAURPC_DISPATCH_TABLE@@@Z"}
 {"/rva":449008,"/size":0,"/vaddr":6442899952,"@id":"?I_RpcInitImports@@YAXPEAU_RPC_HELPER_FUNCTION_TABLE@@@Z"}
-{"/rva":777092,"/size":548,"/vaddr":6443228036,"@id":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z"}
+{"/rva":777172,"/size":548,"/vaddr":6443228116,"@id":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z"}
 {"/rva":485376,"/size":0,"/vaddr":6442936320,"@id":"?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
 {"/rva":936160,"/size":0,"/vaddr":6443387104,"@id":"?Ndr64EmbeddedUnmarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@ZB"}
 {"/rva":150064,"/size":0,"/vaddr":6442601008,"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}

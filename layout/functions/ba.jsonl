@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":800080,"/size":28,"@id":"?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":180008,"/size":88,"@id":"?DuplicateSID@@YAPEAXQEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22700,"/size":103,"@id":"?Free@BCache2@@QEAAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732660,"/size":28,"@id":"?FwEpProtseq@@YAPEAGPEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732740,"/size":28,"@id":"?FwEpProtseq@@YAPEAGPEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":63672,"/size":84,"@id":"?LrpcTrimCachedViews@LRPC_CASSOCIATION@@SAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273744,"/size":608,"@id":"?Ndr64ConformantStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308096,"/size":282,"@id":"?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z"}

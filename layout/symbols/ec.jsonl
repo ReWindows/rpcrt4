@@ -1,7 +1,7 @@
-{"/rva":702884,"/size":88,"/vaddr":6443153828,"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"}
+{"/rva":702868,"/size":88,"/vaddr":6443153812,"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"}
 {"/rva":474616,"/size":280,"/vaddr":6442925560,"@id":"?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
 {"/rva":828288,"/size":48,"/vaddr":6443279232,"@id":"?NdrpClientUnmarshalCleanup@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":697840,"/size":128,"/vaddr":6443148784,"@id":"DceErrorInqTextW"}
+{"/rva":697824,"/size":128,"/vaddr":6443148768,"@id":"DceErrorInqTextW"}
 {"/procedure_size":485,"/rva":418800,"/size":485,"/vaddr":6442869744,"@id":"LRPC_CAUSAL_FLOW::SendNextCalls"}
 {"/rva":811616,"/size":376,"/vaddr":6443262560,"@id":"NdrMesTypeEncode"}
 {"/rva":817472,"/size":80,"/vaddr":6443268416,"@id":"NdrPointerMemorySize"}
