@@ -8,12 +8,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":810544,"/size":32,"@id":"?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71524,"/size":76,"@id":"?NdrpValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178848,"/size":38,"@id":"?PrepareMachineAccountSid@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709180,"/size":40,"@id":"?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709100,"/size":40,"@id":"?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":795056,"/size":96,"@id":"CStdStubBuffer_IsIIDSupported"}
 {"/cfg_edges":[],"/instructions":[],"/rva":802928,"/size":224,"@id":"NdrClientInitialize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177888,"/size":48,"@id":"RpcBindingInqAuthClientW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":684304,"/size":80,"@id":"RpcServerUseAllProtseqsIf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717408,"/size":16,"@id":"RpcTestCancel"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717328,"/size":16,"@id":"RpcTestCancel"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255016,"/size":40,"@id":"VerifyStackAvailable"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497136,"/size":128,"@id":"__tailMerge_api_ms_win_security_lsalookup_l1_1_1_dll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507456,"/size":37,"@id":"`NdrpFreeOlePointer'::`1'::fin$0"}

@@ -3,7 +3,7 @@
 {"/rva":212928,"/size":48,"/vaddr":6442663872,"@id":"?COMMON_ResubmitListenCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/rva":447800,"/size":0,"/vaddr":6442898744,"@id":"?MirrorProtocolState@TransportProtocol@@AEAAXH@Z"}
 {"/rva":737500,"/size":152,"/vaddr":6443188444,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
-{"/rva":699648,"/size":244,"/vaddr":6443150592,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":699568,"/size":244,"/vaddr":6443150512,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":1070232,"/size":0,"/vaddr":6443521176,"@id":"?SyncPipeCallsReceived@@3KA"}
 {"/rva":1070320,"/size":0,"/vaddr":6443521264,"@id":"?g_SBSqmOptInKeyRead@@3HA"}
 {"/rva":1068928,"/size":0,"/vaddr":6443519872,"@id":"?g_SqmEnabled@@3HA"}

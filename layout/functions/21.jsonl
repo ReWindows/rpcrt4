@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":815868,"/size":516,"@id":"?NdrpStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE1E@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162008,"/size":104,"@id":"?NukeStaleEEInfoIfNecessary@@YAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":830880,"/size":32,"@id":"?ResetToDispatchBuffer@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":678480,"/size":48,"@id":"?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678640,"/size":48,"@id":"?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":774840,"/size":420,"@id":"?RpcpGenerateIntegrityViolationAudit@@YAXPEAG0JH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":164992,"/size":64,"@id":"CStdStubBuffer_AddRef"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14624,"/size":76,"@id":"NdrMesProcEncodeDecode3"}

@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":822608,"/size":208,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428000,"/size":427,"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685316,"/size":60,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699892,"/size":28,"@id":"?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699812,"/size":28,"@id":"?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":238756,"/size":221,"@id":"?UpdateMaxFragLength@OSF_CCALL@@AEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481344,"/size":76,"@id":"?WS_Initialize_Internal@@YAJPEAVWS_CLIENT_CONNECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":730944,"/size":800,"@id":"RpcBindingCreateA"}

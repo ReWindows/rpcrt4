@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":291956,"/size":298,"@id":"?OpenSecurityContextWorker@LRPC_CASSOCIATION@@QEAAJW4tagLrpcImpersonationType@@HPEAVLRPC_C_SECURITY_CONTEXT@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":240480,"/size":177,"@id":"?PrepareBindingHandle@OSF_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355824,"/size":355,"@id":"?PrepareCallForCaching@LRPC_CCALL@@EEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714208,"/size":192,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714128,"/size":192,"@id":"?ReallocPipeBuffer@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508176,"/size":46,"@id":"NDRCContextMarshall$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485392,"/size":144,"@id":"RpcNetworkInqProtseqsA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":200512,"/size":64,"@id":"RpcServerInterfaceGroupActivate"}

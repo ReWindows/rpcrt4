@@ -1,10 +1,10 @@
 {"/rva":962864,"/size":0,"/vaddr":6443413808,"@id":"??_C@_0O@OGMIBIDF@CloseAlpcPort?$AA@"}
 {"/rva":327536,"/size":0,"/vaddr":6442778480,"@id":"??_GLRPC_BINDING_HANDLE@@UEAAPEAXI@Z"}
-{"/rva":710720,"/size":64,"/vaddr":6443161664,"@id":"??_GOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
-{"/rva":689088,"/size":208,"/vaddr":6443140032,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/rva":710640,"/size":64,"/vaddr":6443161584,"@id":"??_GOSF_SCALL_AVRF@@UEAAPEAXI@Z"}
+{"/rva":689008,"/size":208,"/vaddr":6443139952,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/rva":1066776,"/size":0,"/vaddr":6443517720,"@id":"?DefaultSecurityDLL@@3PEAGEA"}
 {"/rva":473544,"/size":132,"/vaddr":6442924488,"@id":"?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
-{"/rva":721580,"/size":20,"/vaddr":6443172524,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
+{"/rva":721500,"/size":20,"/vaddr":6443172444,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
 {"/rva":503872,"/size":0,"/vaddr":6442954816,"@id":"?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
 {"/rva":671072,"/size":56,"/vaddr":6443122016,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL_AVRF@@EEAAJJ@Z"}
 {"/rva":751804,"/size":92,"/vaddr":6443202748,"@id":"?HandleCallbackReply@LRPC_SCALL@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}

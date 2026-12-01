@@ -20,6 +20,6 @@
 {"/procedure_size":44,"/rva":416472,"/size":44,"/vaddr":6442867416,"@id":"RPC_INTERFACE::EndNullManagerCall"}
 {"/rva":733568,"/size":688,"/vaddr":6443184512,"@id":"RpcMgmtEpEltInqBegin"}
 {"/procedure_size":179,"/rva":208340,"/size":179,"/vaddr":6442659284,"@id":"RpcpCopyInterfaceTemplate"}
-{"/rva":719492,"/size":312,"/vaddr":6443170436,"@id":"Template_zqzzjq"}
+{"/rva":719412,"/size":312,"/vaddr":6443170356,"@id":"Template_zqzzjq"}
 {"/rva":1126736,"/size":0,"/vaddr":6443577680,"@id":"__imp_connect"}
 {"/rva":498704,"/size":32,"/vaddr":6442949648,"@id":"__imp_load_freeaddrinfo"}

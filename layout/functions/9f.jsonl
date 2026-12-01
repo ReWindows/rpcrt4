@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":740736,"/size":112,"@id":"??0LRPC_CCALL_AVRF@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414720,"/size":1673,"@id":"?DispatchToStubWorker@RPC_INTERFACE@@AEAAJPEAU_RPC_MESSAGE@@IHPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":713084,"/size":124,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":713004,"/size":124,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339104,"/size":16,"@id":"?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":465752,"/size":42,"@id":"?LoadFirewallExtensionInternal@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789756,"/size":521,"@id":"?NdrpEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}

@@ -6,4 +6,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":813476,"/size":684,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":685376,"/size":384,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235448,"/size":196,"@id":"?ProcessReceivedPDU@OSF_CCALL@@AEAAHPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710272,"/size":16,"@id":"RestoreTokenFromTransportIfNecessary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710192,"/size":16,"@id":"RestoreTokenFromTransportIfNecessary"}

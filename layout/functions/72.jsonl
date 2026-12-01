@@ -10,6 +10,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":232216,"/size":40,"@id":"?SwapTokenIfNecessary@@YAHPEAVOSF_BINDING_HANDLE@@PEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132752,"/size":12,"@id":"MIDL_user_allocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":791232,"/size":96,"@id":"NdrClientContextUnmarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710416,"/size":128,"@id":"RpcBindingInqOption"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710336,"/size":128,"@id":"RpcBindingInqOption"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198672,"/size":128,"@id":"RpcServerUnregisterIfEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":253440,"/size":468,"@id":"RpcStringBindingParseA"}

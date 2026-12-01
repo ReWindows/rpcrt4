@@ -9,7 +9,7 @@
 {"/rva":491012,"/size":0,"/vaddr":6442941956,"@id":"?PruneForEpRegistration@RPCP_INTERFACE_GROUP@@QEAAJXZ"}
 {"/rva":447388,"/size":0,"/vaddr":6442898332,"@id":"?ResubmitQueriesIfNecessary@TransportProtocol@@SAHXZ"}
 {"/rva":197532,"/size":0,"/vaddr":6442648476,"@id":"?RpcpCreateAndSaveAuthzContextFromToken@@YAJPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAXPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@K10@Z"}
-{"/rva":768496,"/size":80,"/vaddr":6443219440,"@id":"?Send@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":768432,"/size":80,"/vaddr":6443219376,"@id":"?Send@LRPC_FAST_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1064976,"/size":0,"/vaddr":6443515920,"@id":"?TransportTable@@3PAUTRANSPORT_TABLE_ENTRY@@A"}
 {"/rva":686900,"/size":228,"/vaddr":6443137844,"@id":"?ValidateHttpCredentialsCommon@@YAJPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_W@@@Z"}
 {"/procedure_size":182,"/rva":467564,"/size":182,"/vaddr":6442918508,"@id":"CellHeap::CreateSecurityDescriptor"}

@@ -4,7 +4,7 @@
 {"/rva":918688,"/size":0,"/vaddr":6443369632,"@id":"?ConvertRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEBEE@ZB"}
 {"/rva":467564,"/size":0,"/vaddr":6442918508,"@id":"?CreateSecurityDescriptor@CellHeap@@AEAAJXZ"}
 {"/rva":1069408,"/size":0,"/vaddr":6443520352,"@id":"?EnableSparseLrpcSPipesCleanupCount@@3KA"}
-{"/rva":504416,"/size":16,"/vaddr":6442955360,"@id":"?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ"}
+{"/rva":504432,"/size":16,"/vaddr":6442955376,"@id":"?FwRtGetServerMutex@@YAPEAVMUTEX@@XZ"}
 {"/rva":139120,"/size":252,"/vaddr":6442590064,"@id":"?Ndr64EmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":843156,"/size":188,"/vaddr":6443294100,"@id":"?Ndr64pCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":853200,"/size":172,"/vaddr":6443304144,"@id":"?PutOnFrontOfQueue@QUEUE@@QEAAHPEAXI@Z"}

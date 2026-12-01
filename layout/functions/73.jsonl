@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":297272,"/size":490,"@id":"??1LRPC_CASSOCIATION@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666976,"/size":56,"@id":"??_ELRPC_SCALL_AVRF@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688448,"/size":44,"@id":"??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688600,"/size":44,"@id":"??_GOsfCCallSequence@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688368,"/size":44,"@id":"??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":688520,"/size":44,"@id":"??_GOsfCCallSequence@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":279928,"/size":73,"@id":"?FindActiveCall@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCALL@@_KW4tagActiveCallTypes@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298912,"/size":1611,"@id":"?IoCompleted@LRPC_CASSOCIATION@@QEAAXPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460868,"/size":44,"@id":"?IsServerNullSession@SECURITY_CONTEXT@@QEAAHXZ"}

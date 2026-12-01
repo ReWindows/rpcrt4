@@ -5,7 +5,7 @@
 {"/rva":473968,"/size":68,"/vaddr":6442924912,"@id":"?GetAssociationContextCollection@ASSOCIATION_HANDLE@@QEAAJPEAPEAVContextCollection@@@Z"}
 {"/rva":202736,"/size":0,"/vaddr":6442653680,"@id":"?I_RpcInitFwImports@@YAXPEAU_RPC_HELPER_FW_FUNCTION_TABLE@@@Z"}
 {"/rva":456944,"/size":28,"/vaddr":6442907888,"@id":"?InqTransportType@OSF_SCALL@@UEAAXPEAI@Z"}
-{"/rva":504560,"/size":0,"/vaddr":6442955504,"@id":"?IsClientReceiver@LRPC_PIPE_RECEIVER@@EEAAHXZ"}
+{"/rva":504464,"/size":0,"/vaddr":6442955408,"@id":"?IsClientReceiver@LRPC_PIPE_RECEIVER@@EEAAHXZ"}
 {"/rva":284076,"/size":0,"/vaddr":6442735020,"@id":"?MessageReceived@LRPC_SASSOCIATION@@QEAAXXZ"}
 {"/rva":775504,"/size":60,"/vaddr":6443226448,"@id":"?PurgeBucket@BCache2Cache@@QEAAXI@Z"}
 {"/rva":504176,"/size":0,"/vaddr":6442955120,"@id":"?Send@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}

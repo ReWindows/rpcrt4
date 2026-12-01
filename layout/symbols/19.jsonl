@@ -9,12 +9,12 @@
 {"/rva":188412,"/size":0,"/vaddr":6442639356,"@id":"?EnableGCOnCounter@@YAJKPEAK@Z"}
 {"/rva":1070136,"/size":0,"/vaddr":6443521080,"@id":"?LastDestroyedAssociationsBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/rva":344264,"/size":104,"/vaddr":6442795208,"@id":"?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
-{"/rva":723212,"/size":216,"/vaddr":6443174156,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
+{"/rva":723132,"/size":216,"/vaddr":6443174076,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
 {"/rva":835104,"/size":12,"/vaddr":6443286048,"@id":"?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"}
 {"/rva":1068900,"/size":0,"/vaddr":6443519844,"@id":"?fHeapInitialized@@3HA"}
 {"/rva":1068744,"/size":0,"/vaddr":6443519688,"@id":"?gPartialReceiveQuotaKeepaliveThreshold@@3_KA"}
 {"/procedure_size":182,"/rva":208992,"/size":182,"/vaddr":6442659936,"@id":"AllocateAndGetComputerName"}
-{"/rva":716096,"/size":80,"/vaddr":6443167040,"@id":"I_RpcReallocPipeBuffer"}
+{"/rva":716016,"/size":80,"/vaddr":6443166960,"@id":"I_RpcReallocPipeBuffer"}
 {"/procedure_size":337,"/rva":268424,"/size":337,"/vaddr":6442719368,"@id":"LRPC_ADDRESS::ActuallySetupAddress"}
 {"/rva":154144,"/size":496,"/vaddr":6442605088,"@id":"MesEncodeFixedBufferHandleCreate"}
 {"/procedure_size":851,"/rva":241016,"/size":851,"/vaddr":6442691960,"@id":"OSF_BINDING_HANDLE::AllocateCCall"}
