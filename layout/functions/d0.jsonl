@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":474240,"/size":160,"@id":"??1?$ProcessLocalStorageData@UProcessLocalData@details_abi@wil@@@details_abi@wil@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438144,"/size":144,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749112,"/size":76,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749144,"/size":76,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":316340,"/size":80,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":43916,"/size":24,"@id":"?IntLogBase2@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":339552,"/size":304,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}

@@ -3,7 +3,7 @@
 {"/rva":21584,"/size":68,"/vaddr":6442472528,"@id":"??_GREFERENCED_CLIENT_IO@@UEAAPEAXI@Z"}
 {"/rva":442704,"/size":0,"/vaddr":6442893648,"@id":"?GetBuffer@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":368360,"/size":56,"/vaddr":6442819304,"@id":"?GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/rva":865856,"/size":336,"/vaddr":6443316800,"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/rva":865888,"/size":336,"/vaddr":6443316832,"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"}
 {"/rva":231860,"/size":32,"/vaddr":6442682804,"@id":"?IsNullEndpoint@DCE_BINDING@@QEAAHXZ"}
 {"/rva":347264,"/size":16,"/vaddr":6442798208,"@id":"?Ndr64EmbeddedUserMarshallBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":72816,"/size":84,"/vaddr":6442523760,"@id":"?Ndr64SupplementUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
@@ -15,7 +15,7 @@
 {"/rva":1109624,"/size":0,"/vaddr":6443560568,"@id":"?gPageSize@@3KA"}
 {"/procedure_size":59,"/rva":313236,"/size":59,"/vaddr":6442764180,"@id":"AsyncCliCallStateInCompletion"}
 {"/rva":420592,"/size":28,"/vaddr":6442871536,"@id":"GlobalMutexRequestExternal"}
-{"/rva":728648,"/size":312,"/vaddr":6443179592,"@id":"McTemplateU0zdzzjd_EtwEventWriteTransfer"}
+{"/rva":728680,"/size":312,"/vaddr":6443179624,"@id":"McTemplateU0zdzzjd_EtwEventWriteTransfer"}
 {"/procedure_size":387,"/rva":127824,"/size":387,"/vaddr":6442578768,"@id":"Ndr64UnionFree"}
 {"/rva":363344,"/size":336,"/vaddr":6442814288,"@id":"NdrConformantStructMemorySize"}
 {"/procedure_size":728,"/rva":219048,"/size":728,"/vaddr":6442669992,"@id":"OSF_CCALL::SendNextFragment"}

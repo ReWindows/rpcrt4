@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":209372,"/size":214,"@id":"?BindCompleteNotify@OSF_CCALL@@QEAAJPEAUp_result_t@@HPEAPEAVOSF_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389024,"/size":198,"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":887632,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":887664,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":897616,"/size":1148,"@id":"?Ndr64AsyncServerWorker@@YAXPEAU_RPC_MESSAGE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850704,"/size":32,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850736,"/size":32,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8940,"/size":52,"@id":"?NdrpFreeAsyncHandleAndMessage@@YAXPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193136,"/size":105,"@id":"?PostDispatchCleanup@LRPC_SCALL@@AEAAXJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428624,"/size":96,"@id":"?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49512,"/size":249,"@id":"?UnregisterManagerEpv@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":886480,"/size":124,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886512,"/size":124,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499396,"/size":44,"@id":"NDRCContextBinding$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":846492,"/size":356,"@id":"NdrpEnableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846524,"/size":356,"@id":"NdrpEnableAllocate"}

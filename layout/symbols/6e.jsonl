@@ -1,12 +1,12 @@
 {"/rva":1004944,"/size":0,"/vaddr":6443455888,"@id":"??_C@_07PAFFAEFF@Linkage@"}
 {"/rva":309248,"/size":0,"/vaddr":6442760192,"@id":"?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAVLRPC_SYSTEM_HANDLE_DATA@@@Z"}
-{"/rva":879200,"/size":96,"/vaddr":6443330144,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
+{"/rva":879232,"/size":96,"/vaddr":6443330176,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
 {"/rva":477200,"/size":128,"/vaddr":6442928144,"@id":"?EnsureSubscribedToProcessWideUsageFlushUnderLock@FeatureStateManager@details@wil@@AEAAXXZ"}
-{"/rva":766884,"/size":144,"/vaddr":6443217828,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
+{"/rva":766916,"/size":144,"/vaddr":6443217860,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
 {"/rva":73240,"/size":0,"/vaddr":6442524184,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
 {"/rva":4104,"/size":36,"/vaddr":6442455048,"@id":"?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z"}
 {"/rva":422256,"/size":76,"/vaddr":6442873200,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/rva":758052,"/size":56,"/vaddr":6443208996,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
+{"/rva":758084,"/size":56,"/vaddr":6443209028,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
 {"/rva":679520,"/size":160,"/vaddr":6443130464,"@id":"I_RpcTransCertMatchPrincipalName"}
 {"/procedure_size":472,"/rva":339856,"/size":472,"/vaddr":6442790800,"@id":"Ndr64SimpleStructFree"}
 {"/rva":369216,"/size":288,"/vaddr":6442820160,"@id":"NdrComplexArrayMemorySize"}

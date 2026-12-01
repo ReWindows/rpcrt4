@@ -6,8 +6,8 @@
 {"/rva":190440,"/size":0,"/vaddr":6442641384,"@id":"?MaybeQueueCall@LRPC_SCAUSAL_FLOW@@QEAAJPEAVLRPC_SCALL@@PEAH1@Z"}
 {"/rva":226112,"/size":64,"/vaddr":6442677056,"@id":"?NMP_Close@@YAJPEAXH@Z"}
 {"/rva":10712,"/size":72,"/vaddr":6442461656,"@id":"?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":737616,"/size":124,"/vaddr":6443188560,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
-{"/rva":865360,"/size":16,"/vaddr":6443316304,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/rva":737648,"/size":124,"/vaddr":6443188592,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
+{"/rva":865392,"/size":16,"/vaddr":6443316336,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":1109488,"/size":0,"/vaddr":6443560432,"@id":"HotPatchSpareGlobal9"}
 {"/procedure_size":52,"/rva":673446,"/size":52,"/vaddr":6443124390,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/procedure_size":91,"/rva":421640,"/size":91,"/vaddr":6442872584,"@id":"RPC_INTERFACE::BeginAutoListenCall"}

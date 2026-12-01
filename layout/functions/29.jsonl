@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":190440,"/size":250,"@id":"?MaybeQueueCall@LRPC_SCAUSAL_FLOW@@QEAAJPEAVLRPC_SCALL@@PEAH1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":226112,"/size":64,"@id":"?NMP_Close@@YAJPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10712,"/size":72,"@id":"?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737616,"/size":124,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865360,"/size":16,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737648,"/size":124,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865392,"/size":16,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":673446,"/size":52,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":447808,"/size":160,"@id":"RpcServerRegisterAuthInfoA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472143,"/size":139,"@id":"__imp_load_AuthzInitializeResourceManager"}

@@ -7,9 +7,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":904304,"/size":4672,"@id":"?Ndr64StubWorker@@YAJPEAX0PEAU_RPC_MESSAGE@@PEAU_MIDL_SERVER_INFO_@@PEBQ6AJXZPEAU_MIDL_SYNTAX_INFO@@PEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378960,"/size":128,"@id":"?RpcpErrorAddRecord@@YAXKJGKFK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402856,"/size":977,"@id":"?SendReservedMessage@LRPC_CASSOCIATION@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723712,"/size":64,"@id":"?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723744,"/size":64,"@id":"?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440656,"/size":80,"@id":"?TrySubmitWork@RPC_THREAD_POOL@@SAJP6AXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":869896,"/size":712,"@id":"?WS_ClientBind@@YAJ_KPEATWS_SOCKADDR@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869928,"/size":712,"@id":"?WS_ClientBind@@YAJ_KPEATWS_SOCKADDR@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":912592,"/size":192,"@id":"Ndr64ClientInitializeContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428160,"/size":200,"@id":"RpcAsyncCancelCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":466240,"/size":228,"@id":"RpcMgmtInqServerPrincNameW"}

@@ -1,6 +1,6 @@
 {"/rva":998308,"/size":0,"/vaddr":6443449252,"@id":"??_C@_03BCDACGFI@135@"}
 {"/rva":452244,"/size":0,"/vaddr":6442903188,"@id":"?AcceptThirdLeg@SECURITY_CONTEXT@@QEAAJKPEAU_SecBufferDesc@@0@Z"}
-{"/rva":716832,"/size":96,"/vaddr":6443167776,"@id":"?CommitDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
+{"/rva":716848,"/size":96,"/vaddr":6443167792,"@id":"?CommitDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":444784,"/size":16,"/vaddr":6442895728,"@id":"?GetParamTypeFormat@NDR_PIPE_HELPER64@@UEAAPEBEXZ"}
 {"/rva":665364,"/size":132,"/vaddr":6443116308,"@id":"?HandleRumpMessage@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCALL@@@Z"}
 {"/rva":665696,"/size":176,"/vaddr":6443116640,"@id":"?ImpersonateClient@LRPC_SCALL_AVRF@@UEAAJK@Z"}
@@ -10,13 +10,13 @@
 {"/rva":179656,"/size":0,"/vaddr":6442630600,"@id":"?NdrpUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEPEAK@Z"}
 {"/rva":445668,"/size":0,"/vaddr":6442896612,"@id":"?PrepareCaching@BCache2@@IEAAHXZ"}
 {"/rva":442224,"/size":0,"/vaddr":6442893168,"@id":"?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVAuditCacheEntry@@@Z"}
-{"/rva":770752,"/size":192,"/vaddr":6443221696,"@id":"?ReplyWithSmallData@LRPC_CCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
+{"/rva":770784,"/size":192,"/vaddr":6443221728,"@id":"?ReplyWithSmallData@LRPC_CCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
 {"/rva":33896,"/size":148,"/vaddr":6442484840,"@id":"?SetEndpointAndStuff@RPC_ADDRESS@@QEAAJPEAG00IIPEAXKKPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/rva":1112024,"/size":0,"/vaddr":6443562968,"@id":"?gfRemoteProtseqRegistered@@3HA"}
 {"/procedure_size":28,"/rva":192260,"/size":28,"/vaddr":6442643204,"@id":"AsyncCliCallStateTransition"}
 {"/procedure_size":126,"/rva":189252,"/size":126,"/vaddr":6442640196,"@id":"LRPC_SCALL::NotifyAssociationClosePending"}
 {"/rva":9408,"/size":920,"/vaddr":6442460352,"@id":"NdrAsyncServerCall"}
 {"/procedure_size":30,"/rva":380640,"/size":30,"/vaddr":6442831584,"@id":"NdrCheckAsyncPipeStatus"}
-{"/rva":843392,"/size":288,"/vaddr":6443294336,"@id":"NdrConvert"}
+{"/rva":843424,"/size":288,"/vaddr":6443294368,"@id":"NdrConvert"}
 {"/rva":136800,"/size":704,"/vaddr":6442587744,"@id":"NdrMesTypeAlignSize2"}
 {"/rva":926784,"/size":0,"/vaddr":6443377728,"@id":"g_SbModuleTable_AeNamespace"}

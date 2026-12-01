@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":214644,"/size":92,"@id":"??0CSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725664,"/size":60,"@id":"?CancelExAPCRoutine@@YAX_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725696,"/size":60,"@id":"?CancelExAPCRoutine@@YAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":301248,"/size":241,"@id":"?Free@BCACHE@@QEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":442864,"/size":32,"@id":"?GetAssociationID@OSF_SCALL@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444368,"/size":16,"@id":"?GetPipeDesc@NDR_PIPE_HELPER32@@UEAAPEAU_NDR_PIPE_DESC@@XZ"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":679792,"/size":144,"@id":"DceErrorInqTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377216,"/size":84,"@id":"IUnknown_QueryInterface_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":307104,"/size":64,"@id":"I_RpcBCacheAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827988,"/size":232,"@id":"McTemplateU0zzjd_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":828020,"/size":232,"@id":"McTemplateU0zzjd_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680080,"/size":84,"@id":"RpcMgmtInqComTimeout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471163,"/size":18,"@id":"__imp_load_SspiLocalFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471590,"/size":18,"@id":"__imp_load_setsockopt"}

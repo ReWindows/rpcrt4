@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":41376,"/size":84,"@id":"??0BCache2@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":885248,"/size":64,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725572,"/size":92,"@id":"?CancelCall@THREAD@@QEAAJHJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":787872,"/size":32,"@id":"?FwRtEpAdd@@YAXPEAT_FwCommandData@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860988,"/size":152,"@id":"?NdrpEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885280,"/size":64,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725604,"/size":92,"@id":"?CancelCall@THREAD@@QEAAJHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":787904,"/size":32,"@id":"?FwRtEpAdd@@YAXPEAT_FwCommandData@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861020,"/size":152,"@id":"?NdrpEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483808,"/size":512,"@id":"?RecordUsageInternal@RawUsageIndex@details_abi@wil@@AEAA_NPEAX_K01I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315496,"/size":31,"@id":"?RpcpSetEEInfoUnsafe@@YAXPEAUtagExtendedErrorInfo@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":881508,"/size":60,"@id":"?SetStateToLoadedAndMonitorProtocolIfNecessary@TransportProtocol@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":881540,"/size":60,"@id":"?SetStateToLoadedAndMonitorProtocolIfNecessary@TransportProtocol@@AEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13008,"/size":100,"@id":"NdrClientZeroOut"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825600,"/size":112,"@id":"NdrMesSimpleTypeAlignSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825632,"/size":112,"@id":"NdrMesSimpleTypeAlignSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266400,"/size":1744,"@id":"RpcBindingFromStringBindingW"}

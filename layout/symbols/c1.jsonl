@@ -1,10 +1,10 @@
-{"/rva":755792,"/size":0,"/vaddr":6443206736,"@id":"??_ELRPC_CASSOCIATION_AVRF@@UEAAPEAXI@Z"}
-{"/rva":730868,"/size":132,"/vaddr":6443181812,"@id":"?EpAddOn@RPC_INTERFACE@@QEAAXPEAU_FwEps@@@Z"}
-{"/rva":759092,"/size":176,"/vaddr":6443210036,"@id":"?KillPipe@LRPC_C_IN_PIPE@@QEAAXJHPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"}
+{"/rva":755824,"/size":0,"/vaddr":6443206768,"@id":"??_ELRPC_CASSOCIATION_AVRF@@UEAAPEAXI@Z"}
+{"/rva":730900,"/size":132,"/vaddr":6443181844,"@id":"?EpAddOn@RPC_INTERFACE@@QEAAXPEAU_FwEps@@@Z"}
+{"/rva":759124,"/size":176,"/vaddr":6443210068,"@id":"?KillPipe@LRPC_C_IN_PIPE@@QEAAXJHPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"}
 {"/rva":468856,"/size":0,"/vaddr":6442919800,"@id":"?LookupFailedCleanup@EP_LOOKUP_DATA@@QEAAXXZ"}
 {"/rva":1110092,"/size":0,"/vaddr":6443561036,"@id":"?LrpcCompletionListEnabled@@3KA"}
 {"/rva":496492,"/size":28,"/vaddr":6442947436,"@id":"?Ndr64EmbeddedTypeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":835264,"/size":64,"/vaddr":6443286208,"@id":"?NdrByteCountPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":835296,"/size":64,"/vaddr":6443286240,"@id":"?NdrByteCountPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":414080,"/size":176,"/vaddr":6442865024,"@id":"?NdrpConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":19520,"/size":0,"/vaddr":6442470464,"@id":"?PrepareDeactivateAddress@LRPC_ADDRESS@@UEAAJXZ"}
 {"/rva":271040,"/size":0,"/vaddr":6442721984,"@id":"?SetAuthInformation@LRPC_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
@@ -14,8 +14,8 @@
 {"/rva":1111800,"/size":0,"/vaddr":6443562744,"@id":"?g_wil_details_apiRecordFeatureUsage@@3P6AXIIIPEBD@ZEA"}
 {"/rva":470176,"/size":22,"/vaddr":6442921120,"@id":"I_RpcServerSetAddressChangeFn"}
 {"/procedure_size":158,"/rva":11455,"/size":158,"/vaddr":6442462399,"@id":"NdrAsyncClientCall$fin$1"}
-{"/rva":833376,"/size":160,"/vaddr":6443284320,"@id":"NdrInterfacePointerMemorySize"}
-{"/rva":821424,"/size":128,"/vaddr":6443272368,"@id":"NdrProxyInitialize"}
+{"/rva":833408,"/size":160,"/vaddr":6443284352,"@id":"NdrInterfacePointerMemorySize"}
+{"/rva":821456,"/size":128,"/vaddr":6443272400,"@id":"NdrProxyInitialize"}
 {"/procedure_size":129,"/rva":453848,"/size":129,"/vaddr":6442904792,"@id":"OSF_SCALL::CleanupCallAndSendFault"}
 {"/procedure_size":609,"/rva":222440,"/size":609,"/vaddr":6442673384,"@id":"OSF_SCONNECTION::OSF_SCONNECTION"}
 {"/procedure_size":454,"/rva":27416,"/size":454,"/vaddr":6442478360,"@id":"RPC_SERVER::RegisterAuthInfoHelper"}

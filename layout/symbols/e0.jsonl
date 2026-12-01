@@ -1,13 +1,13 @@
 {"/rva":416480,"/size":0,"/vaddr":6442867424,"@id":"#ordinal1000"}
 {"/rva":1000416,"/size":0,"/vaddr":6443451360,"@id":"??_C@_1EM@MJLECMIF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAl?$AAa@"}
-{"/rva":715168,"/size":368,"/vaddr":6443166112,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":715184,"/size":368,"/vaddr":6443166128,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":421640,"/size":0,"/vaddr":6442872584,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/rva":673572,"/size":60,"/vaddr":6443124516,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
 {"/rva":376816,"/size":92,"/vaddr":6442827760,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
 {"/rva":376908,"/size":132,"/vaddr":6442827852,"@id":"?NDRSContextInitializeCollection@@YAJPEAPEAVContextCollection@@@Z"}
 {"/rva":1111092,"/size":0,"/vaddr":6443562036,"@id":"?NMPCallsReceived@@3KA"}
 {"/rva":940288,"/size":0,"/vaddr":6443391232,"@id":"?Ndr64SimpleTypeMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAE@ZB"}
-{"/rva":732600,"/size":156,"/vaddr":6443183544,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
+{"/rva":732632,"/size":156,"/vaddr":6443183576,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
 {"/rva":491996,"/size":56,"/vaddr":6442942940,"@id":"?wil_details_GetNtDllModuleHandle@@YAPEAUHINSTANCE__@@XZ"}
 {"/rva":313756,"/size":196,"/vaddr":6442764700,"@id":"FreeEEInfoRecord"}
 {"/procedure_size":77,"/rva":393120,"/size":77,"/vaddr":6442844064,"@id":"Ndr64SystemHandleUnmarshall"}
@@ -15,7 +15,7 @@
 {"/rva":180080,"/size":64,"/vaddr":6442631024,"@id":"NdrConformantStringMarshall"}
 {"/rva":382080,"/size":48,"/vaddr":6442833024,"@id":"NdrTypeFree"}
 {"/procedure_size":280,"/rva":204092,"/size":280,"/vaddr":6442655036,"@id":"OSF_CASSOCIATION::ShutdownRequested"}
-{"/rva":743840,"/size":160,"/vaddr":6443194784,"@id":"RpcEpRegisterNoReplaceW"}
-{"/rva":739600,"/size":16,"/vaddr":6443190544,"@id":"RpcErrorClearInformation"}
+{"/rva":743872,"/size":160,"/vaddr":6443194816,"@id":"RpcEpRegisterNoReplaceW"}
+{"/rva":739632,"/size":16,"/vaddr":6443190576,"@id":"RpcErrorClearInformation"}
 {"/procedure_size":202,"/rva":413256,"/size":202,"/vaddr":6442864200,"@id":"RpcpLookupAccountNameDirect"}
 {"/rva":974656,"/size":0,"/vaddr":6443425600,"@id":"__imp_CloseThreadpoolTimer"}
