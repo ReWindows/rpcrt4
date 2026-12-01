@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":162244,"/size":58,"@id":"?AsyncCliCallStateInCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":458152,"/size":40,"@id":"?CredentialsMatch@CLIENT_AUTH_INFO@@QEBAHPEAVSECURITY_CREDENTIALS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":460440,"/size":40,"@id":"?CredentialsMatch@CLIENT_AUTH_INFO@@QEBAHPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14592,"/size":52,"@id":"?Delete@SIMPLE_DICT2@@QEAAPEAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":725472,"/size":128,"@id":"?EpAddError@@YAXKPEAG0PEAU_GUID@@J@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":248672,"/size":32,"@id":"?InqTransportOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":469064,"/size":335,"@id":"?NMP_CreateDisconnectPipe@@YAJPEAUNMP_ADDRESS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":436368,"/size":32,"@id":"?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321232,"/size":276,"@id":"MesIncrementalHandleReset"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725360,"/size":128,"@id":"?EpAddError@@YAXKPEAG0PEAU_GUID@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250352,"/size":32,"@id":"?InqTransportOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471352,"/size":335,"@id":"?NMP_CreateDisconnectPipe@@YAJPEAUNMP_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":438624,"/size":32,"@id":"?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":323472,"/size":276,"@id":"MesIncrementalHandleReset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213232,"/size":260,"@id":"NdrFullPointerXlatInit"}

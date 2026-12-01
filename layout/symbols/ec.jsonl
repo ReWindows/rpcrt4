@@ -1,8 +1,8 @@
-{"/rva":693256,"/size":88,"/vaddr":6443144200,"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"}
-{"/rva":456768,"/size":272,"/vaddr":6442907712,"@id":"?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
-{"/rva":687344,"/size":144,"/vaddr":6443138288,"@id":"DceErrorInqTextW"}
+{"/rva":693016,"/size":88,"/vaddr":6443143960,"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"}
+{"/rva":459056,"/size":272,"/vaddr":6442910000,"@id":"?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
+{"/rva":687104,"/size":144,"/vaddr":6443138048,"@id":"DceErrorInqTextW"}
 {"/procedure_size":540,"/rva":226144,"/size":540,"/vaddr":6442677088,"@id":"LRPC_CAUSAL_FLOW::SendNextCalls"}
-{"/rva":815664,"/size":380,"/vaddr":6443266608,"@id":"NdrMesTypeEncode"}
-{"/rva":822768,"/size":608,"/vaddr":6443273712,"@id":"NdrPointerMemorySize"}
-{"/rva":310320,"/size":168,"/vaddr":6442761264,"@id":"RpcBindingFree"}
-{"/procedure_size":85,"/rva":495637,"/size":85,"/vaddr":6442946581,"@id":"`Ndr64EnquePointeeFree'::`1'::fin$0"}
+{"/rva":815552,"/size":380,"/vaddr":6443266496,"@id":"NdrMesTypeEncode"}
+{"/rva":822656,"/size":608,"/vaddr":6443273600,"@id":"NdrPointerMemorySize"}
+{"/rva":312560,"/size":168,"/vaddr":6442763504,"@id":"RpcBindingFree"}
+{"/procedure_size":85,"/rva":497893,"/size":85,"/vaddr":6442948837,"@id":"`Ndr64EnquePointeeFree'::`1'::fin$0"}
