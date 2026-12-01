@@ -2,8 +2,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":224752,"/size":73,"@id":"?AddReferenceIfNotZero@REFERENCED_OBJECT@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430840,"/size":56,"@id":"?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310912,"/size":99,"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854348,"/size":148,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854364,"/size":148,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":489136,"/size":176,"@id":"I_RpcGetPortAllocationData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":706544,"/size":80,"@id":"I_RpcNsBindingSetEntryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706816,"/size":72,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436784,"/size":96,"@id":"RpcEpResolveBinding"}
 {"/cfg_edges":[],"/instructions":[],"/rva":495696,"/size":32,"@id":"__imp_load_AuthziInitializeAuditParams"}

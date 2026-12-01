@@ -3,11 +3,11 @@
 {"/rva":965864,"/size":0,"/vaddr":6443416808,"@id":"??_C@_1BG@FOAHFCPJ@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AAh?$AAt?$AAt?$AAp?$AA?$AA@"}
 {"/rva":192656,"/size":64,"/vaddr":6442643600,"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
 {"/rva":496448,"/size":0,"/vaddr":6442947392,"@id":"?CopyBindingHandleWithoutFailurePath@LRPC_BASE_BINDING_HANDLE@@UEAAXPEAV1@@Z"}
-{"/rva":857132,"/size":196,"/vaddr":6443308076,"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHXZ"}
+{"/rva":857148,"/size":196,"/vaddr":6443308092,"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHXZ"}
 {"/rva":74992,"/size":304,"/vaddr":6442525936,"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":1085504,"/size":0,"/vaddr":6443536448,"@id":"?NdrOle_CS@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":384080,"/size":12,"/vaddr":6442835024,"@id":"?NdrpPerformRpcInitialization@@YAJXZ"}
-{"/rva":857652,"/size":160,"/vaddr":6443308596,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
+{"/rva":857668,"/size":160,"/vaddr":6443308612,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
 {"/procedure_size":327,"/rva":270068,"/size":327,"/vaddr":6442721012,"@id":"CLIENT_IO_PROVIDER::Register"}
 {"/procedure_size":87,"/rva":872456,"/size":87,"/vaddr":6443323400,"@id":"Ndr64pInitUserMarshalCB"}
 {"/procedure_size":58,"/rva":277296,"/size":58,"/vaddr":6442728240,"@id":"RpcpGetThreadPointer"}

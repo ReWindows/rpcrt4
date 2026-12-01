@@ -1,12 +1,12 @@
-{"/rva":759396,"/size":156,"/vaddr":6443210340,"@id":"??1CellHeap@@QEAA@XZ"}
+{"/rva":759444,"/size":156,"/vaddr":6443210388,"@id":"??1CellHeap@@QEAA@XZ"}
 {"/rva":954544,"/size":0,"/vaddr":6443405488,"@id":"??_7NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":982584,"/size":0,"/vaddr":6443433528,"@id":"??_C@_0BL@HGKMGNIL@Server2003NegotiateDisable?$AA@"}
 {"/rva":984376,"/size":0,"/vaddr":6443435320,"@id":"??_C@_0BN@GIKGPADP@pMemory?3?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?$CFp?6?$AA@"}
-{"/rva":858084,"/size":60,"/vaddr":6443309028,"@id":"?FixupFloorForMac@@YAJPEAE0@Z"}
+{"/rva":858100,"/size":60,"/vaddr":6443309044,"@id":"?FixupFloorForMac@@YAJPEAE0@Z"}
 {"/rva":204592,"/size":16,"/vaddr":6442655536,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z"}
 {"/rva":127408,"/size":0,"/vaddr":6442578352,"@id":"?Ndr64SimpleStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":91680,"/size":0,"/vaddr":6442542624,"@id":"?Ndr64pCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/rva":695392,"/size":80,"/vaddr":6443146336,"@id":"?ProcessCausalFlowGapThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":695408,"/size":80,"/vaddr":6443146352,"@id":"?ProcessCausalFlowGapThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":196256,"/size":0,"/vaddr":6442647200,"@id":"?ReleaseCacheEntry@LRPC_SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"}
 {"/rva":454528,"/size":0,"/vaddr":6442905472,"@id":"?RestoreKeepAlivesIfNecessary@WS_CONNECTION@@UEAAJPEAXH@Z"}
 {"/rva":112304,"/size":0,"/vaddr":6442563248,"@id":"?ServerSetupAddress@LRPC_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
@@ -14,9 +14,9 @@
 {"/procedure_size":153,"/rva":413904,"/size":153,"/vaddr":6442864848,"@id":"GetDefaultLevel"}
 {"/procedure_size":327,"/rva":260212,"/size":327,"/vaddr":6442711156,"@id":"LRPC_SASSOCIATION::FindOrCreateCausalFlow"}
 {"/rva":69616,"/size":16,"/vaddr":6442520560,"@id":"MIDL_user_allocate"}
-{"/rva":809008,"/size":96,"/vaddr":6443259952,"@id":"NdrClientContextUnmarshall"}
+{"/rva":809056,"/size":96,"/vaddr":6443260000,"@id":"NdrClientContextUnmarshall"}
 {"/procedure_size":239,"/rva":303224,"/size":239,"/vaddr":6442754168,"@id":"RPC_INTERFACE::DoSyncSecurityCallback"}
-{"/rva":729440,"/size":128,"/vaddr":6443180384,"@id":"RpcBindingInqOption"}
+{"/rva":729488,"/size":128,"/vaddr":6443180432,"@id":"RpcBindingInqOption"}
 {"/rva":427664,"/size":128,"/vaddr":6442878608,"@id":"RpcServerUnregisterIfEx"}
 {"/rva":354352,"/size":468,"/vaddr":6442805296,"@id":"RpcStringBindingParseA"}
 {"/rva":958344,"/size":0,"/vaddr":6443409288,"@id":"__imp_wcstoul"}

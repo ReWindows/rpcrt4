@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":759552,"/size":112,"@id":"??0LRPC_CCALL_AVRF@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759600,"/size":112,"@id":"??0LRPC_CCALL_AVRF@@QEAA@PEAJPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@PEAVLRPC_CAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298960,"/size":1673,"@id":"?DispatchToStubWorker@RPC_INTERFACE@@AEAAJPEAU_RPC_MESSAGE@@IHPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732012,"/size":124,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732060,"/size":124,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":204928,"/size":16,"@id":"?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":470360,"/size":42,"@id":"?LoadFirewallExtensionInternal@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807532,"/size":521,"@id":"?NdrpEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807580,"/size":521,"@id":"?NdrpEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":288672,"/size":415,"@id":"?RegisterAuthInfoHelper@RPC_SERVER@@QEAAJPEAGKP6AXPEAX0KPEAPEAXPEAJ@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":97068,"/size":60,"@id":"?ResetLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":813344,"/size":112,"@id":"NdrDllRegisterProxy"}
-{"/cfg_edges":[],"/instructions":[],"/rva":754496,"/size":96,"@id":"RpcMgmtEpEltInqNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":813392,"/size":112,"@id":"NdrDllRegisterProxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754544,"/size":96,"@id":"RpcMgmtEpEltInqNextW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432176,"/size":116,"@id":"RpcSsContextLockExclusive"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497037,"/size":22,"@id":"RpcpReportFatalError$filt$0"}

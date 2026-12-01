@@ -8,8 +8,8 @@
 {"/rva":75360,"/size":96,"/vaddr":6442526304,"@id":"NdrConformantVaryingArrayBufferSize"}
 {"/rva":499312,"/size":0,"/vaddr":6442950256,"@id":"NdrNsGetBuffer"}
 {"/procedure_size":1673,"/rva":298960,"/size":1673,"/vaddr":6442749904,"@id":"RPC_INTERFACE::DispatchToStubWorker"}
-{"/rva":748592,"/size":414,"/vaddr":6443199536,"@id":"RpcErrorSaveErrorInfo"}
-{"/rva":838144,"/size":16,"/vaddr":6443289088,"@id":"RpcSsFree"}
+{"/rva":748640,"/size":414,"/vaddr":6443199584,"@id":"RpcErrorSaveErrorInfo"}
+{"/rva":838192,"/size":16,"/vaddr":6443289136,"@id":"RpcSsFree"}
 {"/rva":1068464,"/size":0,"/vaddr":6443519408,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-libraryloader-l1-2-0"}
 {"/rva":959016,"/size":0,"/vaddr":6443409960,"@id":"__imp_NtAlpcDeleteSectionView"}
 {"/rva":959488,"/size":0,"/vaddr":6443410432,"@id":"__imp_RtlUnicodeStringToAnsiString"}
