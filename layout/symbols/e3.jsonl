@@ -1,12 +1,12 @@
 {"/rva":97116,"/size":156,"/vaddr":6442548060,"@id":"??1RPC_ADDRESS@@UEAA@XZ"}
 {"/rva":998576,"/size":0,"/vaddr":6443449520,"@id":"??_C@_1EA@GDFDKEGN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs?$AAe?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAP?$AAa?$AAu?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":765040,"/size":328,"/vaddr":6443215984,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
+{"/rva":765072,"/size":328,"/vaddr":6443216016,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
 {"/rva":34424,"/size":284,"/vaddr":6442485368,"@id":"?GarbageCollectionNeeded@@YAHHK@Z"}
-{"/rva":871728,"/size":48,"/vaddr":6443322672,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
-{"/rva":861760,"/size":596,"/vaddr":6443312704,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
+{"/rva":871760,"/size":48,"/vaddr":6443322704,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
+{"/rva":861792,"/size":596,"/vaddr":6443312736,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
 {"/rva":230788,"/size":0,"/vaddr":6442681732,"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"}
 {"/rva":368508,"/size":84,"/vaddr":6442819452,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
-{"/rva":506032,"/size":0,"/vaddr":6442956976,"@id":"?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":506048,"/size":0,"/vaddr":6442956992,"@id":"?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":406860,"/size":0,"/vaddr":6442857804,"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}
 {"/rva":84020,"/size":0,"/vaddr":6442534964,"@id":"?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z"}
 {"/procedure_size":500,"/rva":295328,"/size":500,"/vaddr":6442746272,"@id":"Ndr64ConformantStructUnmarshall"}
@@ -14,8 +14,8 @@
 {"/procedure_size":166,"/rva":114324,"/size":166,"/vaddr":6442565268,"@id":"OSF_BINDING_HANDLE::~OSF_BINDING_HANDLE"}
 {"/procedure_size":684,"/rva":376976,"/size":684,"/vaddr":6442827920,"@id":"OSF_CASSOCIATION::LookForExistingConnection"}
 {"/procedure_size":396,"/rva":69472,"/size":396,"/vaddr":6442520416,"@id":"OSF_SCALL::DoSecurityCallbackAndAccessCheck"}
-{"/rva":476480,"/size":316,"/vaddr":6442927424,"@id":"RpcGetAuthorizationContextForClient"}
-{"/rva":819664,"/size":128,"/vaddr":6443270608,"@id":"RpcSsContextLockShared"}
+{"/rva":476496,"/size":316,"/vaddr":6442927440,"@id":"RpcGetAuthorizationContextForClient"}
+{"/rva":819696,"/size":128,"/vaddr":6443270640,"@id":"RpcSsContextLockShared"}
 {"/procedure_size":118,"/rva":344812,"/size":118,"/vaddr":6442795756,"@id":"THREAD::AttemptConvertToLongRunning"}
 {"/rva":1171920,"/size":0,"/vaddr":6443622864,"@id":"__imp_AuthziInitializeAuditEvent"}
 {"/rva":935648,"/size":0,"/vaddr":6443386592,"@id":"__imp_RtlInitializeSRWLock"}
