@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":767600,"/size":212,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":356920,"/size":183,"@id":"?HandleAckOrNackCallback@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":19168,"/size":1376,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884368,"/size":80,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":499340,"/size":84,"@id":"IsGetEndPointMapperCrossVmPipeNamespacePresent"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720512,"/size":416,"@id":"RpcServerUseAllProtseqsEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":500512,"/size":32,"@id":"__imp_load_SeciAllocateAndSetCallTarget"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768451,"/size":52,"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766288,"/size":212,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":99384,"/size":183,"@id":"?HandleAckOrNackCallback@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19344,"/size":1376,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":885264,"/size":80,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505372,"/size":84,"@id":"IsGetEndPointMapperCrossVmPipeNamespacePresent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719184,"/size":416,"@id":"RpcServerUseAllProtseqsEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":506544,"/size":32,"@id":"__imp_load_SeciAllocateAndSetCallTarget"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767139,"/size":52,"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0"}
