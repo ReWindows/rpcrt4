@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":760408,"/size":44,"@id":"?SqmPortAllocation@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":283996,"/size":153,"@id":"?TriggerCloseClientPort@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":526528,"/size":52,"@id":"NdrGetUserMarshalInfo$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844704,"/size":64,"@id":"RpcSmGetThreadHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844624,"/size":64,"@id":"RpcSmGetThreadHandle"}

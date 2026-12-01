@@ -5,11 +5,11 @@
 {"/rva":270128,"/size":108,"/vaddr":6442721072,"@id":"?FreeAllCausalFlows@LRPC_SASSOCIATION@@AEAAXXZ"}
 {"/rva":939120,"/size":0,"/vaddr":6443390064,"@id":"?HexDigits@@3QBGB"}
 {"/rva":102888,"/size":0,"/vaddr":6442553832,"@id":"?IncrementCount@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/rva":523040,"/size":16,"/vaddr":6442973984,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":523024,"/size":16,"/vaddr":6442973968,"@id":"?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":114688,"/size":84,"/vaddr":6442565632,"@id":"?NMP_Initialize@@YAJPEAXPEAG1H@Z"}
 {"/rva":878384,"/size":528,"/vaddr":6443329328,"@id":"?Ndr64ComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":235536,"/size":0,"/vaddr":6442686480,"@id":"?Ndr64ConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":852960,"/size":171,"/vaddr":6443303904,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
+{"/rva":852880,"/size":171,"/vaddr":6443303824,"@id":"?NdrPipeAlloc@@YAXPEADKPEAPEAXPEAK@Z"}
 {"/rva":179848,"/size":0,"/vaddr":6442630792,"@id":"?OsfDeleteIdleConnections@OSF_CCONNECTION@@SAXXZ"}
 {"/rva":25652,"/size":92,"/vaddr":6442476596,"@id":"?RPC_WSAStartup@@YAHXZ"}
 {"/rva":16420,"/size":0,"/vaddr":6442467364,"@id":"?SendRequestOrResponse@OSF_SCALL@@QEAAJPEAU_RPC_MESSAGE@@E@Z"}
@@ -19,9 +19,9 @@
 {"/procedure_size":259,"/rva":453520,"/size":259,"/vaddr":6442904464,"@id":"GenericHandleMgr"}
 {"/procedure_size":325,"/rva":300256,"/size":325,"/vaddr":6442751200,"@id":"LRPC_SCALL::GetBuffer"}
 {"/rva":454688,"/size":144,"/vaddr":6442905632,"@id":"MesEncodeDynBufferHandleCreate"}
-{"/rva":818336,"/size":128,"/vaddr":6443269280,"@id":"Ndr64DcomAsyncClientCall"}
+{"/rva":818256,"/size":128,"/vaddr":6443269200,"@id":"Ndr64DcomAsyncClientCall"}
 {"/rva":762176,"/size":240,"/vaddr":6443213120,"@id":"RpcBindingSetAuthInfoExA"}
-{"/rva":844480,"/size":64,"/vaddr":6443295424,"@id":"RpcSmAllocate"}
+{"/rva":844400,"/size":64,"/vaddr":6443295344,"@id":"RpcSmAllocate"}
 {"/procedure_size":318,"/rva":107144,"/size":318,"/vaddr":6442558088,"@id":"SECURITY_CONTEXT::VerifyOrUnseal"}
 {"/rva":1094560,"/size":0,"/vaddr":6443545504,"@id":"__@@_PchSym_@00@nrmrlUikxUifmgrnvUgizmhUxlnnlmUwzbglmzUlyquivUznwGEUkivxlnkOlyq@rpctrans"}
 {"/rva":1151240,"/size":0,"/vaddr":6443602184,"@id":"__imp_WSAIoctl"}

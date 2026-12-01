@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":796260,"/size":176,"@id":"?Remove@SID_CACHE@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271052,"/size":140,"@id":"?RemoveActiveCall@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":296220,"/size":134,"@id":"?SaveClientToken@LRPC_SCALL@@QEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874112,"/size":128,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829248,"/size":432,"@id":"NdrConformantVaryingStructMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874032,"/size":128,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829168,"/size":432,"@id":"NdrConformantVaryingStructMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68960,"/size":44,"@id":"RpcBindingSetAuthInfoW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":494304,"/size":80,"@id":"RpcBindingSetObject"}
 {"/cfg_edges":[],"/instructions":[],"/rva":178464,"/size":64,"@id":"RpcErrorEndEnumeration"}

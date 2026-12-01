@@ -13,5 +13,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":472416,"/size":80,"@id":"NdrCStdStubBuffer_Release"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441008,"/size":112,"@id":"NdrConformantStringMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479472,"/size":176,"@id":"NdrFixedArrayMarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":870720,"/size":224,"@id":"NdrMesSimpleTypeAlignSizeAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870640,"/size":224,"@id":"NdrMesSimpleTypeAlignSizeAll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":515856,"/size":32,"@id":"__imp_load_LogonUserExExW"}

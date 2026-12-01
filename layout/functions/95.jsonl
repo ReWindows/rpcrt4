@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":412000,"/size":928,"@id":"?NdrpConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79332,"/size":717,"@id":"?SendNextFragment@OSF_CCALL@@AEAAJEHPEAPEAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479944,"/size":168,"@id":"EpAllocateLookupHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826480,"/size":112,"@id":"NdrServerInitializePartial"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826400,"/size":112,"@id":"NdrServerInitializePartial"}

@@ -7,5 +7,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":326904,"/size":139,"@id":"?RetryCall@LRPC_CCALL@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444064,"/size":96,"@id":"NdrConformantVaryingArrayBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759936,"/size":414,"@id":"RpcErrorSaveErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845040,"/size":16,"@id":"RpcSsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844960,"/size":16,"@id":"RpcSsFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":475792,"/size":192,"@id":"rpc_mgmt_inq_princ_name"}

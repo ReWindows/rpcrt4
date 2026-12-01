@@ -4,7 +4,7 @@
 {"/rva":379792,"/size":32,"/vaddr":6442830736,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
 {"/rva":294800,"/size":0,"/vaddr":6442745744,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
 {"/rva":686464,"/size":2004,"/vaddr":6443137408,"@id":"?InitializeRpcVerifier@@YAXXZ"}
-{"/rva":520500,"/size":196,"/vaddr":6442971444,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":520468,"/size":204,"/vaddr":6442971412,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/procedure_size":748,"/rva":346160,"/size":748,"/vaddr":6442797104,"@id":"LRPC_BASE_BINDING_HANDLE::PickAssociation"}
 {"/procedure_size":243,"/rva":350496,"/size":243,"/vaddr":6442801440,"@id":"LRPC_FAST_BIND_CCALL::`scalar deleting destructor'"}
 {"/rva":1094016,"/size":0,"/vaddr":6443544960,"@id":"Microsoft_Windows_RPC_EventsEnableBits"}

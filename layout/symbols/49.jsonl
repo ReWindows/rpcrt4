@@ -1,15 +1,15 @@
 {"/rva":424912,"/size":328,"/vaddr":6442875856,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":113688,"/size":0,"/vaddr":6442564632,"@id":"??0OSF_ADDRESS@@QEAA@PEAVTRANS_INFO@@PEAJ@Z"}
-{"/rva":863552,"/size":16,"/vaddr":6443314496,"@id":"?BASE_CONNECTION__ProcessRead@@YAJPEAVBASE_CONNECTION@@KPEAPEAEPEAI@Z"}
+{"/rva":863472,"/size":16,"/vaddr":6443314416,"@id":"?BASE_CONNECTION__ProcessRead@@YAJPEAVBASE_CONNECTION@@KPEAPEAEPEAI@Z"}
 {"/rva":754964,"/size":144,"/vaddr":6443205908,"@id":"?ConvertPublicStringToPrivateString@@YAJPEBDPEAUtagEEAString@@@Z"}
-{"/rva":842648,"/size":348,"/vaddr":6443293592,"@id":"?FindBlockForTheChunk@@YAPEAXPEAU_ALLOCATION_CONTEXT@@_K@Z"}
+{"/rva":842568,"/size":348,"/vaddr":6443293512,"@id":"?FindBlockForTheChunk@@YAPEAXPEAU_ALLOCATION_CONTEXT@@_K@Z"}
 {"/rva":189604,"/size":0,"/vaddr":6442640548,"@id":"?GetUserNameW@LRPC_SCONTEXT@@QEAAJPEAKPEAPEAG@Z"}
-{"/rva":741704,"/size":64,"/vaddr":6443192648,"@id":"?IsExemptCall@OSF_SCALL@@QEAAHK@Z"}
+{"/rva":741736,"/size":64,"/vaddr":6443192680,"@id":"?IsExemptCall@OSF_SCALL@@QEAAHK@Z"}
 {"/rva":753056,"/size":44,"/vaddr":6443204000,"@id":"?OutLink@MTMLink@@QEAAHPEAV1@@Z"}
 {"/rva":514716,"/size":0,"/vaddr":6442965660,"@id":"IsFreeCertificatePresent"}
 {"/procedure_size":202,"/rva":306464,"/size":202,"/vaddr":6442757408,"@id":"LRPC_BASE_CCALL::CancelAsyncCall"}
 {"/procedure_size":547,"/rva":308032,"/size":547,"/vaddr":6442758976,"@id":"LRPC_BASE_CCALL::DoSendReceive"}
-{"/rva":822048,"/size":1008,"/vaddr":6443272992,"@id":"NdrMesProcEncodeDecode"}
+{"/rva":821968,"/size":1008,"/vaddr":6443272912,"@id":"NdrMesProcEncodeDecode"}
 {"/rva":6880,"/size":96,"/vaddr":6442457824,"@id":"RpcAsyncCompleteCall"}
 {"/rva":920168,"/size":0,"/vaddr":6443371112,"@id":"__guard_fids_table"}
 {"/rva":918728,"/size":0,"/vaddr":6443369672,"@id":"__imp_AddAccessAllowedAce"}
@@ -17,4 +17,4 @@
 {"/rva":917712,"/size":0,"/vaddr":6443368656,"@id":"__imp_InterlockedPopEntrySList"}
 {"/rva":918120,"/size":0,"/vaddr":6443369064,"@id":"__imp_RegOpenKeyExW"}
 {"/rva":517488,"/size":32,"/vaddr":6442968432,"@id":"__imp_load_AuthziFreeAuditEventType"}
-{"/procedure_size":90,"/rva":849969,"/size":90,"/vaddr":6443300913,"@id":"`NdrStubCall2Stack'::`1'::fin$3"}
+{"/procedure_size":90,"/rva":849889,"/size":90,"/vaddr":6443300833,"@id":"`NdrStubCall2Stack'::`1'::fin$3"}

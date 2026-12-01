@@ -4,13 +4,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":809360,"/size":32,"@id":"?Dispatch@NDR_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22496,"/size":64,"@id":"?DuplicateAuthIdentity@@YAPEAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":702784,"/size":156,"@id":"?I_RpcFixTransferSyntax@@YAXPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":872192,"/size":112,"@id":"?Ndr64TopLevelPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872112,"/size":112,"@id":"?Ndr64TopLevelPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450320,"/size":844,"@id":"?Ndr64UnmarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860560,"/size":128,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699988,"/size":80,"@id":"?RecordCausalFlowOOMDispatchFailure@LRPC_SCAUSAL_FLOW@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860480,"/size":128,"@id":"?NdrConformantStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699836,"/size":80,"@id":"?RecordCausalFlowOOMDispatchFailure@LRPC_SCAUSAL_FLOW@@QEAAHK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680972,"/size":244,"@id":"?SendDeferredReply@LRPC_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704480,"/size":16,"@id":"I_RpcServerInqAddressChangeFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704896,"/size":112,"@id":"RpcIfIdVectorFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516464,"/size":32,"@id":"__imp_load_getnameinfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":518124,"/size":244,"@id":"__security_init_cookie"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847649,"/size":86,"@id":"`NdrStubCall2Heap'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847569,"/size":86,"@id":"`NdrStubCall2Heap'::`1'::fin$1"}

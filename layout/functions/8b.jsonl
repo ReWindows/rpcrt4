@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":490644,"/size":40,"@id":"??_GSecurityCacheEntry@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328864,"/size":925,"@id":"?FreeObject@LRPC_CCALL@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523520,"/size":16,"@id":"?GetParamArgument@NDR_PIPE_HELPER32@@UEAAPEADXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523536,"/size":16,"@id":"?GetParamArgument@NDR_PIPE_HELPER32@@UEAAPEADXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693728,"/size":156,"@id":"?HandlePipeAck@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":763600,"/size":128,"@id":"?I_RpcAPCRoutine@@YAXPEAX00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":247344,"/size":52,"@id":"?Ndr64pConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBX@Z"}
@@ -10,4 +10,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":499644,"/size":193,"@id":"?RpcpCreateAndSaveAuthzContextFromToken@@YAJPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAXPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@K10@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710340,"/size":228,"@id":"?ValidateHttpCredentialsCommon@@YAJPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_W@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807120,"/size":32,"@id":"NdrSimpleStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811024,"/size":341,"@id":"NdrXmitOrRepAsBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810944,"/size":341,"@id":"NdrXmitOrRepAsBufferSize"}

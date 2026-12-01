@@ -10,5 +10,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":336344,"/size":38,"@id":"?SingleThreadedAddReference@REFERENCED_OBJECT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":458960,"/size":112,"@id":"?StringCopyEscapeCharacters@@YAPEAGPEAG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523296,"/size":16,"@id":"AcceptSecurityContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736560,"/size":16,"@id":"SwapTokenFromTransportIfNecessary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":831128,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736592,"/size":16,"@id":"SwapTokenFromTransportIfNecessary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":831048,"/size":101,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

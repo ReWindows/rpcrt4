@@ -1,6 +1,6 @@
 {"/rva":680124,"/size":112,"/vaddr":6443131068,"@id":"??0LRPC_FAST_BIND_CCALL@@QEAA@PEAJPEAVLRPC_FAST_BINDING_HANDLE@@HKPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":932800,"/size":0,"/vaddr":6443383744,"@id":"??_7OSF_ADDRESS@@6B@"}
-{"/rva":812944,"/size":28,"/vaddr":6443263888,"@id":"?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":812864,"/size":28,"/vaddr":6443263808,"@id":"?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":172808,"/size":88,"/vaddr":6442623752,"@id":"?DuplicateSID@@YAPEAXQEAX@Z"}
 {"/rva":176908,"/size":0,"/vaddr":6442627852,"@id":"?Free@BCache2@@QEAAXPEAX@Z"}
 {"/rva":751756,"/size":28,"/vaddr":6443202700,"@id":"?FwEpProtseq@@YAPEAGPEAU_FwEp@@@Z"}
@@ -8,7 +8,7 @@
 {"/rva":193760,"/size":624,"/vaddr":6442644704,"@id":"?Ndr64ConformantStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":518112,"/size":0,"/vaddr":6442969056,"@id":"?Ndr64pRangeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":236240,"/size":0,"/vaddr":6442687184,"@id":"?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z"}
-{"/rva":857544,"/size":826,"/vaddr":6443308488,"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"}
+{"/rva":857464,"/size":826,"/vaddr":6443308408,"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"}
 {"/rva":120256,"/size":0,"/vaddr":6442571200,"@id":"?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/procedure_size":142,"/rva":177020,"/size":142,"/vaddr":6442627964,"@id":"BCache2::Alloc"}
 {"/procedure_size":392,"/rva":32124,"/size":392,"/vaddr":6442483068,"@id":"IP_ADDRESS_RESOLVER::NextAddress"}
@@ -19,4 +19,4 @@
 {"/rva":763728,"/size":224,"/vaddr":6443214672,"@id":"RpcEpRegisterNoReplaceA"}
 {"/rva":55712,"/size":128,"/vaddr":6442506656,"@id":"RpcRevertToSelfEx"}
 {"/rva":515760,"/size":32,"/vaddr":6442966704,"@id":"__imp_load_SspiCompareAuthIdentities"}
-{"/procedure_size":57,"/rva":856310,"/size":57,"/vaddr":6443307254,"@id":"`NdrpAsyncHandlePipeError'::`1'::filt$0"}
+{"/procedure_size":57,"/rva":856230,"/size":57,"/vaddr":6443307174,"@id":"`NdrpAsyncHandlePipeError'::`1'::filt$0"}

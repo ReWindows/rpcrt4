@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":685244,"/size":220,"@id":"?IsInterfaceNegotiated@LRPC_BINDING@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22728,"/size":69,"@id":"?LoadHttpExtensionIfNecessary@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192688,"/size":180,"@id":"?Ndr64ConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833856,"/size":512,"@id":"?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833776,"/size":512,"@id":"?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42192,"/size":145,"@id":"?NdrSystemHandleUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":364704,"/size":64,"@id":"?NdrpSimpleTypeShortMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328336,"/size":142,"@id":"?PrepareForCallbackIfNecessary@LRPC_CCALL@@AEAAJXZ"}
@@ -24,5 +24,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":804416,"/size":32,"@id":"I_RpcNDRCGetWireRepresentation"}
 {"/cfg_edges":[],"/instructions":[],"/rva":913008,"/size":96,"@id":"NdrpClientCall3$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502000,"/size":100,"@id":"NdrpVarVtOfTypeDesc"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827036,"/size":312,"@id":"Template_zzzz"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826956,"/size":312,"@id":"Template_zzzz"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12398,"/size":87,"@id":"`NdrpCompleteAsyncClientCall'::`1'::fin$1"}

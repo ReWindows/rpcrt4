@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":438296,"/size":287,"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":880916,"/size":220,"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":514232,"/size":56,"@id":"?SetExtendedError@@YAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811365,"/size":45,"@id":"NdrXmitOrRepAsBufferSize$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842384,"/size":80,"@id":"NdrpAsyncClientExceptionHandling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811285,"/size":45,"@id":"NdrXmitOrRepAsBufferSize$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842304,"/size":80,"@id":"NdrpAsyncClientExceptionHandling"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56688,"/size":156,"@id":"RpcImpersonateClient2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766255,"/size":70,"@id":"RpcMgmtEpEltInqNextA$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508608,"/size":96,"@id":"RpcMgmtStopServerListening"}
