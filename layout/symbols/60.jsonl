@@ -1,10 +1,10 @@
-{"/rva":522844,"/size":36,"/vaddr":6442973788,"@id":"?ByteSwapUuid@@YAXPEAVRPC_UUID@@@Z"}
+{"/rva":522892,"/size":36,"/vaddr":6442973836,"@id":"?ByteSwapUuid@@YAXPEAVRPC_UUID@@@Z"}
 {"/rva":27944,"/size":72,"/vaddr":6442478888,"@id":"?CancelIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":72976,"/size":624,"/vaddr":6442523920,"@id":"?ConvertToString@RPC_UUID@@QEAAPEAGPEAG@Z"}
 {"/rva":146944,"/size":36,"/vaddr":6442597888,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
 {"/rva":468492,"/size":0,"/vaddr":6442919436,"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"}
 {"/rva":254052,"/size":748,"/vaddr":6442704996,"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"}
-{"/rva":797088,"/size":112,"/vaddr":6443248032,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":797104,"/size":112,"/vaddr":6443248048,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":879464,"/size":156,"/vaddr":6443330408,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
 {"/rva":698224,"/size":16,"/vaddr":6443149168,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/rva":6452,"/size":0,"/vaddr":6442457396,"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
@@ -12,10 +12,10 @@
 {"/rva":37712,"/size":0,"/vaddr":6442488656,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":176232,"/size":0,"/vaddr":6442627176,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
 {"/rva":1092960,"/size":0,"/vaddr":6443543904,"@id":"?gPartialReceiveQuotaDenyThreshold@@3_KA"}
-{"/rva":736560,"/size":144,"/vaddr":6443187504,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/rva":736608,"/size":144,"/vaddr":6443187552,"@id":"I_RpcBindingToStaticStringBindingW"}
 {"/procedure_size":236,"/rva":284436,"/size":236,"/vaddr":6442735380,"@id":"LRPC_CASSOCIATION::EnableAsync"}
 {"/procedure_size":393,"/rva":238960,"/size":393,"/vaddr":6442689904,"@id":"NDR_POINTER_QUEUE::Dispatch"}
-{"/rva":819760,"/size":96,"/vaddr":6443270704,"@id":"NdrStubGetBuffer"}
+{"/rva":819776,"/size":96,"/vaddr":6443270720,"@id":"NdrStubGetBuffer"}
 {"/procedure_size":370,"/rva":172392,"/size":370,"/vaddr":6442623336,"@id":"SID_CACHE::Add"}
 {"/rva":1151176,"/size":0,"/vaddr":6443602120,"@id":"__imp_WSAEnumProtocolsW"}
 {"/rva":1151512,"/size":0,"/vaddr":6443602456,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLA"}

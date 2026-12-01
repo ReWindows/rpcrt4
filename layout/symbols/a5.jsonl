@@ -3,12 +3,12 @@
 {"/rva":60704,"/size":0,"/vaddr":6442511648,"@id":"??_ESVR_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":155560,"/size":0,"/vaddr":6442606504,"@id":"?BeginNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/rva":429072,"/size":0,"/vaddr":6442880016,"@id":"?Dispatch@NDR_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":773764,"/size":92,"/vaddr":6443224708,"@id":"?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z"}
+{"/rva":773780,"/size":92,"/vaddr":6443224724,"@id":"?FullReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAX@Z0@Z"}
 {"/rva":170432,"/size":0,"/vaddr":6442621376,"@id":"?HandleReply@LRPC_BIND_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/rva":795840,"/size":160,"/vaddr":6443246784,"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"}
-{"/rva":755648,"/size":128,"/vaddr":6443206592,"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"}
+{"/rva":795856,"/size":160,"/vaddr":6443246800,"@id":"?InqMarshalledTargetInfo@SECURITY_CONTEXT@@QEAAJPEAKPEAPEAE@Z"}
+{"/rva":755664,"/size":128,"/vaddr":6443206608,"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":878272,"/size":112,"/vaddr":6443329216,"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
-{"/rva":851440,"/size":42,"/vaddr":6443302384,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
+{"/rva":851488,"/size":42,"/vaddr":6443302432,"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"}
 {"/rva":110572,"/size":0,"/vaddr":6442561516,"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"}
 {"/rva":84408,"/size":76,"/vaddr":6442535352,"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z"}
 {"/rva":493008,"/size":0,"/vaddr":6442943952,"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"}
@@ -21,4 +21,4 @@
 {"/rva":1078460,"/size":0,"/vaddr":6443529404,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":1151456,"/size":0,"/vaddr":6443602400,"@id":"__imp_AuthziInitializeAuditEventType"}
 {"/rva":919000,"/size":0,"/vaddr":6443369944,"@id":"__imp_RtlQueryWnfStateData"}
-{"/procedure_size":58,"/rva":847043,"/size":58,"/vaddr":6443297987,"@id":"`NdrStubCall2Heap'::`1'::filt$2"}
+{"/procedure_size":58,"/rva":847059,"/size":58,"/vaddr":6443298003,"@id":"`NdrStubCall2Heap'::`1'::filt$2"}

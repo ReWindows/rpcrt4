@@ -12,4 +12,4 @@
 {"/procedure_size":94,"/rva":96692,"/size":94,"/vaddr":6442547636,"@id":"OSF_CASSOCIATION::DestroyBinding"}
 {"/procedure_size":511,"/rva":153392,"/size":511,"/vaddr":6442604336,"@id":"RPC_INTERFACE::DispatchToStub"}
 {"/rva":919328,"/size":0,"/vaddr":6443370272,"@id":"__imp_EtwEventWriteTransfer"}
-{"/procedure_size":70,"/rva":849431,"/size":70,"/vaddr":6443300375,"@id":"`NdrStubCall2Stack'::`1'::filt$2"}
+{"/procedure_size":70,"/rva":849447,"/size":70,"/vaddr":6443300391,"@id":"`NdrStubCall2Stack'::`1'::filt$2"}

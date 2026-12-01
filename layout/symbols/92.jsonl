@@ -13,12 +13,12 @@
 {"/procedure_size":294,"/rva":309756,"/size":294,"/vaddr":6442760700,"@id":"LRPC_BASE_CCALL::CancelCall"}
 {"/procedure_size":380,"/rva":305512,"/size":380,"/vaddr":6442756456,"@id":"LRPC_SCALL::LRPC_SCALL"}
 {"/procedure_size":160,"/rva":51920,"/size":160,"/vaddr":6442502864,"@id":"NdrFullPointerInsertRefId"}
-{"/rva":841264,"/size":36,"/vaddr":6443292208,"@id":"NdrPartialIgnoreServerInitialize"}
+{"/rva":841280,"/size":36,"/vaddr":6443292224,"@id":"NdrPartialIgnoreServerInitialize"}
 {"/procedure_size":41,"/rva":95204,"/size":41,"/vaddr":6442546148,"@id":"OSF_CCONNECTION::TransInitComplete"}
 {"/procedure_size":242,"/rva":137344,"/size":242,"/vaddr":6442588288,"@id":"OSF_SCALL::FindOrCreateCacheEntry"}
 {"/procedure_size":194,"/rva":138016,"/size":194,"/vaddr":6442588960,"@id":"OSF_SCALL::ImpersonateClient"}
 {"/procedure_size":146,"/rva":155716,"/size":146,"/vaddr":6442606660,"@id":"RPC_SERVER::AcquireCredentials"}
-{"/rva":844672,"/size":32,"/vaddr":6443295616,"@id":"RpcSmSetClientAllocFree"}
+{"/rva":844688,"/size":32,"/vaddr":6443295632,"@id":"RpcSmSetClientAllocFree"}
 {"/procedure_size":63,"/rva":39608,"/size":63,"/vaddr":6442490552,"@id":"TransportProtocol::MirrorProtocolState"}
 {"/rva":471712,"/size":80,"/vaddr":6442922656,"@id":"UuidCreate"}
 {"/rva":1151480,"/size":0,"/vaddr":6443602424,"@id":"__imp_AuthzFreeResourceManager"}

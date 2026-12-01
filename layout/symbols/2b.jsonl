@@ -7,7 +7,7 @@
 {"/rva":96220,"/size":0,"/vaddr":6442547164,"@id":"?FindIdleConnection@OSF_CASSOCIATION@@QEAAPEAVOSF_CCONNECTION@@XZ"}
 {"/rva":232240,"/size":544,"/vaddr":6442683184,"@id":"?Ndr64UnionMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":15388,"/size":116,"/vaddr":6442466332,"@id":"?ResolveEndpointWithEpMapper@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/rva":792400,"/size":96,"/vaddr":6443243344,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":792336,"/size":96,"/vaddr":6443243280,"@id":"?SendReceive@LRPC_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":734384,"/size":52,"/vaddr":6443185328,"@id":"?ToStringBinding@OSF_CASSOCIATION@@UEAAJPEAPEAGPEAVRPC_UUID@@@Z"}
 {"/procedure_size":43,"/rva":115900,"/size":43,"/vaddr":6442566844,"@id":"BASE_CONNECTION::ReleasePartialReceiveQuotaIfNecessary"}
 {"/procedure_size":76,"/rva":103792,"/size":76,"/vaddr":6442554736,"@id":"CSECURITY_CONTEXT::Unlock"}

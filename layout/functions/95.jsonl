@@ -4,10 +4,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23296,"/size":48,"@id":"?EncryptAuthIdentity@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692912,"/size":144,"@id":"?GenerateCorrelationID@LRPC_SCALL@@UEAAXAEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696108,"/size":504,"@id":"?InitOutPipeData@LRPC_SCALL@@AEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776720,"/size":68,"@id":"?KillPipe@LRPC_SERVER_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776736,"/size":68,"@id":"?KillPipe@LRPC_SERVER_PIPE_SENDER@@UEAAXJHPEAHPEAPEAVLRPC_SEND_PIPE_BUFFER_DESCRIPTOR@@PEAU_LIST_ENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41372,"/size":196,"@id":"?MapProtseq@@YAHPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":198704,"/size":132,"@id":"?NdrFullPointerFree@@YAHPEAU_FULL_PTR_XLAT_TABLES@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412000,"/size":928,"@id":"?NdrpConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79332,"/size":717,"@id":"?SendNextFragment@OSF_CCALL@@AEAAJEHPEAPEAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479944,"/size":168,"@id":"EpAllocateLookupHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826384,"/size":112,"@id":"NdrServerInitializePartial"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826400,"/size":112,"@id":"NdrServerInitializePartial"}

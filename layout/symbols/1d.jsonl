@@ -17,4 +17,4 @@
 {"/rva":522052,"/size":12,"/vaddr":6442972996,"@id":"__C_specific_handler"}
 {"/rva":919520,"/size":0,"/vaddr":6443370464,"@id":"__imp_NtAlpcQueryInformationMessage"}
 {"/rva":515664,"/size":32,"/vaddr":6442966608,"@id":"__imp_load_SspiFreeAuthIdentity"}
-{"/procedure_size":86,"/rva":849963,"/size":86,"/vaddr":6443300907,"@id":"`NdrStubCall2Stack'::`1'::fin$1"}
+{"/procedure_size":86,"/rva":849979,"/size":86,"/vaddr":6443300923,"@id":"`NdrStubCall2Stack'::`1'::fin$1"}

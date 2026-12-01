@@ -3,7 +3,7 @@
 {"/rva":269344,"/size":0,"/vaddr":6442720288,"@id":"?FindOrCreateCausalFlow@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCAUSAL_FLOW@@_KHHH@Z"}
 {"/rva":333520,"/size":32,"/vaddr":6442784464,"@id":"?GetPresentationContext@LRPC_CCALL@@EEAAHXZ"}
 {"/rva":313344,"/size":0,"/vaddr":6442764288,"@id":"?HandleCancelMessage@LRPC_BASE_CCALL@@UEAAXH@Z"}
-{"/rva":522928,"/size":0,"/vaddr":6442973872,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
+{"/rva":522672,"/size":0,"/vaddr":6442973616,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/rva":490544,"/size":0,"/vaddr":6442941488,"@id":"?Ndr64pCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/rva":487088,"/size":128,"/vaddr":6442938032,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
 {"/rva":701104,"/size":32,"/vaddr":6443152048,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}

@@ -3,14 +3,14 @@
 {"/rva":703796,"/size":56,"/vaddr":6443154740,"@id":"??_ECHeapUnicode@@QEAAPEAXI@Z"}
 {"/rva":305456,"/size":56,"/vaddr":6442756400,"@id":"??_GLRPC_SCALL@@UEAAPEAXI@Z"}
 {"/rva":263344,"/size":0,"/vaddr":6442714288,"@id":"?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAU_LRPC_SYSTEM_HANDLE_DATA@@@Z"}
-{"/rva":522880,"/size":16,"/vaddr":6442973824,"@id":"?Cancel@OSF_SCALL@@UEAAJPEAX@Z"}
+{"/rva":522928,"/size":16,"/vaddr":6442973872,"@id":"?Cancel@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/rva":294336,"/size":96,"/vaddr":6442745280,"@id":"?ConvertToServerBinding@LRPC_SCALL@@UEAAJPEAPEAX@Z"}
 {"/rva":155088,"/size":0,"/vaddr":6442606032,"@id":"?DoSyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
 {"/rva":523168,"/size":0,"/vaddr":6442974112,"@id":"?IsLargeBufferInGetBuffer@LRPC_CCALLBACK@@UEAAHXZ"}
 {"/rva":202448,"/size":2288,"/vaddr":6442653392,"@id":"?Ndr64pPointerLayoutUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE2@Z"}
-{"/rva":835664,"/size":272,"/vaddr":6443286608,"@id":"?NdrUserMarshalConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":835680,"/size":272,"/vaddr":6443286624,"@id":"?NdrUserMarshalConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":364768,"/size":112,"/vaddr":6442815712,"@id":"?NdrpSimpleTypeHyperMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/rva":777456,"/size":120,"/vaddr":6443228400,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/rva":777472,"/size":120,"/vaddr":6443228416,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/rva":172076,"/size":68,"/vaddr":6442623020,"@id":"?RpcpPurgeEEInfo@@YAXXZ"}
 {"/rva":948960,"/size":0,"/vaddr":6443399904,"@id":"?VarianceDescIncrements@?1??GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z@4QBEB"}
 {"/procedure_size":116,"/rva":358276,"/size":116,"/vaddr":6442809220,"@id":"LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE"}
@@ -18,7 +18,7 @@
 {"/procedure_size":76,"/rva":42096,"/size":76,"/vaddr":6442493040,"@id":"NdrSystemHandleMarshall"}
 {"/procedure_size":38,"/rva":244988,"/size":38,"/vaddr":6442695932,"@id":"NdrpCheckBound"}
 {"/rva":990008,"/size":0,"/vaddr":6443440952,"@id":"RPC_EVENTLOG_NDR_CONSTANT_IID_FAILURE"}
-{"/procedure_size":52,"/rva":760334,"/size":52,"/vaddr":6443211278,"@id":"RpcErrorSaveErrorInfo$filt$0"}
+{"/procedure_size":52,"/rva":760350,"/size":52,"/vaddr":6443211294,"@id":"RpcErrorSaveErrorInfo$filt$0"}
 {"/rva":453820,"/size":76,"/vaddr":6442904764,"@id":"RpcpRaiseException"}
 {"/rva":1078240,"/size":0,"/vaddr":6443529184,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-2-0"}
 {"/rva":1078320,"/size":0,"/vaddr":6443529264,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-1"}
