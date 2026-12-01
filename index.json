@@ -803,6 +803,12 @@
       "first_windows": "10.0.17134.1130",
       "key": "2357522477-B061767D03D22458B098ED405F75E83A-1",
       "sha256": "a4cfb18ecf76727639087aff630e5a0808c049e8b08ed3117df1aec71acfa9b5"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.17134.1726",
+      "key": "2495946377-8DC153880CDAF01CBEED0A6A2215B243-1",
+      "sha256": "ffbbdb49c5689f9a4492c77f7d77775e5094fe9481d0bef0d6e7f803ccdbb1ce"
     }
   ],
   "format": 2,
