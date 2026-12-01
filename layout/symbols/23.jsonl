@@ -1,11 +1,11 @@
 {"/rva":269676,"/size":404,"/vaddr":6442720620,"@id":"??0RPC_INTERFACE@@QEAA@PEAU_RPC_SERVER_INTERFACE@@PEAVRPC_SERVER@@IIIP6AJPEAX2@Z2PEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":403832,"/size":0,"/vaddr":6442854776,"@id":"?ActuallySetupAddress@LRPC_ADDRESS@@AEAAJPEAGPEAX@Z"}
+{"/rva":404040,"/size":0,"/vaddr":6442854984,"@id":"?ActuallySetupAddress@LRPC_ADDRESS@@AEAAJPEAGPEAX@Z"}
 {"/rva":248688,"/size":0,"/vaddr":6442699632,"@id":"?AllocWrapper@@YAPEAX_K@Z"}
 {"/rva":190956,"/size":0,"/vaddr":6442641900,"@id":"?Compare@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@HPEAVLRPC_CLIENT_IO@@K@Z"}
 {"/rva":1067084,"/size":0,"/vaddr":6443518028,"@id":"?DefaultAuthLevel@@3KA"}
-{"/rva":848576,"/size":80,"/vaddr":6443299520,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":848672,"/size":80,"/vaddr":6443299616,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":152284,"/size":0,"/vaddr":6442603228,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
-{"/rva":431868,"/size":36,"/vaddr":6442882812,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
+{"/rva":432076,"/size":36,"/vaddr":6442883020,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
 {"/rva":1070520,"/size":0,"/vaddr":6443521464,"@id":"?gDisableTurnOffKeepAlives@@3HA"}
 {"/rva":1069176,"/size":0,"/vaddr":6443520120,"@id":"?g_pCellHeap@@3PEAVCellHeap@@EA"}
 {"/procedure_size":431,"/rva":215964,"/size":431,"/vaddr":6442666908,"@id":"LRPC_ADDRESS::EnumerateAndCallEachAssociation"}

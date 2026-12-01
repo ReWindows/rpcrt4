@@ -4248,6 +4248,14 @@ inline void NMP_CONNECTION_vslot_2_CompleteConnectionRelocation(void* self) {
     return function_ptr(self, p0, p1, p2, p3, p4);
 }
 
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t NMP_CONNECTION_vslot_5_ProcessRead(void* self, std::uint32_t p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
+}
+
 // Slot 6; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::int32_t NMP_CONNECTION_vslot_6_Abort(void* self) {
     using Fn = std::int32_t (*)(void*);
@@ -4270,6 +4278,14 @@ inline void NMP_CONNECTION_vslot_2_CompleteConnectionRelocation(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0, p1, p2, p3, p4);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t WS_SAN_CONNECTION_vslot_5_ProcessRead(void* self, std::uint32_t p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
 }
 
 // Slot 7; identity_ambiguous=false; ABI-equivalent=true.
@@ -4302,6 +4318,14 @@ inline void NDR_PFNFREE_POINTER_QUEUE_ELEMENT_vslot_1_Print(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
     function_ptr(self);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t WS_CLIENT_CONNECTION_vslot_5_ProcessRead(void* self, std::uint32_t p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
 }
 
 // Slot 7; identity_ambiguous=false; ABI-equivalent=true.
@@ -5006,6 +5030,14 @@ inline void NDR_PIPE_HELPER32_vslot_13_MarshallChunkCounter(void* self, void* p0
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[4]));
     return function_ptr(self, p0, p1, p2, p3, p4);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t WS_SAN_CLIENT_CONNECTION_vslot_5_ProcessRead(void* self, std::uint32_t p0, void* p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1, p2);
 }
 
 // Slot 7; identity_ambiguous=false; ABI-equivalent=true.
