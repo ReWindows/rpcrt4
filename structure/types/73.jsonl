@@ -1,0 +1,1 @@
+{"@id":"LRPC_SASSOCIATION_AVRF","confidence":"certain","evidence_symbol":"?NewConnectionRequest@LRPC_ADDRESS@@AEAAJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_SASSOCIATION_AVRF","size":672,"source":"pe-allocation-vftable-dataflow"}

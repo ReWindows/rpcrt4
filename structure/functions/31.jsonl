@@ -1,7 +1,7 @@
 {"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ","symbol_ids":["?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ","LRPC_ADDRESS::AddAddressToLrpcAddressList"]}
 {"@id":"?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z","OSF_CCALL::AddVerificationTrailer"]}
 {"@id":"?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z","symbol_ids":["?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z"]}
-{"@id":"?DestroyContextHandlesForGuard@@YAXPEAXH0@Z","symbol_ids":["?DestroyContextHandlesForGuard@@YAXPEAXH0@Z","DestroyContextHandlesForGuard"]}
+{"@id":"?DestroyContextHandlesForGuard@@YAXPEAXH0@Z","symbol_ids":["?DestroyContextHandlesForGuard@@YAXPEAXH0@Z"]}
 {"@id":"?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z","symbol_ids":["?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"]}
 {"@id":"?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z","OSF_BINDING_HANDLE::NegotiateTransferSyntax"]}
 {"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ","symbol_ids":["?ThreadFreed@OsfCCallSequence@@QEAAXXZ"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 59 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 58 member(s).
 class LRPC_BASE_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -43,9 +43,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ
     virtual long GetCallStatus();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetSystemHandle@LRPC_BASE_CCALL@@QEAAXAEAPEAXAEAW4_system_handle_t@@AEAK@Z
-    void GetSystemHandle(void * &, int &, unsigned long &);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleAsyncSendFailure@LRPC_BASE_CCALL@@UEAAJJH@Z
     virtual long HandleAsyncSendFailure(long, int);

@@ -1,1 +1,0 @@
-{"@id":"LRPC_FAST_BIND_CCALL","confidence":"certain","evidence_symbol":"LRPC_FAST_BINDING_HANDLE::Bind","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_FAST_BIND_CCALL","size":800,"source":"pe-allocation-vftable-dataflow"}

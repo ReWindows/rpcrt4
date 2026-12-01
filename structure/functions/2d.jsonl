@@ -1,4 +1,4 @@
-{"@id":"?AlpcFreeSection@LRPC_CASSOCIATION@@QEAAXPEAX@Z","symbol_ids":["?AlpcFreeSection@LRPC_CASSOCIATION@@QEAAXPEAX@Z","LRPC_CASSOCIATION::AlpcFreeSection"]}
+{"@id":"?AlpcFreeSection@LRPC_CASSOCIATION@@QEAAXPEAX@Z","symbol_ids":["?AlpcFreeSection@LRPC_CASSOCIATION@@QEAAXPEAX@Z"]}
 {"@id":"?InitializeIfNecessaryExp@@YAJXZ","symbol_ids":["?InitializeIfNecessaryExp@@YAJXZ"]}
 {"@id":"?InquireManagerEpv@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAPEAX@Z","symbol_ids":["?InquireManagerEpv@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAPEAX@Z"]}
 {"@id":"?Ndr64VaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64VaryingArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","Ndr64VaryingArrayUnmarshall"]}

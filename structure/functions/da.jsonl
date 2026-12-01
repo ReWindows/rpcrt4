@@ -1,6 +1,6 @@
 {"@id":"??0RPC_SERVER@@QEAA@PEAJ@Z","symbol_ids":["??0RPC_SERVER@@QEAA@PEAJ@Z"]}
 {"@id":"??1CStackAnsi@@QEAA@XZ","symbol_ids":["??1CStackAnsi@@QEAA@XZ","CStackAnsi::~CStackAnsi"]}
-{"@id":"?FreeCCall@OSF_CCALL@@QEAAXJ@Z","symbol_ids":["?FreeCCall@OSF_CCALL@@QEAAXJ@Z","OSF_CCALL::FreeCCall"]}
+{"@id":"?FreeCCall@OSF_CCALL@@QEAAXJ@Z","symbol_ids":["?FreeCCall@OSF_CCALL@@QEAAXJ@Z"]}
 {"@id":"?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z","symbol_ids":["?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z","LRPC_BINDING_HANDLE::GetErrorAndErrorClass"]}
 {"@id":"?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z","symbol_ids":["?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z","IP_BuildAddressVector"]}
 {"@id":"?Ndr64UnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64UnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64UnionFree"]}

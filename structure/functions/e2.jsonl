@@ -3,7 +3,7 @@
 {"@id":"?I_RpcInitImports@@YAXPEAU_RPC_HELPER_FUNCTION_TABLE@@@Z","symbol_ids":["?I_RpcInitImports@@YAXPEAU_RPC_HELPER_FUNCTION_TABLE@@@Z","I_RpcInitImports"]}
 {"@id":"?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z","symbol_ids":["?InitAndSendPipeAck@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PIPE_ACK@@_K1H@Z"]}
 {"@id":"?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z","symbol_ids":["?NMP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z","NMP_ServerListen"]}
-{"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","LRPC_CCALL::SendReceive"]}
+{"@id":"?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","symbol_ids":["?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"]}
-{"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z","symbol_ids":["?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z","LRPC_BINDING_HANDLE::Unbind"]}
+{"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z","symbol_ids":["?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"]}
 {"@id":"NdrServerInitializeUnmarshall","symbol_ids":["NdrServerInitializeUnmarshall"]}

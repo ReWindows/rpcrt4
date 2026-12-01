@@ -1,5 +1,5 @@
-{"@id":"?AllocateReservedNotificationInfoIfNecessary@CALL@@IEAAJW4_RPC_ASYNC_EVENT@@W4_RPC_NOTIFICATION_TYPES@@@Z","symbol_ids":["?AllocateReservedNotificationInfoIfNecessary@CALL@@IEAAJW4_RPC_ASYNC_EVENT@@W4_RPC_NOTIFICATION_TYPES@@@Z","CALL::AllocateReservedNotificationInfoIfNecessary"]}
-{"@id":"?AlpcFreeSection@LRPC_ADDRESS@@QEAAXPEAX@Z","symbol_ids":["?AlpcFreeSection@LRPC_ADDRESS@@QEAAXPEAX@Z","LRPC_ADDRESS::AlpcFreeSection"]}
+{"@id":"?AllocateReservedNotificationInfoIfNecessary@CALL@@IEAAJW4_RPC_ASYNC_EVENT@@W4_RPC_NOTIFICATION_TYPES@@@Z","symbol_ids":["?AllocateReservedNotificationInfoIfNecessary@CALL@@IEAAJW4_RPC_ASYNC_EVENT@@W4_RPC_NOTIFICATION_TYPES@@@Z"]}
+{"@id":"?AlpcFreeSection@LRPC_ADDRESS@@QEAAXPEAX@Z","symbol_ids":["?AlpcFreeSection@LRPC_ADDRESS@@QEAAXPEAX@Z"]}
 {"@id":"?AlpcFreeSectionAndView@LRPC_CASSOCIATION@@QEAAX_KPEAX1H@Z","symbol_ids":["?AlpcFreeSectionAndView@LRPC_CASSOCIATION@@QEAAX_KPEAX1H@Z"]}
 {"@id":"?HandleReinitSecurityAttributes@LRPC_CCALL@@EEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z","symbol_ids":["?HandleReinitSecurityAttributes@LRPC_CCALL@@EEAAJPEAVRPCP_ALPC_SECURITY_ATTR@@@Z","LRPC_CCALL::HandleReinitSecurityAttributes"]}
 {"@id":"?InitializeRpcAllocator@@YAHXZ","symbol_ids":["?InitializeRpcAllocator@@YAHXZ","InitializeRpcAllocator"]}

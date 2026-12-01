@@ -1,5 +1,5 @@
 {"@id":"??0LRPC_BASE_MINI_THUNK@@QEAA@PEAVLRPC_CLIENT_IO@@@Z","symbol_ids":["??0LRPC_BASE_MINI_THUNK@@QEAA@PEAVLRPC_CLIENT_IO@@@Z"]}
-{"@id":"?AddReference@SSECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?AddReference@SSECURITY_CONTEXT@@QEAAXXZ","SSECURITY_CONTEXT::AddReference"]}
+{"@id":"?AddReference@SSECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?AddReference@SSECURITY_CONTEXT@@QEAAXXZ"]}
 {"@id":"?CommonConstructor@RPC_HTTP_RDR_DATA@@AEAAJPEBU_GUID@@PEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@0H@Z","symbol_ids":["?CommonConstructor@RPC_HTTP_RDR_DATA@@AEAAJPEBU_GUID@@PEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@0H@Z"]}
 {"@id":"?Dispatch@NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
 {"@id":"?DuplicateString3@@YAPEAGPEBG00@Z","symbol_ids":["?DuplicateString3@@YAPEAGPEBG00@Z"]}
@@ -9,7 +9,7 @@
 {"@id":"?IsAuditPrivilegeEnabled@@YAHHPEAH@Z","symbol_ids":["?IsAuditPrivilegeEnabled@@YAHHPEAH@Z"]}
 {"@id":"?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z","symbol_ids":["?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"]}
 {"@id":"?Ndr64MesTypeEncode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBEPEBX@Z","symbol_ids":["?Ndr64MesTypeEncode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBEPEBX@Z","Ndr64MesTypeEncode"]}
-{"@id":"?Ndr64TopLevelPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64TopLevelPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64TopLevelPointerFree"]}
+{"@id":"?Ndr64TopLevelPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64TopLevelPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?NdrSaveContextHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU<unnamed-type-NDR_SCONTEXT>@@PEAPEAEPEBE@Z","symbol_ids":["?NdrSaveContextHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU<unnamed-type-NDR_SCONTEXT>@@PEAPEAEPEBE@Z","NdrSaveContextHandle"]}
 {"@id":"?NdrpFreeMemoryList@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?NdrpFreeMemoryList@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","NdrpFreeMemoryList"]}
 {"@id":"?NdrpInitializeAsyncMsg@@YAJPEAXPEAU_NDR_ASYNC_MESSAGE@@@Z","symbol_ids":["?NdrpInitializeAsyncMsg@@YAJPEAXPEAU_NDR_ASYNC_MESSAGE@@@Z","NdrpInitializeAsyncMsg"]}

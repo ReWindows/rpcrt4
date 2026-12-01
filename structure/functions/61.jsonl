@@ -6,3 +6,4 @@
 {"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z","symbol_ids":["?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"]}
 {"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
 {"@id":"I_RpcBindingInqTransportType","symbol_ids":["I_RpcBindingInqTransportType"]}
+{"@id":"I_RpcClearMutex","symbol_ids":["I_RpcClearMutex"]}

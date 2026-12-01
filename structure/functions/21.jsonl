@@ -1,4 +1,4 @@
-{"@id":"?AlpcAllocateView@@YAJPEAX_K0PEAPEAXPEA_K@Z","symbol_ids":["?AlpcAllocateView@@YAJPEAX_K0PEAPEAXPEA_K@Z","AlpcAllocateView"]}
+{"@id":"?AlpcAllocateView@@YAJPEAX_K0PEAPEAXPEA_K@Z","symbol_ids":["?AlpcAllocateView@@YAJPEAX_K0PEAPEAXPEA_K@Z"]}
 {"@id":"?DuplicateBlob@@YAJPEAXFPEAPEAX@Z","symbol_ids":["?DuplicateBlob@@YAJPEAXFPEAPEAX@Z"]}
 {"@id":"?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","symbol_ids":["?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","?GetInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"]}
 {"@id":"?GetCurrentModifiedId@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@PEAU_LUID@@@Z","symbol_ids":["?GetCurrentModifiedId@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@PEAU_LUID@@@Z"]}

@@ -1,4 +1,4 @@
-{"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z","symbol_ids":["?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"]}
+{"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z","symbol_ids":["?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z","LRPC_CCALL::HandleSendReceiveFailure"]}
 {"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z","symbol_ids":["?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"]}
 {"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ","symbol_ids":["?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"]}
 {"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}

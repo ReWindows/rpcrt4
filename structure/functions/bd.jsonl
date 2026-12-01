@@ -2,7 +2,7 @@
 {"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z","symbol_ids":["?BindToServer@OSF_CCALL@@QEAAJH@Z","OSF_CCALL::BindToServer"]}
 {"@id":"?CleanupSystemHandle@LRPC_BASE_CCALL@@QEAAXXZ","symbol_ids":["?CleanupSystemHandle@LRPC_BASE_CCALL@@QEAAXXZ"]}
 {"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
-{"@id":"?FreeWaiterData@SWMRWaiter@@QEAAXXZ","symbol_ids":["?FreeWaiterData@SWMRWaiter@@QEAAXXZ","SWMRWaiter::FreeWaiterData"]}
+{"@id":"?FreeWaiterData@SWMRWaiter@@QEAAXXZ","symbol_ids":["?FreeWaiterData@SWMRWaiter@@QEAAXXZ"]}
 {"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z","symbol_ids":["?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"]}
 {"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"Ndr64pPointerLayoutBufferSizeCallback","symbol_ids":["Ndr64pPointerLayoutBufferSizeCallback"]}

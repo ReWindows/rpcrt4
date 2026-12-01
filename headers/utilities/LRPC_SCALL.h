@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 70 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 71 member(s).
 class LRPC_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -191,6 +191,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitOutPipeData@LRPC_SCALL@@AEAAJXZ
     long InitOutPipeData();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?NotifyAssociationClosePendingForCallback@LRPC_SCALL@@AEAAXXZ
+    void NotifyAssociationClosePendingForCallback();
     // Category: Method | Source: PDB Internal
     // Symbol: ?PostDispatchCleanup@LRPC_SCALL@@AEAAXJH@Z
     void PostDispatchCleanup(long, int);

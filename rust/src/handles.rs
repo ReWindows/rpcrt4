@@ -335,6 +335,9 @@ pub struct NDR_MEMSIZE_POINTER_QUEUE_ELEMENT { _opaque: [u8; 0] }
 pub struct NDR_MINICOMPUTE_QUEUE { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct NDR_MINICOMPUTE_QUEUE_ELEMENT { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct NDR_MRSHL_POINTER_QUEUE_ELEMENT { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -354,6 +357,9 @@ pub struct NDR_POINTER_CONTEXT_class_OICF_POINTER_QUEUE_STATE { _opaque: [u8; 0]
 
 #[repr(C)]
 pub struct NDR_POINTER_QUEUE { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct NDR_POINTER_QUEUE_STORAGE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct NDR_UNMRSHL_POINTER_QUEUE_ELEMENT { _opaque: [u8; 0] }

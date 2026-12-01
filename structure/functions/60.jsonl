@@ -1,8 +1,7 @@
-{"@id":"?ByteSwapUuid@@YAXPEAVRPC_UUID@@@Z","symbol_ids":["?ByteSwapUuid@@YAXPEAVRPC_UUID@@@Z"]}
 {"@id":"?CancelIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ","symbol_ids":["?CancelIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"]}
 {"@id":"?ConvertToString@RPC_UUID@@QEAAPEAGPEAG@Z","symbol_ids":["?ConvertToString@RPC_UUID@@QEAAPEAGPEAG@Z"]}
 {"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ","symbol_ids":["?DeactivateCall@OSF_SCALL@@QEAAXXZ"]}
-{"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z","symbol_ids":["?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z","LRPC_SCAUSAL_FLOW::DispatchQueuedCalls"]}
+{"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z","symbol_ids":["?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"]}
 {"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z","symbol_ids":["?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"]}
 {"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z","symbol_ids":["?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"]}
 {"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z","symbol_ids":["?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"]}

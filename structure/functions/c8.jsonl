@@ -1,4 +1,6 @@
+{"@id":"?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ","symbol_ids":["?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ"]}
 {"@id":"?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ","symbol_ids":["?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ"]}
+{"@id":"?GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z","symbol_ids":["?GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"]}
 {"@id":"?IsGetMachineAccountErrorFatal@@YAHJ@Z","symbol_ids":["?IsGetMachineAccountErrorFatal@@YAHJ@Z"]}
 {"@id":"?IsNullEndpoint@DCE_BINDING@@QEAAHXZ","symbol_ids":["?IsNullEndpoint@DCE_BINDING@@QEAAHXZ"]}
 {"@id":"?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z","symbol_ids":["?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z"]}

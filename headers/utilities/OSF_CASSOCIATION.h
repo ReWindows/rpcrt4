@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 28 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 30 member(s).
 class OSF_CASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -44,8 +44,14 @@ public:
     // Symbol: ?NotifyConnectionBindCompleted@OSF_CASSOCIATION@@QEAAXXZ
     void NotifyConnectionBindCompleted();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?NotifyConnectionBindInProgress@OSF_CASSOCIATION@@QEAAXXZ
+    void NotifyConnectionBindInProgress();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?NotifyConnectionClosed@OSF_CASSOCIATION@@QEAAXXZ
     void NotifyConnectionClosed();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?NotifyConnectionOpen@OSF_CASSOCIATION@@QEAAXXZ
+    void NotifyConnectionOpen();
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0OSF_CASSOCIATION@@QEAA@PEAVDCE_BINDING@@PEAVTRANS_INFO@@PEAVRPC_HTTP_RDR_DATA@@PEAJ@Z
     OSF_CASSOCIATION(DCE_BINDING *, TRANS_INFO *, RPC_HTTP_RDR_DATA *, long *);

@@ -6,7 +6,6 @@
 {"@id":"?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
 {"@id":"?FatalLookupErrorEncountered@EP_LOOKUP_DATA@@QEAAJXZ","symbol_ids":["?FatalLookupErrorEncountered@EP_LOOKUP_DATA@@QEAAJXZ","EP_LOOKUP_DATA::FatalLookupErrorEncountered"]}
 {"@id":"?NMP_NewConnection@@YAJPEAUCO_ADDRESS@@PEAPEAVBASE_CONNECTION@@@Z","symbol_ids":["?NMP_NewConnection@@YAJPEAUCO_ADDRESS@@PEAPEAVBASE_CONNECTION@@@Z","NMP_NewConnection"]}
-{"@id":"?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64EmbeddedPointerFree"]}
+{"@id":"?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?NdrConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
-{"@id":"?UIntAdd@@YAJIIPEAI@Z","symbol_ids":["?UIntAdd@@YAJIIPEAI@Z","?ULongAdd@@YAJKKPEAK@Z"]}
 {"@id":"?WS_SetSockOptForConnection@@YAXPEBUWS_TRANS_INFO@@_K@Z","symbol_ids":["?WS_SetSockOptForConnection@@YAXPEBUWS_TRANS_INFO@@_K@Z"]}

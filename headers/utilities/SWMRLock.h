@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 9 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 8 member(s).
 class SWMRLock {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ConvertToShared@SWMRLock@@QEAAJPEAPEAVSWMRWaiter@@H@Z
     long ConvertToShared(SWMRWaiter * *, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?UnlockExclusive@SWMRLock@@QEAAXPEAPEAVSWMRWaiter@@@Z
-    void UnlockExclusive(SWMRWaiter * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnlockShared@SWMRLock@@QEAAXPEAPEAVSWMRWaiter@@@Z
     void UnlockShared(SWMRWaiter * *);
