@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 69 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 70 member(s).
 class LRPC_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -64,6 +64,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ
     virtual RPC_INTERFACE * GetInterface();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetSystemHandle@LRPC_SCALL@@QEAAXAEAPEAXAEAW4_system_handle_t@@AEAK@Z
+    void GetSystemHandle(void * &, int &, unsigned long &);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ
     virtual void * GetTransportSecurityDescriptor();
