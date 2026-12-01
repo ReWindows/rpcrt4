@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257380,"/size":458,"@id":"?DestroyContextHandlesForGuard@@YAXPEAXH0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":461456,"/size":32,"@id":"?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242736,"/size":217,"@id":"?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":717644,"/size":100,"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":717628,"/size":100,"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213920,"/size":356,"@id":"?WS_SubmitAccept@@YAXPEAUBASE_ADDRESS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361008,"/size":2016,"@id":"I_RpcFreeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":883220,"/size":108,"@id":"Ndr64ClientNegotiateTransferSyntax"}

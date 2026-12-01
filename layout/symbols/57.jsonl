@@ -1,5 +1,5 @@
 {"/rva":950560,"/size":0,"/vaddr":6443401504,"@id":"??_C@_1CG@JCDAOFAB@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?3?$AA?$FL?$AAe?$AAp?$AAm?$AAa?$AAp?$AAp?$AAe?$AAr?$AA?$FN?$AA?$AA@"}
-{"/rva":823584,"/size":160,"/vaddr":6443274528,"@id":"?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":823648,"/size":160,"/vaddr":6443274592,"@id":"?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":268532,"/size":0,"/vaddr":6442719476,"@id":"?CopyAssociationDictionary@LRPC_ADDRESS@@AEAAJPEAVLRPC_SASSOCIATION_DICT@@@Z"}
 {"/rva":390896,"/size":0,"/vaddr":6442841840,"@id":"?ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"}
 {"/rva":171688,"/size":0,"/vaddr":6442622632,"@id":"?FailQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXJH@Z"}
@@ -7,7 +7,7 @@
 {"/rva":477280,"/size":0,"/vaddr":6442928224,"@id":"?NMP_CompleteListenAbort@@YAXPEAX@Z"}
 {"/rva":153572,"/size":0,"/vaddr":6442604516,"@id":"?NdrpRaisePipeException@@YAXPEAU_NDR_PIPE_DESC@@J@Z"}
 {"/rva":250468,"/size":0,"/vaddr":6442701412,"@id":"?ResetAssociation@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/rva":839312,"/size":320,"/vaddr":6443290256,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
+{"/rva":839376,"/size":320,"/vaddr":6443290320,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
 {"/rva":201692,"/size":76,"/vaddr":6442652636,"@id":"I_RpcGetNDRClientHardeningOption"}
 {"/procedure_size":84,"/rva":885381,"/size":84,"/vaddr":6443336325,"@id":"Ndr64AsyncClientCall$filt$0"}
 {"/procedure_size":129,"/rva":21824,"/size":129,"/vaddr":6442472768,"@id":"Ndr64UserMarshalMarshall"}

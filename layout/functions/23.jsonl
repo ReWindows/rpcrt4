@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":269272,"/size":337,"@id":"?ActuallySetupAddress@LRPC_ADDRESS@@AEAAJPEAGPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":221280,"/size":88,"@id":"?AllocWrapper@@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":375256,"/size":187,"@id":"?Compare@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@HPEAVLRPC_CLIENT_IO@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847008,"/size":80,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847072,"/size":80,"@id":"?Ndr64XmitOrRepAsFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":287320,"/size":222,"@id":"?RpcpErrorAddRecord@@YAXKJGHPEAUtagParam@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":151896,"/size":17,"@id":"?ULongAdd@@YAJKKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":161760,"/size":96,"@id":"MesHandleFree"}

@@ -1,7 +1,7 @@
 {"/rva":347872,"/size":112,"/vaddr":6442798816,"@id":"?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"}
 {"/rva":899840,"/size":0,"/vaddr":6443350784,"@id":"?Ndr64FreeRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
 {"/rva":399600,"/size":0,"/vaddr":6442850544,"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"}
-{"/rva":738376,"/size":156,"/vaddr":6443189320,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
+{"/rva":738360,"/size":156,"/vaddr":6443189304,"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"}
 {"/rva":461656,"/size":0,"/vaddr":6442912600,"@id":"?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ"}
 {"/procedure_size":301,"/rva":295612,"/size":301,"/vaddr":6442746556,"@id":"LRPC_CASSOCIATION::AskForReservedMessage"}
 {"/procedure_size":21,"/rva":16448,"/size":21,"/vaddr":6442467392,"@id":"LRPC_CCALL::HandleCancelMessage"}

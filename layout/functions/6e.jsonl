@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":270012,"/size":584,"@id":"?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAVLRPC_SYSTEM_HANDLE_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840176,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":752088,"/size":136,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840240,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":752072,"/size":136,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":74832,"/size":126,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8104,"/size":36,"@id":"?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207280,"/size":64,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743884,"/size":56,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686784,"/size":144,"@id":"I_RpcTransCertMatchPrincipalName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743868,"/size":56,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686768,"/size":144,"@id":"I_RpcTransCertMatchPrincipalName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":149136,"/size":288,"@id":"NdrComplexArrayMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":400364,"/size":192,"@id":"ResolveEndpointIfNecessary"}
-{"/cfg_edges":[],"/instructions":[],"/rva":682912,"/size":64,"@id":"RpcMgmtStatsVectorFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":682896,"/size":64,"@id":"RpcMgmtStatsVectorFree"}

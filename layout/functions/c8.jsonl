@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":461544,"/size":32,"@id":"?GetAdditionalSpaceForSecurity@OSF_SCALL@@QEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":222100,"/size":36,"@id":"?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":143312,"/size":64,"@id":"?GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836560,"/size":240,"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836624,"/size":240,"@id":"?HVSOCKET_Open@@YAJPEAXPEAG111III0HKK00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303592,"/size":32,"@id":"?IsNullEndpoint@DCE_BINDING@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232964,"/size":52,"@id":"?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":21968,"/size":16,"@id":"?Ndr64EmbeddedUserMarshallBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380656,"/size":239,"@id":"?Query@SID_CACHE@@QEAAJPEBGPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":659500,"/size":468,"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":150320,"/size":400,"@id":"NdrConformantStructMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":749540,"/size":176,"@id":"Template_jjqqqb"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749524,"/size":176,"@id":"Template_jjqqqb"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504432,"/size":36,"@id":"__GSHandlerCheck"}
 {"/cfg_edges":[],"/instructions":[],"/rva":500576,"/size":32,"@id":"__imp_load_AuthziLogAuditEvent"}

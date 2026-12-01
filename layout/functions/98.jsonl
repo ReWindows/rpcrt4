@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":191184,"/size":84,"@id":"?Ndr64UserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162940,"/size":444,"@id":"?Ndr64UserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":273536,"/size":108,"@id":"?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":679680,"/size":24,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":679664,"/size":24,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":661012,"/size":120,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209592,"/size":48,"@id":"GetFirewallTableCopy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190720,"/size":32,"@id":"RpcEpRegisterW"}

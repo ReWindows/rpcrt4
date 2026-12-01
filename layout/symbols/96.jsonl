@@ -2,11 +2,11 @@
 {"/rva":1069104,"/size":0,"/vaddr":6443520048,"@id":"?MachineAccountProvider@@3PEAVCLIENT_IO_PROVIDER@@EA"}
 {"/rva":307636,"/size":0,"/vaddr":6442758580,"@id":"?NDRCContextUnmarshallInternal@@YAXPEAPEAXPEAX11K@Z"}
 {"/rva":74976,"/size":0,"/vaddr":6442525920,"@id":"?Ndr64ConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/rva":768848,"/size":208,"/vaddr":6443219792,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":768896,"/size":208,"/vaddr":6443219840,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":381488,"/size":464,"/vaddr":6442832432,"@id":"I_RpcSend"}
-{"/rva":681344,"/size":176,"/vaddr":6443132288,"@id":"I_RpcServerTurnOnOffKeepalives"}
-{"/rva":781136,"/size":32,"/vaddr":6443232080,"@id":"NDRSContextMarshallEx"}
-{"/procedure_size":45,"/rva":786183,"/size":45,"/vaddr":6443237127,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
+{"/rva":681328,"/size":176,"/vaddr":6443132272,"@id":"I_RpcServerTurnOnOffKeepalives"}
+{"/rva":781120,"/size":32,"/vaddr":6443232064,"@id":"NDRSContextMarshallEx"}
+{"/procedure_size":45,"/rva":786167,"/size":45,"/vaddr":6443237111,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
 {"/procedure_size":415,"/rva":137088,"/size":415,"/vaddr":6442588032,"@id":"NdrpFreeOlePointer"}
 {"/procedure_size":11,"/rva":230916,"/size":11,"/vaddr":6442681860,"@id":"OSF_CCONNECTION::TransAbortConnection"}
 {"/procedure_size":188,"/rva":430720,"/size":188,"/vaddr":6442881664,"@id":"OSF_SCALL::RemoveReference"}
