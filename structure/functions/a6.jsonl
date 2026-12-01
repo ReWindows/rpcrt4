@@ -9,7 +9,7 @@
 {"@id":"?NdrSupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrSupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?OsfDeleteLingeringAssociations@OSF_CASSOCIATION@@SAXXZ","symbol_ids":["?OsfDeleteLingeringAssociations@OSF_CASSOCIATION@@SAXXZ","OSF_CASSOCIATION::OsfDeleteLingeringAssociations"]}
 {"@id":"?PrepareSectionForUse@@YAHPEAVLRPC_CACHED_SECTION@@PEAXPEAPEAX@Z","symbol_ids":["?PrepareSectionForUse@@YAHPEAVLRPC_CACHED_SECTION@@PEAXPEAPEAX@Z"]}
-{"@id":"?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z","symbol_ids":["?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z","BINDING_HANDLE::SetAuthInformation"]}
+{"@id":"?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z","symbol_ids":["?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"]}
 {"@id":"DoFirewallUpdate","symbol_ids":["DoFirewallUpdate"]}
 {"@id":"I_RpcServerInqLocalConnAddress","symbol_ids":["I_RpcServerInqLocalConnAddress"]}
 {"@id":"RpcInvokeCheckICall","symbol_ids":["RpcInvokeCheckICall"]}

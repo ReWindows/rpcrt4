@@ -1,5 +1,5 @@
 {"@id":"??0OSF_CCALL@@AEAA@PEAJ@Z","symbol_ids":["??0OSF_CCALL@@AEAA@PEAJ@Z","OSF_CCALL::OSF_CCALL"]}
-{"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z","symbol_ids":["?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z","LRPC_BINDING_HANDLE::CopyBindingHandleWithFailurePath"]}
+{"@id":"?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z","symbol_ids":["?CopyBindingHandleWithFailurePath@LRPC_BINDING_HANDLE@@UEAAJPEAPEAX@Z"]}
 {"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHXZ","symbol_ids":["?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHXZ"]}
 {"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","Ndr64ConformantArrayMemorySize"]}
 {"@id":"?NdrpPerformRpcInitialization@@YAJXZ","symbol_ids":["?NdrpPerformRpcInitialization@@YAJXZ"]}

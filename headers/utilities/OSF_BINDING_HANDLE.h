@@ -56,8 +56,8 @@ public:
     // Symbol: ?GetProtocolSequence@OSF_BINDING_HANDLE@@QEAAKXZ
     unsigned long GetProtocolSequence();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?InitCCallWithAssociation@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCALL@@H@Z
-    long InitCCallWithAssociation(_RPC_MESSAGE *, CLIENT_AUTH_INFO *, int, OSF_CCALL * *, int);
+    // Symbol: ?InitCCallWithAssociation@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCALL@@HPEAH@Z
+    long InitCCallWithAssociation(_RPC_MESSAGE *, CLIENT_AUTH_INFO *, int, OSF_CCALL * *, int, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z
     virtual long InqTransportOption(unsigned long, uint64_t *);

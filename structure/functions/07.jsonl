@@ -13,7 +13,7 @@
 {"@id":"?RpcpApplyIFEOConfigurations@@YAXXZ","symbol_ids":["?RpcpApplyIFEOConfigurations@@YAXXZ","RpcpApplyIFEOConfigurations"]}
 {"@id":"?SignalBrokenFlow@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BASE_CCALL@@@Z","symbol_ids":["?SignalBrokenFlow@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BASE_CCALL@@@Z"]}
 {"@id":"?TransFreeBuffer@OSF_SCONNECTION@@UEAAXPEAX@Z","symbol_ids":["?TransFreeBuffer@OSF_SCONNECTION@@UEAAXPEAX@Z","OSF_SCONNECTION::TransFreeBuffer"]}
-{"@id":"?UTIL_WaitForSyncIO@@YAKPEAU_OVERLAPPED@@HK@Z","symbol_ids":["?UTIL_WaitForSyncIO@@YAKPEAU_OVERLAPPED@@HK@Z"]}
+{"@id":"?UTIL_WaitForSyncIO@@YAKPEAU_OVERLAPPED@@HK@Z","symbol_ids":["?UTIL_WaitForSyncIO@@YAKPEAU_OVERLAPPED@@HK@Z","UTIL_WaitForSyncIO"]}
 {"@id":"?WaitForStopServerListening@RPC_SERVER@@QEAAJXZ","symbol_ids":["?WaitForStopServerListening@RPC_SERVER@@QEAAJXZ","RPC_SERVER::WaitForStopServerListening"]}
 {"@id":"CreateStubFromTypeInfo","symbol_ids":["CreateStubFromTypeInfo"]}
 {"@id":"Microsoft_Windows_Networking_Correlation_EtwEnableCallback","symbol_ids":["Microsoft_Windows_Networking_Correlation_EtwEnableCallback"]}

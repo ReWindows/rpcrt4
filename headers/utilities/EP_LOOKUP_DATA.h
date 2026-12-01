@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 13 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 12 member(s).
 class EP_LOOKUP_DATA {
 public:
     // Category: Ctor | Source: PDB Internal

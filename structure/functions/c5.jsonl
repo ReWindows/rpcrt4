@@ -3,7 +3,7 @@
 {"@id":"?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ","symbol_ids":["?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"]}
 {"@id":"?InquireBinding@RPC_ADDRESS@@QEAAPEAVBINDING_HANDLE@@PEAG@Z","symbol_ids":["?InquireBinding@RPC_ADDRESS@@QEAAPEAVBINDING_HANDLE@@PEAG@Z","RPC_ADDRESS::InquireBinding"]}
 {"@id":"?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
-{"@id":"?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z","symbol_ids":["?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z","LRPC_BASE_BINDING_HANDLE::SetTransportOption"]}
+{"@id":"?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z","symbol_ids":["?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"]}
 {"@id":"?TransConnectionAllocatePacket@@YAPEAEPEAXI@Z","symbol_ids":["?TransConnectionAllocatePacket@@YAPEAEPEAXI@Z","I_RpcTransConnectionAllocatePacket"]}
 {"@id":"?UseRpcProtocolSequence@RPC_SERVER@@QEAAJPEAG0I0PEAXKKPEAPEAGHPEAVMTMLinkSymmetric@@PEAVRPCP_INTERFACE_GROUP@@@Z","symbol_ids":["?UseRpcProtocolSequence@RPC_SERVER@@QEAAJPEAG0I0PEAXKKPEAPEAGHPEAVMTMLinkSymmetric@@PEAVRPCP_INTERFACE_GROUP@@@Z","RPC_SERVER::UseRpcProtocolSequence"]}
 {"@id":"CStdStubBuffer_CountRefs","symbol_ids":["CStdStubBuffer_CountRefs"]}

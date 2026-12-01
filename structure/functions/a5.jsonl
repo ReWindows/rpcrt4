@@ -8,8 +8,8 @@
 {"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z","symbol_ids":["?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"]}
 {"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z","symbol_ids":["?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"]}
 {"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ","GenericTable<ServerContextHandle,4,&DefaultCompareKeys<WIRE_CONTEXT> >::SwitchToTree"]}
-{"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z","symbol_ids":["?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z"]}
-{"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","symbol_ids":["?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","WS_SyncRecv"]}
+{"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z","symbol_ids":["?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z","OSF_CCONNECTION::TransferDefaultSecurityContextToCall"]}
+{"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","symbol_ids":["?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"]}
 {"@id":"Ndr64pSizing","symbol_ids":["Ndr64pSizing"]}
 {"@id":"NdrpClientCall3","symbol_ids":["NdrpClientCall3"]}
 {"@id":"NdrpServerInit","symbol_ids":["NdrpServerInit"]}

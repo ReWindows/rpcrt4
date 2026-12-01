@@ -1,5 +1,5 @@
 {"@id":"?AcquireCredentials@RPC_SERVER@@QEAAJKKPEAPEAVSECURITY_CREDENTIALS@@@Z","symbol_ids":["?AcquireCredentials@RPC_SERVER@@QEAAJKKPEAPEAVSECURITY_CREDENTIALS@@@Z","RPC_SERVER::AcquireCredentials"]}
-{"@id":"?AddRecursiveEntry@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@PEAU_RPC_CLIENT_INTERFACE@@@Z","symbol_ids":["?AddRecursiveEntry@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@PEAU_RPC_CLIENT_INTERFACE@@@Z","OSF_BINDING_HANDLE::AddRecursiveEntry"]}
+{"@id":"?AddRecursiveEntry@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@PEAU_RPC_CLIENT_INTERFACE@@@Z","symbol_ids":["?AddRecursiveEntry@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@PEAU_RPC_CLIENT_INTERFACE@@@Z"]}
 {"@id":"?AllocateExtendedErrorInfoRecord@@YAPEAUtagExtendedErrorInfo@@K@Z","symbol_ids":["?AllocateExtendedErrorInfoRecord@@YAPEAUtagExtendedErrorInfo@@K@Z","AllocateExtendedErrorInfoRecord"]}
 {"@id":"?DbgPrintUUID@@YAXPEAU_GUID@@@Z","symbol_ids":["?DbgPrintUUID@@YAXPEAU_GUID@@@Z"]}
 {"@id":"?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}

@@ -1,5 +1,4 @@
 {"@id":"??0LRPC_BINDING_HANDLE@@QEAA@PEAJ@Z","symbol_ids":["??0LRPC_BINDING_HANDLE@@QEAA@PEAJ@Z","LRPC_BINDING_HANDLE::LRPC_BINDING_HANDLE"]}
-{"@id":"??_G?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAPEAXI@Z","symbol_ids":["??_G?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAPEAXI@Z"]}
 {"@id":"??_GRPC_TOKEN@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_TOKEN@@QEAAPEAXI@Z"]}
 {"@id":"?NDRSContextEmergencyCleanup@@YAXPEAXPEAU<unnamed-type-NDR_SCONTEXT>@@P6AX0@Z0H@Z","symbol_ids":["?NDRSContextEmergencyCleanup@@YAXPEAXPEAU<unnamed-type-NDR_SCONTEXT>@@P6AX0@Z0H@Z","NDRSContextEmergencyCleanup"]}
 {"@id":"?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","Ndr64UnionUnmarshall"]}

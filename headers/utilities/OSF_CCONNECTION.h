@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 50 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 48 member(s).
 class OSF_CCONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -49,9 +49,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z
     void FreeCCall(OSF_CCALL *, long, unsigned long);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z
-    int IsVerificationTrailerNecessary(CSECURITY_CONTEXT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?KeepConnectionOnAccessDenied@OSF_CCONNECTION@@QEAAHXZ
     int KeepConnectionOnAccessDenied();
@@ -106,9 +103,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransClose@OSF_CCONNECTION@@QEAAXXZ
     void TransClose();
-    // Category: Method | Source: PE Export
-    // Symbol: ?TransFreeBuffer@OSF_CCONNECTION@@QEAAXPEAX@Z
-    void TransFreeBuffer(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z
     long TransGetBuffer(void * *, unsigned int);

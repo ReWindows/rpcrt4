@@ -3,7 +3,7 @@
 {"@id":"?CompleteBind@LRPC_CASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@PEAUtagLRPC_BIND_DATA@@PEAPEAVLRPC_BINDING@@@Z","symbol_ids":["?CompleteBind@LRPC_CASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@PEAUtagLRPC_BIND_DATA@@PEAPEAVLRPC_BINDING@@@Z","LRPC_CASSOCIATION::CompleteBind"]}
 {"@id":"?Ndr64OutInit@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEAE@Z","symbol_ids":["?Ndr64OutInit@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEAE@Z","Ndr64OutInit"]}
 {"@id":"?Register@CLIENT_IO_PROVIDER@@QEAAJPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@HH@Z","symbol_ids":["?Register@CLIENT_IO_PROVIDER@@QEAAJPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@HH@Z","CLIENT_IO_PROVIDER::Register"]}
-{"@id":"?RtlStringCbCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCbCopyW@@YAJPEAG_KPEBG@Z"]}
+{"@id":"?RtlStringCbCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCbCopyW@@YAJPEAG_KPEBG@Z","RtlStringCbCopyW"]}
 {"@id":"I_RpcServerInqRemoteConnAddress","symbol_ids":["I_RpcServerInqRemoteConnAddress"]}
 {"@id":"NdrComplexArrayMarshall","symbol_ids":["NdrComplexArrayMarshall"]}
 {"@id":"NdrConformantArrayMemorySize","symbol_ids":["NdrConformantArrayMemorySize"]}
