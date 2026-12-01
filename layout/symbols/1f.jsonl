@@ -9,7 +9,7 @@
 {"/rva":813392,"/size":84,"/vaddr":6443264336,"@id":"?NdrXmitOrRepAsConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":753852,"/size":164,"/vaddr":6443204796,"@id":"?NotifyAssociationClosePendingForCallback@LRPC_SCALL@@AEAAXXZ"}
 {"/rva":439412,"/size":0,"/vaddr":6442890356,"@id":"?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
-{"/rva":503936,"/size":16,"/vaddr":6442954880,"@id":"I_RpcTransDatagramFree"}
+{"/rva":504208,"/size":16,"/vaddr":6442955152,"@id":"I_RpcTransDatagramFree"}
 {"/procedure_size":117,"/rva":175596,"/size":117,"/vaddr":6442626540,"@id":"LRPC_SCONTEXT::GetUserNameW"}
 {"/procedure_size":73,"/rva":259712,"/size":73,"/vaddr":6442710656,"@id":"LrpcBaseProviderComplete"}
 {"/rva":965384,"/size":0,"/vaddr":6443416328,"@id":"RPC_EVENTLOG_NS_USE_ERR"}
