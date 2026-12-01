@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":439672,"/size":224,"@id":"?UuidGetValues@@YAJPEAU_UUID_CACHED_VALUES_STRUCT@@PECE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787312,"/size":80,"@id":"NDRSContextMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":793168,"/size":96,"@id":"NdrContextHandleSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853536,"/size":80,"@id":"NdrServerCallNdr64"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853520,"/size":80,"@id":"NdrServerCallNdr64"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405440,"/size":176,"@id":"NdrUserMarshalMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498720,"/size":32,"@id":"__imp_load_AuthziInitializeAuditEventType"}

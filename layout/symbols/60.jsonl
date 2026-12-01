@@ -4,8 +4,8 @@
 {"/rva":417740,"/size":0,"/vaddr":6442868684,"@id":"?DispatchQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXHKPEAH@Z"}
 {"/rva":238608,"/size":0,"/vaddr":6442689552,"@id":"?FinishUsingContextHandle@@YAXPEAVSCALL@@PEAVServerContextHandle@@H@Z"}
 {"/rva":779568,"/size":96,"/vaddr":6443230512,"@id":"?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/rva":861752,"/size":156,"/vaddr":6443312696,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
-{"/rva":682752,"/size":16,"/vaddr":6443133696,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
+{"/rva":861736,"/size":156,"/vaddr":6443312680,"@id":"?GetSelectiveBindingIndices@@YAKKPEAXPEAKPEAPEAUVER_INDICES_SETTINGS@@@Z"}
+{"/rva":682736,"/size":16,"/vaddr":6443133680,"@id":"?LrpcServerHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/rva":8592,"/size":0,"/vaddr":6442459536,"@id":"?NdrpCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/rva":158012,"/size":0,"/vaddr":6442608956,"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ"}
 {"/rva":306624,"/size":44,"/vaddr":6442757568,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}

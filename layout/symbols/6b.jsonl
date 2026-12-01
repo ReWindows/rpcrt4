@@ -3,11 +3,11 @@
 {"/rva":499504,"/size":0,"/vaddr":6442950448,"@id":"?Free@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
 {"/rva":938208,"/size":0,"/vaddr":6443389152,"@id":"?Ndr64EmbeddedMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
 {"/rva":796384,"/size":456,"/vaddr":6443247328,"@id":"?NdrpXmitOrRepAsPtrUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
-{"/rva":683164,"/size":260,"/vaddr":6443134108,"@id":"?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
+{"/rva":683148,"/size":260,"/vaddr":6443134092,"@id":"?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/rva":343208,"/size":132,"/vaddr":6442794152,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAGK@Z"}
 {"/rva":157872,"/size":0,"/vaddr":6442608816,"@id":"?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"ExportSecurityContext"}
-{"/rva":716640,"/size":112,"/vaddr":6443167584,"@id":"I_RpcBindingHandleToAsyncHandle"}
+{"/rva":504800,"/size":0,"/vaddr":6442955744,"@id":"ExportSecurityContext"}
+{"/rva":716624,"/size":112,"/vaddr":6443167568,"@id":"I_RpcBindingHandleToAsyncHandle"}
 {"/rva":133488,"/size":112,"/vaddr":6442584432,"@id":"I_RpcSetNDRSlot"}
 {"/procedure_size":101,"/rva":225952,"/size":101,"/vaddr":6442676896,"@id":"LRPC_ADDRESS::PrepareDeactivateAddress"}
 {"/rva":407664,"/size":448,"/vaddr":6442858608,"@id":"NdrConformantStructBufferSize"}

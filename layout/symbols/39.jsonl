@@ -1,7 +1,7 @@
 {"/rva":976008,"/size":0,"/vaddr":6443426952,"@id":"??_C@_1DK@GBLJJLHO@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr?$AAu?$AAp?$AAt?$AAi?$AAo?$AAn?$AAP?$AAa?$AAt?$AAt?$AAe?$AAr?$AAn?$AA?$AA@"}
 {"/rva":976832,"/size":0,"/vaddr":6443427776,"@id":"??_C@_1EE@BLIKEACN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs?$AAe?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAP?$AAa?$AAu?$AAs?$AAe?$AAL?$AAe?$AAn?$AAg?$AAt@"}
 {"/rva":304336,"/size":0,"/vaddr":6442755280,"@id":"?AbortConnection@OSF_SCONNECTION@@QEAAXXZ"}
-{"/rva":697160,"/size":328,"/vaddr":6443148104,"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/rva":697144,"/size":328,"/vaddr":6443148088,"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/rva":223360,"/size":0,"/vaddr":6442674304,"@id":"?AttemptRetry@LRPC_BIND_CCALL@@QEAAHJ@Z"}
 {"/rva":341692,"/size":0,"/vaddr":6442792636,"@id":"?CancelAddressChangeRequestIfNecessary@TransportProtocol@@AEAAXHH@Z"}
 {"/rva":167760,"/size":0,"/vaddr":6442618704,"@id":"?DoAsyncSend@LRPC_BASE_CCALL@@IEAAJH@Z"}
@@ -13,8 +13,8 @@
 {"/rva":26960,"/size":128,"/vaddr":6442477904,"@id":"?Ndr64SimpleStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":1081668,"/size":0,"/vaddr":6443532612,"@id":"?NoSecCallbackCallsReceived@@3KA"}
 {"/rva":424376,"/size":216,"/vaddr":6442875320,"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/rva":716184,"/size":84,"/vaddr":6443167128,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
-{"/rva":847152,"/size":304,"/vaddr":6443298096,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
+{"/rva":716168,"/size":84,"/vaddr":6443167112,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
+{"/rva":847136,"/size":304,"/vaddr":6443298080,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
 {"/rva":452160,"/size":432,"/vaddr":6442903104,"@id":"I_RpcServerUseProtseq2A"}
 {"/rva":790496,"/size":48,"/vaddr":6443241440,"@id":"NdrPartialIgnoreClientMarshall"}
 {"/rva":499504,"/size":0,"/vaddr":6442950448,"@id":"NdrServerInitializeMarshall"}

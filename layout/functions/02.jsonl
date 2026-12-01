@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":27200,"/size":160,"@id":"?Ndr64PointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":832084,"/size":212,"@id":"?NdrpArrayElements@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":842832,"/size":48,"@id":"?NdrpEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685776,"/size":160,"@id":"?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685760,"/size":160,"@id":"?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464816,"/size":265,"@id":"?SendReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338688,"/size":380,"@id":"I_RpcParseSecurity"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418688,"/size":104,"@id":"I_RpcRequestMutex"}

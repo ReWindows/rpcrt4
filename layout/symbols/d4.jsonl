@@ -7,8 +7,8 @@
 {"/rva":45136,"/size":0,"/vaddr":6442496080,"@id":"?Ndr64ComplexArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":20752,"/size":0,"/vaddr":6442471696,"@id":"?NdrSystemHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":424880,"/size":0,"/vaddr":6442875824,"@id":"?NdrpCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/rva":708576,"/size":404,"/vaddr":6443159520,"@id":"?Receive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/rva":709792,"/size":92,"/vaddr":6443160736,"@id":"?RegisterCallForCancels@OSF_CCALL@@AEAAJXZ"}
+{"/rva":708560,"/size":404,"/vaddr":6443159504,"@id":"?Receive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":709776,"/size":92,"/vaddr":6443160720,"@id":"?RegisterCallForCancels@OSF_CCALL@@AEAAJXZ"}
 {"/rva":16352,"/size":112,"/vaddr":6442467296,"@id":"?RemoveFromFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
 {"/rva":306464,"/size":48,"/vaddr":6442757408,"@id":"?SetThreadSecurityContext@@YAJPEAVSECURITY_CONTEXT@@@Z"}
 {"/rva":722432,"/size":28,"/vaddr":6443173376,"@id":"?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"}
@@ -17,10 +17,10 @@
 {"/rva":354508,"/size":644,"/vaddr":6442805452,"@id":"BindToEpMapper"}
 {"/rva":284448,"/size":80,"/vaddr":6442735392,"@id":"DispatchToStubInCNoAvrf"}
 {"/rva":735920,"/size":240,"/vaddr":6443186864,"@id":"I_RpcRecordCalloutFailure"}
-{"/rva":691888,"/size":16,"/vaddr":6443142832,"@id":"I_RpcVerifierCorruptionExpected"}
+{"/rva":691872,"/size":16,"/vaddr":6443142816,"@id":"I_RpcVerifierCorruptionExpected"}
 {"/procedure_size":2713,"/rva":163712,"/size":2713,"/vaddr":6442614656,"@id":"LRPC_SCALL::HandleRequest"}
 {"/procedure_size":125,"/rva":476388,"/size":125,"/vaddr":6442927332,"@id":"OSF_BINDING_HANDLE::RemoveRecursiveCall"}
 {"/rva":445184,"/size":140,"/vaddr":6442896128,"@id":"RpcServerInterfaceGroupCreateW"}
-{"/procedure_size":52,"/rva":851464,"/size":52,"/vaddr":6443302408,"@id":"UnpickleEEInfo$filt$0"}
+{"/procedure_size":52,"/rva":851448,"/size":52,"/vaddr":6443302392,"@id":"UnpickleEEInfo$filt$0"}
 {"/rva":953496,"/size":0,"/vaddr":6443404440,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":1139272,"/size":0,"/vaddr":6443590216,"@id":"__imp_RemoteWinRTActivation"}

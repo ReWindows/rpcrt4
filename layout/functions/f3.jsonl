@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":267280,"/size":280,"@id":"?DuplicateString3@@YAPEAGPEBG00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":235472,"/size":72,"@id":"?GetCallBatchesPerUnitOfTime@LRPC_ADDRESS@@QEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":759416,"/size":184,"@id":"?HandleCallbackRequest@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771248,"/size":764,"@id":"?HandlePipeChunk@LRPC_BASE_CCALL@@QEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771312,"/size":764,"@id":"?HandlePipeChunk@LRPC_BASE_CCALL@@QEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":780604,"/size":300,"@id":"?IsAuditPrivilegeEnabled@@YAHHPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":729344,"/size":148,"@id":"?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":18320,"/size":418,"@id":"?Ndr64MesTypeEncode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBEPEBX@Z"}

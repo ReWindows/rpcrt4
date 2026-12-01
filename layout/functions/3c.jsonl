@@ -4,7 +4,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":834064,"/size":96,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428176,"/size":36,"@id":"?ReverseThunk@LRPC_BASE_MINI_THUNK@@QEAAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252064,"/size":48,"@id":"?RpcpGetAndClearEEInfoFromThread@@YAPEAUtagExtendedErrorInfo@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710304,"/size":32,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710288,"/size":32,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258528,"/size":93,"@id":"?UnregisterLrpcCallForCancels@THREAD@@QEAAXPEAVCCALL@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192016,"/size":572,"@id":"NdrGetBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444656,"/size":64,"@id":"RpcFreeAuthorizationContext"}

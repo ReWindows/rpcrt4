@@ -7,7 +7,7 @@
 {"/rva":284304,"/size":0,"/vaddr":6442735248,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/rva":470920,"/size":48,"/vaddr":6442921864,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
 {"/rva":156592,"/size":96,"/vaddr":6442607536,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
-{"/rva":846628,"/size":104,"/vaddr":6443297572,"@id":"?HVSOCKET_SetSocketOptions@@YAJ_KPEATWS_SOCKADDR@@@Z"}
+{"/rva":846596,"/size":104,"/vaddr":6443297540,"@id":"?HVSOCKET_SetSocketOptions@@YAJ_KPEATWS_SOCKADDR@@@Z"}
 {"/rva":428212,"/size":124,"/vaddr":6442879156,"@id":"?NDRSContextInitializeCollection@@YAJPEAPEAVContextCollection@@@Z"}
 {"/rva":1081648,"/size":0,"/vaddr":6443532592,"@id":"?NMPCallsReceived@@3KA"}
 {"/rva":915184,"/size":0,"/vaddr":6443366128,"@id":"?Ndr64SimpleTypeMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAE@ZB"}

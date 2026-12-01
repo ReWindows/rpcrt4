@@ -9,7 +9,7 @@
 {"/rva":729208,"/size":136,"/vaddr":6443180152,"@id":"?InquireManagerEpv@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@PEAPEAX@Z"}
 {"/rva":377872,"/size":48,"/vaddr":6442828816,"@id":"?NDRSRundownContextHandle@@YAXPEAVServerContextHandle@@@Z"}
 {"/rva":83616,"/size":16,"/vaddr":6442534560,"@id":"?Ndr64pRangeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/rva":709884,"/size":176,"/vaddr":6443160828,"@id":"?ReleaseCausalOrder@OSF_CCONNECTION@@QEAAXXZ"}
+{"/rva":709868,"/size":176,"/vaddr":6443160812,"@id":"?ReleaseCausalOrder@OSF_CCONNECTION@@QEAAXXZ"}
 {"/rva":730052,"/size":40,"/vaddr":6443180996,"@id":"?RemoveInterface@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE@@@Z"}
 {"/rva":197392,"/size":0,"/vaddr":6442648336,"@id":"?SetAuthInformation@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/rva":429008,"/size":0,"/vaddr":6442879952,"@id":"?ShiftRecordBy@LRPC_SCROLLING_RECORD@@IEAAHKH@Z"}

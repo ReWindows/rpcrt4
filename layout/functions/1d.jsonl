@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":372652,"/size":44,"@id":"??_GRPC_THREAD_POOL_TIMER@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464304,"/size":110,"@id":"?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":281464,"/size":44,"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862024,"/size":48,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862008,"/size":48,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":304672,"/size":247,"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":503636,"/size":12,"@id":"__C_specific_handler"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497056,"/size":32,"@id":"__imp_load_SspiFreeAuthIdentity"}

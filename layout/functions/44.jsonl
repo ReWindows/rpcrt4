@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":354476,"/size":32,"@id":"??1CHeapAnsi@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333396,"/size":177,"@id":"?CleanupConnectionList@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769904,"/size":32,"@id":"?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845968,"/size":20,"@id":"?HVSOCKET_QueryClientAddress@@YAJPEAXPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769968,"/size":32,"@id":"?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845936,"/size":20,"@id":"?HVSOCKET_QueryClientAddress@@YAJPEAXPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353364,"/size":117,"@id":"?Init@?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481424,"/size":208,"@id":"?NMP_PrepareDeactivateAddress@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":81616,"/size":560,"@id":"?Ndr64ConformantStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
@@ -9,8 +9,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":23316,"/size":164,"@id":"?NdrpUnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":778968,"/size":176,"@id":"?Remove@SID_CACHE@@QEAAJPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":242856,"/size":140,"@id":"?RemoveActiveCall@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":685504,"/size":272,"@id":"?SaveClientToken@LRPC_SCALL@@QEAAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857200,"/size":128,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":685488,"/size":272,"@id":"?SaveClientToken@LRPC_SCALL@@QEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857184,"/size":128,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":421680,"/size":128,"@id":"I_RpcGetSystemHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":811760,"/size":416,"@id":"NdrConformantVaryingStructMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436368,"/size":48,"@id":"RpcBindingSetAuthInfoW"}

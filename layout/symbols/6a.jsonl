@@ -10,7 +10,7 @@
 {"/rva":53352,"/size":328,"/vaddr":6442504296,"@id":"?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
 {"/rva":827348,"/size":1637,"/vaddr":6443278292,"@id":"?NdrStubCall2Heap@@YAJPEAX0PEAU_RPC_MESSAGE@@PEAK@Z"}
 {"/rva":128768,"/size":0,"/vaddr":6442579712,"@id":"?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":683424,"/size":208,"/vaddr":6443134368,"@id":"?ProcessCausalFlowGapSingle@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOW_ELEMENT@@HPEAVLRPC_SCAUSAL_FLOW@@@Z"}
+{"/rva":683408,"/size":208,"/vaddr":6443134352,"@id":"?ProcessCausalFlowGapSingle@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOW_ELEMENT@@HPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/rva":318644,"/size":140,"/vaddr":6442769588,"@id":"?SupportedPContext@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
 {"/procedure_size":146,"/rva":475120,"/size":146,"/vaddr":6442926064,"@id":"BINDING_HANDLE::SetTransportOption"}
 {"/rva":492368,"/size":192,"/vaddr":6442943312,"@id":"I_RpcSystemFunction001"}

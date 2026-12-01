@@ -9,7 +9,7 @@
 {"/rva":499504,"/size":0,"/vaddr":6442950448,"@id":"?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"}
 {"/rva":1082272,"/size":0,"/vaddr":6443533216,"@id":"?RpcVerifierFlags@@3KA"}
 {"/rva":726304,"/size":68,"/vaddr":6443177248,"@id":"?ShouldSkipLogging@@YAHK@Z"}
-{"/rva":715876,"/size":200,"/vaddr":6443166820,"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
+{"/rva":715860,"/size":200,"/vaddr":6443166804,"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
 {"/procedure_size":235,"/rva":371504,"/size":235,"/vaddr":6442822448,"@id":"CO_AddressThreadPoolCallback"}
 {"/procedure_size":584,"/rva":231036,"/size":584,"/vaddr":6442681980,"@id":"LRPC_ADDRESS::AlpcSend"}
 {"/procedure_size":1607,"/rva":226848,"/size":1607,"/vaddr":6442677792,"@id":"LRPC_ADDRESS::HandleRequest"}

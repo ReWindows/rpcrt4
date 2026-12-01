@@ -5,11 +5,11 @@
 {"/rva":465940,"/size":0,"/vaddr":6442916884,"@id":"?GetDceInfo@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAK@Z"}
 {"/rva":504512,"/size":0,"/vaddr":6442955456,"@id":"?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"}
 {"/rva":472224,"/size":0,"/vaddr":6442923168,"@id":"?InitializeCellHeap@@YAJXZ"}
-{"/rva":504848,"/size":0,"/vaddr":6442955792,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
+{"/rva":505248,"/size":0,"/vaddr":6442956192,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/rva":433620,"/size":92,"/vaddr":6442884564,"@id":"?NDRSConvertUserContextToContextHandle@@YAPEAVServerContextHandle@@PEAVSCALL@@PEAX@Z"}
 {"/rva":33536,"/size":1040,"/vaddr":6442484480,"@id":"?Ndr64ConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":822848,"/size":224,"/vaddr":6443273792,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
-{"/rva":711392,"/size":308,"/vaddr":6443162336,"@id":"?SendAlterContextPDU@OSF_CCALL@@AEAAJXZ"}
+{"/rva":711376,"/size":308,"/vaddr":6443162320,"@id":"?SendAlterContextPDU@OSF_CCALL@@AEAAJXZ"}
 {"/rva":421216,"/size":56,"/vaddr":6442872160,"@id":"I_RpcServerGetAssociationID"}
 {"/rva":716992,"/size":96,"/vaddr":6443167936,"@id":"I_RpcTransGetRdrData"}
 {"/procedure_size":161,"/rva":229556,"/size":161,"/vaddr":6442680500,"@id":"LRPC_ADDRESS::CopyAssociationDictionary"}

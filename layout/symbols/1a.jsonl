@@ -11,14 +11,14 @@
 {"/rva":815856,"/size":32,"/vaddr":6443266800,"@id":"?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":96836,"/size":76,"/vaddr":6442547780,"@id":"?NdrpValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
 {"/rva":443380,"/size":0,"/vaddr":6442894324,"@id":"?PrepareMachineAccountSid@@YAJXZ"}
-{"/rva":716076,"/size":40,"/vaddr":6443167020,"@id":"?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z"}
+{"/rva":716060,"/size":40,"/vaddr":6443167004,"@id":"?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z"}
 {"/procedure_size":334,"/rva":185120,"/size":334,"/vaddr":6442636064,"@id":"BCACHE::Allocate"}
 {"/rva":800576,"/size":96,"/vaddr":6443251520,"@id":"CStdStubBuffer_IsIIDSupported"}
 {"/rva":499504,"/size":0,"/vaddr":6442950448,"@id":"I_RpcTransVerifyServerRuntimeCallFromContext"}
 {"/procedure_size":565,"/rva":47488,"/size":565,"/vaddr":6442498432,"@id":"Ndr64UnionMarshall"}
 {"/rva":808256,"/size":224,"/vaddr":6443259200,"@id":"NdrClientInitialize"}
 {"/rva":427472,"/size":48,"/vaddr":6442878416,"@id":"RpcBindingInqAuthClientW"}
-{"/rva":691200,"/size":80,"/vaddr":6443142144,"@id":"RpcServerUseAllProtseqsIf"}
+{"/rva":691184,"/size":80,"/vaddr":6443142128,"@id":"RpcServerUseAllProtseqsIf"}
 {"/rva":724288,"/size":16,"/vaddr":6443175232,"@id":"RpcTestCancel"}
 {"/rva":359768,"/size":40,"/vaddr":6442810712,"@id":"VerifyStackAvailable"}
 {"/rva":1139072,"/size":0,"/vaddr":6443590016,"@id":"__imp_LookupAccountSidLocalW"}

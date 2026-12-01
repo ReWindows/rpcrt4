@@ -3,7 +3,7 @@
 {"/rva":313580,"/size":0,"/vaddr":6442764524,"@id":"?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIPEAHK@Z"}
 {"/rva":353892,"/size":0,"/vaddr":6442804836,"@id":"?Init@?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAAJXZ"}
 {"/rva":754516,"/size":116,"/vaddr":6443205460,"@id":"?ResetSenderState@LRPC_PIPE_SENDER@@QEAAXXZ"}
-{"/rva":692688,"/size":0,"/vaddr":6443143632,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
+{"/rva":692672,"/size":0,"/vaddr":6443143616,"@id":"?RpcCertMatchPrincipalName@@YAJPEBU_CERT_CONTEXT@@PEAG@Z"}
 {"/rva":475120,"/size":0,"/vaddr":6442926064,"@id":"?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z"}
 {"/rva":262800,"/size":80,"/vaddr":6442713744,"@id":"?StringLengthWithEscape@@YAHPEAG@Z"}
 {"/procedure_size":387,"/rva":368080,"/size":387,"/vaddr":6442819024,"@id":"InitializeRpcAllocator"}

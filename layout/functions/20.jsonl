@@ -11,7 +11,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":422336,"/size":32,"@id":"?NdrUDTSimpleTypeUnmarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721996,"/size":372,"@id":"?SendFault@OSF_SCONNECTION@@QEAAXJHKG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":744892,"/size":104,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847632,"/size":320,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847616,"/size":320,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479904,"/size":96,"@id":"I_RpcBindingInqSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":10972,"/size":132,"@id":"NdrClientMapCommFault"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739744,"/size":80,"@id":"RpcServerUseProtseqIfA"}

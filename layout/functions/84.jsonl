@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":226320,"/size":426,"@id":"?CompletionListNeedsActivating@LRPC_ADDRESS@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":201760,"/size":156,"@id":"?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298256,"/size":172,"@id":"?IsClientLocal@OSF_SCONNECTION@@QEAAJPEAI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":704308,"/size":92,"@id":"?IsRefCountZero@OSF_BINDING@@QEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":704292,"/size":92,"@id":"?IsRefCountZero@OSF_BINDING@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428496,"/size":118,"@id":"?LrpcBHDriveStateForwardRoutine@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766756,"/size":84,"@id":"?ProcessConnectionClientReceiveEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342932,"/size":276,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":370744,"/size":84,"@id":"InitializeEPMapperClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54296,"/size":1667,"@id":"Ndr64pPointerLayoutUnmarshallCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":788832,"/size":112,"@id":"NdrConformantStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852800,"/size":368,"@id":"NdrMesSimpleTypeDecodeAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852784,"/size":368,"@id":"NdrMesSimpleTypeDecodeAll"}

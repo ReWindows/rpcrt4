@@ -20,7 +20,7 @@
 {"/rva":437584,"/size":112,"/vaddr":6442888528,"@id":"NdrStubForwardingFunction"}
 {"/procedure_size":1763,"/rva":459712,"/size":1763,"/vaddr":6442910656,"@id":"OSF_SCONNECTION::AlterContextRequested"}
 {"/rva":342672,"/size":28,"/vaddr":6442793616,"@id":"RpcRaiseException"}
-{"/rva":686528,"/size":136,"/vaddr":6443137472,"@id":"Template_qqxx"}
+{"/rva":686512,"/size":136,"/vaddr":6443137456,"@id":"Template_qqxx"}
 {"/rva":953936,"/size":0,"/vaddr":6443404880,"@id":"__imp_CreateTimerQueueTimer"}
 {"/rva":954304,"/size":0,"/vaddr":6443405248,"@id":"__imp_NtQueryVolumeInformationFile"}
 {"/rva":953264,"/size":0,"/vaddr":6443404208,"@id":"__imp_lstrlenA"}

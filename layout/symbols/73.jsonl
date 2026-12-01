@@ -2,8 +2,8 @@
 {"/rva":910840,"/size":0,"/vaddr":6443361784,"@id":"??_7LRPC_SCAUSAL_FLOW@@6B@"}
 {"/rva":963728,"/size":0,"/vaddr":6443414672,"@id":"??_C@_13FPGAJAPJ@?$AA?2?$AA?$AA@"}
 {"/rva":673856,"/size":0,"/vaddr":6443124800,"@id":"??_ELRPC_SCALL_AVRF@@UEAAPEAXI@Z"}
-{"/rva":695344,"/size":44,"/vaddr":6443146288,"@id":"??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z"}
-{"/rva":695496,"/size":44,"/vaddr":6443146440,"@id":"??_GOsfCCallSequence@@QEAAPEAXI@Z"}
+{"/rva":695328,"/size":44,"/vaddr":6443146272,"@id":"??_GAsyncEpResolutionStruct@@QEAAPEAXI@Z"}
+{"/rva":695480,"/size":44,"/vaddr":6443146424,"@id":"??_GOsfCCallSequence@@QEAAPEAXI@Z"}
 {"/rva":241800,"/size":0,"/vaddr":6442692744,"@id":"?FindActiveCall@LRPC_SASSOCIATION@@AEAAPEAVLRPC_SCALL@@_KW4tagActiveCallTypes@@@Z"}
 {"/rva":221056,"/size":0,"/vaddr":6442672000,"@id":"?IoCompleted@LRPC_CASSOCIATION@@QEAAXPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z"}
 {"/rva":466084,"/size":44,"/vaddr":6442917028,"@id":"?IsServerNullSession@SECURITY_CONTEXT@@QEAAHXZ"}
@@ -22,10 +22,10 @@
 {"/procedure_size":216,"/rva":400832,"/size":216,"/vaddr":6442851776,"@id":"NdrComplexArrayComputeConformanceSetup"}
 {"/procedure_size":96,"/rva":506233,"/size":96,"/vaddr":6442957177,"@id":"NdrMesTypeDecode2$fin$1"}
 {"/rva":91952,"/size":976,"/vaddr":6442542896,"@id":"NdrNonEncapsulatedUnionBufferSize"}
-{"/rva":504784,"/size":0,"/vaddr":6442955728,"@id":"QuerySecurityPackageInfoW"}
+{"/rva":504800,"/size":0,"/vaddr":6442955744,"@id":"QuerySecurityPackageInfoW"}
 {"/rva":980136,"/size":0,"/vaddr":6443431080,"@id":"RpcPacketSentEvent"}
 {"/rva":826816,"/size":16,"/vaddr":6443277760,"@id":"RpcSsDisableAllocate"}
-{"/rva":851320,"/size":144,"/vaddr":6443302264,"@id":"UnpickleEEInfo"}
+{"/rva":851304,"/size":144,"/vaddr":6443302248,"@id":"UnpickleEEInfo"}
 {"/rva":953088,"/size":0,"/vaddr":6443404032,"@id":"__imp_InitializeSListHead"}
 {"/procedure_size":140,"/rva":11456,"/size":140,"/vaddr":6442462400,"@id":"`NdrpClientCall2'::`1'::filt$0"}
 {"/rva":953968,"/size":0,"/vaddr":6443404912,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}

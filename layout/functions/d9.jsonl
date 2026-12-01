@@ -7,8 +7,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":491740,"/size":113,"@id":"?ProcessNewAddressEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266512,"/size":565,"@id":"?RpcpNormalizeSecurityDescriptor@@YAJPEAXKPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414112,"/size":206,"@id":"?SendNextCalls@LRPC_FAST_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":715768,"/size":108,"@id":"?TransPostEvent@OSF_CCONNECTION@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":715752,"/size":108,"@id":"?TransPostEvent@OSF_CCONNECTION@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":812176,"/size":160,"@id":"NdrContextHandleMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417344,"/size":20,"@id":"NdrGetTypeFlags"}
-{"/cfg_edges":[],"/instructions":[],"/rva":693648,"/size":48,"@id":"RpcNetworkIsProtseqValidW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":693632,"/size":48,"@id":"RpcNetworkIsProtseqValidW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496704,"/size":128,"@id":"__tailMerge_SspiCli_dll"}
