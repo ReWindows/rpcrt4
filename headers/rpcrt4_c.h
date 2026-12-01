@@ -342,6 +342,7 @@ extern "C" {
 // Export: I_RpcServerCheckClientRestriction (ABI unverified)
 // Export: I_RpcServerRegisterForwardFunction (ABI unverified)
 // Export: I_RpcServerSetAddressChangeFn (ABI unverified)
+// Export: RpcBindingInqMaxCalls (ABI unverified)
 // Export: NdrSimpleTypeMarshall (ABI unverified)
 // Export: NdrInterfacePointerUnmarshall (ABI unverified)
 // Export: NdrNsGetBuffer (ABI unverified)
