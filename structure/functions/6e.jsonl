@@ -6,6 +6,7 @@
 {"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z","symbol_ids":["?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"]}
 {"@id":"?RpcpSetThreadWorkOnBehalfTicket@@YAJPEAU_ALPC_WORK_ON_BEHALF_TICKET@@@Z","symbol_ids":["?RpcpSetThreadWorkOnBehalfTicket@@YAJPEAU_ALPC_WORK_ON_BEHALF_TICKET@@@Z"]}
 {"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z","symbol_ids":["?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"]}
+{"@id":"?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z","symbol_ids":["?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"]}
 {"@id":"I_RpcTransCertMatchPrincipalName","symbol_ids":["I_RpcTransCertMatchPrincipalName"]}
 {"@id":"NdrComplexArrayMemorySize","symbol_ids":["NdrComplexArrayMemorySize"]}
 {"@id":"ResolveEndpointIfNecessary","symbol_ids":["ResolveEndpointIfNecessary"]}
