@@ -7,7 +7,7 @@
 {"/rva":735968,"/size":16,"/vaddr":6443186912,"@id":"?Send@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":245420,"/size":0,"/vaddr":6442696364,"@id":"?UTIL_GetOverlappedResultEx@@YAJPEAXPEAU_OVERLAPPED@@PEAKHK@Z"}
 {"/rva":720672,"/size":0,"/vaddr":6443171616,"@id":"I_RpcNsInterfaceUnexported"}
-{"/procedure_size":372,"/rva":293764,"/size":372,"/vaddr":6442744708,"@id":"LRPC_CASSOCIATION::CompleteBind"}
+{"/procedure_size":372,"/rva":293772,"/size":372,"/vaddr":6442744716,"@id":"LRPC_CASSOCIATION::CompleteBind"}
 {"/rva":1110744,"/size":0,"/vaddr":6443561688,"@id":"Microsoft_Windows_Networking_CorrelationEnabled"}
 {"/rva":913904,"/size":384,"/vaddr":6443364848,"@id":"Ndr64pServerOutInit"}
 {"/rva":129696,"/size":64,"/vaddr":6442580640,"@id":"NdrSimpleStructBufferSize"}
