@@ -1,6 +1,7 @@
 {"@id":"?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z","symbol_ids":["?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z","LRPC_CASSOCIATION::AllocateCall"]}
 {"@id":"?CanSendThisBuffer@LRPC_PIPE_SENDER@@MEAAHK@Z","symbol_ids":["?CanSendThisBuffer@LRPC_PIPE_SENDER@@MEAAHK@Z"]}
 {"@id":"?ConvertFromString@RPC_UUID@@QEAAHPEAG@Z","symbol_ids":["?ConvertFromString@RPC_UUID@@QEAAHPEAG@Z"]}
+{"@id":"?Feature_759844156__private_IsEnabled@@YAHXZ","symbol_ids":["?Feature_759844156__private_IsEnabled@@YAHXZ"]}
 {"@id":"?ListFind@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAPEAVOBJECT_ENTRY@@AEAVRPC_UUID@@@Z","symbol_ids":["?ListFind@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAPEAVOBJECT_ENTRY@@AEAVRPC_UUID@@@Z"]}
 {"@id":"?LockUnlockAssociationConnectParameters@@YAXHPEAX@Z","symbol_ids":["?LockUnlockAssociationConnectParameters@@YAXHPEAX@Z"]}
 {"@id":"?LrpcCancelThread@THREAD@@SAJPEAXJ@Z","symbol_ids":["?LrpcCancelThread@THREAD@@SAJPEAXJ@Z"]}
