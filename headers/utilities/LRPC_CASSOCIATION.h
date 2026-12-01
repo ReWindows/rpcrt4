@@ -11,11 +11,11 @@ public:
     // Symbol: ?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z
     void AckCallsWithPendingBrokenFlowAck(_LRPC_BROKEN_FLOWS_MESSAGE *, int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z
-    long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_BINDING_HANDLE *, LRPC_CAUSAL_FLOW *, LRPC_CCALL * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_FAST_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@PEAPEAVLRPC_FAST_CCALL@@@Z
     long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_FAST_BINDING_HANDLE *, LRPC_FAST_CAUSAL_FLOW *, LRPC_FAST_CCALL * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z
+    long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_BINDING_HANDLE *, LRPC_CAUSAL_FLOW *, LRPC_CCALL * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z
     long AlpcAllocateSectionAndView(uint64_t, void * *, void * *, uint64_t *);
