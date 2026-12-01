@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":357376,"/size":56,"@id":"??_ELRPC_SASSOCIATION@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":357488,"/size":56,"@id":"??_ELRPC_SASSOCIATION@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":207848,"/size":73,"@id":"?AddReferenceIfNotZero@REFERENCED_OBJECT@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472364,"/size":48,"@id":"?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472476,"/size":48,"@id":"?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77376,"/size":95,"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":874028,"/size":132,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":489760,"/size":176,"@id":"I_RpcGetPortAllocationData"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726160,"/size":72,"@id":"I_RpcNsBindingSetEntryNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":474080,"/size":112,"@id":"RpcEpResolveBinding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":497440,"/size":32,"@id":"__imp_load_AuthziInitializeAuditParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874012,"/size":132,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489872,"/size":176,"@id":"I_RpcGetPortAllocationData"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725888,"/size":80,"@id":"I_RpcNsBindingSetEntryNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":474192,"/size":112,"@id":"RpcEpResolveBinding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":497552,"/size":32,"@id":"__imp_load_AuthziInitializeAuditParams"}
