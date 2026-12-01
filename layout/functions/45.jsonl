@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":396500,"/size":148,"@id":"??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":380812,"/size":235,"@id":"?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":226864,"/size":195,"@id":"?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":803792,"/size":136,"@id":"?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":418928,"/size":20,"@id":"?LrpcCAssociationConnectIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":502416,"/size":48,"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":368984,"/size":273,"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":401428,"/size":108,"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":398808,"/size":148,"@id":"??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":383388,"/size":235,"@id":"?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":229440,"/size":195,"@id":"?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803008,"/size":136,"@id":"?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421248,"/size":20,"@id":"?LrpcCAssociationConnectIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":505072,"/size":48,"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":371560,"/size":273,"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":403748,"/size":108,"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"}

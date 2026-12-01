@@ -1,6 +1,6 @@
 {"@id":"??1SECURITY_CONTEXT@@QEAA@XZ","symbol_ids":["??1SECURITY_CONTEXT@@QEAA@XZ","SECURITY_CONTEXT::~SECURITY_CONTEXT"]}
 {"@id":"?AllocateCellSection@CellHeap@@AEAAJH@Z","symbol_ids":["?AllocateCellSection@CellHeap@@AEAAJH@Z"]}
-{"@id":"?AssociationRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z","symbol_ids":["?AssociationRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z","OSF_SCONNECTION::AssociationRequested"]}
+{"@id":"?AssociationRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z","symbol_ids":["?AssociationRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z"]}
 {"@id":"?FetchViewsForFreeing@LRPC_VIEW_CACHE_BASE@@QEAAXHPEAU_LIST_ENTRY@@@Z","symbol_ids":["?FetchViewsForFreeing@LRPC_VIEW_CACHE_BASE@@QEAAXHPEAU_LIST_ENTRY@@@Z","LRPC_VIEW_CACHE_BASE::FetchViewsForFreeing"]}
 {"@id":"?GetAuthLevel@OSF_SCALL@@QEAAKXZ","symbol_ids":["?GetAuthLevel@OSF_SCALL@@QEAAKXZ"]}
 {"@id":"?IsClientLocal@OSF_SCALL@@UEAAJPEAI@Z","symbol_ids":["?IsClientLocal@OSF_SCALL@@UEAAJPEAI@Z"]}

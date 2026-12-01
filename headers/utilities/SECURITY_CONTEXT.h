@@ -22,9 +22,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DeleteSecurityContext@SECURITY_CONTEXT@@QEAAXXZ
     void DeleteSecurityContext();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?EnsureIntegrityAuthenticationLevelIfLoopbackConnection@SECURITY_CONTEXT@@QEAAJXZ
-    long EnsureIntegrityAuthenticationLevelIfLoopbackConnection();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z
     long GetAccessToken(void * *, int *);
@@ -52,6 +49,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InqSecurityContextKeyInfo@SECURITY_CONTEXT@@QEAAJPEAX@Z
     long InqSecurityContextKeyInfo(void *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ
+    int IsLoopback();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsServerNullSession@SECURITY_CONTEXT@@QEAAHXZ
     int IsServerNullSession();

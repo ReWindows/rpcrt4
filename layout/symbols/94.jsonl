@@ -1,10 +1,11 @@
 {"/rva":946560,"/size":0,"/vaddr":6443397504,"@id":"??_7NMP_ADDRESS@@6B@"}
 {"/rva":948792,"/size":0,"/vaddr":6443399736,"@id":"??_C@_1O@FPLAMNKF@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AA?$AA@"}
-{"/rva":782992,"/size":48,"/vaddr":6443233936,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
+{"/rva":782208,"/size":48,"/vaddr":6443233152,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
 {"/rva":1114784,"/size":0,"/vaddr":6443565728,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
-{"/procedure_size":191,"/rva":119136,"/size":191,"/vaddr":6442570080,"@id":"CaptureModifiedIdEx"}
-{"/rva":501968,"/size":0,"/vaddr":6442952912,"@id":"EnumerateSecurityPackagesW"}
+{"/procedure_size":191,"/rva":121712,"/size":191,"/vaddr":6442572656,"@id":"CaptureModifiedIdEx"}
+{"/rva":504608,"/size":0,"/vaddr":6442955552,"@id":"EnumerateSecurityPackagesW"}
 {"/procedure_size":64,"/rva":23824,"/size":64,"/vaddr":6442474768,"@id":"NMP_ServerAbortListen"}
-{"/procedure_size":110,"/rva":68336,"/size":110,"/vaddr":6442519280,"@id":"OSF_SCALL::AsyncSend"}
+{"/procedure_size":110,"/rva":70480,"/size":110,"/vaddr":6442521424,"@id":"OSF_SCALL::AsyncSend"}
 {"/procedure_size":934,"/rva":35776,"/size":934,"/vaddr":6442486720,"@id":"WS_Open"}
+{"/rva":1009832,"/size":0,"/vaddr":6443460776,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":1172088,"/size":0,"/vaddr":6443623032,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLA"}

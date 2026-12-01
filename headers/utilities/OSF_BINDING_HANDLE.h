@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 40 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 39 member(s).
 class OSF_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -116,7 +116,4 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDceBinding@OSF_BINDING_HANDLE@@AEAAPEAVDCE_BINDING@@XZ
     DCE_BINDING * GetDceBinding();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?NegotiateTransferSyntaxInternal@OSF_BINDING_HANDLE@@AEAAJPEAU_RPC_MESSAGE@@@Z
-    long NegotiateTransferSyntaxInternal(_RPC_MESSAGE *);
 };

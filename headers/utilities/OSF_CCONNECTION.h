@@ -41,8 +41,8 @@ public:
     // Symbol: ?EatAuthInfoFromDroppedPacket@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@I@Z
     long EatAuthInfoFromDroppedPacket(rpcconn_common *, unsigned int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIK@Z
-    long FinishSecurityContextSetup(OSF_CCALL *, rpcconn_common * *, unsigned int *, unsigned long);
+    // Symbol: ?FinishSecurityContextSetup@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAIPEAHK@Z
+    long FinishSecurityContextSetup(OSF_CCALL *, rpcconn_common * *, unsigned int *, int *, unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z
     void FreeCCall(OSF_CCALL *, long, unsigned long);

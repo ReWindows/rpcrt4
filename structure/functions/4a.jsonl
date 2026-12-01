@@ -1,5 +1,4 @@
 {"@id":"?Delete@SIMPLE_DICT@@QEAAPEAXI@Z","symbol_ids":["?Delete@SIMPLE_DICT@@QEAAPEAXI@Z"]}
-{"@id":"?EnsureIntegrityAuthenticationLevelIfLoopbackConnection@SECURITY_CONTEXT@@QEAAJXZ","symbol_ids":["?EnsureIntegrityAuthenticationLevelIfLoopbackConnection@SECURITY_CONTEXT@@QEAAJXZ"]}
 {"@id":"?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ","symbol_ids":["?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ"]}
 {"@id":"?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ","symbol_ids":["?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ"]}
 {"@id":"?I_RpcServerTurnOnOffKeepalives@@YAJPEAXHKK@Z","symbol_ids":["?I_RpcServerTurnOnOffKeepalives@@YAJPEAXHKK@Z","I_RpcServerTurnOnOffKeepalives"]}

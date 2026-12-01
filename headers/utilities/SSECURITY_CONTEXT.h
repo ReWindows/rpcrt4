@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 3 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
 class SSECURITY_CONTEXT {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,4 +13,7 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0SSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z
     SSECURITY_CONTEXT(CLIENT_AUTH_INFO *, unsigned int, int, long *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ
+    void ValidateUpgradeCriteria();
 };
