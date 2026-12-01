@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":323328,"/size":64,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740200,"/size":52,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740328,"/size":52,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":36480,"/size":172,"@id":"?GetMaxRpcSize@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382960,"/size":16,"@id":"?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":653324,"/size":228,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":653452,"/size":228,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37308,"/size":456,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740952,"/size":580,"@id":"?RpcpGenerateInboundRpcCallAudit@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741080,"/size":580,"@id":"?RpcpGenerateInboundRpcCallAudit@@YAXPEAU_GUID@@PEAGKPEAU_LUID@@1KKPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":868384,"/size":12,"@id":"Ndr64pClientExceptionHandling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":793152,"/size":96,"@id":"NdrUserMarshalSimpleTypeConvert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793280,"/size":96,"@id":"NdrUserMarshalSimpleTypeConvert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":417076,"/size":18,"@id":"__imp_load_closesocket"}

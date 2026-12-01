@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":379504,"/size":16,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":833536,"/size":60,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":833664,"/size":60,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":62640,"/size":56,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310832,"/size":154,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311744,"/size":80,"@id":"NdrFreeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":607632,"/size":48,"@id":"RpcMgmtWaitServerListen"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607760,"/size":48,"@id":"RpcMgmtWaitServerListen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416919,"/size":139,"@id":"__imp_load_ntohs"}
-{"/cfg_edges":[],"/instructions":[],"/rva":424560,"/size":52,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":424688,"/size":52,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}

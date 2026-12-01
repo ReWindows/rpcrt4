@@ -15,3 +15,4 @@
 {"@id":"RpcErrorLoadErrorInfo","symbol_ids":["RpcErrorLoadErrorInfo"]}
 {"@id":"RpcServerUseAllProtseqs","symbol_ids":["RpcServerUseAllProtseqs"]}
 {"@id":"SafeAllocaInitialize","symbol_ids":["SafeAllocaInitialize"]}
+{"@id":"wil_details_IsEnabledFallback","symbol_ids":["wil_details_IsEnabledFallback"]}

@@ -5,7 +5,6 @@
 {"@id":"?CleanupSystemHandles@LRPC_SYSTEM_HANDLE_DATA@@QEAAHK@Z","symbol_ids":["?CleanupSystemHandles@LRPC_SYSTEM_HANDLE_DATA@@QEAAHK@Z","LRPC_SYSTEM_HANDLE_DATA::CleanupSystemHandles"]}
 {"@id":"?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z","symbol_ids":["?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z"]}
 {"@id":"?EnableGCOnCounter@@YAJKPEAK@Z","symbol_ids":["?EnableGCOnCounter@@YAJKPEAK@Z","EnableGCOnCounter"]}
-{"@id":"?Feature_491408703__private_IsEnabled@@YAHXZ","symbol_ids":["?Feature_491408703__private_IsEnabled@@YAHXZ"]}
 {"@id":"?Ndr64ClientInitialize@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@I@Z","symbol_ids":["?Ndr64ClientInitialize@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@I@Z","Ndr64ClientInitialize"]}
 {"@id":"?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ","symbol_ids":["?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ"]}
 {"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z","symbol_ids":["?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"]}

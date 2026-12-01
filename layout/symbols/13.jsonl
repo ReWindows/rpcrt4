@@ -4,13 +4,13 @@
 {"/rva":332032,"/size":40,"/vaddr":6442782976,"@id":"??_GTHREAD@@QEAAPEAXI@Z"}
 {"/rva":16816,"/size":80,"/vaddr":6442467760,"@id":"?DeleteAddressIfNecessary@RPC_SERVER@@QEAAXPEAVRPC_ADDRESS@@@Z"}
 {"/rva":309584,"/size":0,"/vaddr":6442760528,"@id":"?GetBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/rva":658736,"/size":252,"/vaddr":6443109680,"@id":"?GetDefaultSecurityDll@@YAJPEAGK@Z"}
+{"/rva":658864,"/size":252,"/vaddr":6443109808,"@id":"?GetDefaultSecurityDll@@YAJPEAGK@Z"}
 {"/rva":39564,"/size":0,"/vaddr":6442490508,"@id":"?InquireBindings@RPC_SERVER@@QEAAJPEAPEAU_RPC_BINDING_VECTOR@@PEAVRPCP_INTERFACE_GROUP@@PEAX@Z"}
 {"/rva":897376,"/size":0,"/vaddr":6443348320,"@id":"?Ndr64UnmarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@ZB"}
 {"/rva":4656,"/size":0,"/vaddr":6442455600,"@id":"?NdrpFreeAsyncMsg@@YAXPEAU_NDR_ASYNC_MESSAGE@@@Z"}
 {"/rva":71344,"/size":80,"/vaddr":6442522288,"@id":"?SetLastSecurityContext@OSF_SCONNECTION@@AEAAXPEAVSSECURITY_CONTEXT@@@Z"}
-{"/rva":644852,"/size":44,"/vaddr":6443095796,"@id":"?VerifyValidCall@OSF_CCALL@@IEAAXXZ"}
-{"/rva":655840,"/size":368,"/vaddr":6443106784,"@id":"?WakeUpPipeThreadIfNecessary@OSF_SCALL@@QEAAHJ@Z"}
+{"/rva":644980,"/size":44,"/vaddr":6443095924,"@id":"?VerifyValidCall@OSF_CCALL@@IEAAXXZ"}
+{"/rva":655968,"/size":368,"/vaddr":6443106912,"@id":"?WakeUpPipeThreadIfNecessary@OSF_SCALL@@QEAAHJ@Z"}
 {"/procedure_size":84,"/rva":103664,"/size":84,"/vaddr":6442554608,"@id":"EP_LOOKUP_DATA::ReturnLookupValues"}
 {"/procedure_size":153,"/rva":220992,"/size":153,"/vaddr":6442671936,"@id":"Ndr64FixedArrayMarshall"}
 {"/procedure_size":90,"/rva":349136,"/size":90,"/vaddr":6442800080,"@id":"OSF_SCALL::FreeObject"}
@@ -19,6 +19,6 @@
 {"/rva":956696,"/size":0,"/vaddr":6443407640,"@id":"RpcServerCallStartEvent"}
 {"/rva":377264,"/size":16,"/vaddr":6442828208,"@id":"RpcStringFreeA"}
 {"/procedure_size":50,"/rva":393144,"/size":50,"/vaddr":6442844088,"@id":"TransportProtocol::IsAddressChangeMonitoringOn"}
-{"/rva":1007120,"/size":0,"/vaddr":6443458064,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
+{"/rva":1007168,"/size":0,"/vaddr":6443458112,"@id":"__NULL_DELAY_IMPORT_DESCRIPTOR"}
 {"/rva":1102432,"/size":0,"/vaddr":6443553376,"@id":"__imp_ProcessAndProvisionCertificate"}
 {"/rva":925472,"/size":0,"/vaddr":6443376416,"@id":"__imp_SetCriticalSectionSpinCount"}

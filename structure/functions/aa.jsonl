@@ -11,3 +11,4 @@
 {"@id":"NdrMesSimpleTypeEncode","symbol_ids":["NdrMesSimpleTypeEncode"]}
 {"@id":"NdrMesTypeAlignSize","symbol_ids":["NdrMesTypeAlignSize"]}
 {"@id":"memcpy","symbol_ids":["memcpy"]}
+{"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}

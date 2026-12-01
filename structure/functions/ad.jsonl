@@ -1,5 +1,6 @@
 {"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z","symbol_ids":["?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"]}
 {"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z","symbol_ids":["?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"]}
 {"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
+{"@id":"Feature_491408703__private_IsEnabledDeviceUsage","symbol_ids":["Feature_491408703__private_IsEnabledDeviceUsage"]}
 {"@id":"NdrFixedArrayMemorySize","symbol_ids":["NdrFixedArrayMemorySize"]}
 {"@id":"RpcSmDisableAllocate","symbol_ids":["RpcSmDisableAllocate"]}

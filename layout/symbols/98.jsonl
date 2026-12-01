@@ -1,5 +1,5 @@
 {"/rva":63752,"/size":40,"/vaddr":6442514696,"@id":"??_GCSECURITY_CONTEXT@@QEAAPEAXI@Z"}
-{"/rva":719296,"/size":64,"/vaddr":6443170240,"@id":"?AbortCall@LRPC_FAST_CCALL@@UEAAXJ@Z"}
+{"/rva":719424,"/size":64,"/vaddr":6443170368,"@id":"?AbortCall@LRPC_FAST_CCALL@@UEAAXJ@Z"}
 {"/rva":406192,"/size":0,"/vaddr":6442857136,"@id":"?Alloc@BCache2@@QEAAPEAX_K@Z"}
 {"/rva":158288,"/size":0,"/vaddr":6442609232,"@id":"?AsyncReceive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":352092,"/size":0,"/vaddr":6442803036,"@id":"?CompareWithoutSecurityOptions@DCE_BINDING@@QEAAHPEAV1@PEAH@Z"}
@@ -10,12 +10,12 @@
 {"/rva":369760,"/size":0,"/vaddr":6442820704,"@id":"?Ndr64UserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
 {"/rva":275400,"/size":252,"/vaddr":6442726344,"@id":"?Ndr64UserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/rva":18480,"/size":104,"/vaddr":6442469424,"@id":"?ServerStartingToListen@LRPC_ADDRESS@@UEAAJII@Z"}
-{"/rva":602016,"/size":24,"/vaddr":6443052960,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
-{"/rva":644264,"/size":132,"/vaddr":6443095208,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
+{"/rva":602144,"/size":24,"/vaddr":6443053088,"@id":"?ServerStopAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/rva":644392,"/size":132,"/vaddr":6443095336,"@id":"?TransferActivityId@CALL@@QEAAHAEAU_GUID@@@Z"}
 {"/procedure_size":158,"/rva":72800,"/size":158,"/vaddr":6442523744,"@id":"CO_NmpThreadPoolCallback"}
 {"/rva":393492,"/size":48,"/vaddr":6442844436,"@id":"GetFirewallTableCopy"}
 {"/procedure_size":408,"/rva":161680,"/size":408,"/vaddr":6442612624,"@id":"LRPC_FAST_BINDING_HANDLE::NegotiateTransferSyntax"}
-{"/rva":946792,"/size":0,"/vaddr":6443397736,"@id":"Microsoft_Windows_RPC_EventsLevels"}
+{"/rva":946776,"/size":0,"/vaddr":6443397720,"@id":"Microsoft_Windows_RPC_EventsLevels"}
 {"/rva":42976,"/size":32,"/vaddr":6442493920,"@id":"RpcEpRegisterW"}
 {"/rva":925784,"/size":0,"/vaddr":6443376728,"@id":"__imp_MakeSelfRelativeSD"}
 {"/procedure_size":79,"/rva":869522,"/size":79,"/vaddr":6443320466,"@id":"`Ndr64StubWorker'::`1'::fin$2"}

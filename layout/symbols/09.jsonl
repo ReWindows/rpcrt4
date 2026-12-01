@@ -1,13 +1,13 @@
 {"/rva":158700,"/size":0,"/vaddr":6442609644,"@id":"?AsyncCliCallStateInCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":686076,"/size":52,"/vaddr":6443137020,"@id":"?CredentialsMatch@CLIENT_AUTH_INFO@@QEBAHPEAVSECURITY_CREDENTIALS@@@Z"}
+{"/rva":686204,"/size":52,"/vaddr":6443137148,"@id":"?CredentialsMatch@CLIENT_AUTH_INFO@@QEBAHPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/rva":14336,"/size":0,"/vaddr":6442465280,"@id":"?Delete@SIMPLE_DICT2@@QEAAPEAXPEAX@Z"}
-{"/rva":658608,"/size":128,"/vaddr":6443109552,"@id":"?EpAddError@@YAXKPEAG0PEAU_GUID@@J@Z"}
+{"/rva":658736,"/size":128,"/vaddr":6443109680,"@id":"?EpAddError@@YAXKPEAG0PEAU_GUID@@J@Z"}
 {"/rva":344940,"/size":100,"/vaddr":6442795884,"@id":"?InqLocalConnAddress@@YAJPEAVSCALL@@PEAXPEAK2@Z"}
 {"/rva":152816,"/size":48,"/vaddr":6442603760,"@id":"?InqTransportOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":394432,"/size":0,"/vaddr":6442845376,"@id":"?NMP_CreateDisconnectPipe@@YAJPEAUNMP_ADDRESS@@@Z"}
 {"/rva":381120,"/size":32,"/vaddr":6442832064,"@id":"?NegotiateTransferSyntax@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":1049900,"/size":0,"/vaddr":6443500844,"@id":"?UnknownSecCallsReceived@@3KA"}
-{"/rva":939984,"/size":0,"/vaddr":6443390928,"@id":"?gCacheHints@@3QBUBUFFER_CACHE_HINTS@@B"}
+{"/rva":1049916,"/size":0,"/vaddr":6443500860,"@id":"?UnknownSecCallsReceived@@3KA"}
+{"/rva":939968,"/size":0,"/vaddr":6443390912,"@id":"?gCacheHints@@3QBUBUFFER_CACHE_HINTS@@B"}
 {"/procedure_size":24,"/rva":334416,"/size":24,"/vaddr":6442785360,"@id":"CO_Recv"}
 {"/rva":381216,"/size":0,"/vaddr":6442832160,"@id":"I_RpcTransVerifyClientRuntimeCallFromContext"}
 {"/procedure_size":321,"/rva":32608,"/size":321,"/vaddr":6442483552,"@id":"InitializeDefaultSecurityDescriptor"}
@@ -19,4 +19,4 @@
 {"/rva":1102344,"/size":0,"/vaddr":6443553288,"@id":"__imp_AuthzInitializeContextFromSid"}
 {"/rva":925536,"/size":0,"/vaddr":6443376480,"@id":"__imp_GetTickCount"}
 {"/rva":927392,"/size":0,"/vaddr":6443378336,"@id":"__imp_memmove"}
-{"/rva":939936,"/size":0,"/vaddr":6443390880,"@id":"__xmm@71717171717171717171717171717171"}
+{"/rva":939920,"/size":0,"/vaddr":6443390864,"@id":"__xmm@71717171717171717171717171717171"}

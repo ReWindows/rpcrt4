@@ -1,8 +1,8 @@
 {"/rva":882544,"/size":0,"/vaddr":6443333488,"@id":"??_7NMP_ADDRESS@@6B@"}
 {"/rva":959856,"/size":0,"/vaddr":6443410800,"@id":"??_C@_0BB@BAELBLNO@LsaIAllocateHeap@"}
-{"/rva":686128,"/size":40,"/vaddr":6443137072,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
-{"/rva":419296,"/size":108,"/vaddr":6442870240,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
-{"/rva":1049792,"/size":0,"/vaddr":6443500736,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
+{"/rva":686256,"/size":40,"/vaddr":6443137200,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
+{"/rva":419296,"/size":112,"/vaddr":6442870240,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":1049808,"/size":0,"/vaddr":6443500752,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/procedure_size":204,"/rva":138540,"/size":204,"/vaddr":6442589484,"@id":"CaptureModifiedIdEx"}
 {"/rva":382784,"/size":16,"/vaddr":6442833728,"@id":"EnumerateSecurityPackagesW"}
 {"/rva":1048064,"/size":0,"/vaddr":6443499008,"@id":"HotPatchSpareGlobals"}

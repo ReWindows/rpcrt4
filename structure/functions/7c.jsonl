@@ -7,3 +7,4 @@
 {"@id":"RpcpEpReRaiseTriggers$filt$0","symbol_ids":["RpcpEpReRaiseTriggers$filt$0"]}
 {"@id":"__imp_load_AuthzInitializeContextFromSid","symbol_ids":["__imp_load_AuthzInitializeContextFromSid"]}
 {"@id":"__security_check_cookie","symbol_ids":["__security_check_cookie"]}
+{"@id":"wil_RtlStagingConfig_QueryFeatureState","symbol_ids":["wil_RtlStagingConfig_QueryFeatureState"]}

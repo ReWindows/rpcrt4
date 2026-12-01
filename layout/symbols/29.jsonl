@@ -1,4 +1,4 @@
-{"/rva":647924,"/size":220,"/vaddr":6443098868,"@id":"??1OSF_ADDRESS@@UEAA@XZ"}
+{"/rva":648052,"/size":220,"/vaddr":6443098996,"@id":"??1OSF_ADDRESS@@UEAA@XZ"}
 {"/rva":142248,"/size":0,"/vaddr":6442593192,"@id":"?AddReference@REFERENCED_OBJECT@@QEAAHXZ"}
 {"/rva":108392,"/size":0,"/vaddr":6442559336,"@id":"?AttemptConvertToLongRunning@THREAD@@QEAAJXZ"}
 {"/rva":375824,"/size":0,"/vaddr":6442826768,"@id":"?CopyLargeDataIfNecessary@LRPC_CCALL@@UEAAJXZ"}
@@ -6,13 +6,14 @@
 {"/rva":325080,"/size":0,"/vaddr":6442776024,"@id":"?MaybeQueueCall@LRPC_SCAUSAL_FLOW@@QEAAJPEAVLRPC_SCALL@@PEAH1@Z"}
 {"/rva":73888,"/size":64,"/vaddr":6442524832,"@id":"?NMP_Close@@YAJPEAXH@Z"}
 {"/rva":4172,"/size":72,"/vaddr":6442455116,"@id":"?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":671828,"/size":124,"/vaddr":6443122772,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
-{"/rva":816016,"/size":16,"/vaddr":6443266960,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/procedure_size":52,"/rva":603626,"/size":52,"/vaddr":6443054570,"@id":"I_RpcCompleteAndFree$filt$0"}
+{"/rva":671956,"/size":124,"/vaddr":6443122900,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
+{"/rva":816144,"/size":16,"/vaddr":6443267088,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/procedure_size":52,"/rva":603754,"/size":52,"/vaddr":6443054698,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/procedure_size":350,"/rva":266560,"/size":350,"/vaddr":6442717504,"@id":"Ndr64SimpleStructMemorySize"}
 {"/procedure_size":96,"/rva":343820,"/size":96,"/vaddr":6442794764,"@id":"RPC_INTERFACE::BeginAutoListenCall"}
 {"/procedure_size":329,"/rva":19336,"/size":329,"/vaddr":6442470280,"@id":"RPC_THREAD_POOL::InitializeCallbackEnvironmentIfNecessary"}
-{"/rva":678928,"/size":192,"/vaddr":6443129872,"@id":"RpcServerRegisterAuthInfoA"}
+{"/rva":679056,"/size":192,"/vaddr":6443130000,"@id":"RpcServerRegisterAuthInfoA"}
 {"/rva":926856,"/size":0,"/vaddr":6443377800,"@id":"__imp_NtWriteFile"}
 {"/rva":926368,"/size":0,"/vaddr":6443377312,"@id":"__imp_RtlEnumerateGenericTableAvl"}
 {"/rva":417647,"/size":139,"/vaddr":6442868591,"@id":"__imp_load_AuthzInitializeResourceManager"}
+{"/rva":421936,"/size":272,"/vaddr":6442872880,"@id":"wil_details_FeatureStateCache_ReevaluateCachedFeatureEnabledState"}

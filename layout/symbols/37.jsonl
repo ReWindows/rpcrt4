@@ -1,6 +1,6 @@
 {"/rva":144192,"/size":0,"/vaddr":6442595136,"@id":"??0DCE_BINDING@@QEAA@PEAGPEAJ@Z"}
 {"/rva":63216,"/size":0,"/vaddr":6442514160,"@id":"??1OSF_CCALL@@UEAA@XZ"}
-{"/rva":604712,"/size":56,"/vaddr":6443055656,"@id":"??_ECHeapUnicode@@QEAAPEAXI@Z"}
+{"/rva":604840,"/size":56,"/vaddr":6443055784,"@id":"??_ECHeapUnicode@@QEAAPEAXI@Z"}
 {"/rva":70048,"/size":56,"/vaddr":6442520992,"@id":"??_GLRPC_SCALL@@UEAAPEAXI@Z"}
 {"/rva":381232,"/size":32,"/vaddr":6442832176,"@id":"?Cancel@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/rva":386208,"/size":96,"/vaddr":6442837152,"@id":"?ConvertToServerBinding@LRPC_SCALL@@UEAAJPEAPEAX@Z"}
@@ -8,15 +8,15 @@
 {"/rva":382176,"/size":16,"/vaddr":6442833120,"@id":"?IsLargeBufferInGetBuffer@LRPC_CCALLBACK@@UEAAHXZ"}
 {"/rva":267712,"/size":0,"/vaddr":6442718656,"@id":"?Ndr64ServerContextNewUnmarshall@@YAPEAU_NDR_SCONTEXT@@PEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":330368,"/size":432,"/vaddr":6442781312,"@id":"?Ndr64pPointerLayoutUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE2@Z"}
-{"/rva":788272,"/size":272,"/vaddr":6443239216,"@id":"?NdrUserMarshalConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":788400,"/size":272,"/vaddr":6443239344,"@id":"?NdrUserMarshalConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":221168,"/size":112,"/vaddr":6442672112,"@id":"?NdrpSimpleTypeHyperMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/rva":697136,"/size":120,"/vaddr":6443148080,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/rva":697264,"/size":120,"/vaddr":6443148208,"@id":"?PreinitRequestAlpcHeaders@LRPC_SERVER_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/rva":136672,"/size":36,"/vaddr":6442587616,"@id":"?RpcpPurgeEEInfo@@YAXXZ"}
-{"/rva":940352,"/size":0,"/vaddr":6443391296,"@id":"?VarianceDescIncrements@?1??GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z@4QBEB"}
+{"/rva":940336,"/size":0,"/vaddr":6443391280,"@id":"?VarianceDescIncrements@?1??GetVarianceDescriptor@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z@4QBEB"}
 {"/procedure_size":117,"/rva":131472,"/size":117,"/vaddr":6442582416,"@id":"LRPC_FAST_BINDING_HANDLE::LRPC_FAST_BINDING_HANDLE"}
 {"/rva":338672,"/size":36,"/vaddr":6442789616,"@id":"NdrNonEncapsulatedUnionMemorySize"}
 {"/procedure_size":39,"/rva":259172,"/size":39,"/vaddr":6442710116,"@id":"NdrpCheckBound"}
 {"/rva":959768,"/size":0,"/vaddr":6443410712,"@id":"RPC_EVENTLOG_NDR_CONSTANT_IID_FAILURE"}
-{"/procedure_size":52,"/rva":674524,"/size":52,"/vaddr":6443125468,"@id":"RpcErrorSaveErrorInfo$filt$0"}
+{"/procedure_size":52,"/rva":674652,"/size":52,"/vaddr":6443125596,"@id":"RpcErrorSaveErrorInfo$filt$0"}
 {"/rva":298988,"/size":80,"/vaddr":6442749932,"@id":"RpcpRaiseException"}
 {"/rva":925568,"/size":0,"/vaddr":6443376512,"@id":"__imp_GetSystemTimeAsFileTime"}

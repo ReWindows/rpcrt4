@@ -6,8 +6,8 @@
 {"/rva":252864,"/size":1264,"/vaddr":6442703808,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":244096,"/size":112,"/vaddr":6442695040,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":13548,"/size":196,"/vaddr":6442464492,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
-{"/rva":640748,"/size":164,"/vaddr":6443091692,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
-{"/rva":1048924,"/size":0,"/vaddr":6443499868,"@id":"?UnsecureCallsMade@@3KA"}
+{"/rva":640876,"/size":164,"/vaddr":6443091820,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
+{"/rva":1048940,"/size":0,"/vaddr":6443499884,"@id":"?UnsecureCallsMade@@3KA"}
 {"/rva":960944,"/size":0,"/vaddr":6443411888,"@id":"HV_GUID_ZERO"}
 {"/procedure_size":191,"/rva":347704,"/size":191,"/vaddr":6442798648,"@id":"NdrpSystemHandleMarshallCommon"}
 {"/procedure_size":30,"/rva":57072,"/size":30,"/vaddr":6442508016,"@id":"OSF_CCALL::FreeBufferDo"}

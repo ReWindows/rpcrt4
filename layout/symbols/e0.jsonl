@@ -1,13 +1,13 @@
 {"/rva":369408,"/size":0,"/vaddr":6442820352,"@id":"#ordinal1000"}
 {"/rva":956352,"/size":0,"/vaddr":6443407296,"@id":"??_C@_1EM@MJLECMIF@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAD?$AAe?$AAl?$AAa@"}
-{"/rva":648976,"/size":372,"/vaddr":6443099920,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":649104,"/size":372,"/vaddr":6443100048,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":343820,"/size":0,"/vaddr":6442794764,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/rva":400692,"/size":60,"/vaddr":6442851636,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
 {"/rva":317728,"/size":92,"/vaddr":6442768672,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
 {"/rva":317820,"/size":108,"/vaddr":6442768764,"@id":"?NDRSContextInitializeCollection@@YAJPEAPEAVContextCollection@@@Z"}
-{"/rva":1048988,"/size":0,"/vaddr":6443499932,"@id":"?NMPCallsReceived@@3KA"}
+{"/rva":1049004,"/size":0,"/vaddr":6443499948,"@id":"?NMPCallsReceived@@3KA"}
 {"/rva":886480,"/size":0,"/vaddr":6443337424,"@id":"?Ndr64SimpleTypeMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAE@ZB"}
-{"/rva":665136,"/size":156,"/vaddr":6443116080,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
+{"/rva":665264,"/size":156,"/vaddr":6443116208,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
 {"/rva":41816,"/size":184,"/vaddr":6442492760,"@id":"FreeEEInfoRecord"}
 {"/procedure_size":77,"/rva":345488,"/size":77,"/vaddr":6442796432,"@id":"Ndr64SystemHandleUnmarshall"}
 {"/rva":285952,"/size":80,"/vaddr":6442736896,"@id":"NdrConformantStringBufferSize"}
@@ -15,7 +15,7 @@
 {"/rva":298928,"/size":32,"/vaddr":6442749872,"@id":"NdrTypeFree"}
 {"/procedure_size":211,"/rva":281840,"/size":211,"/vaddr":6442732784,"@id":"NdrpConformantVaryingArrayBufferSize"}
 {"/procedure_size":290,"/rva":348344,"/size":290,"/vaddr":6442799288,"@id":"OSF_CASSOCIATION::ShutdownRequested"}
-{"/rva":681088,"/size":176,"/vaddr":6443132032,"@id":"RpcEpRegisterNoReplaceW"}
-{"/rva":673904,"/size":16,"/vaddr":6443124848,"@id":"RpcErrorClearInformation"}
+{"/rva":681216,"/size":176,"/vaddr":6443132160,"@id":"RpcEpRegisterNoReplaceW"}
+{"/rva":674032,"/size":16,"/vaddr":6443124976,"@id":"RpcErrorClearInformation"}
 {"/procedure_size":202,"/rva":327056,"/size":202,"/vaddr":6442778000,"@id":"RpcpLookupAccountNameDirect"}
 {"/rva":925608,"/size":0,"/vaddr":6443376552,"@id":"__imp_CloseThreadpoolTimer"}

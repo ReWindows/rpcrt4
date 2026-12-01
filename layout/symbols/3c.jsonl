@@ -1,13 +1,13 @@
 {"/rva":935936,"/size":0,"/vaddr":6443386880,"@id":"??_C@_0BH@DCJCBOGF@InitSecurityInterfaceW@"}
-{"/rva":733780,"/size":508,"/vaddr":6443184724,"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z"}
+{"/rva":733908,"/size":508,"/vaddr":6443184852,"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z"}
 {"/rva":384032,"/size":16,"/vaddr":6442834976,"@id":"?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"}
 {"/rva":379632,"/size":16,"/vaddr":6442830576,"@id":"?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":800308,"/size":88,"/vaddr":6443251252,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
+{"/rva":800436,"/size":88,"/vaddr":6443251380,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
 {"/rva":75008,"/size":40,"/vaddr":6442525952,"@id":"?RpcpGetAndClearEEInfoFromThread@@YAPEAUtagExtendedErrorInfo@@XZ"}
-{"/rva":635968,"/size":32,"/vaddr":6443086912,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
+{"/rva":636096,"/size":32,"/vaddr":6443087040,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/rva":363392,"/size":0,"/vaddr":6442814336,"@id":"?UnregisterLrpcCallForCancels@THREAD@@QEAAXPEAVCCALL@@0@Z"}
-{"/rva":816176,"/size":48,"/vaddr":6443267120,"@id":"?WS_CONNECTION__Receive@@YAJPEAVWS_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":1050060,"/size":0,"/vaddr":6443501004,"@id":"?g_SBSqmEnabled@@3HA"}
+{"/rva":816304,"/size":48,"/vaddr":6443267248,"@id":"?WS_CONNECTION__Receive@@YAJPEAVWS_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":1050076,"/size":0,"/vaddr":6443501020,"@id":"?g_SBSqmEnabled@@3HA"}
 {"/procedure_size":165,"/rva":351744,"/size":165,"/vaddr":6442802688,"@id":"LRPC_CASSOCIATION::MessageReceivedWithClosePending"}
 {"/procedure_size":237,"/rva":329392,"/size":237,"/vaddr":6442780336,"@id":"NMP_SyncSend"}
 {"/rva":106368,"/size":96,"/vaddr":6442557312,"@id":"NdrGetBuffer"}
@@ -15,4 +15,4 @@
 {"/procedure_size":315,"/rva":127904,"/size":315,"/vaddr":6442578848,"@id":"OSF_SCALL::CleanupCall"}
 {"/rva":376736,"/size":64,"/vaddr":6442827680,"@id":"RpcFreeAuthorizationContext"}
 {"/rva":382736,"/size":16,"/vaddr":6442833680,"@id":"VerifySignature"}
-{"/procedure_size":85,"/rva":784197,"/size":85,"/vaddr":6443235141,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/procedure_size":85,"/rva":784325,"/size":85,"/vaddr":6443235269,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

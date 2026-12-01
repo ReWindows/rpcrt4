@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":354800,"/size":48,"@id":"?GenerateRandomNumber@@YAJPEAEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":156748,"/size":710,"@id":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286304,"/size":64,"@id":"NdrConformantVaryingArrayBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":777264,"/size":32,"@id":"NdrNsGetBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":674080,"/size":444,"@id":"RpcErrorSaveErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797664,"/size":16,"@id":"RpcSsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":683792,"/size":192,"@id":"rpc_mgmt_inq_princ_name"}
+{"/cfg_edges":[],"/instructions":[],"/rva":777392,"/size":32,"@id":"NdrNsGetBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674208,"/size":444,"@id":"RpcErrorSaveErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797792,"/size":16,"@id":"RpcSsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683920,"/size":192,"@id":"rpc_mgmt_inq_princ_name"}
