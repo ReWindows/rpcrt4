@@ -47,8 +47,8 @@ public:
     // Symbol: ?ResolveBinding@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z
     virtual long ResolveBinding(_RPC_CLIENT_INTERFACE *);
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0SVR_BINDING_HANDLE@@QEAA@PEAVDCE_BINDING@@PEAG@Z
-    SVR_BINDING_HANDLE(DCE_BINDING *, unsigned short *);
+    // Symbol: ??0SVR_BINDING_HANDLE@@QEAA@PEAVDCE_BINDING@@PEAGI@Z
+    SVR_BINDING_HANDLE(DCE_BINDING *, unsigned short *, unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SendReceive@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long SendReceive(_RPC_MESSAGE *);
