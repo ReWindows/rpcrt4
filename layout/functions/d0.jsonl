@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":163216,"/size":116,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":768392,"/size":68,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756888,"/size":60,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768472,"/size":68,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756968,"/size":60,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183164,"/size":20,"@id":"?IntLogBase2@@YAII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411044,"/size":178,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":411124,"/size":178,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":30048,"/size":170,"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263536,"/size":1086,"@id":"?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":308776,"/size":119,"@id":"?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z"}

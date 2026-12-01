@@ -1,6 +1,6 @@
-{"/rva":696508,"/size":228,"/vaddr":6443147452,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
+{"/rva":696588,"/size":228,"/vaddr":6443147532,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
 {"/rva":1004944,"/size":0,"/vaddr":6443455888,"@id":"??_C@_0GC@BNGCDJMF@Possible?5security?5threat?3?5Server@"}
-{"/rva":419976,"/size":0,"/vaddr":6442870920,"@id":"??_GLRPC_SCONTEXT@@QEAAPEAXI@Z"}
+{"/rva":420056,"/size":0,"/vaddr":6442871000,"@id":"??_GLRPC_SCONTEXT@@QEAAPEAXI@Z"}
 {"/rva":345372,"/size":0,"/vaddr":6442796316,"@id":"?DoAbortStateTransitions@LRPC_BASE_CCALL@@IEAAHJ@Z"}
 {"/rva":92056,"/size":76,"/vaddr":6442543000,"@id":"?EndContextIfNecessary@NDR_MINICOMPUTE_QUEUE@@QEAAXXZ"}
 {"/rva":1110208,"/size":0,"/vaddr":6443561152,"@id":"?HTTPCallsReceived@@3KA"}
@@ -8,12 +8,12 @@
 {"/rva":399296,"/size":72,"/vaddr":6442850240,"@id":"?IssueNotification@CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/rva":1106688,"/size":0,"/vaddr":6443557632,"@id":"?NMP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
 {"/rva":16808,"/size":504,"/vaddr":6442467752,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
-{"/rva":442352,"/size":0,"/vaddr":6442893296,"@id":"?ProcessResponse@CALL@@UEAAXH@Z"}
-{"/rva":696820,"/size":92,"/vaddr":6443147764,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":769488,"/size":48,"/vaddr":6443220432,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
+{"/rva":442432,"/size":0,"/vaddr":6442893376,"@id":"?ProcessResponse@CALL@@UEAAXH@Z"}
+{"/rva":696900,"/size":92,"/vaddr":6443147844,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":769568,"/size":48,"/vaddr":6443220512,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
 {"/procedure_size":1192,"/rva":317344,"/size":1192,"/vaddr":6442768288,"@id":"LRPC_BINDING_HANDLE::Unbind"}
 {"/procedure_size":633,"/rva":378968,"/size":633,"/vaddr":6442829912,"@id":"LRPC_SASSOCIATION::GetClientName"}
-{"/rva":479888,"/size":128,"/vaddr":6442930832,"@id":"NdrpGetProcFormatString"}
+{"/rva":479968,"/size":128,"/vaddr":6442930912,"@id":"NdrpGetProcFormatString"}
 {"/procedure_size":1525,"/rva":253672,"/size":1525,"/vaddr":6442704616,"@id":"OSF_CASSOCIATION::AllocateOrInitCCall"}
-{"/rva":443232,"/size":0,"/vaddr":6442894176,"@id":"SealMessage"}
-{"/rva":488736,"/size":328,"/vaddr":6442939680,"@id":"__report_gsfailure"}
+{"/rva":443312,"/size":0,"/vaddr":6442894256,"@id":"SealMessage"}
+{"/rva":488816,"/size":328,"/vaddr":6442939760,"@id":"__report_gsfailure"}
