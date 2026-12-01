@@ -8,3 +8,4 @@
 {"@id":"NdrByteCountPointerUnmarshall","symbol_ids":["NdrByteCountPointerUnmarshall"]}
 {"@id":"NdrServerContextNewMarshall","symbol_ids":["NdrServerContextNewMarshall"]}
 {"@id":"RpcMgmtSetAuthorizationFn","symbol_ids":["RpcMgmtSetAuthorizationFn"]}
+{"@id":"`Ndr64StubWorker'::`1'::fin$1","symbol_ids":["`Ndr64StubWorker'::`1'::fin$1"]}
