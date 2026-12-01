@@ -20,7 +20,7 @@
 {"/rva":678608,"/size":16,"/vaddr":6443129552,"@id":"I_RpcVerifierCorruptionExpected"}
 {"/procedure_size":286,"/rva":286832,"/size":286,"/vaddr":6442737776,"@id":"Ndr64TopLevelPointerBufferSize"}
 {"/rva":423872,"/size":140,"/vaddr":6442874816,"@id":"RpcServerInterfaceGroupCreateW"}
-{"/procedure_size":52,"/rva":879582,"/size":52,"/vaddr":6443330526,"@id":"UnpickleEEInfo$filt$0"}
+{"/procedure_size":52,"/rva":879598,"/size":52,"/vaddr":6443330542,"@id":"UnpickleEEInfo$filt$0"}
 {"/rva":1053524,"/size":0,"/vaddr":6443504468,"@id":"__DELAY_IMPORT_DESCRIPTOR_api_ms_win_security_lsalookup_l1_1_0_dll"}
 {"/rva":970328,"/size":0,"/vaddr":6443421272,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":1151560,"/size":0,"/vaddr":6443602504,"@id":"__imp_RemoteWinRTActivation"}

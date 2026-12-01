@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":68956,"/size":564,"@id":"?TransSendReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIPEAPEAXPEAIK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415108,"/size":38,"@id":"?UnlockCompletionListZone@LRPC_ADDRESS@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338992,"/size":32,"@id":"I_RpcExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":847536,"/size":48,"@id":"RpcSmDestroyClientContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":847552,"/size":48,"@id":"RpcSmDestroyClientContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365632,"/size":240,"@id":"_InitializeDLL"}

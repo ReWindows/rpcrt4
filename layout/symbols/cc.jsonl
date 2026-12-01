@@ -6,13 +6,13 @@
 {"/rva":429680,"/size":16,"/vaddr":6442880624,"@id":"?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":773600,"/size":360,"/vaddr":6443224544,"@id":"?RpcpLookupAccountSid@@YAJPEAXPEAPEAG@Z"}
 {"/rva":933696,"/size":0,"/vaddr":6443384640,"@id":"?SyncDcomDceClient@@3U_SYNTAX_DISPATCH_TABLE@@B"}
-{"/rva":818048,"/size":112,"/vaddr":6443268992,"@id":"CStdStubBuffer_Connect"}
+{"/rva":818064,"/size":112,"/vaddr":6443269008,"@id":"CStdStubBuffer_Connect"}
 {"/rva":712112,"/size":16,"/vaddr":6443163056,"@id":"I_RpcTransConnectionAllocatePacket"}
 {"/procedure_size":199,"/rva":390576,"/size":199,"/vaddr":6442841520,"@id":"LRPC_BASE_BINDING_HANDLE::ResolveBinding"}
 {"/procedure_size":483,"/rva":183136,"/size":483,"/vaddr":6442634080,"@id":"LRPC_BINDING_HANDLE::SetAuthInformation"}
-{"/rva":822336,"/size":278,"/vaddr":6443273280,"@id":"MesInqProcEncodingId"}
+{"/rva":822352,"/size":278,"/vaddr":6443273296,"@id":"MesInqProcEncodingId"}
 {"/rva":992832,"/size":0,"/vaddr":6443443776,"@id":"Microsoft_Windows_RPCLevels"}
 {"/procedure_size":246,"/rva":339696,"/size":246,"/vaddr":6442790640,"@id":"Ndr64ConformantStructMemorySize"}
 {"/procedure_size":125,"/rva":34552,"/size":125,"/vaddr":6442485496,"@id":"RPC_ADDRESS::SameEndpointAndProtocolSequence"}
 {"/rva":464064,"/size":139,"/vaddr":6442915008,"@id":"__imp_load_MatchPrincipalName"}
-{"/procedure_size":101,"/rva":813747,"/size":101,"/vaddr":6443264691,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$1"}
+{"/procedure_size":101,"/rva":813763,"/size":101,"/vaddr":6443264707,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$1"}

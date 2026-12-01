@@ -5,4 +5,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":431728,"/size":48,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":335520,"/size":319,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":654336,"/size":2236,"@id":"?InitializeRpcVerifier@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826100,"/size":204,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826116,"/size":204,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}

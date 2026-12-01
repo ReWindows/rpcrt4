@@ -7,10 +7,10 @@
 {"/rva":1093424,"/size":0,"/vaddr":6443544368,"@id":"?GlobalMutexInitialized@@3HA"}
 {"/rva":388752,"/size":0,"/vaddr":6442839696,"@id":"?NMP_ConnectionImpersonateClient@@YAJPEAX@Z"}
 {"/rva":402480,"/size":0,"/vaddr":6442853424,"@id":"?Ndr64ContextHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":837648,"/size":136,"/vaddr":6443288592,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":837664,"/size":136,"/vaddr":6443288608,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":767572,"/size":164,"/vaddr":6443218516,"@id":"?PrepareForCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
 {"/rva":709844,"/size":316,"/vaddr":6443160788,"@id":"?TransAsyncSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXI1@Z"}
-{"/rva":874416,"/size":128,"/vaddr":6443325360,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/rva":874432,"/size":128,"/vaddr":6443325376,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
 {"/procedure_size":27,"/rva":81344,"/size":27,"/vaddr":6442532288,"@id":"BASE_CONNECTION::CleanupPartialReceiveQuotaIfNecessary"}
 {"/procedure_size":285,"/rva":435744,"/size":285,"/vaddr":6442886688,"@id":"CellHeap::FreeCell"}
 {"/rva":405168,"/size":128,"/vaddr":6442856112,"@id":"I_RpcTransConnectionReallocPacket"}
@@ -19,7 +19,7 @@
 {"/procedure_size":96,"/rva":27112,"/size":96,"/vaddr":6442478056,"@id":"MapProtseq"}
 {"/procedure_size":544,"/rva":292832,"/size":544,"/vaddr":6442743776,"@id":"Ndr64ConformantVaryingArrayBufferSize"}
 {"/procedure_size":621,"/rva":270688,"/size":621,"/vaddr":6442721632,"@id":"Ndr64SimpleStructUnmarshall"}
-{"/rva":844224,"/size":32,"/vaddr":6443295168,"@id":"NdrGetSimpleTypeBufferAlignment"}
+{"/rva":844240,"/size":32,"/vaddr":6443295184,"@id":"NdrGetSimpleTypeBufferAlignment"}
 {"/procedure_size":152,"/rva":309744,"/size":152,"/vaddr":6442760688,"@id":"NdrpAddCorrelationData"}
 {"/procedure_size":747,"/rva":455260,"/size":747,"/vaddr":6442906204,"@id":"WS_ServerListenCommon"}
 {"/rva":971152,"/size":0,"/vaddr":6443422096,"@id":"__imp_NtFsControlFile"}

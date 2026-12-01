@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":169288,"/size":542,"@id":"?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAVLRPC_SYSTEM_HANDLE_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876512,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876528,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":764688,"/size":144,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":291864,"/size":119,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7152,"/size":36,"@id":"?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z"}

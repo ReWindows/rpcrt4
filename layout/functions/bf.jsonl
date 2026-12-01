@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":796672,"/size":256,"@id":"?BindingReset@LRPC_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796688,"/size":256,"@id":"?BindingReset@LRPC_BINDING_HANDLE@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":428704,"/size":16,"@id":"?FreePipeBuffer@MESSAGE_OBJECT@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":122264,"/size":234,"@id":"?HandleBindRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":402656,"/size":32,"@id":"?I_RpcMgmtQueryDedicatedThreadPool@@YAEXZ"}
@@ -6,11 +6,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":754816,"/size":128,"@id":"?LockUnlockAssociation@@YAXHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":271968,"/size":687,"@id":"?Ndr64UnionMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311248,"/size":210,"@id":"?NdrConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":841028,"/size":232,"@id":"?NdrpEmbeddedPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841044,"/size":232,"@id":"?NdrpEmbeddedPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148496,"/size":3521,"@id":"?NegotiateTransferSyntax@LRPC_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670536,"/size":200,"@id":"?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865792,"/size":16,"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845296,"/size":48,"@id":"DefaultAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865808,"/size":16,"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845312,"/size":48,"@id":"DefaultAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389904,"/size":64,"@id":"I_RpcAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827488,"/size":16,"@id":"NdrAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827504,"/size":16,"@id":"NdrAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":132588,"/size":192,"@id":"ResolveEndpointWithoutEpMapper"}

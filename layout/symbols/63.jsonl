@@ -14,9 +14,9 @@
 {"/rva":294480,"/size":176,"/vaddr":6442745424,"@id":"I_RpcAsyncSetHandle"}
 {"/rva":294656,"/size":356,"/vaddr":6442745600,"@id":"I_RpcNegotiateTransferSyntax"}
 {"/procedure_size":167,"/rva":399340,"/size":167,"/vaddr":6442850284,"@id":"LRPC_BASE_BINDING_HANDLE::NormalizeServerSid"}
-{"/rva":819584,"/size":128,"/vaddr":6443270528,"@id":"NdrDllUnregisterProxy"}
+{"/rva":819600,"/size":128,"/vaddr":6443270544,"@id":"NdrDllUnregisterProxy"}
 {"/rva":381056,"/size":120,"/vaddr":6442832000,"@id":"NdrMapCommAndFaultStatus"}
-{"/rva":811040,"/size":64,"/vaddr":6443261984,"@id":"NdrPartialIgnoreClientBufferSize"}
+{"/rva":811056,"/size":64,"/vaddr":6443262000,"@id":"NdrPartialIgnoreClientBufferSize"}
 {"/rva":311824,"/size":32,"/vaddr":6442762768,"@id":"NdrTypeMarshall"}
 {"/procedure_size":19,"/rva":57492,"/size":19,"/vaddr":6442508436,"@id":"QUEUE::TakeOffQueue"}
 {"/rva":463632,"/size":12,"/vaddr":6442914576,"@id":"__chkstk"}

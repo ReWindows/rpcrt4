@@ -15,7 +15,7 @@
 {"/rva":1094952,"/size":0,"/vaddr":6443545896,"@id":"Microsoft_Windows_Networking_CorrelationTraceActivityPayload"}
 {"/procedure_size":905,"/rva":279200,"/size":905,"/vaddr":6442730144,"@id":"Ndr64ConformantVaryingArrayUnmarshall"}
 {"/procedure_size":461,"/rva":246128,"/size":461,"/vaddr":6442697072,"@id":"Ndr64UnionMemorySize"}
-{"/rva":805360,"/size":64,"/vaddr":6443256304,"@id":"NdrInterfacePointerFree"}
+{"/rva":805376,"/size":64,"/vaddr":6443256320,"@id":"NdrInterfacePointerFree"}
 {"/rva":315296,"/size":32,"/vaddr":6442766240,"@id":"NdrTypeUnmarshall"}
 {"/rva":739600,"/size":64,"/vaddr":6443190544,"@id":"RpcServerUseProtseqEpExA"}
 {"/procedure_size":359,"/rva":461384,"/size":359,"/vaddr":6442912328,"@id":"RpcpCreateResourceManager"}
@@ -23,4 +23,4 @@
 {"/rva":1151064,"/size":0,"/vaddr":6443602008,"@id":"__imp_SspiDecryptAuthIdentity"}
 {"/rva":971192,"/size":0,"/vaddr":6443422136,"@id":"__imp__wcslwr"}
 {"/rva":464275,"/size":139,"/vaddr":6442915219,"@id":"__imp_load_LookupAccountSidLocalW"}
-{"/procedure_size":51,"/rva":814566,"/size":51,"/vaddr":6443265510,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0"}
+{"/procedure_size":51,"/rva":814582,"/size":51,"/vaddr":6443265526,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0"}

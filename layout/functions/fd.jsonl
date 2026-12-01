@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":680096,"/size":144,"@id":"DceErrorInqTextA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352688,"/size":96,"@id":"IUnknown_QueryInterface_Proxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176560,"/size":112,"@id":"I_RpcBCacheAllocate"}
-{"/cfg_edges":[],"/instructions":[],"/rva":826932,"/size":232,"@id":"McTemplateU0zzjd_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826948,"/size":232,"@id":"McTemplateU0zzjd_EtwEventWriteTransfer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680384,"/size":84,"@id":"RpcMgmtInqComTimeout"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464571,"/size":18,"@id":"__imp_load_SspiLocalFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464998,"/size":18,"@id":"__imp_load_setsockopt"}

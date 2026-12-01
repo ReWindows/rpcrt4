@@ -10,10 +10,10 @@
 {"/rva":752176,"/size":48,"/vaddr":6443203120,"@id":"?ProcessDeferredNotifyThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/rva":460044,"/size":0,"/vaddr":6442910988,"@id":"?SameSecurityDescriptor@RPC_ADDRESS@@QEAAHPEAX@Z"}
 {"/rva":702704,"/size":592,"/vaddr":6443153648,"@id":"?SaveAsyncEpResolutionData@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@PEAX@Z"}
-{"/rva":875952,"/size":76,"/vaddr":6443326896,"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"}
+{"/rva":875968,"/size":76,"/vaddr":6443326912,"@id":"?WS_TurnOnOffKeepAlives@@YAJPEAXHHW4KEEPALIVE_TIMEOUT_UNITS@@TKEEPALIVE_TIMEOUT@@K@Z"}
 {"/rva":16256,"/size":128,"/vaddr":6442467200,"@id":"I_RpcBindingSetPrivateOption"}
 {"/procedure_size":178,"/rva":447356,"/size":178,"/vaddr":6442898300,"@id":"LRPC_ADDRESS::GetCurrentModifiedId"}
 {"/procedure_size":209,"/rva":357204,"/size":209,"/vaddr":6442808148,"@id":"LRPC_CASSOCIATION::DropMsgAttributes"}
 {"/procedure_size":189,"/rva":291408,"/size":189,"/vaddr":6442742352,"@id":"NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT::Dispatch"}
-{"/rva":816832,"/size":336,"/vaddr":6443267776,"@id":"NdrServerContextNewUnmarshall"}
+{"/rva":816848,"/size":336,"/vaddr":6443267792,"@id":"NdrServerContextNewUnmarshall"}
 {"/procedure_size":167,"/rva":388304,"/size":167,"/vaddr":6442839248,"@id":"NdrpRangeMemorySize"}

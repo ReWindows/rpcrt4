@@ -11,9 +11,9 @@
 {"/rva":298640,"/size":24,"/vaddr":6442749584,"@id":"?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":353968,"/size":0,"/vaddr":6442804912,"@id":"?Ndr64UserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
 {"/rva":16848,"/size":0,"/vaddr":6442467792,"@id":"?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
-{"/rva":821692,"/size":360,"/vaddr":6443272636,"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":821708,"/size":360,"/vaddr":6443272652,"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":209008,"/size":64,"/vaddr":6442659952,"@id":"?NdrpRangeMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":844016,"/size":96,"/vaddr":6443294960,"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/rva":844032,"/size":96,"/vaddr":6443294976,"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
 {"/rva":758992,"/size":552,"/vaddr":6443209936,"@id":"?RequestBufferReceived@LRPC_PIPE_RECEIVER@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAXKPEAU_PORT_MESSAGE@@PEAH3@Z"}
 {"/rva":1094824,"/size":0,"/vaddr":6443545768,"@id":"?SyncPipeCallsMade@@3KA"}
 {"/procedure_size":195,"/rva":176204,"/size":195,"/vaddr":6442627148,"@id":"CloneEEInfoRecord"}
@@ -24,8 +24,8 @@
 {"/rva":235856,"/size":736,"/vaddr":6442686800,"@id":"NdrNonEncapsulatedUnionBufferSize"}
 {"/rva":430720,"/size":16,"/vaddr":6442881664,"@id":"QuerySecurityPackageInfoW"}
 {"/rva":999416,"/size":0,"/vaddr":6443450360,"@id":"RpcPacketSentEvent"}
-{"/rva":848096,"/size":16,"/vaddr":6443299040,"@id":"RpcSsDisableAllocate"}
-{"/rva":879432,"/size":150,"/vaddr":6443330376,"@id":"UnpickleEEInfo"}
+{"/rva":848112,"/size":16,"/vaddr":6443299056,"@id":"RpcSsDisableAllocate"}
+{"/rva":879448,"/size":150,"/vaddr":6443330392,"@id":"UnpickleEEInfo"}
 {"/procedure_size":78,"/rva":83452,"/size":78,"/vaddr":6442534396,"@id":"ValidateSubscribeArguments"}
 {"/rva":969928,"/size":0,"/vaddr":6443420872,"@id":"__imp_InitializeSListHead"}
 {"/procedure_size":134,"/rva":11328,"/size":134,"/vaddr":6442462272,"@id":"`NdrpClientCall2'::`1'::filt$0"}

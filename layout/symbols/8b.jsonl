@@ -14,8 +14,8 @@
 {"/rva":680576,"/size":228,"/vaddr":6443131520,"@id":"?ValidateHttpCredentialsCommon@@YAJPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_W@@@Z"}
 {"/procedure_size":213,"/rva":446160,"/size":213,"/vaddr":6442897104,"@id":"CellHeap::CreateSecurityDescriptor"}
 {"/procedure_size":630,"/rva":119580,"/size":630,"/vaddr":6442570524,"@id":"LRPC_VIEW_CACHE_BASE::FetchViewsForFreeing"}
-{"/rva":805424,"/size":48,"/vaddr":6443256368,"@id":"NdrSimpleStructFree"}
-{"/rva":811104,"/size":337,"/vaddr":6443262048,"@id":"NdrXmitOrRepAsBufferSize"}
+{"/rva":805440,"/size":48,"/vaddr":6443256384,"@id":"NdrSimpleStructFree"}
+{"/rva":811120,"/size":337,"/vaddr":6443262064,"@id":"NdrXmitOrRepAsBufferSize"}
 {"/procedure_size":374,"/rva":7692,"/size":374,"/vaddr":6442458636,"@id":"NdrpCompleteAsyncClientCall"}
 {"/rva":1094948,"/size":0,"/vaddr":6443545892,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUxszixlmeUwzbglmzUlyquivUznwGEUxszikixkOlyq@CharConv"}
 {"/rva":969976,"/size":0,"/vaddr":6443420920,"@id":"__imp_FreeLibrary"}

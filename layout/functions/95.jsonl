@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":334112,"/size":168,"@id":"??0?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":796412,"/size":68,"@id":"??1NORMALIZATION_SID_IO@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796428,"/size":68,"@id":"??1NORMALIZATION_SID_IO@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378892,"/size":113,"@id":"?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":93968,"/size":959,"@id":"?DispatchToStubWithObject@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@PEAVRPC_UUID@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745888,"/size":48,"@id":"?EncryptAuthIdentity@@YAJPEAX@Z"}
@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197136,"/size":995,"@id":"?NdrpConformantArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":67868,"/size":742,"@id":"?SendNextFragment@OSF_CCALL@@AEAAJEHPEAPEAXPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391944,"/size":168,"@id":"EpAllocateLookupHandle"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827728,"/size":112,"@id":"NdrServerInitializePartial"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827744,"/size":112,"@id":"NdrServerInitializePartial"}

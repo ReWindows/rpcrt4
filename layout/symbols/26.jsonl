@@ -5,7 +5,7 @@
 {"/rva":437408,"/size":96,"/vaddr":6442888352,"@id":"?InitializeNewPage@CellSection@@AEAAXPEAX@Z"}
 {"/rva":727888,"/size":256,"/vaddr":6443178832,"@id":"?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z"}
 {"/rva":152032,"/size":32,"/vaddr":6442602976,"@id":"?LrpcServerIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
-{"/rva":840608,"/size":192,"/vaddr":6443291552,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":840624,"/size":192,"/vaddr":6443291568,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":429296,"/size":32,"/vaddr":6442880240,"@id":"?ServerStoppedListening@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":1093832,"/size":0,"/vaddr":6443544776,"@id":"?gpstrComputerName@@3PAGA"}
 {"/procedure_size":138,"/rva":375104,"/size":138,"/vaddr":6442826048,"@id":"BCache2::AllocFromTheHeap"}

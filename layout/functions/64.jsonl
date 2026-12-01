@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":834000,"/size":301,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834016,"/size":301,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":713464,"/size":200,"@id":"?AbortQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377056,"/size":64,"@id":"?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78544,"/size":195,"@id":"?CO_AddressThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":452064,"/size":910,"@id":"?NMP_BuildDefaultDaclForPipe@@YAJPEAXPEAPEAU_ACL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255456,"/size":1704,"@id":"?Ndr64EmbeddedPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":432112,"/size":16,"@id":"?Ndr64pNoopFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835696,"/size":112,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835712,"/size":112,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430816,"/size":16,"@id":"?PrepareBindingHandle@SVR_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768608,"/size":32,"@id":"?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429712,"/size":16,"@id":"?SendReceive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":750688,"/size":272,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":890068,"/size":188,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":890084,"/size":188,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229264,"/size":1872,"@id":"NdrComplexStructBufferSize"}

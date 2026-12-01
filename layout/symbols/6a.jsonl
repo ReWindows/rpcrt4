@@ -6,7 +6,7 @@
 {"/rva":404840,"/size":0,"/vaddr":6442855784,"@id":"?CancelCall@LRPC_BASE_CCALL@@IEAAXXZ"}
 {"/rva":320748,"/size":108,"/vaddr":6442771692,"@id":"?CheckForSpaceInCache@LRPC_VIEW_CACHE_BASE@@IEAAHK@Z"}
 {"/rva":754080,"/size":444,"/vaddr":6443205024,"@id":"?ContinueAlpcConnectAfterSidNormalize@LRPC_CASSOCIATION@@QEAAXXZ"}
-{"/rva":799748,"/size":764,"/vaddr":6443250692,"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z"}
+{"/rva":799764,"/size":764,"/vaddr":6443250708,"@id":"?LrpcPrepareMachineAccountSid@@YAJHPEAVLRPC_CLIENT_IO@@K@Z"}
 {"/rva":333108,"/size":324,"/vaddr":6442784052,"@id":"?Ndr64pEnquePointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
 {"/rva":342704,"/size":0,"/vaddr":6442793648,"@id":"?NdrpFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":668256,"/size":224,"/vaddr":6443119200,"@id":"?ProcessCausalFlowGapSingle@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOW_ELEMENT@@HPEAVLRPC_SCAUSAL_FLOW@@@Z"}

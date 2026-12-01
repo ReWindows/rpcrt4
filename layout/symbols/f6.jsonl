@@ -6,8 +6,8 @@
 {"/rva":291408,"/size":0,"/vaddr":6442742352,"@id":"?Dispatch@NDR64_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":390512,"/size":20,"/vaddr":6442841456,"@id":"?FreeEndpoint@LRPC_BINDING_HANDLE@@UEAAXXZ"}
 {"/rva":103032,"/size":52,"/vaddr":6442553976,"@id":"?LookupBinding@OSF_SCONNECTION@@QEAAPEAVOSF_SBINDING@@G@Z"}
-{"/rva":800512,"/size":176,"/vaddr":6443251456,"@id":"?LrpcpMachineAccountProviderInit@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
-{"/rva":884624,"/size":80,"/vaddr":6443335568,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":800528,"/size":176,"/vaddr":6443251472,"@id":"?LrpcpMachineAccountProviderInit@@YAKPEAT_RTL_RUN_ONCE@@PEAXPEAPEAX@Z"}
+{"/rva":884640,"/size":80,"/vaddr":6443335584,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":358912,"/size":0,"/vaddr":6442809856,"@id":"?NdrpRecordCustomUnmarshal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEBEE@Z"}
 {"/rva":133664,"/size":0,"/vaddr":6442584608,"@id":"?PrepareBindingHandle@LRPC_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/procedure_size":150,"/rva":77920,"/size":150,"/vaddr":6442528864,"@id":"NMP_ConnectNamedPipe"}

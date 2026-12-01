@@ -10,10 +10,10 @@
 {"/rva":373868,"/size":0,"/vaddr":6442824812,"@id":"?SendReservedMessage@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/rva":719920,"/size":80,"/vaddr":6443170864,"@id":"?ServerStopAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":426560,"/size":80,"/vaddr":6442877504,"@id":"?TrySubmitWork@RPC_THREAD_POOL@@SAJP6AXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z1@Z"}
-{"/rva":869744,"/size":720,"/vaddr":6443320688,"@id":"?WS_ClientBind@@YAJ_KPEATWS_SOCKADDR@@H@Z"}
+{"/rva":869760,"/size":720,"/vaddr":6443320704,"@id":"?WS_ClientBind@@YAJ_KPEATWS_SOCKADDR@@H@Z"}
 {"/procedure_size":210,"/rva":26284,"/size":210,"/vaddr":6442477228,"@id":"LOADABLE_TRANSPORT::MapProtocol"}
 {"/rva":907168,"/size":192,"/vaddr":6443358112,"@id":"Ndr64ClientInitializeContext"}
-{"/rva":845232,"/size":32,"/vaddr":6443296176,"@id":"NdrpNsSendReceive"}
+{"/rva":845248,"/size":32,"/vaddr":6443296192,"@id":"NdrpNsSendReceive"}
 {"/procedure_size":564,"/rva":68956,"/size":564,"/vaddr":6442519900,"@id":"OSF_CCONNECTION::TransSendReceive"}
 {"/rva":410064,"/size":224,"/vaddr":6442861008,"@id":"RpcAsyncCancelCall"}
 {"/rva":434464,"/size":244,"/vaddr":6442885408,"@id":"RpcMgmtInqServerPrincNameW"}

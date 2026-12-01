@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":798740,"/size":40,"@id":"??_GLRPC_CLIENT_IO@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798756,"/size":40,"@id":"??_GLRPC_CLIENT_IO@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":319848,"/size":144,"@id":"?AlpcAllocateSectionAndView@LRPC_CASSOCIATION@@QEAAJ_KPEAPEAX1PEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":172444,"/size":179,"@id":"?BaseClone@BINDING_HANDLE@@QEAAJPEAV1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":347520,"/size":256,"@id":"?BindingFree@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ"}

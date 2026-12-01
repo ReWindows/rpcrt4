@@ -1,4 +1,4 @@
-{"/rva":834000,"/size":301,"/vaddr":6443284944,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":834016,"/size":301,"/vaddr":6443284960,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":713464,"/size":200,"/vaddr":6443164408,"@id":"?AbortQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
 {"/rva":377056,"/size":64,"/vaddr":6442828000,"@id":"?AssociationReady@LRPC_BINDING_HANDLE@@EEAAXXZ"}
 {"/rva":78544,"/size":0,"/vaddr":6442529488,"@id":"?CO_AddressThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
@@ -12,12 +12,12 @@
 {"/rva":931648,"/size":0,"/vaddr":6443382592,"@id":"?Ndr64EmbeddedFreeRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
 {"/rva":255456,"/size":0,"/vaddr":6442706400,"@id":"?Ndr64EmbeddedPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":432112,"/size":0,"/vaddr":6442883056,"@id":"?Ndr64pNoopFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":835696,"/size":112,"/vaddr":6443286640,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":835712,"/size":112,"/vaddr":6443286656,"@id":"?NdrConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":430816,"/size":16,"/vaddr":6442881760,"@id":"?PrepareBindingHandle@SVR_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
 {"/rva":768608,"/size":32,"/vaddr":6443219552,"@id":"?ReplyWithLargeData@LRPC_SCALLBACK@@UEAAJI@Z"}
 {"/rva":429712,"/size":0,"/vaddr":6442880656,"@id":"?SendReceive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":750688,"/size":272,"/vaddr":6443201632,"@id":"?SqmCallRecv@@YAXHKHK@Z"}
-{"/rva":890068,"/size":188,"/vaddr":6443341012,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
+{"/rva":890084,"/size":188,"/vaddr":6443341028,"@id":"?ValidatePContextList@@YAJPEAUp_cont_list_t@@KP6AJPEAXPEBU_RPC_SYNTAX_IDENTIFIER@@@Z1@Z"}
 {"/procedure_size":102,"/rva":462004,"/size":102,"/vaddr":6442912948,"@id":"HVSOCKET_BuildAddressVector"}
 {"/rva":1064366,"/size":0,"/vaddr":6443515310,"@id":"I_RpcNsBindingSetEntryName"}
 {"/rva":229264,"/size":1872,"/vaddr":6442680208,"@id":"NdrComplexStructBufferSize"}

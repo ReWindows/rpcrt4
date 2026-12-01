@@ -6,8 +6,8 @@
 {"/rva":432000,"/size":16,"/vaddr":6442882944,"@id":"?NMP_ListenAborted@@YAPEAUCO_ADDRESS@@PEAU1@@Z"}
 {"/rva":277024,"/size":0,"/vaddr":6442727968,"@id":"?Ndr64ConformantStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":287984,"/size":0,"/vaddr":6442738928,"@id":"?Ndr64EmbeddedPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":804976,"/size":96,"/vaddr":6443255920,"@id":"?Print@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXXZ"}
-{"/rva":793920,"/size":76,"/vaddr":6443244864,"@id":"?SendReceive@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":804992,"/size":96,"/vaddr":6443255936,"@id":"?Print@NDR_PFNFREE_POINTER_QUEUE_ELEMENT@@UEAAXXZ"}
+{"/rva":793936,"/size":76,"/vaddr":6443244880,"@id":"?SendReceive@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":47404,"/size":0,"/vaddr":6442498348,"@id":"?SupportedAuthInfo@OSF_CCONNECTION@@QEAAJPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@HPEAPEAVCSECURITY_CONTEXT@@PEAHPEAK@Z"}
 {"/rva":449364,"/size":92,"/vaddr":6442900308,"@id":"?UpdateAdditionalSpaceForSecurity@SECURITY_CONTEXT@@QEAAXH@Z"}
 {"/rva":750320,"/size":36,"/vaddr":6443201264,"@id":"?WipeOutAuthIdentity@@YAXPEAX@Z"}
@@ -16,10 +16,10 @@
 {"/rva":711984,"/size":128,"/vaddr":6443162928,"@id":"I_RpcBindingInqWireIdForSnego"}
 {"/procedure_size":71,"/rva":398612,"/size":71,"/vaddr":6442849556,"@id":"LRPC_ADDRESS::AlpcFreeView"}
 {"/procedure_size":641,"/rva":166884,"/size":641,"/vaddr":6442617828,"@id":"LRPC_CASSOCIATION::IoCompleted"}
-{"/rva":825056,"/size":336,"/vaddr":6443276000,"@id":"NdrMesTypeDecode"}
+{"/rva":825072,"/size":336,"/vaddr":6443276016,"@id":"NdrMesTypeDecode"}
 {"/procedure_size":57,"/rva":471355,"/size":57,"/vaddr":6442922299,"@id":"NdrMesTypeDecode3$filt$0"}
 {"/rva":343488,"/size":320,"/vaddr":6442794432,"@id":"NdrPointerFree"}
-{"/rva":807616,"/size":353,"/vaddr":6443258560,"@id":"NdrXmitOrRepAsMarshall"}
+{"/rva":807632,"/size":353,"/vaddr":6443258576,"@id":"NdrXmitOrRepAsMarshall"}
 {"/procedure_size":395,"/rva":309288,"/size":395,"/vaddr":6442760232,"@id":"NdrpComputeVariance"}
 {"/procedure_size":246,"/rva":358912,"/size":246,"/vaddr":6442809856,"@id":"NdrpRecordCustomUnmarshal"}
 {"/procedure_size":1816,"/rva":306932,"/size":1816,"/vaddr":6442757876,"@id":"NdrpUnionUnmarshall"}

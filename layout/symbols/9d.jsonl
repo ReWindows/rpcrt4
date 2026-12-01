@@ -4,8 +4,8 @@
 {"/rva":731312,"/size":152,"/vaddr":6443182256,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
 {"/rva":430224,"/size":16,"/vaddr":6442881168,"@id":"?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"}
 {"/rva":764516,"/size":172,"/vaddr":6443215460,"@id":"?HandleAckOrNackCallback@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
-{"/rva":864096,"/size":0,"/vaddr":6443315040,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
-{"/rva":889000,"/size":104,"/vaddr":6443339944,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
+{"/rva":864112,"/size":0,"/vaddr":6443315056,"@id":"?I_RpcInitHttpImports@@YAXPEAU_RUNTIME_IMPORT_TABLE@@@Z"}
+{"/rva":889016,"/size":104,"/vaddr":6443339960,"@id":"?SqmSelectiveBindingUsage@@YAXXZ"}
 {"/rva":1093264,"/size":0,"/vaddr":6443544208,"@id":"?UuidCachedValues@@3U_UUID_CACHED_VALUES_STRUCT@@A"}
 {"/procedure_size":179,"/rva":172444,"/size":179,"/vaddr":6442623388,"@id":"BINDING_HANDLE::BaseClone"}
 {"/rva":463644,"/size":0,"/vaddr":6442914588,"@id":"IsGetEndPointMapperCrossVmPipeNamespacePresent"}

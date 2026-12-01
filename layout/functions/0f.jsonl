@@ -6,8 +6,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":787388,"/size":52,"@id":"?UnLockIfDictIfNecessary@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":463968,"/size":12,"@id":"ApiSetQueryApiSetPresence"}
 {"/cfg_edges":[],"/instructions":[],"/rva":720720,"/size":64,"@id":"I_RpcFreePipeBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805360,"/size":64,"@id":"NdrInterfacePointerFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":805376,"/size":64,"@id":"NdrInterfacePointerFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315296,"/size":32,"@id":"NdrTypeUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739600,"/size":64,"@id":"RpcServerUseProtseqEpExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464275,"/size":139,"@id":"__imp_load_LookupAccountSidLocalW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814566,"/size":51,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814582,"/size":51,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$0"}

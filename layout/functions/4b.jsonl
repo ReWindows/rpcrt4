@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":65048,"/size":56,"@id":"?SwapToken@OSF_BINDING_HANDLE@@QEAAHPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":787800,"/size":260,"@id":"?SwitchToTree@?$GenericTable@VOBJECT_ENTRY@@$03$1??$DefaultCompareKeys@VRPC_UUID@@@@YAHAEBVRPC_UUID@@0@Z@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471766,"/size":52,"@id":"I_RpcServerUnsubscribeForDisconnectNotification$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844256,"/size":32,"@id":"NdrGetSimpleTypeBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844272,"/size":32,"@id":"NdrGetSimpleTypeBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90304,"/size":880,"@id":"RpcStringBindingParseW"}

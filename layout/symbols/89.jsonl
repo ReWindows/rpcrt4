@@ -5,7 +5,7 @@
 {"/rva":775088,"/size":48,"/vaddr":6443226032,"@id":"??_GLRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
 {"/rva":442416,"/size":0,"/vaddr":6442893360,"@id":"?AcceptThirdLeg@OSF_SCONNECTION@@QEAAJKPEAU_SecBufferDesc@@0@Z"}
 {"/rva":73140,"/size":0,"/vaddr":6442524084,"@id":"?ActivateCallWithConnection@OSF_CCALL@@QEAAJPEAVOSF_BINDING@@0KW4OSF_CCALL_STATE@@PEAURPC_DISPATCH_TABLE@@PEAVOSF_CCONNECTION@@PEAVCSECURITY_CONTEXT@@@Z"}
-{"/rva":860688,"/size":48,"/vaddr":6443311632,"@id":"?Allocate@NONOICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/rva":860704,"/size":48,"/vaddr":6443311648,"@id":"?Allocate@NONOICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/rva":1091456,"/size":0,"/vaddr":6443542400,"@id":"?EventArrayLength@@3KA"}
 {"/rva":428016,"/size":0,"/vaddr":6442878960,"@id":"?FreeBuffer@BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":400128,"/size":0,"/vaddr":6442851072,"@id":"?FreeEmergencyOrNormalMessage@@YAXPEAX@Z"}
@@ -13,7 +13,7 @@
 {"/rva":285728,"/size":0,"/vaddr":6442736672,"@id":"?Ndr64VaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":273408,"/size":48,"/vaddr":6442724352,"@id":"?NdrpSimpleTypeCharMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":399340,"/size":0,"/vaddr":6442850284,"@id":"?NormalizeServerSid@LRPC_BASE_BINDING_HANDLE@@IEAAJH@Z"}
-{"/rva":871488,"/size":32,"/vaddr":6443322432,"@id":"?WS_ListenAborted@@YAPEAUCO_ADDRESS@@PEAU1@@Z"}
+{"/rva":871504,"/size":32,"/vaddr":6443322448,"@id":"?WS_ListenAborted@@YAPEAUCO_ADDRESS@@PEAU1@@Z"}
 {"/rva":729780,"/size":140,"/vaddr":6443180724,"@id":"?WaitServerListen@RPC_SERVER@@QEAAJXZ"}
 {"/procedure_size":44,"/rva":387396,"/size":44,"/vaddr":6442838340,"@id":"CALL::CreateAndSetActivityId"}
 {"/procedure_size":38,"/rva":425948,"/size":38,"/vaddr":6442876892,"@id":"EnableGCOnCounter"}

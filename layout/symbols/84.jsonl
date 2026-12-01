@@ -8,13 +8,13 @@
 {"/rva":773508,"/size":92,"/vaddr":6443224452,"@id":"?ProcessConnectionClientReceiveEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":18576,"/size":272,"/vaddr":6442469520,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"}
 {"/rva":734740,"/size":493,"/vaddr":6443185684,"@id":"?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
-{"/rva":863072,"/size":140,"/vaddr":6443314016,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
+{"/rva":863088,"/size":140,"/vaddr":6443314032,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
 {"/procedure_size":144,"/rva":176408,"/size":144,"/vaddr":6442627352,"@id":"CloneEEInfoParam"}
 {"/rva":712912,"/size":32,"/vaddr":6443163856,"@id":"I_RpcDeleteMutex"}
 {"/rva":433888,"/size":64,"/vaddr":6442884832,"@id":"I_RpcInitImports"}
 {"/rva":40912,"/size":80,"/vaddr":6442491856,"@id":"InitializeEPMapperClient"}
 {"/procedure_size":51,"/rva":22680,"/size":51,"/vaddr":6442473624,"@id":"LRPC_SCONTEXT::~LRPC_SCONTEXT"}
 {"/procedure_size":1666,"/rva":246960,"/size":1666,"/vaddr":6442697904,"@id":"Ndr64pPointerLayoutUnmarshallCallback"}
-{"/rva":805072,"/size":112,"/vaddr":6443256016,"@id":"NdrConformantStructFree"}
-{"/rva":881952,"/size":384,"/vaddr":6443332896,"@id":"NdrMesSimpleTypeDecodeAll"}
+{"/rva":805088,"/size":112,"/vaddr":6443256032,"@id":"NdrConformantStructFree"}
+{"/rva":881968,"/size":384,"/vaddr":6443332912,"@id":"NdrMesSimpleTypeDecodeAll"}
 {"/rva":1094936,"/size":0,"/vaddr":6443545880,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUmwiGEUmwiGEUlyquivUznwGEUkivxlnkOlyq@rpcndr64"}

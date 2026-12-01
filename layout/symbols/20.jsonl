@@ -18,7 +18,7 @@
 {"/rva":722164,"/size":124,"/vaddr":6443173108,"@id":"?RegisterForCancels@@YAJPEAVCCALL@@@Z"}
 {"/rva":448052,"/size":0,"/vaddr":6442898996,"@id":"?SendFault@OSF_SCONNECTION@@QEAAXJHKG@Z"}
 {"/rva":749884,"/size":104,"/vaddr":6443200828,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
-{"/rva":873872,"/size":344,"/vaddr":6443324816,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
+{"/rva":873888,"/size":344,"/vaddr":6443324832,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
 {"/rva":681664,"/size":112,"/vaddr":6443132608,"@id":"I_RpcBindingInqSecurityContext"}
 {"/rva":1094064,"/size":0,"/vaddr":6443545008,"@id":"Microsoft_Windows_Networking_CorrelationHandle"}
 {"/procedure_size":412,"/rva":284704,"/size":412,"/vaddr":6442735648,"@id":"Ndr64ConformantStringMarshall"}
@@ -26,4 +26,4 @@
 {"/rva":10800,"/size":144,"/vaddr":6442461744,"@id":"NdrClientMapCommFault"}
 {"/rva":739712,"/size":80,"/vaddr":6443190656,"@id":"RpcServerUseProtseqIfA"}
 {"/rva":463728,"/size":139,"/vaddr":6442914672,"@id":"__imp_load_RemoteWinRTActivation"}
-{"/procedure_size":101,"/rva":808329,"/size":101,"/vaddr":6443259273,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/procedure_size":101,"/rva":808345,"/size":101,"/vaddr":6443259289,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

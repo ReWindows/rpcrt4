@@ -3,8 +3,8 @@
 {"/rva":407648,"/size":0,"/vaddr":6442858592,"@id":"?ActualCancelCall@LRPC_BIND_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/rva":449640,"/size":40,"/vaddr":6442900584,"@id":"?DoesAsyncCallHavePipe@@YAHPEAD@Z"}
 {"/rva":282192,"/size":0,"/vaddr":6442733136,"@id":"?Ndr64MarshallHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":880892,"/size":296,"/vaddr":6443331836,"@id":"?Ndr64pMesProcDecodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@W4SYNTAX_TYPE@@KPEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
-{"/rva":858600,"/size":144,"/vaddr":6443309544,"@id":"?NdrpVerifyPipe@@YAXPEAX@Z"}
+{"/rva":880908,"/size":296,"/vaddr":6443331852,"@id":"?Ndr64pMesProcDecodeInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@W4SYNTAX_TYPE@@KPEAU_NDR_PROC_CONTEXT@@PEAE@Z"}
+{"/rva":858616,"/size":144,"/vaddr":6443309560,"@id":"?NdrpVerifyPipe@@YAXPEAX@Z"}
 {"/rva":732920,"/size":52,"/vaddr":6443183864,"@id":"?RpcpErrorAddRecord@@YAXKJGK@Z"}
 {"/rva":443524,"/size":60,"/vaddr":6442894468,"@id":"?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
 {"/rva":76640,"/size":0,"/vaddr":6442527584,"@id":"?Unbind@OSF_BINDING_HANDLE@@UEAAXXZ"}
@@ -18,6 +18,6 @@
 {"/rva":311792,"/size":32,"/vaddr":6442762736,"@id":"NdrGetSimpleTypeMemorySize"}
 {"/rva":972144,"/size":0,"/vaddr":6443423088,"@id":"__imp_NtQuerySystemInformation"}
 {"/rva":971176,"/size":0,"/vaddr":6443422120,"@id":"__imp_wcschr"}
-{"/procedure_size":101,"/rva":803361,"/size":101,"/vaddr":6443254305,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/procedure_size":101,"/rva":803377,"/size":101,"/vaddr":6443254321,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/procedure_size":465,"/rva":915514,"/size":465,"/vaddr":6443366458,"@id":"`Ndr64StubWorker'::`1'::fin$3"}
 {"/rva":467715,"/size":12,"/vaddr":6442918659,"@id":"memcmp"}

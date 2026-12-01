@@ -7,7 +7,7 @@
 {"/rva":340816,"/size":0,"/vaddr":6442791760,"@id":"?Ndr64ConformantArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":1093752,"/size":0,"/vaddr":6443544696,"@id":"?NdrOle_CS@@3U_RTL_CRITICAL_SECTION@@A"}
 {"/rva":39488,"/size":12,"/vaddr":6442490432,"@id":"?NdrpPerformRpcInitialization@@YAJXZ"}
-{"/rva":878696,"/size":156,"/vaddr":6443329640,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
+{"/rva":878712,"/size":156,"/vaddr":6443329656,"@id":"?RestartProtocol@TransportProtocol@@AEAAXH@Z"}
 {"/procedure_size":334,"/rva":127460,"/size":334,"/vaddr":6442578404,"@id":"CLIENT_IO_PROVIDER::Register"}
 {"/procedure_size":59,"/rva":180832,"/size":59,"/vaddr":6442631776,"@id":"RpcpGetThreadPointer"}
 {"/procedure_size":147,"/rva":47248,"/size":147,"/vaddr":6442498192,"@id":"UnicodeToAnsiString"}

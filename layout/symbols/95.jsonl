@@ -1,5 +1,5 @@
 {"/rva":334112,"/size":0,"/vaddr":6442785056,"@id":"??0?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":796412,"/size":68,"/vaddr":6443247356,"@id":"??1NORMALIZATION_SID_IO@@UEAA@XZ"}
+{"/rva":796428,"/size":68,"/vaddr":6443247372,"@id":"??1NORMALIZATION_SID_IO@@UEAA@XZ"}
 {"/rva":1000424,"/size":0,"/vaddr":6443451368,"@id":"??_C@_1BK@LKCLEPIG@?$AAL?$AAo?$AAc?$AAa?$AAl?$AAA?$AAd?$AAd?$AAr?$AAe?$AAs?$AAs@"}
 {"/rva":378892,"/size":0,"/vaddr":6442829836,"@id":"?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ"}
 {"/rva":93968,"/size":0,"/vaddr":6442544912,"@id":"?DispatchToStubWithObject@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@PEAVRPC_UUID@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
@@ -16,7 +16,7 @@
 {"/rva":673424,"/size":64,"/vaddr":6443124368,"@id":"I_RpcFwThisIsTheManager"}
 {"/procedure_size":524,"/rva":317152,"/size":524,"/vaddr":6442768096,"@id":"LRPC_CCALL::FreeObject"}
 {"/procedure_size":330,"/rva":83008,"/size":330,"/vaddr":6442533952,"@id":"NMP_AbortHelper"}
-{"/rva":827728,"/size":112,"/vaddr":6443278672,"@id":"NdrServerInitializePartial"}
+{"/rva":827744,"/size":112,"/vaddr":6443278688,"@id":"NdrServerInitializePartial"}
 {"/procedure_size":221,"/rva":310144,"/size":221,"/vaddr":6442761088,"@id":"NdrpConformantArrayMemorySize"}
 {"/rva":970840,"/size":0,"/vaddr":6443421784,"@id":"__imp_CopySid"}
 {"/rva":971040,"/size":0,"/vaddr":6443421984,"@id":"api-ms-win-security-base-l1-1-0_NULL_THUNK_DATA"}

@@ -10,9 +10,9 @@
 {"/rva":760460,"/size":768,"/vaddr":6443211404,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
 {"/rva":103180,"/size":92,"/vaddr":6442554124,"@id":"?MinPacketLength@@YAIPEAUrpcconn_common@@@Z"}
 {"/rva":380160,"/size":96,"/vaddr":6442831104,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":843632,"/size":140,"/vaddr":6443294576,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
+{"/rva":843648,"/size":140,"/vaddr":6443294592,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/rva":427728,"/size":0,"/vaddr":6442878672,"@id":"?RpcpCopyUuidVector@@YAJPEAPEAU_UUID_VECTOR@@PEBU1@@Z"}
-{"/rva":876304,"/size":112,"/vaddr":6443327248,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
+{"/rva":876320,"/size":112,"/vaddr":6443327264,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
 {"/procedure_size":289,"/rva":21424,"/size":289,"/vaddr":6442472368,"@id":"LRPC_ADDRESS::CheckCompletionListUsage"}
 {"/procedure_size":226,"/rva":135972,"/size":226,"/vaddr":6442586916,"@id":"LRPC_CASSOCIATION::AllocateCall"}
 {"/procedure_size":80,"/rva":33644,"/size":80,"/vaddr":6442484588,"@id":"LrpcCreateRpcAddress"}

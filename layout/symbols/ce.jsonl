@@ -13,9 +13,9 @@
 {"/rva":429920,"/size":16,"/vaddr":6442880864,"@id":"?IsClientSender@LRPC_PIPE_SENDER@@EEAAHXZ"}
 {"/rva":431296,"/size":16,"/vaddr":6442882240,"@id":"?IsFastBindingHandle@LRPC_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":781960,"/size":212,"/vaddr":6443232904,"@id":"?IsInterfaceNegotiated@LRPC_BINDING@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"}
-{"/rva":792980,"/size":92,"/vaddr":6443243924,"@id":"?LoadHttpExtensionIfNecessary@@YAJXZ"}
+{"/rva":792984,"/size":92,"/vaddr":6443243928,"@id":"?LoadHttpExtensionIfNecessary@@YAJXZ"}
 {"/rva":435024,"/size":0,"/vaddr":6442885968,"@id":"?Ndr64ConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/rva":836960,"/size":480,"/vaddr":6443287904,"@id":"?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":836976,"/size":480,"/vaddr":6443287920,"@id":"?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":366656,"/size":0,"/vaddr":6442817600,"@id":"?NdrSystemHandleUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/rva":269264,"/size":64,"/vaddr":6442720208,"@id":"?NdrpSimpleTypeShortMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":767896,"/size":172,"/vaddr":6443218840,"@id":"?PrepareForCallbackIfNecessary@LRPC_CCALL@@AEAAJXZ"}
@@ -28,7 +28,7 @@
 {"/rva":1094344,"/size":0,"/vaddr":6443545288,"@id":"?pRpcVerifierSettings@@3PEAU_tRpcVerifierSettings@@EA"}
 {"/procedure_size":125,"/rva":321676,"/size":125,"/vaddr":6442772620,"@id":"AlpcAllocateView"}
 {"/procedure_size":1011,"/rva":36352,"/size":1011,"/vaddr":6442487296,"@id":"FindSecurityPackage"}
-{"/rva":801168,"/size":32,"/vaddr":6443252112,"@id":"I_RpcNDRCGetWireRepresentation"}
+{"/rva":801184,"/size":32,"/vaddr":6443252128,"@id":"I_RpcNDRCGetWireRepresentation"}
 {"/procedure_size":1652,"/rva":41640,"/size":1652,"/vaddr":6442492584,"@id":"InitializeRpcServer"}
 {"/procedure_size":311,"/rva":290752,"/size":311,"/vaddr":6442741696,"@id":"Ndr64SimpleStructBufferSize"}
 {"/procedure_size":108,"/rva":312736,"/size":108,"/vaddr":6442763680,"@id":"NdrpArrayDimensions"}

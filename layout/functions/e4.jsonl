@@ -8,9 +8,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":760460,"/size":768,"@id":"?LogEEInfoRecordToEtw@@YAJPEAUtagRPC_ERROR_ENUM_HANDLE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":103180,"/size":92,"@id":"?MinPacketLength@@YAIPEAUrpcconn_common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380160,"/size":96,"@id":"?Ndr64NonConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843632,"/size":140,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843648,"/size":140,"@id":"?NdrpCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":427728,"/size":151,"@id":"?RpcpCopyUuidVector@@YAJPEAPEAU_UUID_VECTOR@@PEBU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876304,"/size":112,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876320,"/size":112,"@id":"?WS_TurnOnOffKeepAlivesWorker@@YAJPEAXHHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214384,"/size":1984,"@id":"NdrComplexStructMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":51168,"/size":112,"@id":"RpcBindingToStringBindingA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":914896,"/size":66,"@id":"`Ndr64AsyncServerWorker'::`1'::filt$0"}

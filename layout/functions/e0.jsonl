@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":350736,"/size":92,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350828,"/size":108,"@id":"?NDRSContextInitializeCollection@@YAJPEAPEAVContextCollection@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":728928,"/size":156,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":879244,"/size":188,"@id":"FreeEEInfoRecord"}
+{"/cfg_edges":[],"/instructions":[],"/rva":879260,"/size":188,"@id":"FreeEEInfoRecord"}
 {"/cfg_edges":[],"/instructions":[],"/rva":325808,"/size":336,"@id":"NdrConformantStringBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":303376,"/size":80,"@id":"NdrConformantStringMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343104,"/size":32,"@id":"NdrTypeFree"}

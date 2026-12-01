@@ -12,5 +12,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":768640,"/size":192,"@id":"?ReplyWithSmallData@LRPC_CCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34404,"/size":148,"@id":"?SetEndpointAndStuff@RPC_ADDRESS@@QEAAJPEAG00IIPEAXKKPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8080,"/size":1008,"@id":"NdrAsyncServerCall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843040,"/size":288,"@id":"NdrConvert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843056,"/size":288,"@id":"NdrConvert"}
 {"/cfg_edges":[],"/instructions":[],"/rva":232288,"/size":704,"@id":"NdrMesTypeAlignSize2"}

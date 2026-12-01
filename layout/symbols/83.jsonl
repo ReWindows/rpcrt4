@@ -13,7 +13,7 @@
 {"/rva":1093720,"/size":0,"/vaddr":6443544664,"@id":"?gAddressChangeFn@@3P6AXPEAX@ZEA"}
 {"/procedure_size":154,"/rva":347920,"/size":154,"/vaddr":6442798864,"@id":"LRPC_FAST_CCALL::PrepareCallForCaching"}
 {"/procedure_size":57,"/rva":470288,"/size":57,"/vaddr":6442921232,"@id":"NdrMesTypeDecode2$filt$0"}
-{"/rva":820048,"/size":96,"/vaddr":6443270992,"@id":"NdrProxyGetBuffer"}
+{"/rva":820064,"/size":96,"/vaddr":6443271008,"@id":"NdrProxyGetBuffer"}
 {"/rva":381040,"/size":16,"/vaddr":6442831984,"@id":"NdrpClientExceptionHandling"}
 {"/procedure_size":192,"/rva":405792,"/size":192,"/vaddr":6442856736,"@id":"RPCP_INTERFACE_GROUP::PerformIdleChangeNotification"}
 {"/rva":999480,"/size":0,"/vaddr":6443450424,"@id":"RPC_EVENTLOG_NDR_ALLOCATE_LEAK_FAILURE"}
@@ -25,4 +25,4 @@
 {"/rva":971000,"/size":0,"/vaddr":6443421944,"@id":"__imp_GetSidIdentifierAuthority"}
 {"/rva":972320,"/size":0,"/vaddr":6443423264,"@id":"__imp_RtlInitAnsiString"}
 {"/procedure_size":52,"/rva":471642,"/size":52,"/vaddr":6442922586,"@id":"`NDRSRundownContextHandle'::`1'::filt$0"}
-{"/procedure_size":46,"/rva":881603,"/size":46,"/vaddr":6443332547,"@id":"`NdrMesProcDecode3'::`1'::fin$0"}
+{"/procedure_size":46,"/rva":881619,"/size":46,"/vaddr":6443332563,"@id":"`NdrMesProcDecode3'::`1'::fin$0"}

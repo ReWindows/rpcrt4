@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":309288,"/size":395,"@id":"?NdrpComputeVariance@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":667824,"/size":148,"@id":"?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":670372,"/size":164,"@id":"?RecordSuccessfulPipeSend@LRPC_SCALL@@AEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":888684,"/size":172,"@id":"?SetSelectiveBindingBuffer@@YAKKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":888700,"/size":172,"@id":"?SetSelectiveBindingBuffer@@YAKKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":233680,"/size":1744,"@id":"NdrpClientUnMarshal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379920,"/size":64,"@id":"NdrpProxyGetBuffer"}

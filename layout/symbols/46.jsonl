@@ -2,7 +2,7 @@
 {"/rva":1094792,"/size":0,"/vaddr":6443545736,"@id":"?DefaultSecurityDLLRead@@3HA"}
 {"/rva":80032,"/size":0,"/vaddr":6442530976,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":663376,"/size":1136,"/vaddr":6443114320,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
-{"/rva":789972,"/size":1128,"/vaddr":6443240916,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
+{"/rva":789972,"/size":1132,"/vaddr":6443240916,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
 {"/rva":402544,"/size":76,"/vaddr":6442853488,"@id":"?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":10000,"/size":0,"/vaddr":6442460944,"@id":"?NdrpCompleteAsyncServerCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
 {"/rva":428416,"/size":16,"/vaddr":6442879360,"@id":"?ProcessSendComplete@REFERENCED_OBJECT@@UEAAXJPEAE@Z"}

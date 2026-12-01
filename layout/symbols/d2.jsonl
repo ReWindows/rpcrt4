@@ -13,7 +13,7 @@
 {"/procedure_size":119,"/rva":82048,"/size":119,"/vaddr":6442532992,"@id":"LRPC_BASE_CCALL::SetAsyncHandle"}
 {"/procedure_size":173,"/rva":26512,"/size":173,"/vaddr":6442477456,"@id":"NMP_ConnectionQueryClientAddress"}
 {"/procedure_size":344,"/rva":341136,"/size":344,"/vaddr":6442792080,"@id":"Ndr64ConformantStringMemorySize"}
-{"/rva":810592,"/size":176,"/vaddr":6443261536,"@id":"NdrInterfacePointerBufferSize"}
+{"/rva":810608,"/size":176,"/vaddr":6443261552,"@id":"NdrInterfacePointerBufferSize"}
 {"/rva":676416,"/size":96,"/vaddr":6443127360,"@id":"RpcServerInqDefaultPrincNameA"}
 {"/rva":970112,"/size":0,"/vaddr":6443421056,"@id":"__imp_CreateNamedPipeW"}
 {"/rva":972096,"/size":0,"/vaddr":6443423040,"@id":"__imp_NtSetInformationFile"}

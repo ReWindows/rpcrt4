@@ -2,7 +2,7 @@
 {"/rva":967744,"/size":0,"/vaddr":6443418688,"@id":"??_7NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":775088,"/size":0,"/vaddr":6443226032,"@id":"??_ELRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
 {"/rva":100832,"/size":0,"/vaddr":6442551776,"@id":"?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z"}
-{"/rva":793296,"/size":80,"/vaddr":6443244240,"@id":"?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"}
+{"/rva":793312,"/size":80,"/vaddr":6443244256,"@id":"?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"}
 {"/rva":390960,"/size":96,"/vaddr":6442841904,"@id":"?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z"}
 {"/rva":123504,"/size":0,"/vaddr":6442574448,"@id":"?DuplicateString@@YAPEAGPEBG@Z"}
 {"/rva":431984,"/size":0,"/vaddr":6442882928,"@id":"?NMP_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}

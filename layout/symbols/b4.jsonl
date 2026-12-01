@@ -4,13 +4,13 @@
 {"/rva":428016,"/size":0,"/vaddr":6442878960,"@id":"?FreeBuffer@LRPC_FAST_BIND_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":694088,"/size":440,"/vaddr":6443145032,"@id":"?GetCoalescedBuffer@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":430752,"/size":16,"/vaddr":6442881696,"@id":"?GetEndpointUnsafe@SVR_BINDING_HANDLE@@UEAAPEAGXZ"}
-{"/rva":884448,"/size":48,"/vaddr":6443335392,"@id":"?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"}
+{"/rva":884464,"/size":48,"/vaddr":6443335408,"@id":"?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/rva":367864,"/size":184,"/vaddr":6442818808,"@id":"?Ndr64ContextHandleInitialize@@YAPEAU_NDR_SCONTEXT@@PEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":152064,"/size":2784,"/vaddr":6442603008,"@id":"?ProcessIO@LRPC_ADDRESS@@QEAAXPEAX@Z"}
 {"/rva":317684,"/size":0,"/vaddr":6442768628,"@id":"?ReplyWithLargeData@LRPC_SCALL@@QEAAJXZ"}
-{"/rva":801040,"/size":96,"/vaddr":6443251984,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
+{"/rva":801056,"/size":96,"/vaddr":6443252000,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
 {"/rva":429776,"/size":16,"/vaddr":6442880720,"@id":"?TestCancel@CALL@@UEAAIXZ"}
-{"/rva":871576,"/size":2136,"/vaddr":6443322520,"@id":"?WS_OpenEx@@YAJPEAVWS_CLIENT_CONNECTION@@PEATWS_SOCKADDR@@IIIKHK@Z"}
+{"/rva":871592,"/size":2136,"/vaddr":6443322536,"@id":"?WS_OpenEx@@YAJPEAVWS_CLIENT_CONNECTION@@PEATWS_SOCKADDR@@IIIKHK@Z"}
 {"/procedure_size":392,"/rva":372452,"/size":392,"/vaddr":6442823396,"@id":"LRPC_SCAUSAL_FLOW::DispatchQueuedCalls"}
 {"/procedure_size":255,"/rva":341488,"/size":255,"/vaddr":6442792432,"@id":"Ndr64pPointerLayoutMemorySize"}
 {"/procedure_size":462,"/rva":82540,"/size":462,"/vaddr":6442533484,"@id":"NotificationSubscriptionInformation::TestAndAddNotification"}
