@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":188428,"/size":156,"@id":"??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":136896,"/size":226,"@id":"?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33440,"/size":171,"@id":"?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735168,"/size":120,"@id":"?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735392,"/size":120,"@id":"?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":89488,"/size":32,"@id":"?LrpcCAssociationConnectIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":845264,"/size":96,"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":845488,"/size":96,"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142296,"/size":290,"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":113784,"/size":121,"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"}
