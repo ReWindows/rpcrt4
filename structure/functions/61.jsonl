@@ -7,4 +7,3 @@
 {"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z","symbol_ids":["?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"]}
 {"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
 {"@id":"I_RpcBindingInqTransportType","symbol_ids":["I_RpcBindingInqTransportType"]}
-{"@id":"I_RpcClearMutex","symbol_ids":["I_RpcClearMutex"]}
