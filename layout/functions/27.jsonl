@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":407840,"/size":152,"@id":"?CreateOsfBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":24592,"/size":379,"@id":"?Ndr64EmbeddedPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406816,"/size":16,"@id":"?SafeAllocFreeProc@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692568,"/size":108,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692600,"/size":108,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":213480,"/size":32,"@id":"?UnregisterForCancels@THREAD@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":419728,"/size":160,"@id":"RpcServerUseProtseqW"}
 {"/cfg_edges":[],"/instructions":[],"/rva":246712,"/size":440,"@id":"RpcpGenerateEpmGroupRegistrationId"}

@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":220976,"/size":56,"@id":"??_EOSF_ASSOCIATION@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":742236,"/size":708,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709568,"/size":656,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":742284,"/size":708,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709616,"/size":656,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":260688,"/size":32,"@id":"?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":424980,"/size":76,"@id":"?FindInterfaceManager@RPC_INTERFACE@@QEAAPEAVRPC_INTERFACE_MANAGER@@PEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":411104,"/size":127,"@id":"?HandleConnectionClose@LRPC_CASSOCIATION@@AEAAXKH@Z"}
@@ -10,8 +10,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":4480,"/size":33,"@id":"?NdrpValidateAsyncHandle@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":169232,"/size":160,"@id":"I_RpcAsyncSetHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":183648,"/size":308,"@id":"I_RpcNegotiateTransferSyntax"}
-{"/cfg_edges":[],"/instructions":[],"/rva":823040,"/size":112,"@id":"NdrDllUnregisterProxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823088,"/size":112,"@id":"NdrDllUnregisterProxy"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409312,"/size":128,"@id":"NdrMapCommAndFaultStatus"}
-{"/cfg_edges":[],"/instructions":[],"/rva":815040,"/size":32,"@id":"NdrPartialIgnoreClientBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815088,"/size":32,"@id":"NdrPartialIgnoreClientBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":257968,"/size":48,"@id":"NdrTypeMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":480832,"/size":12,"@id":"__chkstk"}
