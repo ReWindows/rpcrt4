@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 62 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 63 member(s).
 class LRPC_BASE_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -140,6 +140,9 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeAlpcSectionAndView@LRPC_BASE_CCALL@@IEAAXH@Z
     void FreeAlpcSectionAndView(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FreeAlpcView@LRPC_BASE_CCALL@@IEAAXXZ
+    void FreeAlpcView();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreePipeChunk@LRPC_BASE_CCALL@@IEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KH@Z
     void FreePipeChunk(_LRPC_REQUEST_MESSAGE *, void *, void *, unsigned long, int);
