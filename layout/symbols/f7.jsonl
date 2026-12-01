@@ -1,10 +1,10 @@
 {"/rva":309648,"/size":32,"/vaddr":6442760592,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
-{"/rva":805504,"/size":0,"/vaddr":6443256448,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
-{"/rva":378896,"/size":32,"/vaddr":6442829840,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
-{"/rva":410812,"/size":0,"/vaddr":6442861756,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":805424,"/size":0,"/vaddr":6443256368,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/rva":378880,"/size":32,"/vaddr":6442829824,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
+{"/rva":410796,"/size":0,"/vaddr":6442861740,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1056624,"/size":0,"/vaddr":6443507568,"@id":"?pNdrOleExportForwardTable@@3PEBU_NDR_FWD_ROUTINES@@EB"}
-{"/procedure_size":243,"/rva":348064,"/size":243,"/vaddr":6442799008,"@id":"EP_LOOKUP_DATA::LookupNotifyRoutine"}
-{"/rva":622416,"/size":16,"/vaddr":6443073360,"@id":"I_RpcNsBindingSetEntryNameA"}
+{"/procedure_size":243,"/rva":348048,"/size":243,"/vaddr":6442798992,"@id":"EP_LOOKUP_DATA::LookupNotifyRoutine"}
+{"/rva":622336,"/size":16,"/vaddr":6443073280,"@id":"I_RpcNsBindingSetEntryNameA"}
 {"/rva":300880,"/size":160,"/vaddr":6442751824,"@id":"MesDecodeIncrementalHandleCreate"}
 {"/procedure_size":210,"/rva":264704,"/size":210,"/vaddr":6442715648,"@id":"NdrConformantArrayComputeConformanceSetup"}
 {"/procedure_size":67,"/rva":282644,"/size":67,"/vaddr":6442733588,"@id":"NdrExprComputeExpr"}
@@ -13,7 +13,7 @@
 {"/rva":123376,"/size":192,"/vaddr":6442574320,"@id":"RpcBindingInqAuthClientExW"}
 {"/rva":299760,"/size":144,"/vaddr":6442750704,"@id":"RpcBindingInqObject"}
 {"/rva":43296,"/size":140,"/vaddr":6442494240,"@id":"RpcBindingToStringBindingW"}
-{"/procedure_size":85,"/rva":397528,"/size":85,"/vaddr":6442848472,"@id":"SSECURITY_CONTEXT::RemoveReference"}
+{"/procedure_size":85,"/rva":397512,"/size":85,"/vaddr":6442848456,"@id":"SSECURITY_CONTEXT::RemoveReference"}
 {"/rva":934120,"/size":0,"/vaddr":6443385064,"@id":"__imp_GetLengthSid"}
 {"/rva":935416,"/size":0,"/vaddr":6443386360,"@id":"__imp_RtlSetDaclSecurityDescriptor"}
 {"/rva":1110320,"/size":0,"/vaddr":6443561264,"@id":"__imp_WSAGetLastError"}
