@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":653384,"/size":128,"@id":"??1RPC_ADDRESS@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531548,"/size":296,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":269556,"/size":316,"@id":"?GarbageCollectionNeeded@@YAHHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683144,"/size":44,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838960,"/size":568,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482208,"/size":576,"@id":"?NdrpClientMiniComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355380,"/size":76,"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":628164,"/size":92,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":627156,"/size":92,"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":304340,"/size":348,"@id":"?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":158984,"/size":80,"@id":"?RpcpAsyncSetRuntimeInfo@@YAXPEAU_RPC_ASYNC_STATE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518800,"/size":784,"@id":"NdrUserMarshalBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418864,"/size":320,"@id":"RpcGetAuthorizationContextForClient"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808720,"/size":124,"@id":"RpcSsContextLockShared"}
+{"/cfg_edges":[],"/instructions":[],"/rva":898996,"/size":214,"@id":"`Ndr64AsyncServerWorker'::`1'::fin$2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899280,"/size":75,"@id":"`Ndr64StubWorker'::`1'::filt$0"}

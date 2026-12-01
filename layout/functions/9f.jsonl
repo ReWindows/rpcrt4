@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":217152,"/size":2368,"@id":"?DispatchToStubWorker@RPC_INTERFACE@@AEAAJPEAU_RPC_MESSAGE@@IHPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":754604,"/size":140,"@id":"?GetBufferDo@OSF_SCALL@@QEAAJPEAPEAXIHIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":561024,"/size":16,"@id":"?InqTransportType@LRPC_SCALL@@UEAAXPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721228,"/size":84,"@id":"?LoadFirewallExtensionInternal@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":671836,"/size":104,"@id":"?LogRpcHttpEvent@@YAX_J00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":346416,"/size":512,"@id":"?NdrpEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575096,"/size":572,"@id":"?RegisterAuthInfoHelper@RPC_SERVER@@QEAAJPEAGKP6AXPEAX0KPEAPEAXPEAJ@Z1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":321296,"/size":60,"@id":"?ResetLookupData@EP_LOOKUP_DATA@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":90048,"/size":108,"@id":"NdrDllRegisterProxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":432176,"/size":112,"@id":"RpcMgmtEpEltInqNextW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412224,"/size":120,"@id":"RpcSsContextLockExclusive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869007,"/size":22,"@id":"RpcpReportFatalError$filt$0"}

@@ -1,0 +1,14 @@
+{"@id":"?DereferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","symbol_ids":["?DereferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"]}
+{"@id":"?Dispatch@NDR_POINTER_QUEUE@@QEAAXXZ","symbol_ids":["?Dispatch@NDR_POINTER_QUEUE@@QEAAXXZ"]}
+{"@id":"?EnumerateAndCallEachAddress@RPC_SERVER@@QEAAJW4AddressCallbackType@1@PEAX@Z","symbol_ids":["?EnumerateAndCallEachAddress@RPC_SERVER@@QEAAJW4AddressCallbackType@1@PEAX@Z"]}
+{"@id":"?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z","symbol_ids":["?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"]}
+{"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z","symbol_ids":["?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"]}
+{"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z","symbol_ids":["?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"]}
+{"@id":"?SetExtendedError@@YAXJ@Z","symbol_ids":["?SetExtendedError@@YAXJ@Z"]}
+{"@id":"LookUpTableFlushPartial","symbol_ids":["LookUpTableFlushPartial"]}
+{"@id":"NdrXmitOrRepAsBufferSize$fin$0","symbol_ids":["NdrXmitOrRepAsBufferSize$fin$0"]}
+{"@id":"NdrpAsyncClientExceptionHandling","symbol_ids":["NdrpAsyncClientExceptionHandling"]}
+{"@id":"RpcImpersonateClient2","symbol_ids":["RpcImpersonateClient2"]}
+{"@id":"RpcMgmtEpEltInqNextA$filt$0","symbol_ids":["RpcMgmtEpEltInqNextA$filt$0"]}
+{"@id":"RpcMgmtStopServerListening","symbol_ids":["RpcMgmtStopServerListening"]}
+{"@id":"RpcStringBindingComposeA","symbol_ids":["RpcStringBindingComposeA"]}

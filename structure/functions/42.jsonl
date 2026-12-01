@@ -1,0 +1,4 @@
+{"@id":"?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ","symbol_ids":["?GetCallStatus@LRPC_BASE_CCALL@@UEAAJXZ"]}
+{"@id":"?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z","symbol_ids":["?NdrpCheckMIDLRobust@@YAKPEBU_MIDL_SERVER_INFO_@@KH@Z"]}
+{"@id":"?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z","symbol_ids":["?SetCookieAuth@RPC_HTTP_RDR_DATA@@QEAAJPEBU_RPC_C_OPT_COOKIE_AUTH_DESCRIPTOR@@@Z"]}
+{"@id":"?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ","symbol_ids":["?SetMaximumLengths@SECURITY_CONTEXT@@QEAAJXZ"]}

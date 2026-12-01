@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":123564,"/size":156,"@id":"??1OSF_SCALL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":452656,"/size":1508,"@id":"?BaseBind@LRPC_BIND_CCALL@@QEAAJHKH_KHPEAVLRPC_BINDING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":150624,"/size":64,"@id":"?CO_Recv@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708000,"/size":32,"@id":"?InitRpcTLS@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161872,"/size":44,"@id":"?NDRSRundownContextHandle@@YAXPEAVServerContextHandle@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":530816,"/size":192,"@id":"?Ndr64pRangeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686012,"/size":92,"@id":"?ReleaseCausalOrder@OSF_CCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":706028,"/size":40,"@id":"?RemoveInterface@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":263040,"/size":2240,"@id":"?SetAuthInformation@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526300,"/size":164,"@id":"?ShiftRecordBy@LRPC_SCROLLING_RECORD@@IEAAHKH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":632752,"/size":128,"@id":"?TransAsyncReceive@OSF_SCONNECTION@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":818672,"/size":112,"@id":"NdrStubInitializeMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712066,"/size":18,"@id":"__imp_load_SspiGetComputerNameForSPN"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873674,"/size":71,"@id":"`NdrReadPipeElements'::`1'::filt$0"}

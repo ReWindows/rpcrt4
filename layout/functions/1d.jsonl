@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":642576,"/size":48,"@id":"??_GRPC_THREAD_POOL_TIMER@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":749744,"/size":284,"@id":"?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":212100,"/size":300,"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855812,"/size":52,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":624640,"/size":256,"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161236,"/size":96,"@id":"McTemplateU0q_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":869040,"/size":63,"@id":"NdrStubCall2$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711750,"/size":26,"@id":"__C_specific_handler"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712210,"/size":18,"@id":"__imp_load_SspiFreeAuthIdentity"}

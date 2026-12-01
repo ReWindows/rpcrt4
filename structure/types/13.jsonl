@@ -1,0 +1,1 @@
+{"@id":"LRPC_BINDING_HANDLE","confidence":"certain","evidence_symbol":"?LrpcCreateBindingHandle@@YAJPEAPEAVBINDING_HANDLE@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_BINDING_HANDLE","size":640,"source":"pe-allocation-vftable-dataflow"}

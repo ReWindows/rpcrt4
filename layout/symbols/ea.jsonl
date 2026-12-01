@@ -1,0 +1,14 @@
+{"/rva":697452,"/size":44,"/vaddr":6443148396,"@id":"??1LRPC_PIPE_ERROR_INFO@@QEAA@XZ"}
+{"/rva":970432,"/size":0,"/vaddr":6443421376,"@id":"??_C@_0CO@FFNGBNK@System?2CurrentControlSet?2Servic@"}
+{"/rva":975600,"/size":0,"/vaddr":6443426544,"@id":"??_C@_0GE@LEHDHBFA@Possible?5security?5threat?3?5Clien@"}
+{"/rva":685168,"/size":44,"/vaddr":6443136112,"@id":"?COMMON_ResubmitListenCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
+{"/rva":853436,"/size":84,"/vaddr":6443304380,"@id":"?MirrorProtocolState@TransportProtocol@@AEAAXH@Z"}
+{"/rva":337224,"/size":168,"/vaddr":6442788168,"@id":"?NormalizeAccountSid@@YAJPEAXPEAPEAXPEAH@Z"}
+{"/rva":743296,"/size":184,"/vaddr":6443194240,"@id":"?OsfEpResolve@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":1069720,"/size":0,"/vaddr":6443520664,"@id":"?SyncPipeCallsReceived@@3KA"}
+{"/rva":1070256,"/size":0,"/vaddr":6443521200,"@id":"?g_SBSqmOptInKeyRead@@3HA"}
+{"/rva":1069704,"/size":0,"/vaddr":6443520648,"@id":"?g_SqmEnabled@@3HA"}
+{"/rva":59376,"/size":464,"/vaddr":6442510320,"@id":"NdrComplexArrayBufferSize"}
+{"/rva":22096,"/size":352,"/vaddr":6442473040,"@id":"NdrConformantArrayUnmarshall"}
+{"/rva":955968,"/size":0,"/vaddr":6443406912,"@id":"__imp_EtwEventRegister"}
+{"/rva":712583,"/size":18,"/vaddr":6443163527,"@id":"__imp_load_listen"}

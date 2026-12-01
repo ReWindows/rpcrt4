@@ -1,0 +1,16 @@
+{"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U3@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBX1IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteAgg@@YAJ011I2@ZPEBX@@SAJPEBU_tlgProvider_t@@PEBX1AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@4442@Z","symbol_ids":["??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapSz@G@@U3@U3@U3@U1@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBX1IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteAgg@@YAJ011I2@ZPEBX@@SAJPEBU_tlgProvider_t@@PEBX1AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapSz@G@@4442@Z"]}
+{"@id":"??0LRPC_BINDING_HANDLE@@QEAA@PEAJ@Z","symbol_ids":["??0LRPC_BINDING_HANDLE@@QEAA@PEAJ@Z"]}
+{"@id":"??1SSECURITY_CONTEXT@@IEAA@XZ","symbol_ids":["??1SSECURITY_CONTEXT@@IEAA@XZ"]}
+{"@id":"??_GRPC_TOKEN@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_TOKEN@@QEAAPEAXI@Z"]}
+{"@id":"?FreeClientView@LRPC_SCALL@@QEAAXXZ","symbol_ids":["?FreeClientView@LRPC_SCALL@@QEAAXXZ"]}
+{"@id":"?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}
+{"@id":"?Ndr64UserMarshallPointeeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64UserMarshallPointeeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?Ndr64pDcomClientExceptionHandling@@YAXPEAU_MIDL_STUB_MESSAGE@@KJPEAT_CLIENT_CALL_RETURN@@@Z","symbol_ids":["?Ndr64pDcomClientExceptionHandling@@YAXPEAU_MIDL_STUB_MESSAGE@@KJPEAT_CLIENT_CALL_RETURN@@@Z"]}
+{"@id":"?PerformIdleChangeNotification@RPCP_INTERFACE_GROUP@@QEAAXXZ","symbol_ids":["?PerformIdleChangeNotification@RPCP_INTERFACE_GROUP@@QEAAXXZ"]}
+{"@id":"?RpcpStrictAlpcToRpcStatus@@YAJJ@Z","symbol_ids":["?RpcpStrictAlpcToRpcStatus@@YAJJ@Z"]}
+{"@id":"Feature_RPCNTLM_AutoRedirect__private_IsEnabledFallback","symbol_ids":["Feature_RPCNTLM_AutoRedirect__private_IsEnabledFallback"]}
+{"@id":"I_RpcSendReceive","symbol_ids":["I_RpcSendReceive"]}
+{"@id":"NdrMesSimpleTypeEncode","symbol_ids":["NdrMesSimpleTypeEncode"]}
+{"@id":"NdrMesTypeAlignSize","symbol_ids":["NdrMesTypeAlignSize"]}
+{"@id":"memcpy","symbol_ids":["memcpy"]}
+{"@id":"wil_details_FeatureReporting_IncrementUsageInCache","symbol_ids":["wil_details_FeatureReporting_IncrementUsageInCache"]}

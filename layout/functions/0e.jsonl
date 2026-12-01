@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":573608,"/size":164,"@id":"??0LRPC_CAUSAL_FLOW@@QEAA@PEAVLRPC_BINDING_HANDLE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":476296,"/size":68,"@id":"??1LRPC_SCAUSAL_FLOW@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846860,"/size":244,"@id":"?HVSOCKET_ResolveServerEndpoint@@YAJPEAGPEATWS_SOCKADDR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678180,"/size":120,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":521248,"/size":48,"@id":"?IsBufferInCompletionList@LRPC_ADDRESS@@QEAAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614176,"/size":48,"@id":"?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":434160,"/size":200,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":789044,"/size":88,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721824,"/size":112,"@id":"I_RpcBindingIsServerLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760040,"/size":556,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqbr13b4j_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":897008,"/size":576,"@id":"Ndr64pClientFinally"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493600,"/size":48,"@id":"NdrConformantVaryingArrayMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412800,"/size":1748,"@id":"NdrpServerUnMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695976,"/size":51,"@id":"RunningHash"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873828,"/size":71,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}

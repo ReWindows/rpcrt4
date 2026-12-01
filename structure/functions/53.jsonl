@@ -1,0 +1,13 @@
+{"@id":"??0SECURITY_CREDENTIALS@@QEAA@XZ","symbol_ids":["??0SECURITY_CREDENTIALS@@QEAA@XZ"]}
+{"@id":"??1LRPC_BIND_CCALL@@UEAA@XZ","symbol_ids":["??1LRPC_BIND_CCALL@@UEAA@XZ"]}
+{"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_SERVER@@QEAAPEAXI@Z"]}
+{"@id":"?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHH@Z","symbol_ids":["?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHH@Z"]}
+{"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z","symbol_ids":["?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"]}
+{"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z","symbol_ids":["?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"]}
+{"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z","symbol_ids":["?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"]}
+{"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z","symbol_ids":["?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"]}
+{"@id":"?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ"]}
+{"@id":"?UpdateMaxFragLength@OSF_CCALL@@AEAAXK@Z","symbol_ids":["?UpdateMaxFragLength@OSF_CCALL@@AEAAXK@Z"]}
+{"@id":"?WS_Initialize_Internal@@YAJPEAVWS_CLIENT_CONNECTION@@@Z","symbol_ids":["?WS_Initialize_Internal@@YAJPEAVWS_CLIENT_CONNECTION@@@Z"]}
+{"@id":"RpcBindingCreateA","symbol_ids":["RpcBindingCreateA"]}

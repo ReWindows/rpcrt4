@@ -1,0 +1,16 @@
+{"/rva":520048,"/size":32,"/vaddr":6442970992,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
+{"/rva":837648,"/size":0,"/vaddr":6443288592,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/rva":755968,"/size":32,"/vaddr":6443206912,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
+{"/rva":531844,"/size":92,"/vaddr":6442982788,"@id":"?RpcpSetThreadContext@@YAXPEAX@Z"}
+{"/rva":759476,"/size":44,"/vaddr":6443210420,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":1069080,"/size":0,"/vaddr":6443520024,"@id":"?pNdrOleExportForwardTable@@3PEBU_NDR_FWD_ROUTINES@@EB"}
+{"/rva":717152,"/size":0,"/vaddr":6443168096,"@id":"I_RpcNsBindingSetEntryNameA"}
+{"/rva":480016,"/size":256,"/vaddr":6442930960,"@id":"MesDecodeIncrementalHandleCreate"}
+{"/rva":513936,"/size":176,"/vaddr":6442964880,"@id":"NdrSimpleStructMemorySize"}
+{"/rva":613104,"/size":192,"/vaddr":6443064048,"@id":"RpcBindingInqAuthClientExW"}
+{"/rva":257472,"/size":144,"/vaddr":6442708416,"@id":"RpcBindingInqObject"}
+{"/rva":415840,"/size":128,"/vaddr":6442866784,"@id":"RpcBindingToStringBindingW"}
+{"/rva":954920,"/size":0,"/vaddr":6443405864,"@id":"__imp_GetLengthSid"}
+{"/rva":955400,"/size":0,"/vaddr":6443406344,"@id":"__imp_RtlSetDaclSecurityDescriptor"}
+{"/rva":1114464,"/size":0,"/vaddr":6443565408,"@id":"__imp_WSAGetLastError"}
+{"/procedure_size":57,"/rva":899216,"/size":57,"/vaddr":6443350160,"@id":"`Ndr64pCompleteAsyncServerCall'::`1'::filt$0"}

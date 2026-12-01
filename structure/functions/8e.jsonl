@@ -1,0 +1,6 @@
+{"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z","symbol_ids":["?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"]}
+{"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ","symbol_ids":["?RevertToSelf@LRPC_SCALL@@UEAAJXZ"]}
+{"@id":"NdrFreeBuffer","symbol_ids":["NdrFreeBuffer"]}
+{"@id":"RpcMgmtWaitServerListen","symbol_ids":["RpcMgmtWaitServerListen"]}
+{"@id":"__imp_load_ntohs","symbol_ids":["__imp_load_ntohs"]}
+{"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0","symbol_ids":["`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"]}

@@ -1,0 +1,7 @@
+{"@id":"?IdlePeriodInSeconds@RPCP_INTERFACE_GROUP@@QEAAKXZ","symbol_ids":["?IdlePeriodInSeconds@RPCP_INTERFACE_GROUP@@QEAAKXZ"]}
+{"@id":"?ProcessComplexTReceive@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z","symbol_ids":["?ProcessComplexTReceive@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"]}
+{"@id":"?RemoveReference@HashedSecurityCacheEntry@@QEAAXXZ","symbol_ids":["?RemoveReference@HashedSecurityCacheEntry@@QEAAXXZ"]}
+{"@id":"?TransAsyncReceive@OSF_CCONNECTION@@QEAAJXZ","symbol_ids":["?TransAsyncReceive@OSF_CCONNECTION@@QEAAJXZ"]}
+{"@id":"NDRCContextBinding","symbol_ids":["NDRCContextBinding"]}
+{"@id":"Ndr64pClientUnMarshal$fin$0","symbol_ids":["Ndr64pClientUnMarshal$fin$0"]}
+{"@id":"RpcMgmtSetServerStackSize","symbol_ids":["RpcMgmtSetServerStackSize"]}

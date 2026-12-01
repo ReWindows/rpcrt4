@@ -1,0 +1,16 @@
+{"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z","symbol_ids":["??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"]}
+{"@id":"?AbortCall@LRPC_CCALL@@UEAAXJ@Z","symbol_ids":["?AbortCall@LRPC_CCALL@@UEAAXJ@Z"]}
+{"@id":"?BaseUnbind@LRPC_BASE_BINDING_HANDLE@@QEAAXHPEAPEAVLRPC_CASSOCIATION@@@Z","symbol_ids":["?BaseUnbind@LRPC_BASE_BINDING_HANDLE@@QEAAXHPEAPEAVLRPC_CASSOCIATION@@@Z"]}
+{"@id":"?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z","symbol_ids":["?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"]}
+{"@id":"?CleanupCall@OSF_SCALL@@QEAAXXZ","symbol_ids":["?CleanupCall@OSF_SCALL@@QEAAXXZ"]}
+{"@id":"?DoSendReceive@LRPC_BASE_CCALL@@IEAAJXZ","symbol_ids":["?DoSendReceive@LRPC_BASE_CCALL@@IEAAJXZ"]}
+{"@id":"?FindCall@OSF_SCONNECTION@@QEAAPEAVOSF_SCALL@@K@Z","symbol_ids":["?FindCall@OSF_SCONNECTION@@QEAAPEAVOSF_SCALL@@K@Z"]}
+{"@id":"?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?FwRtSyncEpAddAddresses@@YAXXZ","symbol_ids":["?FwRtSyncEpAddAddresses@@YAXXZ"]}
+{"@id":"?HVSOCKET_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@@Z","symbol_ids":["?HVSOCKET_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@@Z"]}
+{"@id":"?KillPipe@LRPC_C_IN_OUT_PIPE@@QEAAXJPEAUtagExtendedErrorInfo@@HPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z","symbol_ids":["?KillPipe@LRPC_C_IN_OUT_PIPE@@QEAAXJPEAUtagExtendedErrorInfo@@HPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"]}
+{"@id":"?SendReceiveLoop@LRPC_CALLBACK@@QEAAJHPEAU_RPC_SYNTAX_IDENTIFIER@@PEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@KHPEAVRPC_UUID@@PEAVLRPC_SBINDING@@@Z","symbol_ids":["?SendReceiveLoop@LRPC_CALLBACK@@QEAAJHPEAU_RPC_SYNTAX_IDENTIFIER@@PEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@KHPEAVRPC_UUID@@PEAVLRPC_SBINDING@@@Z"]}
+{"@id":"IUnknown_Release_Proxy","symbol_ids":["IUnknown_Release_Proxy"]}
+{"@id":"I_RpcServerCheckClientRestriction","symbol_ids":["I_RpcServerCheckClientRestriction"]}
+{"@id":"I_RpcTransIoCancelled","symbol_ids":["I_RpcTransIoCancelled"]}
+{"@id":"__imp_load_bind","symbol_ids":["__imp_load_bind"]}

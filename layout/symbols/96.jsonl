@@ -1,0 +1,16 @@
+{"/rva":406480,"/size":624,"/vaddr":6442857424,"@id":"?NDRCContextUnmarshallInternal@@YAXPEAPEAXPEAX11K@Z"}
+{"/rva":391552,"/size":400,"/vaddr":6442842496,"@id":"?Ndr64ConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/rva":795952,"/size":240,"/vaddr":6443246896,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":278656,"/size":240,"/vaddr":6442729600,"@id":"I_RpcSend"}
+{"/rva":721648,"/size":176,"/vaddr":6443172592,"@id":"I_RpcServerTurnOnOffKeepalives"}
+{"/rva":823232,"/size":192,"/vaddr":6443274176,"@id":"McTemplateU0zz_EtwEventWriteTransfer"}
+{"/rva":808576,"/size":48,"/vaddr":6443259520,"@id":"NDRSContextMarshallEx"}
+{"/procedure_size":47,"/rva":872915,"/size":47,"/vaddr":6443323859,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
+{"/rva":954496,"/size":0,"/vaddr":6443405440,"@id":"__imp_CreateThreadpool"}
+{"/rva":954640,"/size":0,"/vaddr":6443405584,"@id":"__imp_DeleteTimerQueueTimer"}
+{"/rva":954456,"/size":0,"/vaddr":6443405400,"@id":"__imp_GetComputerNameExW"}
+{"/rva":953648,"/size":0,"/vaddr":6443404592,"@id":"__imp_HeapReAlloc"}
+{"/rva":955984,"/size":0,"/vaddr":6443406928,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":956240,"/size":0,"/vaddr":6443407184,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":712192,"/size":18,"/vaddr":6443163136,"@id":"__imp_load_SspiDecryptAuthIdentity"}
+{"/procedure_size":57,"/rva":14264,"/size":57,"/vaddr":6442465208,"@id":"`Ndr64pCompleteAsyncCall'::`1'::filt$0"}

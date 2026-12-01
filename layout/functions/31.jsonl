@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":655168,"/size":116,"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":445224,"/size":108,"@id":"?AddObjectToList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":128824,"/size":652,"@id":"?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":316856,"/size":184,"@id":"?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279604,"/size":316,"@id":"?DestroyContextHandlesForGuard@@YAXPEAXH0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756000,"/size":32,"@id":"?InqSecurityContextKeyInfo@OSF_SCALL@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690272,"/size":880,"@id":"?NegotiateTransferSyntax@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780360,"/size":1784,"@id":"?SetAuthInformationInternal@BINDING_HANDLE@@AEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":761812,"/size":108,"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":674480,"/size":484,"@id":"?WS_SubmitAccept@@YAXPEAUBASE_ADDRESS@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522432,"/size":144,"@id":"I_RpcFreeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":552576,"/size":148,"@id":"NdrFixedArrayBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":899979,"/size":180,"@id":"NdrpClientCall3$fin$1"}

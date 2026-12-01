@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":678864,"/size":20,"@id":"?AsyncSend@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785660,"/size":168,"@id":"?ExtendSection@CellSection@@AEAAJPEAVCellHeap@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614736,"/size":48,"@id":"?HandleAsyncSendFailure@LRPC_CCALL@@UEAAJJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":153004,"/size":484,"@id":"?NMP_AbortHelper@@YAJPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":384736,"/size":2368,"@id":"?Ndr64CalculateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR64_EXPR_OPERATOR@@PEAPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":69700,"/size":584,"@id":"?Ndr64pEnquePointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":647944,"/size":692,"@id":"?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":161916,"/size":640,"@id":"?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864688,"/size":74,"@id":"FlushTimerCallbackUserMode"}
+{"/cfg_edges":[],"/instructions":[],"/rva":166416,"/size":592,"@id":"NDRSContextMarshall2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":78560,"/size":1312,"@id":"NdrComplexStructFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826144,"/size":268,"@id":"NdrXmitOrRepAsMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":645340,"/size":208,"@id":"NdrpDisableAllocate"}

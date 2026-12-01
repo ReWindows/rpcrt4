@@ -1,0 +1,13 @@
+{"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z","symbol_ids":["?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z"]}
+{"@id":"?IsIdle@OSF_CCONNECTION@@QEAAHXZ","symbol_ids":["?IsIdle@OSF_CCONNECTION@@QEAAHXZ"]}
+{"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ","symbol_ids":["?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"]}
+{"@id":"?LookForExistingConnection@OSF_CASSOCIATION@@AEAAJHHKPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@PEAHHPEAPEAVOSF_CCONNECTION@@2PEAW4OSF_CCALL_STATE@@PEAPEAVCSECURITY_CONTEXT@@@Z","symbol_ids":["?LookForExistingConnection@OSF_CASSOCIATION@@AEAAJHHKPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@PEAHHPEAPEAVOSF_CCONNECTION@@2PEAW4OSF_CCALL_STATE@@PEAPEAVCSECURITY_CONTEXT@@@Z"]}
+{"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z","symbol_ids":["?NMP_RevertDeactivateAddress@@YAXPEAX@Z"]}
+{"@id":"?NewConnection@OSF_ADDRESS@@QEAAPEAVOSF_SCONNECTION@@XZ","symbol_ids":["?NewConnection@OSF_ADDRESS@@QEAAPEAVOSF_SCONNECTION@@XZ"]}
+{"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z","?Send@WS_SAN_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"]}
+{"@id":"?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z","symbol_ids":["?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z"]}
+{"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z","symbol_ids":["?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"]}
+{"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z","symbol_ids":["?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"]}
+{"@id":"NdrStubCall2$fin$3","symbol_ids":["NdrStubCall2$fin$3"]}
+{"@id":"UuidIsNil","symbol_ids":["UuidIsNil"]}
+{"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0","symbol_ids":["`Ndr64MesTypeAlignSize'::`1'::fin$0"]}

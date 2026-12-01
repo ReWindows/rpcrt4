@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":610596,"/size":600,"@id":"?Add@SID_CACHE@@QEAAJPEBGPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":588384,"/size":164,"@id":"?BindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806288,"/size":64,"@id":"?BindingReset@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":209648,"/size":416,"@id":"?CleanupSystemHandles@LRPC_SYSTEM_HANDLE_DATA@@QEAAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":110104,"/size":384,"@id":"?CompleteSecurityToken@SECURITY_CONTEXT@@QEAAJPEAU_SecBufferDesc@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":640880,"/size":64,"@id":"?EnableGCOnCounter@@YAJKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":896704,"/size":304,"@id":"?Ndr64ClientInitialize@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":500744,"/size":96,"@id":"?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768668,"/size":224,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703312,"/size":80,"@id":"I_RpcReallocPipeBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":253104,"/size":832,"@id":"MesEncodeFixedBufferHandleCreate"}
