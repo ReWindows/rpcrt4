@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":503344,"/size":32,"@id":"?LrpcEpResolveCompleteRoutine@@YAXPEAVEP_LOOKUP@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503856,"/size":32,"@id":"?LrpcEpResolveCompleteRoutine@@YAXPEAVEP_LOOKUP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":75344,"/size":704,"@id":"?Ndr64pPointerLayoutBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854164,"/size":355,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":279488,"/size":368,"@id":"?NdrpConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":872260,"/size":220,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190432,"/size":196,"@id":"?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":190640,"/size":16,"@id":"?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769744,"/size":32,"@id":"RpcMgmtEpUnregister"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710496,"/size":80,"@id":"RpcServerInterfaceGroupInqBindings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854068,"/size":355,"@id":"?NdrReadPipeElements@@YAHPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279376,"/size":368,"@id":"?NdrpConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872164,"/size":220,"@id":"?NdrpPipesInitialize64@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_ALLOCA_CONTEXT@@PEBEPEADK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190320,"/size":196,"@id":"?SetAuthInformation@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":190528,"/size":16,"@id":"?SetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769568,"/size":32,"@id":"RpcMgmtEpUnregister"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710320,"/size":80,"@id":"RpcServerInterfaceGroupInqBindings"}

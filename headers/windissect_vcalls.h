@@ -3336,14 +3336,6 @@ inline void LRPC_SCALL_BROKEN_FLOW_vslot_16_FreePipeBuffer(void* self, void* p0)
     return function_ptr(self, p0, p1);
 }
 
-// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_SCALL_BROKEN_FLOW_vslot_19_IsSyncCall(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
-    return function_ptr(self);
-}
-
 // Slot 24; identity_ambiguous=false; ABI-equivalent=true.
 [[nodiscard]] inline std::uint32_t LRPC_SCALL_BROKEN_FLOW_vslot_24_TestCancel(void* self) {
     using Fn = std::uint32_t (*)(void*);
@@ -3494,14 +3486,6 @@ inline void LRPC_SCALL_AVRF_vslot_16_FreePipeBuffer(void* self, void* p0) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
     return function_ptr(self, p0, p1);
-}
-
-// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t LRPC_SCALL_AVRF_vslot_19_IsSyncCall(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
-    return function_ptr(self);
 }
 
 // Slot 24; identity_ambiguous=false; ABI-equivalent=true.
@@ -4014,14 +3998,6 @@ inline void OSF_SCALL_AVRF_vslot_16_FreePipeBuffer(void* self, void* p0) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[17]));
     return function_ptr(self, p0, p1);
-}
-
-// Slot 19; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_SCALL_AVRF_vslot_19_IsSyncCall(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[19]));
-    return function_ptr(self);
 }
 
 // Slot 23; identity_ambiguous=false; ABI-equivalent=true.
