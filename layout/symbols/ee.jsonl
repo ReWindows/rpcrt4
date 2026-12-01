@@ -1,6 +1,6 @@
-{"/rva":194096,"/size":0,"/vaddr":6442645040,"@id":"??1LRPC_SASSOCIATION@@UEAA@XZ"}
+{"/rva":193092,"/size":0,"/vaddr":6442644036,"@id":"??1LRPC_SASSOCIATION@@UEAA@XZ"}
 {"/rva":930264,"/size":0,"/vaddr":6443381208,"@id":"??_7NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@6B@"}
-{"/rva":247216,"/size":0,"/vaddr":6442698160,"@id":"?Allocate@BCACHE@@QEAAPEAX_K@Z"}
+{"/rva":248176,"/size":0,"/vaddr":6442699120,"@id":"?Allocate@BCACHE@@QEAAPEAX_K@Z"}
 {"/rva":37108,"/size":0,"/vaddr":6442488052,"@id":"?CompleteBind@LRPC_CASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@PEAUtagLRPC_BIND_DATA@@PEAPEAVLRPC_BINDING@@@Z"}
 {"/rva":144368,"/size":0,"/vaddr":6442595312,"@id":"?Ndr64OutInit@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXPEAPEAE@Z"}
 {"/rva":1057240,"/size":0,"/vaddr":6443508184,"@id":"?PeriodicGarbageCollectItems@@3JA"}
@@ -10,10 +10,10 @@
 {"/rva":84768,"/size":240,"/vaddr":6442535712,"@id":"I_RpcServerUnsubscribeForDisconnectNotification"}
 {"/procedure_size":105,"/rva":80096,"/size":105,"/vaddr":6442531040,"@id":"LRPC_SCALL::PostDispatchCleanup"}
 {"/procedure_size":998,"/rva":154160,"/size":998,"/vaddr":6442605104,"@id":"NMP_Open"}
-{"/rva":319008,"/size":764,"/vaddr":6442769952,"@id":"NdrComplexArrayMarshall"}
-{"/rva":369424,"/size":80,"/vaddr":6442820368,"@id":"NdrConformantArrayMemorySize"}
-{"/rva":805968,"/size":16,"/vaddr":6443256912,"@id":"NdrRpcSsDefaultAllocate"}
-{"/rva":690016,"/size":16,"/vaddr":6443140960,"@id":"RpcAsyncRegisterInfo"}
-{"/rva":617600,"/size":96,"/vaddr":6443068544,"@id":"RpcServerInqIf"}
+{"/rva":319968,"/size":764,"/vaddr":6442770912,"@id":"NdrComplexArrayMarshall"}
+{"/rva":370384,"/size":80,"/vaddr":6442821328,"@id":"NdrConformantArrayMemorySize"}
+{"/rva":805776,"/size":16,"/vaddr":6443256720,"@id":"NdrRpcSsDefaultAllocate"}
+{"/rva":689824,"/size":16,"/vaddr":6443140768,"@id":"RpcAsyncRegisterInfo"}
+{"/rva":617408,"/size":96,"/vaddr":6443068352,"@id":"RpcServerInqIf"}
 {"/rva":935264,"/size":0,"/vaddr":6443386208,"@id":"__imp_TpSetDefaultPoolStackInformation"}
-{"/rva":692992,"/size":96,"/vaddr":6443143936,"@id":"rpc_mgmt_inq_if_ids"}
+{"/rva":692800,"/size":96,"/vaddr":6443143744,"@id":"rpc_mgmt_inq_if_ids"}

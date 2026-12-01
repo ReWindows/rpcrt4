@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":82160,"/size":48,"@id":"??_GRPC_THREAD_POOL_IO@@QEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":239792,"/size":191,"@id":"?AlpcSendWaitReceivePort@LRPC_CASSOCIATION@@QEAAJKPEAU_PORT_MESSAGE@@PEAU_ALPC_MESSAGE_ATTRIBUTES@@0PEA_K1PEAT_LARGE_INTEGER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":359320,"/size":229,"@id":"?Init@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":849600,"/size":32,"@id":"?Ndr64EmbeddedXmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276992,"/size":286,"@id":"?Ndr64TopLevelPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":240752,"/size":191,"@id":"?AlpcSendWaitReceivePort@LRPC_CASSOCIATION@@QEAAJKPEAU_PORT_MESSAGE@@PEAU_ALPC_MESSAGE_ATTRIBUTES@@0PEA_K1PEAT_LARGE_INTEGER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":360280,"/size":229,"@id":"?Init@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849408,"/size":32,"@id":"?Ndr64EmbeddedXmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":277952,"/size":286,"@id":"?Ndr64TopLevelPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27152,"/size":36,"@id":"?SanitizeErrorCodeFromServer@@YAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58368,"/size":32,"@id":"?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":128472,"/size":309,"@id":"?UnregisterIf@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@IPEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":654192,"/size":80,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":654000,"/size":80,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101312,"/size":164,"@id":"RpcServerInqDefaultPrincNameW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411363,"/size":18,"@id":"__imp_load_SspiEncodeAuthIdentityAsStrings"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412323,"/size":18,"@id":"__imp_load_SspiEncodeAuthIdentityAsStrings"}
