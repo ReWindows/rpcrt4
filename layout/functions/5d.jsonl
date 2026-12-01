@@ -1,10 +1,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":130848,"/size":423,"@id":"??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":396980,"/size":14,"@id":"??1QUEUE@@QEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":197968,"/size":128,"@id":"?CallBound@LRPC_CCALL@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":396996,"/size":14,"@id":"??1QUEUE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197984,"/size":128,"@id":"?CallBound@LRPC_CCALL@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171808,"/size":1059,"@id":"?DispatchRequest@LRPC_SCALL@@QEAAJPEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393532,"/size":456,"@id":"?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":393548,"/size":456,"@id":"?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53168,"/size":196,"@id":"?NMP_ConnectionQueryClientAddress@@YAJPEAXPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":47276,"/size":183,"@id":"?NMP_FlushPipe@@YAJPEAVNMP_PIPE_INSTANCE@@PEAUNMP_ADDRESS@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697072,"/size":48,"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":871344,"/size":16,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":720416,"/size":960,"@id":"RpcServerInterfaceGroupCreateA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697088,"/size":48,"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":871360,"/size":16,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720432,"/size":960,"@id":"RpcServerInterfaceGroupCreateA"}
