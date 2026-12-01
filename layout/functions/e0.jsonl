@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":420768,"/size":76,"@id":"#ordinal1000"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716640,"/size":356,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716656,"/size":356,"@id":"?AsyncReceive@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":434044,"/size":76,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":680788,"/size":60,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":352992,"/size":76,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":342928,"/size":96,"@id":"NdrConformantStringBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":28736,"/size":64,"@id":"NdrConformantStringMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343776,"/size":48,"@id":"NdrTypeFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741440,"/size":160,"@id":"RpcEpRegisterNoReplaceW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737040,"/size":16,"@id":"RpcErrorClearInformation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741488,"/size":160,"@id":"RpcEpRegisterNoReplaceW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737088,"/size":16,"@id":"RpcErrorClearInformation"}

@@ -10,7 +10,7 @@
 {"/rva":387792,"/size":212,"/vaddr":6442838736,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":419340,"/size":0,"/vaddr":6442870284,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/rva":458308,"/size":156,"/vaddr":6442909252,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/rva":747504,"/size":216,"/vaddr":6443198448,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/rva":747552,"/size":216,"/vaddr":6443198496,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
 {"/procedure_size":41,"/rva":421040,"/size":41,"/vaddr":6442871984,"@id":"LRPC_FAST_BINDING_HANDLE::SetTransportOption"}
 {"/procedure_size":340,"/rva":471696,"/size":340,"/vaddr":6442922640,"@id":"NMP_SetSecurity"}
 {"/rva":11232,"/size":192,"/vaddr":6442462176,"@id":"NdrClearOutParameters"}

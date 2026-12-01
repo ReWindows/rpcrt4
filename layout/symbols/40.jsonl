@@ -2,9 +2,9 @@
 {"/rva":949120,"/size":0,"/vaddr":6443400064,"@id":"??_7NMP_CONNECTION@@6B@"}
 {"/rva":436100,"/size":0,"/vaddr":6442887044,"@id":"?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z"}
 {"/rva":693104,"/size":736,"/vaddr":6443144048,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
-{"/rva":700160,"/size":80,"/vaddr":6443151104,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
+{"/rva":700176,"/size":80,"/vaddr":6443151120,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
 {"/rva":269696,"/size":16,"/vaddr":6442720640,"@id":"?NMP_Abort@@YAJPEAX@Z"}
-{"/rva":708224,"/size":76,"/vaddr":6443159168,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":708240,"/size":76,"/vaddr":6443159184,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/procedure_size":131,"/rva":152696,"/size":131,"/vaddr":6442603640,"@id":"AllocateExtendedErrorInfoRecord"}
 {"/procedure_size":207,"/rva":467312,"/size":207,"/vaddr":6442918256,"@id":"ConvertPublicEEInfoToPrivateEEInfo"}
 {"/procedure_size":530,"/rva":206284,"/size":530,"/vaddr":6442657228,"@id":"DCE_BINDING::StringBindingCompose"}
@@ -16,6 +16,6 @@
 {"/rva":28160,"/size":192,"/vaddr":6442479104,"@id":"NdrServerContextNewMarshall"}
 {"/procedure_size":136,"/rva":366580,"/size":136,"/vaddr":6442817524,"@id":"NdrpReadPicklingBuffer"}
 {"/procedure_size":178,"/rva":483300,"/size":178,"/vaddr":6442934244,"@id":"RPC_ADDRESS::SameSecurityDescriptor"}
-{"/rva":743872,"/size":32,"/vaddr":6443194816,"@id":"RpcMgmtSetAuthorizationFn"}
+{"/rva":743920,"/size":32,"/vaddr":6443194864,"@id":"RpcMgmtSetAuthorizationFn"}
 {"/procedure_size":80,"/rva":453824,"/size":80,"/vaddr":6442904768,"@id":"SSECURITY_CONTEXT::SSECURITY_CONTEXT"}
 {"/procedure_size":62,"/rva":897685,"/size":62,"/vaddr":6443348629,"@id":"`Ndr64StubWorker'::`1'::fin$1"}

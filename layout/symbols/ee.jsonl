@@ -14,9 +14,9 @@
 {"/procedure_size":1105,"/rva":317696,"/size":1105,"/vaddr":6442768640,"@id":"NMP_Open"}
 {"/rva":44784,"/size":1312,"/vaddr":6442495728,"@id":"NdrComplexArrayMarshall"}
 {"/rva":21152,"/size":80,"/vaddr":6442472096,"@id":"NdrConformantArrayMemorySize"}
-{"/rva":836096,"/size":16,"/vaddr":6443287040,"@id":"NdrRpcSsDefaultAllocate"}
+{"/rva":836144,"/size":16,"/vaddr":6443287088,"@id":"NdrRpcSsDefaultAllocate"}
 {"/procedure_size":261,"/rva":405464,"/size":261,"/vaddr":6442856408,"@id":"ParseReservedMessage"}
 {"/rva":438176,"/size":16,"/vaddr":6442889120,"@id":"RpcAsyncRegisterInfo"}
 {"/rva":683584,"/size":80,"/vaddr":6443134528,"@id":"RpcServerInqIf"}
 {"/rva":955312,"/size":0,"/vaddr":6443406256,"@id":"__imp_TpSetDefaultPoolStackInformation"}
-{"/rva":743904,"/size":80,"/vaddr":6443194848,"@id":"rpc_mgmt_inq_if_ids"}
+{"/rva":743952,"/size":80,"/vaddr":6443194896,"@id":"rpc_mgmt_inq_if_ids"}

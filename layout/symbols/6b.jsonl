@@ -1,14 +1,14 @@
-{"/rva":798568,"/size":278,"/vaddr":6443249512,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":798616,"/size":278,"/vaddr":6443249560,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":965024,"/size":0,"/vaddr":6443415968,"@id":"??_C@_1O@IPFBFMHG@?$AAs?$AAt?$AAa?$AAt?$AAi?$AAc?$AA?$AA@"}
 {"/rva":438144,"/size":0,"/vaddr":6442889088,"@id":"?Free@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@CAXPEAU_RTL_AVL_TABLE@@PEAX@Z"}
 {"/rva":1081640,"/size":0,"/vaddr":6443532584,"@id":"?MachineAccountProviderCookie@@3T_RTL_RUN_ONCE@@A"}
 {"/rva":940928,"/size":0,"/vaddr":6443391872,"@id":"?Ndr64EmbeddedMarshallRoutinesTable@@3QBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@ZB"}
-{"/rva":804764,"/size":464,"/vaddr":6443255708,"@id":"?NdrpXmitOrRepAsPtrUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
+{"/rva":804812,"/size":464,"/vaddr":6443255756,"@id":"?NdrpXmitOrRepAsPtrUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/rva":17456,"/size":0,"/vaddr":6442468400,"@id":"?ProcessCausalFlowGapBatch@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/rva":321812,"/size":132,"/vaddr":6442772756,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAGK@Z"}
 {"/rva":152848,"/size":0,"/vaddr":6442603792,"@id":"?SetAsyncHandle@LRPC_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":439296,"/size":0,"/vaddr":6442890240,"@id":"ExportSecurityContext"}
-{"/rva":714960,"/size":112,"/vaddr":6443165904,"@id":"I_RpcBindingHandleToAsyncHandle"}
+{"/rva":714976,"/size":112,"/vaddr":6443165920,"@id":"I_RpcBindingHandleToAsyncHandle"}
 {"/rva":336304,"/size":112,"/vaddr":6442787248,"@id":"I_RpcSetNDRSlot"}
 {"/procedure_size":117,"/rva":436912,"/size":117,"/vaddr":6442887856,"@id":"LRPC_ADDRESS::PrepareDeactivateAddress"}
 {"/rva":343392,"/size":384,"/vaddr":6442794336,"@id":"NdrConformantStructBufferSize"}

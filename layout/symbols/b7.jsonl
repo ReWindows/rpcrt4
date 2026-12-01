@@ -1,4 +1,4 @@
-{"/rva":751168,"/size":124,"/vaddr":6443202112,"@id":"?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/rva":751216,"/size":124,"/vaddr":6443202160,"@id":"?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/rva":230760,"/size":40,"/vaddr":6442681704,"@id":"?GenericHandleUnbind@@YAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
 {"/rva":202400,"/size":0,"/vaddr":6442653344,"@id":"?GetBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":273008,"/size":0,"/vaddr":6442723952,"@id":"?InitializeRpcServer@@YAHXZ"}
@@ -9,9 +9,9 @@
 {"/procedure_size":138,"/rva":230800,"/size":138,"/vaddr":6442681744,"@id":"ExplicitBindHandleMgr"}
 {"/procedure_size":518,"/rva":225608,"/size":518,"/vaddr":6442676552,"@id":"LRPC_CASSOCIATION::~LRPC_CASSOCIATION"}
 {"/rva":682336,"/size":176,"/vaddr":6443133280,"@id":"RpcImpersonateClientContainer"}
-{"/rva":836688,"/size":144,"/vaddr":6443287632,"@id":"RpcSsAllocate"}
-{"/rva":836880,"/size":96,"/vaddr":6443287824,"@id":"RpcSsGetThreadHandle"}
-{"/rva":837296,"/size":128,"/vaddr":6443288240,"@id":"RpcSsSwapClientAllocFree"}
+{"/rva":836736,"/size":144,"/vaddr":6443287680,"@id":"RpcSsAllocate"}
+{"/rva":836928,"/size":96,"/vaddr":6443287872,"@id":"RpcSsGetThreadHandle"}
+{"/rva":837344,"/size":128,"/vaddr":6443288288,"@id":"RpcSsSwapClientAllocFree"}
 {"/procedure_size":46,"/rva":331232,"/size":46,"/vaddr":6442782176,"@id":"RpcpStrictAlpcToRpcStatus"}
 {"/rva":954144,"/size":0,"/vaddr":6443405088,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":954872,"/size":0,"/vaddr":6443405816,"@id":"__imp_NtAlpcCreateResourceReserve"}

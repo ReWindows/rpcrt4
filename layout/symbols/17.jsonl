@@ -3,8 +3,8 @@
 {"/rva":438176,"/size":0,"/vaddr":6442889120,"@id":"?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":432224,"/size":0,"/vaddr":6442883168,"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z"}
 {"/rva":364528,"/size":208,"/vaddr":6442815472,"@id":"?Ndr64UserMarshallBufferSizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":840004,"/size":124,"/vaddr":6443290948,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
-{"/rva":734196,"/size":144,"/vaddr":6443185140,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
+{"/rva":840052,"/size":124,"/vaddr":6443290996,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
+{"/rva":734244,"/size":144,"/vaddr":6443185188,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
 {"/rva":150000,"/size":0,"/vaddr":6442600944,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
 {"/procedure_size":357,"/rva":216460,"/size":357,"/vaddr":6442667404,"@id":"CLIENT_IO_PROVIDER::SignalAllIos"}
 {"/procedure_size":54,"/rva":485968,"/size":54,"/vaddr":6442936912,"@id":"COMMON_AddressChangeThreadPoolCallback"}

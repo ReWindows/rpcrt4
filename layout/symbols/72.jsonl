@@ -1,8 +1,8 @@
-{"/rva":749908,"/size":196,"/vaddr":6443200852,"@id":"??1CellHeap@@QEAA@XZ"}
+{"/rva":749956,"/size":196,"/vaddr":6443200900,"@id":"??1CellHeap@@QEAA@XZ"}
 {"/rva":950520,"/size":0,"/vaddr":6443401464,"@id":"??_7NDR_USR_MRSHL_MEMSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":979496,"/size":0,"/vaddr":6443430440,"@id":"??_C@_0BL@HGKMGNIL@Server2003NegotiateDisable?$AA@"}
 {"/rva":981352,"/size":0,"/vaddr":6443432296,"@id":"??_C@_0BN@GIKGPADP@pMemory?3?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?5?$CFp?6?$AA@"}
-{"/rva":859440,"/size":60,"/vaddr":6443310384,"@id":"?FixupFloorForMac@@YAJPEAE0@Z"}
+{"/rva":859488,"/size":60,"/vaddr":6443310432,"@id":"?FixupFloorForMac@@YAJPEAE0@Z"}
 {"/rva":331216,"/size":16,"/vaddr":6442782160,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z"}
 {"/rva":67760,"/size":0,"/vaddr":6442518704,"@id":"?Ndr64SimpleStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":366340,"/size":0,"/vaddr":6442817284,"@id":"?Ndr64pCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
@@ -14,9 +14,9 @@
 {"/procedure_size":171,"/rva":392224,"/size":171,"/vaddr":6442843168,"@id":"GetDefaultLevel"}
 {"/procedure_size":315,"/rva":227936,"/size":315,"/vaddr":6442678880,"@id":"LRPC_SASSOCIATION::FindOrCreateCausalFlow"}
 {"/rva":412320,"/size":12,"/vaddr":6442863264,"@id":"MIDL_user_allocate"}
-{"/rva":805344,"/size":96,"/vaddr":6443256288,"@id":"NdrClientContextUnmarshall"}
+{"/rva":805392,"/size":96,"/vaddr":6443256336,"@id":"NdrClientContextUnmarshall"}
 {"/procedure_size":234,"/rva":243900,"/size":234,"/vaddr":6442694844,"@id":"RPC_INTERFACE::DoSyncSecurityCallback"}
-{"/rva":715680,"/size":128,"/vaddr":6443166624,"@id":"RpcBindingInqOption"}
+{"/rva":715696,"/size":128,"/vaddr":6443166640,"@id":"RpcBindingInqOption"}
 {"/rva":434176,"/size":116,"/vaddr":6442885120,"@id":"RpcServerUnregisterIfEx"}
 {"/rva":309600,"/size":496,"/vaddr":6442760544,"@id":"RpcStringBindingParseA"}
 {"/rva":955080,"/size":0,"/vaddr":6443406024,"@id":"__imp_NtCreateFile"}

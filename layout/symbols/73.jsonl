@@ -11,10 +11,10 @@
 {"/rva":396432,"/size":24,"/vaddr":6442847376,"@id":"?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":328368,"/size":0,"/vaddr":6442779312,"@id":"?Ndr64UserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
 {"/rva":360512,"/size":0,"/vaddr":6442811456,"@id":"?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
-{"/rva":811832,"/size":368,"/vaddr":6443262776,"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":811880,"/size":368,"/vaddr":6443262824,"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":37616,"/size":48,"/vaddr":6442488560,"@id":"?NdrpRangeMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":833364,"/size":76,"/vaddr":6443284308,"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
-{"/rva":755448,"/size":548,"/vaddr":6443206392,"@id":"?RequestBufferReceived@LRPC_PIPE_RECEIVER@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAXKPEAU_PORT_MESSAGE@@PEAH3@Z"}
+{"/rva":833412,"/size":76,"/vaddr":6443284356,"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/rva":755496,"/size":548,"/vaddr":6443206440,"@id":"?RequestBufferReceived@LRPC_PIPE_RECEIVER@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAXKPEAU_PORT_MESSAGE@@PEAH3@Z"}
 {"/rva":1082480,"/size":0,"/vaddr":6443533424,"@id":"?SyncPipeCallsMade@@3KA"}
 {"/procedure_size":255,"/rva":157636,"/size":255,"/vaddr":6442608580,"@id":"CloneEEInfoRecord"}
 {"/procedure_size":496,"/rva":90864,"/size":496,"/vaddr":6442541808,"@id":"Ndr64ConformantArrayComputeConformanceSetup"}
@@ -24,8 +24,8 @@
 {"/rva":341856,"/size":104,"/vaddr":6442792800,"@id":"NdrNonEncapsulatedUnionBufferSize"}
 {"/rva":439296,"/size":0,"/vaddr":6442890240,"@id":"QuerySecurityPackageInfoW"}
 {"/rva":980936,"/size":0,"/vaddr":6443431880,"@id":"RpcPacketSentEvent"}
-{"/rva":836832,"/size":16,"/vaddr":6443287776,"@id":"RpcSsDisableAllocate"}
-{"/rva":859540,"/size":149,"/vaddr":6443310484,"@id":"UnpickleEEInfo"}
+{"/rva":836880,"/size":16,"/vaddr":6443287824,"@id":"RpcSsDisableAllocate"}
+{"/rva":859588,"/size":149,"/vaddr":6443310532,"@id":"UnpickleEEInfo"}
 {"/procedure_size":70,"/rva":269608,"/size":70,"/vaddr":6442720552,"@id":"ValidateSubscribeArguments"}
 {"/rva":953144,"/size":0,"/vaddr":6443404088,"@id":"__imp_InitializeSListHead"}
 {"/procedure_size":140,"/rva":11424,"/size":140,"/vaddr":6442462368,"@id":"`NdrpClientCall2'::`1'::filt$0"}

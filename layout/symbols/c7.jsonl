@@ -1,6 +1,6 @@
 {"/rva":977040,"/size":0,"/vaddr":6443427984,"@id":"??_C@_1EG@KBBOFNJK@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAM?$AAa?$AAx?$AAB?$AAu?$AAf?$AAf?$AAe?$AAr?$AAT?$AAr?$AAu?$AAn?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn?$AAS?$AAi@"}
 {"/rva":665956,"/size":276,"/vaddr":6443116900,"@id":"?AlpcDeferredSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@@Z"}
-{"/rva":716996,"/size":748,"/vaddr":6443167940,"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z"}
+{"/rva":717012,"/size":748,"/vaddr":6443167956,"@id":"?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z"}
 {"/rva":14180,"/size":0,"/vaddr":6442465124,"@id":"?EnterBufApiPartial@@YAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":456176,"/size":0,"/vaddr":6442907120,"@id":"?GetDceInfo@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAK@Z"}
 {"/rva":438192,"/size":0,"/vaddr":6442889136,"@id":"?GetSystemHandle@CALL@@UEAAJKEKPEAPEAX@Z"}
@@ -8,10 +8,10 @@
 {"/rva":438176,"/size":0,"/vaddr":6442889120,"@id":"?IsCallbackDataPresent@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/rva":418796,"/size":100,"/vaddr":6442869740,"@id":"?NDRSConvertUserContextToContextHandle@@YAPEAVServerContextHandle@@PEAVSCALL@@PEAX@Z"}
 {"/rva":71664,"/size":912,"/vaddr":6442522608,"@id":"?Ndr64ConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":833120,"/size":244,"/vaddr":6443284064,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
-{"/rva":708692,"/size":328,"/vaddr":6443159636,"@id":"?SendAlterContextPDU@OSF_CCALL@@AEAAJXZ"}
+{"/rva":833168,"/size":244,"/vaddr":6443284112,"@id":"?NdrpDisableClientHarden@@YAHXZ"}
+{"/rva":708708,"/size":328,"/vaddr":6443159652,"@id":"?SendAlterContextPDU@OSF_CCALL@@AEAAJXZ"}
 {"/rva":400064,"/size":56,"/vaddr":6442851008,"@id":"I_RpcServerGetAssociationID"}
-{"/rva":715360,"/size":96,"/vaddr":6443166304,"@id":"I_RpcTransGetRdrData"}
+{"/rva":715376,"/size":96,"/vaddr":6443166320,"@id":"I_RpcTransGetRdrData"}
 {"/procedure_size":204,"/rva":198608,"/size":204,"/vaddr":6442649552,"@id":"LRPC_ADDRESS::CopyAssociationDictionary"}
 {"/procedure_size":370,"/rva":146992,"/size":370,"/vaddr":6442597936,"@id":"LRPC_BINDING_HANDLE::LRPC_BINDING_HANDLE"}
 {"/procedure_size":360,"/rva":137312,"/size":360,"/vaddr":6442588256,"@id":"LrpcIoComplete"}

@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":664736,"/size":96,"@id":"??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":438576,"/size":16,"@id":"?GetCallStatus@CALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358960,"/size":25,"@id":"?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865420,"/size":484,"@id":"?Ndr64XmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865468,"/size":484,"@id":"?Ndr64XmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406384,"/size":153,"@id":"?SetState@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCallStates@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":237020,"/size":24,"@id":"?ValidatePacket@@YAJPEAUrpcconn_common@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":310560,"/size":64,"@id":"I_RpcIfInqTransferSyntaxes"}
 {"/cfg_edges":[],"/instructions":[],"/rva":875136,"/size":2288,"@id":"Ndr64pClientMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810048,"/size":112,"@id":"NdrGetBaseInterfaceFromStub"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807376,"/size":80,"@id":"NdrPartialIgnoreServerUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810096,"/size":112,"@id":"NdrGetBaseInterfaceFromStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807424,"/size":80,"@id":"NdrPartialIgnoreServerUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108576,"/size":80,"@id":"NdrServerCallAll"}
 {"/cfg_edges":[],"/instructions":[],"/rva":894256,"/size":80,"@id":"NdrServerSetupNDR64TransferSyntax"}
 {"/cfg_edges":[],"/instructions":[],"/rva":384288,"/size":128,"@id":"RpcBindingCopy"}
