@@ -11,7 +11,7 @@
 {"/rva":344716,"/size":0,"/vaddr":6442795660,"@id":"?Ndr64UserMarshallMarshallInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
 {"/rva":903312,"/size":320,"/vaddr":6443354256,"@id":"?Ndr64pPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":391312,"/size":0,"/vaddr":6442842256,"@id":"?NdrpSimpleTypeEnum16Marshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/rva":808752,"/size":80,"/vaddr":6443259696,"@id":"?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":808756,"/size":80,"/vaddr":6443259700,"@id":"?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":450208,"/size":0,"/vaddr":6442901152,"@id":"?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":216472,"/size":0,"/vaddr":6442667416,"@id":"?SendReceiveHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/rva":726608,"/size":48,"/vaddr":6443177552,"@id":"FreeTokenFromTransportIfNecessary"}

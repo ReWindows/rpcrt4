@@ -6,7 +6,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":344716,"/size":308,"@id":"?Ndr64UserMarshallMarshallInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBXPEA_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":903312,"/size":320,"@id":"?Ndr64pPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":391312,"/size":63,"@id":"?NdrpSimpleTypeEnum16Marshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":808752,"/size":80,"@id":"?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":808756,"/size":80,"@id":"?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":450208,"/size":44,"@id":"?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":216472,"/size":213,"@id":"?SendReceiveHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":726608,"/size":48,"@id":"FreeTokenFromTransportIfNecessary"}

@@ -9,7 +9,7 @@
 {"/rva":386388,"/size":72,"/vaddr":6442837332,"@id":"?Ndr64pValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
 {"/rva":381012,"/size":188,"/vaddr":6442831956,"@id":"?NdrpUnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEJ@Z"}
 {"/rva":1130696,"/size":0,"/vaddr":6443581640,"@id":"?ProviderList@@3PEAUSECURITY_PROVIDER_INFO@@EA"}
-{"/rva":810228,"/size":196,"/vaddr":6443261172,"@id":"?Remove@SID_CACHE@@QEAAJPEBG@Z"}
+{"/rva":810232,"/size":196,"/vaddr":6443261176,"@id":"?Remove@SID_CACHE@@QEAAJPEBG@Z"}
 {"/rva":394788,"/size":152,"/vaddr":6442845732,"@id":"?RemoveActiveCall@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCALL@@@Z"}
 {"/rva":686024,"/size":288,"/vaddr":6443136968,"@id":"?SaveClientToken@LRPC_SCALL@@QEAAJPEAPEAX@Z"}
 {"/rva":902448,"/size":128,"/vaddr":6443353392,"@id":"?UnmarshallType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}

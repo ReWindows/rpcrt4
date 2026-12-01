@@ -15,7 +15,7 @@
 {"/rva":297104,"/size":0,"/vaddr":6442748048,"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":488068,"/size":160,"/vaddr":6442939012,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/rva":380120,"/size":0,"/vaddr":6442831064,"@id":"?ValidateSubscribeArguments@@YAJPEAXW4_RPC_NOTIFICATIONS@@PEAPEAVSCALL@@@Z"}
-{"/rva":809352,"/size":876,"/vaddr":6443260296,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
+{"/rva":809356,"/size":876,"/vaddr":6443260300,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
 {"/rva":441200,"/size":0,"/vaddr":6442892144,"@id":"I_RpcBindingInqDynamicEndpointA"}
 {"/rva":741584,"/size":64,"/vaddr":6443192528,"@id":"I_RpcGetExtendedError"}
 {"/rva":442416,"/size":0,"/vaddr":6442893360,"@id":"ImpersonateSecurityContext"}

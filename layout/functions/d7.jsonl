@@ -12,7 +12,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":297104,"/size":631,"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488068,"/size":160,"@id":"?Unsubscribe@SubscriptionList@details_abi@wil@@QEAAXAEAVsrwlock@3@PEAUFEATURE_STATE_CHANGE_SUBSCRIPTION__@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":380120,"/size":71,"@id":"?ValidateSubscribeArguments@@YAJPEAXW4_RPC_NOTIFICATIONS@@PEAPEAVSCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809352,"/size":876,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809356,"/size":876,"@id":"?VerifyOrUnseal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@HHPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741584,"/size":64,"@id":"I_RpcGetExtendedError"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346352,"/size":372,"@id":"MesBufferHandleReset"}
 {"/cfg_edges":[],"/instructions":[],"/rva":422528,"/size":144,"@id":"RpcBindingFromStringBindingA"}

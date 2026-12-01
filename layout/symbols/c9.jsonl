@@ -6,7 +6,7 @@
 {"/rva":713720,"/size":776,"/vaddr":6443164664,"@id":"?ProcessResponse@OSF_CCALL@@AEAAJPEAUrpcconn_response@@PEAU_RPC_MESSAGE@@PEAH@Z"}
 {"/rva":717420,"/size":352,"/vaddr":6443168364,"@id":"?ResolveBindingWorker@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@KK@Z"}
 {"/rva":438568,"/size":0,"/vaddr":6442889512,"@id":"?RpcpCopyInterfaceTemplate@@YAJPEAURPC_INTERFACE_TEMPLATEW@@PEBU1@@Z"}
-{"/rva":809144,"/size":208,"/vaddr":6443260088,"@id":"?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ"}
+{"/rva":809148,"/size":208,"/vaddr":6443260092,"@id":"?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ"}
 {"/rva":1130168,"/size":0,"/vaddr":6443581112,"@id":"?gBufferCache@@3PEAVBCACHE@@EA"}
 {"/rva":1128232,"/size":0,"/vaddr":6443579176,"@id":"?pRpcSsDefaults@@3PEAU_MALLOC_FREE_STRUCT@@EA"}
 {"/rva":696880,"/size":176,"/vaddr":6443147824,"@id":"I_RpcBindingInqSecurityContextKeyInfo"}
