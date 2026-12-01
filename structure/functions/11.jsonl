@@ -1,6 +1,7 @@
 {"@id":"?BindCompleteNotify@OSF_CCALL@@QEAAJPEAUp_result_t@@HPEAPEAVOSF_BINDING@@@Z","symbol_ids":["?BindCompleteNotify@OSF_CCALL@@QEAAJPEAUp_result_t@@HPEAPEAVOSF_BINDING@@@Z"]}
 {"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z","symbol_ids":["?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z","CO_SubmitRead"]}
 {"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?GetProtocolSequence@OSF_SCALL@@QEAAKXZ","symbol_ids":["?GetProtocolSequence@OSF_SCALL@@QEAAKXZ"]}
 {"@id":"?Ndr64AsyncServerWorker@@YAXPEAU_RPC_MESSAGE@@K@Z","symbol_ids":["?Ndr64AsyncServerWorker@@YAXPEAU_RPC_MESSAGE@@K@Z","Ndr64AsyncServerWorker"]}
 {"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z","symbol_ids":["?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"]}
 {"@id":"?NdrpFreeAsyncHandleAndMessage@@YAXPEAU_RPC_ASYNC_STATE@@@Z","symbol_ids":["?NdrpFreeAsyncHandleAndMessage@@YAXPEAU_RPC_ASYNC_STATE@@@Z"]}
