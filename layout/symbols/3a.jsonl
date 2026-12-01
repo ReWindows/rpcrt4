@@ -1,11 +1,11 @@
-{"/rva":668744,"/size":116,"/vaddr":6443119688,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
-{"/rva":738848,"/size":48,"/vaddr":6443189792,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
-{"/rva":429100,"/size":0,"/vaddr":6442880044,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
+{"/rva":668760,"/size":116,"/vaddr":6443119704,"@id":"??_GRPC_INTERFACE@@QEAAPEAXI@Z"}
+{"/rva":738864,"/size":48,"/vaddr":6443189808,"@id":"?CanSendThisBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAHK@Z"}
+{"/rva":429308,"/size":0,"/vaddr":6442880252,"@id":"?Cleanup@RPCP_ALPC_HANDLE_ATTR@@QEAAXXZ"}
 {"/rva":222160,"/size":144,"/vaddr":6442673104,"@id":"?DeleteCausalFlowEntry@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@H@Z"}
-{"/rva":399112,"/size":72,"/vaddr":6442850056,"@id":"?GetShutdownError@LRPC_CASSOCIATION@@QEAAJXZ"}
+{"/rva":399320,"/size":72,"/vaddr":6442850264,"@id":"?GetShutdownError@LRPC_CASSOCIATION@@QEAAJXZ"}
 {"/rva":98304,"/size":1168,"/vaddr":6442549248,"@id":"?Ndr64ComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":429520,"/size":0,"/vaddr":6442880464,"@id":"?NdrNoopComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":750548,"/size":92,"/vaddr":6443201492,"@id":"?RemoveRecursiveCall@LRPC_BINDING_HANDLE@@QEAAXH@Z"}
+{"/rva":429728,"/size":0,"/vaddr":6442880672,"@id":"?NdrNoopComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":750564,"/size":92,"/vaddr":6443201508,"@id":"?RemoveRecursiveCall@LRPC_BINDING_HANDLE@@QEAAXH@Z"}
 {"/rva":938864,"/size":0,"/vaddr":6443389808,"@id":"?pfnMarshallRoutines@@3QEBQ6APEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
 {"/procedure_size":321,"/rva":181600,"/size":321,"/vaddr":6442632544,"@id":"LRPC_SYSTEM_HANDLE_DATA::CleanupSystemHandles"}
 {"/rva":862560,"/size":288,"/vaddr":6443313504,"@id":"NdrClientCall3"}
@@ -13,6 +13,6 @@
 {"/procedure_size":495,"/rva":353596,"/size":495,"/vaddr":6442804540,"@id":"NdrpLoadNdrOleExtension"}
 {"/procedure_size":39,"/rva":250756,"/size":39,"/vaddr":6442701700,"@id":"OSF_CCALL::SetSendBufferSizeIfNecessary"}
 {"/procedure_size":274,"/rva":268568,"/size":274,"/vaddr":6442719512,"@id":"RPC_INTERFACE::RegisterTypeManager"}
-{"/rva":411360,"/size":112,"/vaddr":6442862304,"@id":"RpcProtseqVectorFreeW"}
+{"/rva":411568,"/size":112,"/vaddr":6442862512,"@id":"RpcProtseqVectorFreeW"}
 {"/rva":941424,"/size":0,"/vaddr":6443392368,"@id":"__imp_ResetEvent"}
 {"/rva":1070540,"/size":0,"/vaddr":6443521484,"@id":"fFirewallTableFullyInitialized"}
