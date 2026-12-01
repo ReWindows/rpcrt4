@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":115920,"/size":144,"@id":"?AbortAssociation@LRPC_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":793972,"/size":300,"@id":"?ForceCallFailure@LRPC_FAST_CCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436800,"/size":16,"@id":"?GetEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAPEAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":37472,"/size":92,"@id":"?InitializeObjectDictionary@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":379620,"/size":387,"@id":"?NdrpComputeVariance@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692640,"/size":140,"@id":"?PerformDelayedDispatch@LRPC_SCALL@@UEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694556,"/size":160,"@id":"?RecordSuccessfulPipeSend@LRPC_SCALL@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893828,"/size":148,"@id":"?SetSelectiveBindingBuffer@@YAKKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":127392,"/size":2672,"@id":"NdrpClientUnMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":418096,"/size":48,"@id":"NdrpProxyGetBuffer"}

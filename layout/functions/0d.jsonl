@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":28536,"/size":121,"@id":"??0DLL@@QEAA@PEAGPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343904,"/size":124,"@id":"??0RPC_ADDRESS@@IEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683168,"/size":96,"@id":"??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":436736,"/size":16,"@id":"?GetCallStatus@CALL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":93424,"/size":25,"@id":"?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":891748,"/size":476,"@id":"?Ndr64XmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":106876,"/size":141,"@id":"?SetState@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCallStates@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327280,"/size":24,"@id":"?ValidatePacket@@YAJPEAUrpcconn_common@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325136,"/size":64,"@id":"I_RpcIfInqTransferSyntaxes"}
+{"/cfg_edges":[],"/instructions":[],"/rva":903360,"/size":704,"@id":"Ndr64pClientMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832320,"/size":112,"@id":"NdrGetBaseInterfaceFromStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829680,"/size":48,"@id":"NdrPartialIgnoreServerUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":409680,"/size":80,"@id":"NdrServerCallAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":924448,"/size":64,"@id":"NdrServerSetupNDR64TransferSyntax"}
+{"/cfg_edges":[],"/instructions":[],"/rva":42096,"/size":168,"@id":"RpcBindingCopy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":466176,"/size":48,"@id":"RpcMgmtEnableIdleCleanup"}

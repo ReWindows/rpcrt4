@@ -1,0 +1,15 @@
+{"/rva":199572,"/size":48,"/vaddr":6442650516,"@id":"?AddEndpoint@DCE_BINDING@@QEAAXPEAG@Z"}
+{"/rva":436752,"/size":16,"/vaddr":6442887696,"@id":"?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"}
+{"/rva":228944,"/size":48,"/vaddr":6442679888,"@id":"?GetCallStatus@LRPC_FAST_BINDING_HANDLE@@UEAAJXZ"}
+{"/rva":288640,"/size":0,"/vaddr":6442739584,"@id":"?Ndr64EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
+{"/rva":889584,"/size":64,"/vaddr":6443340528,"@id":"?Ndr64SupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":833548,"/size":84,"/vaddr":6443284492,"@id":"?NdrpCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":756352,"/size":128,"/vaddr":6443207296,"@id":"?StripComputerNameIfRedundant@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/rva":41088,"/size":36,"/vaddr":6442492032,"@id":"?ThreadPoolInvokeCallback@LRPC_CLIENT_IO@@SAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/rva":883008,"/size":288,"/vaddr":6443333952,"@id":"?WS_ServerAbortListen@@YAXPEAX@Z"}
+{"/procedure_size":209,"/rva":34716,"/size":209,"/vaddr":6442485660,"@id":"InitializeRpcProtocolLrpc"}
+{"/rva":159040,"/size":128,"/vaddr":6442609984,"@id":"NdrConformantArrayBufferSize"}
+{"/rva":1087012,"/size":0,"/vaddr":6443537956,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-localization-l1-2-0"}
+{"/rva":974752,"/size":0,"/vaddr":6443425696,"@id":"__imp_RtlReleaseSRWLockExclusive"}
+{"/rva":468244,"/size":12,"/vaddr":6442919188,"@id":"__imp_load_AuthzFreeResourceManager"}
+{"/rva":467232,"/size":12,"/vaddr":6442918176,"@id":"__imp_load_LookupAccountNameLocalW"}

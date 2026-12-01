@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":426308,"/size":108,"@id":"??0NORMALIZATION_SID_IO@@QEAA@PEAUCLIENT_AUTH_INFO@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":338480,"/size":774,"@id":"??0OSF_CCONNECTION@@QEAA@PEAVOSF_CASSOCIATION@@PEAURPC_CONNECTION_TRANSPORT@@IPEAUCLIENT_AUTH_INFO@@HHPEAVOSF_CCALL@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448652,"/size":80,"@id":"??0SSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":426416,"/size":64,"@id":"??_EREFERENCED_CLIENT_IO@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":194196,"/size":172,"@id":"?AlpcAllocateSectionAndView@LRPC_SASSOCIATION@@QEAAJ_KU_CLIENT_ID@@PEAPEAX2PEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":217060,"/size":123,"@id":"?EnableAsyncIfNecessary@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697200,"/size":36,"@id":"?I_RpcFwThisIsTheManager@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":283760,"/size":128,"@id":"?Ndr64FixedArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377828,"/size":231,"@id":"?NdrpCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838168,"/size":184,"@id":"?NdrpGetDisableClientHardeningAndLog@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740512,"/size":88,"@id":"?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437056,"/size":80,"@id":"?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":73968,"/size":2070,"@id":"?ProcessReceiveComplete@OSF_SCONNECTION@@QEAAXJPEAEI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":443632,"/size":268,"@id":"?_LockSpin@CSpinLock@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843632,"/size":80,"@id":"NdrConformantVaryingArrayMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823680,"/size":240,"@id":"NdrNonConformantStringBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":464688,"/size":64,"@id":"NdrpReleaseTypeGenCookie"}

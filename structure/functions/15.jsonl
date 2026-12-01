@@ -1,0 +1,16 @@
+{"@id":"?AddObjectToProtocolList@TransportProtocol@@SAXPEAUBASE_ASYNC_OBJECT@@@Z","symbol_ids":["?AddObjectToProtocolList@TransportProtocol@@SAXPEAUBASE_ASYNC_OBJECT@@@Z","TransportProtocol::AddObjectToProtocolList"]}
+{"@id":"?AllocateCall@LRPC_SASSOCIATION@@AEAAJPEAPEAVLRPC_SCALL@@K@Z","symbol_ids":["?AllocateCall@LRPC_SASSOCIATION@@AEAAJPEAPEAVLRPC_SCALL@@K@Z"]}
+{"@id":"?CompareLuid@HashedSecurityCacheEntry@@CAHAEBU_LUID@@0@Z","symbol_ids":["?CompareLuid@HashedSecurityCacheEntry@@CAHAEBU_LUID@@0@Z"]}
+{"@id":"?Dispatch@NDR64_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","NDR64_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch"]}
+{"@id":"?ExpandToSize@SIMPLE_DICT@@QEAAII@Z","symbol_ids":["?ExpandToSize@SIMPLE_DICT@@QEAAII@Z"]}
+{"@id":"?FreePipeChunk@LRPC_SCALL@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1K@Z","symbol_ids":["?FreePipeChunk@LRPC_SCALL@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1K@Z"]}
+{"@id":"?IsBindingReset@OSF_CCALL@@AEAAHXZ","symbol_ids":["?IsBindingReset@OSF_CCALL@@AEAAHXZ"]}
+{"@id":"?Lock@CSECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?Lock@CSECURITY_CONTEXT@@QEAAXXZ","CSECURITY_CONTEXT::Lock"]}
+{"@id":"?NdrpSystemHandleMarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@EKPEAE@Z","symbol_ids":["?NdrpSystemHandleMarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@EKPEAE@Z","NdrpSystemHandleMarshallCommon"]}
+{"@id":"?RemoveReference@REFERENCED_OBJECT@@UEAAXXZ","symbol_ids":["?RemoveReference@REFERENCED_OBJECT@@UEAAXXZ","REFERENCED_OBJECT::RemoveReference"]}
+{"@id":"?ResolveBinding@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z","symbol_ids":["?ResolveBinding@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"]}
+{"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGPEAG0@Z"]}
+{"@id":"?SetState@TransportProtocol@@AEAAXW4TransportProtocolStates@@H@Z","symbol_ids":["?SetState@TransportProtocol@@AEAAXW4TransportProtocolStates@@H@Z","TransportProtocol::SetState"]}
+{"@id":"?TestCancel@LRPC_SCALL@@UEAAIXZ","symbol_ids":["?TestCancel@LRPC_SCALL@@UEAAIXZ"]}
+{"@id":"NdrCorrelationInitialize","symbol_ids":["NdrCorrelationInitialize"]}
+{"@id":"NdrRangeUnmarshall","symbol_ids":["NdrRangeUnmarshall"]}

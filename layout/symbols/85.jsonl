@@ -1,0 +1,27 @@
+{"/rva":998456,"/size":0,"/vaddr":6443449400,"@id":"??_C@_0CK@NDGPAFGH@?7Out?5of?5memory?5?9?5can?8t?5print?5sta@"}
+{"/rva":48080,"/size":100,"/vaddr":6442499024,"@id":"?CheckForRobust@@YAJPEAU_RPC_SERVER_INTERFACE@@@Z"}
+{"/rva":896000,"/size":145,"/vaddr":6443346944,"@id":"?CompRpcpErrorAddRecord@@YAXKKGPEAG@Z"}
+{"/rva":363696,"/size":16,"/vaddr":6442814640,"@id":"?EpLookupNotifyRoutine@@YAXPEAU_RPC_ASYNC_STATE@@PEAXW4_RPC_ASYNC_EVENT@@@Z"}
+{"/rva":110720,"/size":0,"/vaddr":6442561664,"@id":"?FreeObject@LRPC_BASE_CCALL@@UEAAXXZ"}
+{"/rva":814672,"/size":160,"/vaddr":6443265616,"@id":"?LockUnlockMachineAccountParameters@@YAXHPEAX@Z"}
+{"/rva":199864,"/size":36,"/vaddr":6442650808,"@id":"?MakePartiallyBound@DCE_BINDING@@QEAAXXZ"}
+{"/rva":860400,"/size":64,"/vaddr":6443311344,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":424192,"/size":0,"/vaddr":6442875136,"@id":"?Ndr64NonConformantStringMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/rva":473376,"/size":277,"/vaddr":6442924320,"@id":"?Ndr64pEnquePointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
+{"/rva":863140,"/size":332,"/vaddr":6443314084,"@id":"?NdrPipeSendReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@@Z"}
+{"/rva":852720,"/size":240,"/vaddr":6443303664,"@id":"?NdrpEmbeddedRepeatPointerConvert@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":358644,"/size":0,"/vaddr":6442809588,"@id":"?NotifyConnectionBindCompleted@OSF_CASSOCIATION@@QEAAXXZ"}
+{"/rva":28724,"/size":0,"/vaddr":6442479668,"@id":"?ObjectSetType@@YAJPEAVRPC_UUID@@0@Z"}
+{"/rva":45824,"/size":64,"/vaddr":6442496768,"@id":"?RpcpAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/rva":807472,"/size":304,"/vaddr":6443258416,"@id":"?SignOrSeal@SECURITY_CONTEXT@@QEAAJKIPEAU_SecBufferDesc@@@Z"}
+{"/procedure_size":235,"/rva":339888,"/size":235,"/vaddr":6442790832,"@id":"CO_SubmitSyncRead"}
+{"/rva":425936,"/size":104,"/vaddr":6442876880,"@id":"CreateProxyFromTypeInfo"}
+{"/procedure_size":41,"/rva":37604,"/size":41,"/vaddr":6442488548,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Find"}
+{"/rva":466552,"/size":78,"/vaddr":6442917496,"@id":"IsRemoteWinRTActivationPresent"}
+{"/procedure_size":859,"/rva":109440,"/size":859,"/vaddr":6442560384,"@id":"LRPC_BASE_CCALL::InitializeRequestAndAttributes"}
+{"/procedure_size":201,"/rva":331696,"/size":201,"/vaddr":6442782640,"@id":"Ndr64GenericHandleMgr"}
+{"/rva":818576,"/size":160,"/vaddr":6443269520,"@id":"NdrConformantVaryingStructFree"}
+{"/procedure_size":37,"/rva":436032,"/size":37,"/vaddr":6442886976,"@id":"NdrpWritePicklingBuffer"}
+{"/rva":975136,"/size":0,"/vaddr":6443426080,"@id":"__imp_RtlDeleteResource"}
+{"/rva":974712,"/size":0,"/vaddr":6443425656,"@id":"__imp___C_specific_handler"}
+{"/rva":974296,"/size":0,"/vaddr":6443425240,"@id":"api-ms-win-core-sysinfo-l1-1-0_NULL_THUNK_DATA"}

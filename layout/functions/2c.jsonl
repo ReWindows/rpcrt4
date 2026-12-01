@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":354768,"/size":176,"@id":"??0OSF_BINDING_HANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683312,"/size":32,"@id":"??_GLRPC_S_IN_OUT_PIPE@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":92508,"/size":66,"@id":"?AlpcFreeView@LRPC_ADDRESS@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":470436,"/size":548,"@id":"?CallbackSendReceive@LRPC_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87216,"/size":176,"@id":"?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712128,"/size":396,"@id":"?DealWithCallback@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":214728,"/size":312,"@id":"?DriveStateForwardAsyncCallback@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809048,"/size":76,"@id":"?HTTP2TestHook@@YAJW4tagSystemFunction001Commands@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785284,"/size":136,"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":109440,"/size":859,"@id":"?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814484,"/size":188,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780664,"/size":180,"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410540,"/size":88,"@id":"?Next@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAPEAVLRPC_SCAUSAL_FLOW@@E@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719656,"/size":648,"@id":"?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":36604,"/size":151,"@id":"?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":467870,"/size":12,"@id":"__imp_load_WSASend"}
