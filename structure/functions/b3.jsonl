@@ -5,6 +5,7 @@
 {"@id":"?Ndr64XmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z","symbol_ids":["?Ndr64XmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"]}
 {"@id":"?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z","symbol_ids":["?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z"]}
 {"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject"]}
+{"@id":"Feature_2014200121__private_IsEnabledFallback","symbol_ids":["Feature_2014200121__private_IsEnabledFallback"]}
 {"@id":"I_RpcFreeSystemHandle","symbol_ids":["I_RpcFreeSystemHandle"]}
 {"@id":"NdrNsSendReceive","symbol_ids":["NdrNsSendReceive"]}
 {"@id":"NdrpPipeSendReceive","symbol_ids":["NdrpPipeSendReceive"]}
