@@ -9,7 +9,7 @@
 {"@id":"?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z","symbol_ids":["?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"]}
 {"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"]}
 {"@id":"?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ","symbol_ids":["?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ"]}
-{"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z","symbol_ids":["?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z","?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"]}
+{"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z","symbol_ids":["?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z"]}
 {"@id":"McTemplateU0zzzqqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0zzzqqq_EtwEventWriteTransfer"]}
 {"@id":"NdrFullPointerXlatFree","symbol_ids":["NdrFullPointerXlatFree"]}
 {"@id":"NdrpClientMarshal","symbol_ids":["NdrpClientMarshal"]}

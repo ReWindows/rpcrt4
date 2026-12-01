@@ -1,1 +1,1 @@
-{"@id":"NORMALIZATION_SID_IO","confidence":"certain","evidence_symbol":"?NormalizeServerSid@LRPC_BASE_BINDING_HANDLE@@IEAAJH@Z","identity":"constructor","kind":"allocation-size-evidence","name":"NORMALIZATION_SID_IO","size":208,"source":"pe-allocation-constructor-dataflow"}
+{"@id":"NORMALIZATION_SID_IO","confidence":"certain","evidence_symbol":"?NormalizeServerSid@LRPC_BASE_BINDING_HANDLE@@IEAAJH@Z","identity":"constructor","kind":"allocation-size-evidence","name":"NORMALIZATION_SID_IO","size":216,"source":"pe-allocation-constructor-dataflow"}

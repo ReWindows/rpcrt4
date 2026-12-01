@@ -8,6 +8,7 @@
 {"@id":"?OsfCreateRpcAddress@@YAPEAVRPC_ADDRESS@@PEAVTRANS_INFO@@@Z","symbol_ids":["?OsfCreateRpcAddress@@YAPEAVRPC_ADDRESS@@PEAVTRANS_INFO@@@Z"]}
 {"@id":"?RemoveReference@SSECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?RemoveReference@SSECURITY_CONTEXT@@QEAAXXZ"]}
 {"@id":"?cvt_vax_f_to_ieee_single@@YAXQEAEJ0@Z","symbol_ids":["?cvt_vax_f_to_ieee_single@@YAXQEAEJ0@Z"]}
+{"@id":"FlushEventEntryList","symbol_ids":["FlushEventEntryList"]}
 {"@id":"I_RpcServerUseProtseqEp2A","symbol_ids":["I_RpcServerUseProtseqEp2A"]}
 {"@id":"I_RpcSetSystemHandle","symbol_ids":["I_RpcSetSystemHandle"]}
 {"@id":"NdrDcomAsyncClientCall","symbol_ids":["NdrDcomAsyncClientCall"]}

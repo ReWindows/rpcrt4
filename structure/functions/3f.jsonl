@@ -7,7 +7,6 @@
 {"@id":"?NdrpCheckBound@@YAXKI@Z","symbol_ids":["?NdrpCheckBound@@YAXKI@Z"]}
 {"@id":"?NdrpEmbeddedPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpEmbeddedPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?cvt_ibm_d_to_ieee_double@@YAXPEAK@Z","symbol_ids":["?cvt_ibm_d_to_ieee_double@@YAXPEAK@Z"]}
-{"@id":"Feature_4038823224__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_4038823224__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"NDRSContextUnmarshallEx","symbol_ids":["NDRSContextUnmarshallEx"]}
 {"@id":"RpcServerRegisterIfEx","symbol_ids":["RpcServerRegisterIfEx"]}
 {"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MEMSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0","symbol_ids":["`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MEMSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"]}

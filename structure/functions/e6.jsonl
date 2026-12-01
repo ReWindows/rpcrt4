@@ -7,5 +7,5 @@
 {"@id":"?RpcpSetThreadpoolCallbackInstance@@YAXPEAU_TP_CALLBACK_INSTANCE@@@Z","symbol_ids":["?RpcpSetThreadpoolCallbackInstance@@YAXPEAU_TP_CALLBACK_INSTANCE@@@Z"]}
 {"@id":"?UpdateTargetResource@@YAGPECJG@Z","symbol_ids":["?UpdateTargetResource@@YAGPECJG@Z"]}
 {"@id":"CStdStubBuffer_DebugServerRelease","symbol_ids":["CStdStubBuffer_DebugServerRelease"]}
-{"@id":"Feature_2081308985__private_IsEnabledFallback","symbol_ids":["Feature_2081308985__private_IsEnabledFallback"]}
+{"@id":"Feature_RPCNTLM_AutoRedirect__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_RPCNTLM_AutoRedirect__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"I_RpcServerSubscribeForDisconnectNotification2","symbol_ids":["I_RpcServerSubscribeForDisconnectNotification2"]}

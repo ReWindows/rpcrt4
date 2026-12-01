@@ -3,4 +3,6 @@
 {"@id":"I_RpcBindingCopy","symbol_ids":["I_RpcBindingCopy"]}
 {"@id":"McTemplateU0zd_EtwEventWriteTransfer","symbol_ids":["McTemplateU0zd_EtwEventWriteTransfer"]}
 {"@id":"NdrMesProcEncodeDecode2$fin$0","symbol_ids":["NdrMesProcEncodeDecode2$fin$0"]}
+{"@id":"_tlgWriteAgg","symbol_ids":["_tlgWriteAgg"]}
 {"@id":"`NdrAsyncPipeAlloc'::`1'::filt$0","symbol_ids":["`NdrAsyncPipeAlloc'::`1'::filt$0","`NdrPipeAlloc'::`1'::filt$0"]}
+{"@id":"`NdrAsyncPipePull'::`1'::filt$0","symbol_ids":["`NdrAsyncPipePull'::`1'::filt$0","`NdrAsyncPipePush'::`1'::filt$0","`NdrpAsyncHandlePipeError'::`1'::filt$0"]}

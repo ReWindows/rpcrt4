@@ -10,5 +10,6 @@
 {"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z","symbol_ids":["?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"]}
 {"@id":"?SqmPortAllocation@@YAXXZ","symbol_ids":["?SqmPortAllocation@@YAXXZ"]}
 {"@id":"?TriggerCloseClientPort@LRPC_CASSOCIATION@@AEAAXXZ","symbol_ids":["?TriggerCloseClientPort@LRPC_CASSOCIATION@@AEAAXXZ"]}
+{"@id":"CancelTimerCallbacksAndDeleteTimer","symbol_ids":["CancelTimerCallbacksAndDeleteTimer"]}
 {"@id":"NdrGetUserMarshalInfo$filt$0","symbol_ids":["NdrGetUserMarshalInfo$filt$0"]}
 {"@id":"RpcSmGetThreadHandle","symbol_ids":["RpcSmGetThreadHandle"]}

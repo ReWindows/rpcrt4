@@ -1,6 +1,7 @@
 {"@id":"??1DLL@@QEAA@XZ","symbol_ids":["??1DLL@@QEAA@XZ"]}
 {"@id":"??1LRPC_SASSOCIATION_AVRF@@UEAA@XZ","symbol_ids":["??1LRPC_SASSOCIATION_AVRF@@UEAA@XZ"]}
 {"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z","symbol_ids":["??_H@YAXPEAX_K1P6APEAX0@Z@Z"]}
+{"@id":"?AuditRemoteRpcCallBlocked@OSF_SCALL@@QEAAXJPEAU_RPC_AUDIT_DATA@@@Z","symbol_ids":["?AuditRemoteRpcCallBlocked@OSF_SCALL@@QEAAXJPEAU_RPC_AUDIT_DATA@@@Z"]}
 {"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z","symbol_ids":["?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"]}
 {"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z","symbol_ids":["?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"]}
 {"@id":"NdrNonEncapsulatedUnionMarshall","symbol_ids":["NdrNonEncapsulatedUnionMarshall"]}

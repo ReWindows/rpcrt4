@@ -17,8 +17,8 @@ public:
     // Symbol: ?AddReference@OSF_BINDING_HANDLE@@UEAAXXZ
     virtual void AddReference();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocateCCall@OSF_BINDING_HANDLE@@QEAAJPEAPEAVOSF_CCALL@@PEAU_RPC_MESSAGE@@PEAH@Z
-    long AllocateCCall(OSF_CCALL * *, _RPC_MESSAGE *, int *);
+    // Symbol: ?AllocateCCall@OSF_BINDING_HANDLE@@QEAAJPEAPEAVOSF_CCALL@@PEAU_RPC_MESSAGE@@PEAHH@Z
+    long AllocateCCall(OSF_CCALL * *, _RPC_MESSAGE *, int *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z
     long AllocateCCallAsync(OSF_CCALL *);

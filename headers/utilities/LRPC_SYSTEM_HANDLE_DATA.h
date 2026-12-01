@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 5 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
 class LRPC_SYSTEM_HANDLE_DATA {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,7 +16,4 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJKEKPEAPEAX@Z
     long GetSystemHandle(unsigned long, unsigned char, unsigned long, void * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?ToAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAXPEAVRPCP_ALPC_HANDLE_ATTR@@@Z
-    void ToAlpcHandleAttribute(RPCP_ALPC_HANDLE_ATTR *);
 };

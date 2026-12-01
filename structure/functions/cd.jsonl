@@ -8,7 +8,7 @@
 {"@id":"?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z","symbol_ids":["?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"]}
 {"@id":"I_RpcServerAllocateIpPort","symbol_ids":["I_RpcServerAllocateIpPort"]}
-{"@id":"MesInqProcEncodingId$filt$0","symbol_ids":["MesInqProcEncodingId$filt$0","`NdrAsyncPipePull'::`1'::filt$0"]}
+{"@id":"MesInqProcEncodingId$filt$0","symbol_ids":["MesInqProcEncodingId$filt$0"]}
 {"@id":"NdrEncapsulatedUnionMarshall","symbol_ids":["NdrEncapsulatedUnionMarshall"]}
 {"@id":"NdrVaryingArrayMarshall","symbol_ids":["NdrVaryingArrayMarshall"]}
 {"@id":"RpcAsyncInitializeHandle","symbol_ids":["RpcAsyncInitializeHandle"]}

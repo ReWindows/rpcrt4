@@ -11,5 +11,4 @@
 {"@id":"I_RpcServerUseProtseq2A","symbol_ids":["I_RpcServerUseProtseq2A"]}
 {"@id":"NdrPartialIgnoreClientMarshall","symbol_ids":["NdrPartialIgnoreClientMarshall"]}
 {"@id":"RpcBindingInqAuthInfoA","symbol_ids":["RpcBindingInqAuthInfoA"]}
-{"@id":"TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation","symbol_ids":["TraceLoggingRegisterEx_EtwEventRegister_EtwEventSetInformation"]}
 {"@id":"__imp_load_WSARecv","symbol_ids":["__imp_load_WSARecv"]}

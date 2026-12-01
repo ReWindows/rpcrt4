@@ -6,6 +6,5 @@
 {"@id":"?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z","symbol_ids":["?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z"]}
 {"@id":"?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z","symbol_ids":["?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z"]}
 {"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z","symbol_ids":["?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"]}
-{"@id":"Feature_3236399419__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_3236399419__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"RpcServerUnregisterIf","symbol_ids":["RpcServerUnregisterIf"]}
 {"@id":"wil_details_FeatureReporting_IncrementOpportunityInCache","symbol_ids":["wil_details_FeatureReporting_IncrementOpportunityInCache"]}

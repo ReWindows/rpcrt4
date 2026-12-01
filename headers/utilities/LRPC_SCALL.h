@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 79 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 81 member(s).
 class LRPC_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -32,11 +32,17 @@ public:
     // Symbol: ?DispatchRequest@LRPC_SCALL@@QEAAJPEAH@Z
     long DispatchRequest(int *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?FailQueuedCall@LRPC_SCALL@@QEAAXJ@Z
+    void FailQueuedCall(long);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
     virtual long FindOrCreateCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
     // Category: Method | Source: PE Export
     // Symbol: ?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreeBuffer(_RPC_MESSAGE *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FreeClientView@LRPC_SCALL@@QEAAXXZ
+    void FreeClientView();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeObject@LRPC_SCALL@@UEAAXXZ
     virtual void FreeObject();

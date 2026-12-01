@@ -1,4 +1,5 @@
 {"@id":"?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z","symbol_ids":["?AddToFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"]}
+{"@id":"?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KPEAU_RPC_AUDIT_DATA@@@Z","symbol_ids":["?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KPEAU_RPC_AUDIT_DATA@@@Z"]}
 {"@id":"?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ","symbol_ids":["?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ"]}
 {"@id":"?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z","symbol_ids":["?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"]}
 {"@id":"?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z","symbol_ids":["?FindOrCreateCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z"]}

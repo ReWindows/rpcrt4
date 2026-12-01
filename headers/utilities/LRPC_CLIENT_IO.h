@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 12 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 13 member(s).
 class LRPC_CLIENT_IO {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,6 +19,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InvokeCallback@LRPC_CLIENT_IO@@QEAAXXZ
     void InvokeCallback();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsFakeCancel@LRPC_CLIENT_IO@@QEAAHXZ
+    int IsFakeCancel();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAV1@@Z@Z
     void ReinitAsync(void ( *)(LRPC_CLIENT_IO *));

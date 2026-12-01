@@ -5,6 +5,7 @@
 {"@id":"?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z","symbol_ids":["?GetBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"]}
 {"@id":"?HVSOCKET_ResolveVmId@@YAJPEAGPEAU_GUID@@@Z","symbol_ids":["?HVSOCKET_ResolveVmId@@YAJPEAGPEAU_GUID@@@Z"]}
 {"@id":"?NdrAsyncPipePush@@YAJPEADPEAXK@Z","symbol_ids":["?NdrAsyncPipePush@@YAJPEADPEAXK@Z"]}
+{"@id":"?ReAcquireCredentialsIfNecessary_old@BINDING_HANDLE@@UEAAJXZ","symbol_ids":["?ReAcquireCredentialsIfNecessary_old@BINDING_HANDLE@@UEAAJXZ"]}
 {"@id":"?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?SendReceive@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z","symbol_ids":["?SetEndpoint@LRPC_BINDING_HANDLE@@UEAAXPEAG@Z"]}
 {"@id":"?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?UnpackResponse@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAUtagExtendedErrorInfo@@@Z"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 92 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 87 member(s).
 class OSF_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -23,17 +23,11 @@ public:
     // Symbol: ?AuditInboundRpcCall@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z
     long AuditInboundRpcCall(_GUID *, unsigned short *, unsigned long, RPC_CLIENT_IP_ADDRESS *, unsigned short *, unsigned short *, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditInboundRpcCall_new@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKPEAVRPC_CLIENT_IP_ADDRESS@@11H@Z
-    long AuditInboundRpcCall_new(_GUID *, unsigned short *, unsigned long, RPC_CLIENT_IP_ADDRESS *, unsigned short *, unsigned short *, int);
+    // Symbol: ?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KPEAU_RPC_AUDIT_DATA@@@Z
+    void AuditRemoteRpcCall(rpcconn_request *, unsigned long, _RPC_AUDIT_DATA *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditInboundRpcCall_old@OSF_SCALL@@QEAAJPEAU_GUID@@PEAGKH@Z
-    long AuditInboundRpcCall_old(_GUID *, unsigned short *, unsigned long, int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditRemoteRpcCall@OSF_SCALL@@QEAAXPEAUrpcconn_request@@KI@Z
-    void AuditRemoteRpcCall(rpcconn_request *, unsigned long, unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AuditRemoteRpcCallBlocked@OSF_SCALL@@QEAAXJI@Z
-    void AuditRemoteRpcCallBlocked(long, unsigned int);
+    // Symbol: ?AuditRemoteRpcCallBlocked@OSF_SCALL@@QEAAXJPEAU_RPC_AUDIT_DATA@@@Z
+    void AuditRemoteRpcCallBlocked(long, _RPC_AUDIT_DATA *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z
     int BeginRpcCall(rpcconn_common *, unsigned int);
@@ -65,17 +59,11 @@ public:
     // Symbol: ?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z
     int DispatchRPCCall(unsigned char);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?DoSecurityCallbackAndAccessCheck@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAI@Z
-    long DoSecurityCallbackAndAccessCheck(rpcconn_request *, unsigned int *);
+    // Symbol: ?DoSecurityCallbackAndAccessCheck@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAU_RPC_AUDIT_DATA@@@Z
+    long DoSecurityCallbackAndAccessCheck(rpcconn_request *, _RPC_AUDIT_DATA *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z
-    long EatAuthInfoFromPacket(rpcconn_request *, unsigned long *, int, unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?EatAuthInfoFromPacket_new@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAI@Z
-    long EatAuthInfoFromPacket_new(rpcconn_request *, unsigned long *, int, unsigned int *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?EatAuthInfoFromPacket_old@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z
-    long EatAuthInfoFromPacket_old(rpcconn_request *, unsigned long *, int);
+    // Symbol: ?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKHPEAU_RPC_AUDIT_DATA@@@Z
+    long EatAuthInfoFromPacket(rpcconn_request *, unsigned long *, int, _RPC_AUDIT_DATA *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindOrCreateAuditCacheEntry@OSF_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
     virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
@@ -92,8 +80,8 @@ public:
     // Symbol: ?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreePipeBuffer(_RPC_MESSAGE *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FwFilter@OSF_SCALL@@QEAAJPEAU_GUID@@GPEAGPEAHPEAI@Z
-    long FwFilter(_GUID *, unsigned short, unsigned short *, int *, unsigned int *);
+    // Symbol: ?FwFilter@OSF_SCALL@@QEAAJPEAU_GUID@@GPEAGPEAHPEAU_RPC_AUDIT_DATA@@@Z
+    long FwFilter(_GUID *, unsigned short, unsigned short *, int *, _RPC_AUDIT_DATA *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z
     long GetActualAuthService(unsigned long *);

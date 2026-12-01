@@ -7,7 +7,6 @@
 {"@id":"?GetDefaultLevel@@YAHXZ","symbol_ids":["?GetDefaultLevel@@YAHXZ"]}
 {"@id":"?InitializeServerSideCellHeapIfNecessary@@YAJXZ","symbol_ids":["?InitializeServerSideCellHeapIfNecessary@@YAJXZ"]}
 {"@id":"?NdrpConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBE@Z","symbol_ids":["?NdrpConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBE@Z"]}
-{"@id":"?NdrpGetLHBackwardCompatOption@@YAKK@Z","symbol_ids":["?NdrpGetLHBackwardCompatOption@@YAKK@Z"]}
 {"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
 {"@id":"?RpcpConvertToLongRunning@@YAJXZ","symbol_ids":["?RpcpConvertToLongRunning@@YAJXZ"]}
 {"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ","symbol_ids":["?RpcpSetThreadHoldsParentLock@@YAXXZ"]}

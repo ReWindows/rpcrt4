@@ -9,4 +9,3 @@
 {"@id":"?UnlockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z","symbol_ids":["?UnlockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"]}
 {"@id":"RpcCancelThread","symbol_ids":["RpcCancelThread"]}
 {"@id":"RpcErrorGetNumberOfRecords","symbol_ids":["RpcErrorGetNumberOfRecords"]}
-{"@id":"`NdrAsyncPipePush'::`1'::filt$0","symbol_ids":["`NdrAsyncPipePush'::`1'::filt$0","`NdrpAsyncHandlePipeError'::`1'::filt$0"]}

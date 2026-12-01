@@ -5,10 +5,7 @@
 {"@id":"?MapProtseq@@YAHPEBD@Z","symbol_ids":["?MapProtseq@@YAHPEBD@Z"]}
 {"@id":"?ProcessVerificationTrailer@OSF_SCALL@@QEAAHPEAUrpc_sec_verification_trailer_command@@PEAEPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?ProcessVerificationTrailer@OSF_SCALL@@QEAAHPEAUrpc_sec_verification_trailer_command@@PEAEPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?ReleaseRpcCallAuditParmeters@OSF_SCALL@@QEAAXPEAU_RPC_AUDIT_PARAMETERS@@@Z","symbol_ids":["?ReleaseRpcCallAuditParmeters@OSF_SCALL@@QEAAXPEAU_RPC_AUDIT_PARAMETERS@@@Z"]}
-{"@id":"Feature_3236399419__private_IsEnabledFallback","symbol_ids":["Feature_3236399419__private_IsEnabledFallback"]}
-{"@id":"Feature_4144890169__private_IsEnabledFallback","symbol_ids":["Feature_4144890169__private_IsEnabledFallback"]}
 {"@id":"I_RpcFreeSystemHandleCollection","symbol_ids":["I_RpcFreeSystemHandleCollection"]}
 {"@id":"NdrServerInitializeNew","symbol_ids":["NdrServerInitializeNew"]}
 {"@id":"NdrVaryingArrayUnmarshall","symbol_ids":["NdrVaryingArrayUnmarshall"]}
-{"@id":"_tlgWriteTransfer_EtwEventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EtwEventWriteTransfer"]}
 {"@id":"`NdrpClientCall2'::`1'::fin$1","symbol_ids":["`NdrpClientCall2'::`1'::fin$1"]}

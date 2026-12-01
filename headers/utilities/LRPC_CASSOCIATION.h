@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 54 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 56 member(s).
 class LRPC_CASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -68,6 +68,9 @@ public:
     // Symbol: ?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z
     void DropMsgAttributes(_PORT_MESSAGE *, unsigned long);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?DropUnwantedAttrIfNecessary@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z
+    void DropUnwantedAttrIfNecessary(_PORT_MESSAGE *, RPCP_ALPC_MESSAGE_ATTRIBUTES *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ
     void EnableCallbacksIfNecessary();
     // Category: Accessor | Source: PDB Internal
@@ -106,6 +109,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetReservedMessageAvailable@LRPC_CASSOCIATION@@QEAAXXZ
     void SetReservedMessageAvailable();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetState@LRPC_CASSOCIATION@@QEAAXW4tagLrpcAssociationStates@@@Z
+    void SetState(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SignalBrokenFlow@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BASE_CCALL@@@Z
     void SignalBrokenFlow(LRPC_BASE_CCALL *);

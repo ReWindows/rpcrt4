@@ -8,6 +8,5 @@
 {"@id":"?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z","symbol_ids":["?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z"]}
 {"@id":"?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z","symbol_ids":["?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z"]}
 {"@id":"?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ"]}
-{"@id":"Feature_4038823224__private_IsEnabledFallback","symbol_ids":["Feature_4038823224__private_IsEnabledFallback"]}
 {"@id":"NdrSimpleStructMarshall","symbol_ids":["NdrSimpleStructMarshall"]}
 {"@id":"RpcBindingCreateW","symbol_ids":["RpcBindingCreateW"]}

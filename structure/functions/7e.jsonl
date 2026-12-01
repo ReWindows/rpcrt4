@@ -8,5 +8,6 @@
 {"@id":"?SafeAllocAllocateProc@@YAPEAX_K@Z","symbol_ids":["?SafeAllocAllocateProc@@YAPEAX_K@Z"]}
 {"@id":"?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z","symbol_ids":["?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"]}
 {"@id":"?UpdateDataPoint@@YAXPECKK@Z","symbol_ids":["?UpdateDataPoint@@YAXPECKK@Z"]}
+{"@id":"ExtractAggregateFieldTypes","symbol_ids":["ExtractAggregateFieldTypes"]}
 {"@id":"RpcAsyncGetCallStatus","symbol_ids":["RpcAsyncGetCallStatus"]}
 {"@id":"RpcSmClientFree","symbol_ids":["RpcSmClientFree"]}

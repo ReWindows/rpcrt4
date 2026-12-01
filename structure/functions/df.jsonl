@@ -9,3 +9,4 @@
 {"@id":"I_RpcMarshalBindingHandleAndInterfaceForNDF","symbol_ids":["I_RpcMarshalBindingHandleAndInterfaceForNDF"]}
 {"@id":"NdrAsyncServerCall$filt$1","symbol_ids":["NdrAsyncServerCall$filt$1"]}
 {"@id":"NdrpProxySendReceive","symbol_ids":["NdrpProxySendReceive"]}
+{"@id":"`CreateTlgAggregateSession'::`1'::filt$0","symbol_ids":["`CreateTlgAggregateSession'::`1'::filt$0","`EnableFlushTimer'::`1'::filt$0"]}

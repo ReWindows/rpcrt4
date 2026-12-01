@@ -17,3 +17,4 @@
 {"@id":"NdrServerContextMarshall","symbol_ids":["NdrServerContextMarshall"]}
 {"@id":"RpcServerUseProtseqExW","symbol_ids":["RpcServerUseProtseqExW"]}
 {"@id":"UuidCreateSequential","symbol_ids":["UuidCreateSequential"]}
+{"@id":"_tlgWriteTransfer_EventWriteTransfer","symbol_ids":["_tlgWriteTransfer_EventWriteTransfer"]}

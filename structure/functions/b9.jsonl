@@ -6,6 +6,7 @@
 {"@id":"?Ndr64pEnquePointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64pEnquePointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z","symbol_ids":["?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z","symbol_ids":["?Wake@SWMRLock@@AEAAXW4RequestorType@1@@Z"]}
+{"@id":"FlushTimerCallbackUserMode","symbol_ids":["FlushTimerCallbackUserMode"]}
 {"@id":"NDRSContextMarshall2","symbol_ids":["NDRSContextMarshall2"]}
 {"@id":"NdrComplexStructFree","symbol_ids":["NdrComplexStructFree"]}
 {"@id":"NdrXmitOrRepAsMemorySize","symbol_ids":["NdrXmitOrRepAsMemorySize"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 28 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 32 member(s).
 class BINDING_HANDLE {
 public:
     // Category: Ctor | Source: PDB Internal
@@ -43,6 +43,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z
     virtual long InquireDynamicEndpoint(unsigned short * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InquireSecondaryAuthInformation@BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ
+    virtual CLIENT_AUTH_INFO * InquireSecondaryAuthInformation();
     // Category: Accessor | Source: PE Export
     // Symbol: ?IsServerLocal@BINDING_HANDLE@@UEAAJPEAI@Z
     virtual long IsServerLocal(unsigned int *);
@@ -53,8 +56,11 @@ public:
     // Symbol: ?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z
     virtual long MarshalBindingHandleAndInterfaceForNDF(_RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJXZ
-    virtual long ReAcquireCredentialsIfNecessary();
+    // Symbol: ?ReAcquireCredentialsIfNecessary@BINDING_HANDLE@@UEAAJH@Z
+    virtual long ReAcquireCredentialsIfNecessary(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ReAcquireCredentialsIfNecessary_old@BINDING_HANDLE@@UEAAJXZ
+    virtual long ReAcquireCredentialsIfNecessary_old();
     // Category: Method | Source: PDB Internal
     // Symbol: ?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z
     virtual long Receive(_RPC_MESSAGE *, unsigned int);
@@ -74,6 +80,9 @@ public:
     // Symbol: ?SetPrivateOption@BINDING_HANDLE@@UEAAJK_K@Z
     virtual long SetPrivateOption(unsigned long, uint64_t);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetSecondaryAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z
+    virtual long SetSecondaryAuthInformation(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *);
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z
     virtual int SetTransportAuthentication(unsigned long, unsigned long, long *);
     // Category: Accessor | Source: PDB Internal
@@ -89,4 +98,8 @@ protected:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDecryptedAuthIdentity@BINDING_HANDLE@@KAJPEAXPEAPEAX@Z
     static long GetDecryptedAuthIdentity(void *, void * *);
+private:
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetAuthInformationInternal@BINDING_HANDLE@@AEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1H@Z
+    long SetAuthInformationInternal(unsigned short *, unsigned long, unsigned long, void *, void *, unsigned long, SECURITY_CREDENTIALS *, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, void *, void *, int, int, void *, int);
 };

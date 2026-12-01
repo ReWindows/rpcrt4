@@ -5,6 +5,7 @@
 {"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z","symbol_ids":["?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"]}
 {"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z","symbol_ids":["?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"]}
 {"@id":"?SetExtendedError@@YAXJ@Z","symbol_ids":["?SetExtendedError@@YAXJ@Z"]}
+{"@id":"LookUpTableFlushPartial","symbol_ids":["LookUpTableFlushPartial"]}
 {"@id":"NdrXmitOrRepAsBufferSize$fin$0","symbol_ids":["NdrXmitOrRepAsBufferSize$fin$0"]}
 {"@id":"NdrpAsyncClientExceptionHandling","symbol_ids":["NdrpAsyncClientExceptionHandling"]}
 {"@id":"RpcImpersonateClient2","symbol_ids":["RpcImpersonateClient2"]}

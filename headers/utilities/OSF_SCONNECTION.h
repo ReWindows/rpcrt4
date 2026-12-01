@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 38 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 37 member(s).
 class OSF_SCONNECTION {
 public:
     // Category: Method | Source: PDB Internal

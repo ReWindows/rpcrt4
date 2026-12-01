@@ -9,5 +9,6 @@
 {"@id":"I_RpcFilterDCOMActivation","symbol_ids":["I_RpcFilterDCOMActivation"]}
 {"@id":"RpcErrorResetEnumeration","symbol_ids":["RpcErrorResetEnumeration"]}
 {"@id":"RpcServerUseProtseqEpExW","symbol_ids":["RpcServerUseProtseqEpExW"]}
+{"@id":"TlgRegisterAggregateProviderEx","symbol_ids":["TlgRegisterAggregateProviderEx"]}
 {"@id":"UuidFromStringW","symbol_ids":["UuidFromStringW"]}
 {"@id":"_guard_dispatch_icall_nop","symbol_ids":["_guard_dispatch_icall_nop"]}

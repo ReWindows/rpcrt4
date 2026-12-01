@@ -13,3 +13,4 @@
 {"@id":"RpcpEpUnregister","symbol_ids":["RpcpEpUnregister"]}
 {"@id":"RpcpExtFreeExtensions","symbol_ids":["RpcpExtFreeExtensions"]}
 {"@id":"TowerConstruct","symbol_ids":["TowerConstruct"]}
+{"@id":"UpdateInternalStatsOnFlush","symbol_ids":["UpdateInternalStatsOnFlush"]}
