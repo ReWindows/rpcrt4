@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":187064,"/size":232,"@id":"?CleanupOrphanedCasaulFlowEntries@LRPC_BINDING_HANDLE@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":230912,"/size":32,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":166176,"/size":315,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701664,"/size":2004,"@id":"?InitializeRpcVerifier@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":501560,"/size":196,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":884512,"/size":32,"@id":"SafeAllocaAllocateFromHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701648,"/size":2004,"@id":"?InitializeRpcVerifier@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":501672,"/size":196,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884496,"/size":32,"@id":"SafeAllocaAllocateFromHeap"}
