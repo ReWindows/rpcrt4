@@ -1161,238 +1161,6 @@ inline void OSF_SCALL_vslot_62_TransFreeBuffer(void* self, void* p0) {
 }
 
 // Slot 1; identity_ambiguous=true; ABI-equivalent=true.
-[[nodiscard]] inline void* OSF_BINDING_HANDLE_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
-    using Fn = void* (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
-    return function_ptr(self, p0);
-}
-
-// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_5_GetBuffer(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_6_GetBuffer(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_7_GetBuffer(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 13; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_13_NegotiateTransferSyntax(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[13]));
-    return function_ptr(self, p0);
-}
-
-// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_14_GetBuffer(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_18_BindingCopy(void* self, void* p0, std::uint32_t p1) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
-inline void OSF_BINDING_HANDLE_vslot_20_BindingFree(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
-    function_ptr(self);
-}
-
-// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_21_PrepareBindingHandle(void* self, void* p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_22_ToStringBinding(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
-    return function_ptr(self, p0);
-}
-
-// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_23_ResolveBinding(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
-    return function_ptr(self, p0);
-}
-
-// Slot 24; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_24_InquireDynamicEndpoint(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
-    return function_ptr(self, p0);
-}
-
-// Slot 25; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_25_BindingReset(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[25]));
-    return function_ptr(self);
-}
-
-// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* OSF_BINDING_HANDLE_vslot_26_InquireAuthInformation(void* self) {
-    using Fn = void* (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
-    return function_ptr(self);
-}
-
-// Slot 27; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_27_SetAuthInformation(void* self, void* p0, std::uint32_t p1, std::uint32_t p2, void* p3, void* p4, std::uint32_t p5, void* p6, std::uint32_t p7, std::uint32_t p8, std::uint32_t p9, std::uint32_t p10, std::uint32_t p11, void* p12, void* p13, std::int32_t p14, std::int32_t p15, void* p16) {
-    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t, void*, void*, std::uint32_t, void*, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, void*, void*, std::int32_t, std::int32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[27]));
-    return function_ptr(self, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16);
-}
-
-// Slot 28; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t OSF_BINDING_HANDLE_vslot_28_MapAuthenticationLevel(void* self, std::uint32_t p0) {
-    using Fn = std::uint32_t (*)(void*, std::uint32_t);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[28]));
-    return function_ptr(self, p0);
-}
-
-// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_29_SetTransportAuthentication(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
-    return function_ptr(self, p0, p1, p2);
-}
-
-// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_30_ConstructSPN(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
-    return function_ptr(self, p0);
-}
-
-// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_31_InquireTransportType(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
-    return function_ptr(self, p0);
-}
-
-// Slot 32; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_32_ReAcquireCredentialsIfNecessary(void* self) {
-    using Fn = std::int32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
-    return function_ptr(self);
-}
-
-// Slot 34; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_34_InqTransportOption(void* self, std::uint32_t p0, void* p1) {
-    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
-    return function_ptr(self, p0, p1);
-}
-
-// Slot 38; identity_ambiguous=false; ABI-equivalent=true.
-inline void OSF_BINDING_HANDLE_vslot_38_Unbind(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[38]));
-    function_ptr(self);
-}
-
-// Slot 39; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_39_MarshalBindingHandleAndInterfaceForNDF(void* self, void* p0, void* p1, void* p2, void* p3, void* p4) {
-    using Fn = std::int32_t (*)(void*, void*, void*, void*, void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[39]));
-    return function_ptr(self, p0, p1, p2, p3, p4);
-}
-
-// Slot 40; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::uint32_t OSF_BINDING_HANDLE_vslot_40_GetProtSeq(void* self) {
-    using Fn = std::uint32_t (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[40]));
-    return function_ptr(self);
-}
-
-// Slot 41; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline const void* OSF_BINDING_HANDLE_vslot_41_GetNetworkAddress(void* self) {
-    using Fn = const void* (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[41]));
-    return function_ptr(self);
-}
-
-// Slot 42; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline void* OSF_BINDING_HANDLE_vslot_42_GetEndpointUnsafe(void* self) {
-    using Fn = void* (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[42]));
-    return function_ptr(self);
-}
-
-// Slot 43; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline const void* OSF_BINDING_HANDLE_vslot_43_GetBindingOptions(void* self) {
-    using Fn = const void* (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[43]));
-    return function_ptr(self);
-}
-
-// Slot 44; identity_ambiguous=false; ABI-equivalent=true.
-[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_44_IsServerLocal(void* self, void* p0) {
-    using Fn = std::int32_t (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[44]));
-    return function_ptr(self, p0);
-}
-
-// Slot 45; identity_ambiguous=false; ABI-equivalent=true.
-inline void OSF_BINDING_HANDLE_vslot_45_AddReference(void* self) {
-    using Fn = void (*)(void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[45]));
-    function_ptr(self);
-}
-
-// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* LRPC_SASSOCIATION_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
     auto table = *reinterpret_cast<const void* const* const*>(self);
@@ -1838,6 +1606,238 @@ inline void LRPC_SCALL_vslot_60_PerformDelayedDispatch(void* self, std::int32_t 
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[62]));
     return function_ptr(self, p0);
+}
+
+// Slot 1; identity_ambiguous=true; ABI-equivalent=true.
+[[nodiscard]] inline void* OSF_BINDING_HANDLE_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
+    using Fn = void* (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[1]));
+    return function_ptr(self, p0);
+}
+
+// Slot 5; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_5_GetBuffer(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[5]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 6; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_6_GetBuffer(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[6]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 7; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_7_GetBuffer(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[7]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 13; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_13_NegotiateTransferSyntax(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[13]));
+    return function_ptr(self, p0);
+}
+
+// Slot 14; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_14_GetBuffer(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[14]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 18; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_18_BindingCopy(void* self, void* p0, std::uint32_t p1) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[18]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 20; identity_ambiguous=false; ABI-equivalent=true.
+inline void OSF_BINDING_HANDLE_vslot_20_BindingFree(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[20]));
+    function_ptr(self);
+}
+
+// Slot 21; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_21_PrepareBindingHandle(void* self, void* p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[21]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 22; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_22_ToStringBinding(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[22]));
+    return function_ptr(self, p0);
+}
+
+// Slot 23; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_23_ResolveBinding(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[23]));
+    return function_ptr(self, p0);
+}
+
+// Slot 24; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_24_InquireDynamicEndpoint(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[24]));
+    return function_ptr(self, p0);
+}
+
+// Slot 25; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_25_BindingReset(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[25]));
+    return function_ptr(self);
+}
+
+// Slot 26; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* OSF_BINDING_HANDLE_vslot_26_InquireAuthInformation(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[26]));
+    return function_ptr(self);
+}
+
+// Slot 27; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_27_SetAuthInformation(void* self, void* p0, std::uint32_t p1, std::uint32_t p2, void* p3, void* p4, std::uint32_t p5, void* p6, std::uint32_t p7, std::uint32_t p8, std::uint32_t p9, std::uint32_t p10, std::uint32_t p11, void* p12, void* p13, std::int32_t p14, std::int32_t p15, void* p16) {
+    using Fn = std::int32_t (*)(void*, void*, std::uint32_t, std::uint32_t, void*, void*, std::uint32_t, void*, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, std::uint32_t, void*, void*, std::int32_t, std::int32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[27]));
+    return function_ptr(self, p0, p1, p2, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13, p14, p15, p16);
+}
+
+// Slot 28; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t OSF_BINDING_HANDLE_vslot_28_MapAuthenticationLevel(void* self, std::uint32_t p0) {
+    using Fn = std::uint32_t (*)(void*, std::uint32_t);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[28]));
+    return function_ptr(self, p0);
+}
+
+// Slot 29; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_29_SetTransportAuthentication(void* self, std::uint32_t p0, std::uint32_t p1, void* p2) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[29]));
+    return function_ptr(self, p0, p1, p2);
+}
+
+// Slot 30; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_30_ConstructSPN(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[30]));
+    return function_ptr(self, p0);
+}
+
+// Slot 31; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_31_InquireTransportType(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[31]));
+    return function_ptr(self, p0);
+}
+
+// Slot 32; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_32_ReAcquireCredentialsIfNecessary(void* self) {
+    using Fn = std::int32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[32]));
+    return function_ptr(self);
+}
+
+// Slot 34; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_34_InqTransportOption(void* self, std::uint32_t p0, void* p1) {
+    using Fn = std::int32_t (*)(void*, std::uint32_t, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[34]));
+    return function_ptr(self, p0, p1);
+}
+
+// Slot 38; identity_ambiguous=false; ABI-equivalent=true.
+inline void OSF_BINDING_HANDLE_vslot_38_Unbind(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[38]));
+    function_ptr(self);
+}
+
+// Slot 39; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_39_MarshalBindingHandleAndInterfaceForNDF(void* self, void* p0, void* p1, void* p2, void* p3, void* p4) {
+    using Fn = std::int32_t (*)(void*, void*, void*, void*, void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[39]));
+    return function_ptr(self, p0, p1, p2, p3, p4);
+}
+
+// Slot 40; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::uint32_t OSF_BINDING_HANDLE_vslot_40_GetProtSeq(void* self) {
+    using Fn = std::uint32_t (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[40]));
+    return function_ptr(self);
+}
+
+// Slot 41; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* OSF_BINDING_HANDLE_vslot_41_GetNetworkAddress(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[41]));
+    return function_ptr(self);
+}
+
+// Slot 42; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline void* OSF_BINDING_HANDLE_vslot_42_GetEndpointUnsafe(void* self) {
+    using Fn = void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[42]));
+    return function_ptr(self);
+}
+
+// Slot 43; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline const void* OSF_BINDING_HANDLE_vslot_43_GetBindingOptions(void* self) {
+    using Fn = const void* (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[43]));
+    return function_ptr(self);
+}
+
+// Slot 44; identity_ambiguous=false; ABI-equivalent=true.
+[[nodiscard]] inline std::int32_t OSF_BINDING_HANDLE_vslot_44_IsServerLocal(void* self, void* p0) {
+    using Fn = std::int32_t (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[44]));
+    return function_ptr(self, p0);
+}
+
+// Slot 45; identity_ambiguous=false; ABI-equivalent=true.
+inline void OSF_BINDING_HANDLE_vslot_45_AddReference(void* self) {
+    using Fn = void (*)(void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[45]));
+    function_ptr(self);
 }
 
 // Slot 1; identity_ambiguous=true; ABI-equivalent=true.
