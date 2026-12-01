@@ -1013,6 +1013,12 @@
       "first_windows": "10.0.17763.6293",
       "key": "3243942909-99751750F137E7898D2B7FC88876E694-1",
       "sha256": "c1322f307996a0eb74fc6f6958436ab575ced6b456f0886537681e0a68907de1"
+    },
+    {
+      "analysis": 3,
+      "first_windows": "10.0.17763.6414",
+      "key": "3045551445-AA45E456BC9A7066DCEB7ABF9CF157F6-1",
+      "sha256": "cdcfceba7a24dcb170d5ea8cba69941d529d2a1c13f8ecbffe015512fde7d719"
     }
   ],
   "format": 2,

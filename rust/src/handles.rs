@@ -512,6 +512,9 @@ pub struct SWMRLock { _opaque: [u8; 0] }
 pub struct SecurityCacheEntry { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct SecurityCacheEntry_DICT2 { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct ServerContextHandle { _opaque: [u8; 0] }
 
 #[repr(C)]
