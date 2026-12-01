@@ -4,7 +4,7 @@
 {"/rva":1068840,"/size":0,"/vaddr":6443519784,"@id":"?BTFNOverrideState@@3W4_BindTimeFeatureNegotiationOverride@@A"}
 {"/rva":416472,"/size":0,"/vaddr":6442867416,"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/rva":1069316,"/size":0,"/vaddr":6443520260,"@id":"?NMPCallsMade@@3KA"}
-{"/rva":852280,"/size":48,"/vaddr":6443303224,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
+{"/rva":852264,"/size":48,"/vaddr":6443303208,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
 {"/rva":1069368,"/size":0,"/vaddr":6443520312,"@id":"?RawRpcCallsReceived@@3KA"}
 {"/rva":439632,"/size":0,"/vaddr":6442890576,"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"}
 {"/procedure_size":106,"/rva":170592,"/size":106,"/vaddr":6442621536,"@id":"FixWireRepForDComVerGTE54"}
@@ -15,6 +15,6 @@
 {"/rva":952560,"/size":0,"/vaddr":6443403504,"@id":"RPCLogEvent"}
 {"/rva":949688,"/size":0,"/vaddr":6443400632,"@id":"RpcEEInfoEvent"}
 {"/procedure_size":454,"/rva":278232,"/size":454,"/vaddr":6442729176,"@id":"SWMRLock::Wake"}
-{"/rva":503282,"/size":14,"/vaddr":6442954226,"@id":"__C_specific_handler"}
+{"/rva":503270,"/size":14,"/vaddr":6442954214,"@id":"__C_specific_handler"}
 {"/rva":942632,"/size":0,"/vaddr":6443393576,"@id":"__imp_NtAlpcQueryInformationMessage"}
 {"/rva":497680,"/size":32,"/vaddr":6442948624,"@id":"__imp_load_SspiFreeAuthIdentity"}
