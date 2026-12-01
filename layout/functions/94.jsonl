@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":691168,"/size":40,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":377616,"/size":16,"@id":"EnumerateSecurityPackagesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691152,"/size":40,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414112,"/size":112,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377584,"/size":16,"@id":"EnumerateSecurityPackagesW"}
