@@ -26,4 +26,4 @@
 {"/rva":524896,"/size":48,"/vaddr":6442975840,"@id":"RpcServerUseProtseqExW"}
 {"/rva":526144,"/size":280,"/vaddr":6442977088,"@id":"UuidCreateSequential"}
 {"/rva":911896,"/size":0,"/vaddr":6443362840,"@id":"__imp_RtlLeaveCriticalSection"}
-{"/rva":1044608,"/size":0,"/vaddr":6443495552,"@id":"api-ms-win-security-lsalookup-l1-1-1_NULL_THUNK_DATA_DLB"}
+{"/rva":1044616,"/size":0,"/vaddr":6443495560,"@id":"api-ms-win-security-lsalookup-l1-1-1_NULL_THUNK_DATA_DLB"}

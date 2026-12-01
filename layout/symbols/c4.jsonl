@@ -18,4 +18,4 @@
 {"/rva":843600,"/size":176,"/vaddr":6443294544,"@id":"RpcSsSetThreadHandle"}
 {"/rva":911200,"/size":0,"/vaddr":6443362144,"@id":"__imp_NtAlpcCreateSecurityContext"}
 {"/rva":911360,"/size":0,"/vaddr":6443362304,"@id":"__imp_atoi"}
-{"/rva":1043056,"/size":0,"/vaddr":6443494000,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLN"}
+{"/rva":1043064,"/size":0,"/vaddr":6443494008,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLN"}

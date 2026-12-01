@@ -13,4 +13,4 @@
 {"/procedure_size":1371,"/rva":56404,"/size":1371,"/vaddr":6442507348,"@id":"RPC_SERVER::UseRpcProtocolSequence"}
 {"/rva":911520,"/size":0,"/vaddr":6443362464,"@id":"__imp_RtlCaptureContext"}
 {"/rva":1134784,"/size":0,"/vaddr":6443585728,"@id":"__imp_WSASend"}
-{"/rva":1045112,"/size":0,"/vaddr":6443496056,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLB"}
+{"/rva":1045120,"/size":0,"/vaddr":6443496064,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLB"}

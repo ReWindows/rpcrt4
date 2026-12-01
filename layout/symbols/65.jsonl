@@ -13,4 +13,4 @@
 {"/rva":910064,"/size":0,"/vaddr":6443361008,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":910464,"/size":0,"/vaddr":6443361408,"@id":"__imp_GetSecurityDescriptorLength"}
 {"/rva":909720,"/size":0,"/vaddr":6443360664,"@id":"api-ms-win-core-misc-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1045096,"/size":0,"/vaddr":6443496040,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1045104,"/size":0,"/vaddr":6443496048,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
