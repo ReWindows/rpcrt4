@@ -8,4 +8,5 @@
 {"@id":"?UTIL_GetOverlappedResultEx@@YAJPEAXPEAU_OVERLAPPED@@PEAKHK@Z","symbol_ids":["?UTIL_GetOverlappedResultEx@@YAJPEAXPEAU_OVERLAPPED@@PEAKHK@Z","UTIL_GetOverlappedResultEx"]}
 {"@id":"Ndr64pServerOutInit","symbol_ids":["Ndr64pServerOutInit"]}
 {"@id":"NdrSimpleStructBufferSize","symbol_ids":["NdrSimpleStructBufferSize"]}
+{"@id":"RpcBindingInqMaxCalls","symbol_ids":["RpcBindingInqMaxCalls"]}
 {"@id":"`Ndr64pCompleteAsyncClientCall'::`1'::fin$1","symbol_ids":["`Ndr64pCompleteAsyncClientCall'::`1'::fin$1"]}

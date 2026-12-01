@@ -10,7 +10,7 @@
     "data_symbols": 0,
     "inline_sites": 0,
     "locals": 0,
-    "procedures": 1202,
+    "procedures": 1201,
     "source_lines": 0,
     "thunks": 0,
     "tls_symbols": 0
@@ -20,7 +20,7 @@
   "pe_rtti_complete_object_locators": 0,
   "pe_rtti_discovered_vftables": 0,
   "pe_rtti_status": "unavailable-or-disabled",
-  "pe_this_dataflow_observations": 2274,
+  "pe_this_dataflow_observations": 2282,
   "pe_this_dataflow_observations_retained": false,
   "pe_vftable_status": "recovered",
   "pe_vftables": 74,
