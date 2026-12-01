@@ -1,10 +1,10 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":781664,"/size":32,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":257920,"/size":84,"@id":"?Lock@SWMRWaiterQueue@@QEAAPEAVSWMRWaiter@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782064,"/size":32,"@id":"?IsLargeBufferInGetBuffer@LRPC_SCALLBACK@@UEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":258224,"/size":84,"@id":"?Lock@SWMRWaiterQueue@@QEAAPEAVSWMRWaiter@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101920,"/size":684,"@id":"?LookForExistingConnection@OSF_CASSOCIATION@@AEAAJHHKPEAUCLIENT_AUTH_INFO@@W4tagNamedPipeType@@PEAHHPEAPEAVOSF_CCONNECTION@@2PEAW4OSF_CCALL_STATE@@PEAPEAVCSECURITY_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":864704,"/size":32,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":865040,"/size":16,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864944,"/size":32,"@id":"?NMP_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863808,"/size":16,"@id":"?SAN_CONNECTION__SANSend@@YAJPEAVSAN_CONNECTION@@PEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":127200,"/size":1696,"@id":"?SendFragment@OSF_SCONNECTION@@QEAAJPEAUrpcconn_common@@IIIPEAEHPEAXPEAVOSF_SCALL@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":276600,"/size":228,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":336140,"/size":38,"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":276904,"/size":228,"@id":"?SetDropMsgAttributes@@YAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":336444,"/size":38,"@id":"?SingleThreadedAddMultipleReferences@REFERENCED_OBJECT@@QEAAXJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72640,"/size":32,"@id":"UuidIsNil"}
-{"/cfg_edges":[],"/instructions":[],"/rva":526006,"/size":28,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":526822,"/size":28,"@id":"`Ndr64MesTypeAlignSize'::`1'::fin$0"}
