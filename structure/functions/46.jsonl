@@ -7,7 +7,6 @@
 {"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z","symbol_ids":["?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"]}
 {"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z","symbol_ids":["?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z","RpcConfigInquireProtocolSequences"]}
 {"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z","symbol_ids":["?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z","SaveHeader"]}
-{"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@details@wil@@YAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
 {"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z","symbol_ids":["?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"]}
 {"@id":"NdrClearOutParameters","symbol_ids":["NdrClearOutParameters"]}
 {"@id":"NdrClientInitializeNew","symbol_ids":["NdrClientInitializeNew"]}

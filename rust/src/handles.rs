@@ -545,5 +545,8 @@ pub struct lambda_152aa9d2a3a0648fa2fa7fcef514b376 { _opaque: [u8; 0] }
 pub struct lambda_1ad7ecfab602a777ecf020873216a663 { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct lambda_aa194dc0bf891154933407eb98fb868a { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct lambda_fee8cea507d2413a58be13acfb66740a { _opaque: [u8; 0] }
 

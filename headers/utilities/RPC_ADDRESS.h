@@ -20,8 +20,8 @@ public:
     // Symbol: ?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z
     virtual void EncourageCallCleanup(RPC_INTERFACE *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?EquivalentDynamicEndpoint@RPC_ADDRESS@@QEAAJPEAG0PEAU_SECURITY_DESCRIPTOR@@KPEAVRPCP_INTERFACE_GROUP@@IPEAH@Z
-    long EquivalentDynamicEndpoint(unsigned short *, unsigned short *, _SECURITY_DESCRIPTOR *, unsigned long, RPCP_INTERFACE_GROUP *, unsigned int, int *);
+    // Symbol: ?EquaivalentDynamicEndpoint@RPC_ADDRESS@@QEAAJPEAG0PEAU_SECURITY_DESCRIPTOR@@KPEAVRPCP_INTERFACE_GROUP@@PEAH@Z
+    long EquaivalentDynamicEndpoint(unsigned short *, unsigned short *, _SECURITY_DESCRIPTOR *, unsigned long, RPCP_INTERFACE_GROUP *, int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetListNetworkAddress@RPC_ADDRESS@@QEAAPEAGI@Z
     unsigned short * GetListNetworkAddress(unsigned int);

@@ -5,7 +5,6 @@
 {"@id":"?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z","symbol_ids":["?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z"]}
 {"@id":"?TransCheckForShutdown@OSF_CCONNECTION@@QEAAJXZ","symbol_ids":["?TransCheckForShutdown@OSF_CCONNECTION@@QEAAJXZ","OSF_CCONNECTION::TransCheckForShutdown"]}
 {"@id":"?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z","symbol_ids":["?wil_details_FeatureReporting_ReportUsageToServiceDirect@@YAHPEAUwil_details_FeatureReportingCache@@IHHW4wil_details_ServiceReportingKind@@I_K@Z"]}
-{"@id":"?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z","symbol_ids":["?wil_details_RecordCachedUsage@@YAXIPEAUwil_details_FeatureReportingCache@@P6AXIIIPEBD@Z@Z"]}
 {"@id":"DllGetClassObject","symbol_ids":["DllGetClassObject"]}
 {"@id":"I_RpcFreeSystemHandle","symbol_ids":["I_RpcFreeSystemHandle"]}
 {"@id":"NdrpPipeSendReceive","symbol_ids":["NdrpPipeSendReceive"]}
