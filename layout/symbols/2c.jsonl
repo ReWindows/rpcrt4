@@ -1,5 +1,5 @@
 {"/rva":222940,"/size":188,"/vaddr":6442673884,"@id":"??0OSF_BINDING_HANDLE@@QEAA@XZ"}
-{"/rva":984104,"/size":0,"/vaddr":6443435048,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
+{"/rva":984088,"/size":0,"/vaddr":6443435032,"@id":"??_C@_1BI@PKOCHLJN@?$AA?$FL?$AA?$CF?$AAh?$AAs?$AA?$CI?$AA?$CF?$AAh?$AAs?$AA?$CJ?$AA?$FN?$AA?6@"}
 {"/rva":752272,"/size":112,"/vaddr":6443203216,"@id":"??_GLRPC_CASSOCIATION_AVRF@@UEAAPEAXI@Z"}
 {"/rva":653976,"/size":40,"/vaddr":6443104920,"@id":"??_GLRPC_S_IN_OUT_PIPE@@QEAAPEAXI@Z"}
 {"/rva":419364,"/size":0,"/vaddr":6442870308,"@id":"?AlpcFreeView@LRPC_ADDRESS@@QEAAXPEAX@Z"}
@@ -23,5 +23,5 @@
 {"/rva":1104164,"/size":0,"/vaddr":6443555108,"@id":"?gEnableTcpPortScaling@@3KA"}
 {"/procedure_size":831,"/rva":315988,"/size":831,"/vaddr":6442766932,"@id":"OSF_CCONNECTION::ActuallyDoBinding"}
 {"/procedure_size":470,"/rva":333556,"/size":470,"/vaddr":6442784500,"@id":"RPC_SERVER::EnumerateAndCallEachAddress"}
-{"/rva":1085244,"/size":0,"/vaddr":6443536188,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":1085228,"/size":0,"/vaddr":6443536172,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":466754,"/size":18,"/vaddr":6442917698,"@id":"__imp_load_WSASend"}

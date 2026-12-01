@@ -1,5 +1,5 @@
 {"/rva":167968,"/size":0,"/vaddr":6442618912,"@id":"??0EP_LOOKUP_DATA@@QEAA@PEAV0@PEAVMUTEX@@PEAJ@Z"}
-{"/rva":997624,"/size":0,"/vaddr":6443448568,"@id":"??_C@_1CG@PMJOKJO@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd?$AAK?$AAr?$AAb?$AAH?$AAo@"}
+{"/rva":997608,"/size":0,"/vaddr":6443448552,"@id":"??_C@_1CG@PMJOKJO@?$AAR?$AAe?$AAs?$AAt?$AAr?$AAi?$AAc?$AAt?$AAe?$AAd?$AAK?$AAr?$AAb?$AAH?$AAo@"}
 {"/rva":416528,"/size":0,"/vaddr":6442867472,"@id":"?CleanupCachedSections@LRPC_ADDRESS@@EEAAXXZ"}
 {"/rva":657712,"/size":104,"/vaddr":6443108656,"@id":"?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"}
 {"/rva":219932,"/size":0,"/vaddr":6442670876,"@id":"?InquireBinding@RPC_ADDRESS@@QEAAPEAVBINDING_HANDLE@@PEAG@Z"}
@@ -14,4 +14,4 @@
 {"/procedure_size":400,"/rva":213760,"/size":400,"/vaddr":6442664704,"@id":"OSF_SCALL::Send"}
 {"/rva":407456,"/size":176,"/vaddr":6442858400,"@id":"RpcBindingServerFromClient"}
 {"/rva":844864,"/size":16,"/vaddr":6443295808,"@id":"RpcSsEnableAllocate"}
-{"/rva":970624,"/size":0,"/vaddr":6443421568,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}
+{"/rva":970608,"/size":0,"/vaddr":6443421552,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}

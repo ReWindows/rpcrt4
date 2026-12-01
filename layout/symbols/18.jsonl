@@ -5,4 +5,4 @@
 {"/procedure_size":178,"/rva":383248,"/size":178,"/vaddr":6442834192,"@id":"DCEEvaluateExpr"}
 {"/rva":465484,"/size":0,"/vaddr":6442916428,"@id":"IsProcessAndProvisionCertificatePresent"}
 {"/procedure_size":168,"/rva":196280,"/size":168,"/vaddr":6442647224,"@id":"OSF_CCALL::~OSF_CCALL"}
-{"/rva":969880,"/size":0,"/vaddr":6443420824,"@id":"__imp_VirtualQuery"}
+{"/rva":969864,"/size":0,"/vaddr":6443420808,"@id":"__imp_VirtualQuery"}

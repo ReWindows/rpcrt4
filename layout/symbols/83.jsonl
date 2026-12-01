@@ -1,5 +1,5 @@
 {"/rva":464880,"/size":0,"/vaddr":6442915824,"@id":"??3@YAXPEAX@Z"}
-{"/rva":984864,"/size":0,"/vaddr":6443435808,"@id":"??_C@_00CNPNBAHC@@"}
+{"/rva":984848,"/size":0,"/vaddr":6443435792,"@id":"??_C@_00CNPNBAHC@@"}
 {"/rva":209968,"/size":0,"/vaddr":6442660912,"@id":"??_ELRPC_FAST_CCALL@@UEAAPEAXI@Z"}
 {"/rva":708736,"/size":164,"/vaddr":6443159680,"@id":"?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"}
 {"/rva":761596,"/size":292,"/vaddr":6443212540,"@id":"?AlpcSendReply@@YAJPEAXPEAU_PORT_MESSAGE@@H00_K@Z"}
@@ -17,13 +17,13 @@
 {"/rva":817408,"/size":80,"/vaddr":6443268352,"@id":"NdrProxyGetBuffer"}
 {"/rva":372128,"/size":16,"/vaddr":6442823072,"@id":"NdrpClientExceptionHandling"}
 {"/procedure_size":182,"/rva":426448,"/size":182,"/vaddr":6442877392,"@id":"RPCP_INTERFACE_GROUP::PerformIdleChangeNotification"}
-{"/rva":999944,"/size":0,"/vaddr":6443450888,"@id":"RPC_EVENTLOG_NDR_ALLOCATE_LEAK_FAILURE"}
+{"/rva":999928,"/size":0,"/vaddr":6443450872,"@id":"RPC_EVENTLOG_NDR_ALLOCATE_LEAK_FAILURE"}
 {"/procedure_size":52,"/rva":741323,"/size":52,"/vaddr":6443192267,"@id":"RpcMgmtEpEltInqDone$filt$0"}
 {"/rva":320016,"/size":64,"/vaddr":6442770960,"@id":"RpcServerUnsubscribeForNotification"}
 {"/procedure_size":141,"/rva":196640,"/size":141,"/vaddr":6442647584,"@id":"SECURITY_CONTEXT::~SECURITY_CONTEXT"}
-{"/rva":987888,"/size":0,"/vaddr":6443438832,"@id":"SimpleTypeMemorySize"}
-{"/rva":969800,"/size":0,"/vaddr":6443420744,"@id":"__imp_GetProcAddress"}
-{"/rva":970888,"/size":0,"/vaddr":6443421832,"@id":"__imp_GetSidIdentifierAuthority"}
-{"/rva":971408,"/size":0,"/vaddr":6443422352,"@id":"__imp_RtlInitAnsiString"}
+{"/rva":987872,"/size":0,"/vaddr":6443438816,"@id":"SimpleTypeMemorySize"}
+{"/rva":969784,"/size":0,"/vaddr":6443420728,"@id":"__imp_GetProcAddress"}
+{"/rva":970872,"/size":0,"/vaddr":6443421816,"@id":"__imp_GetSidIdentifierAuthority"}
+{"/rva":971392,"/size":0,"/vaddr":6443422336,"@id":"__imp_RtlInitAnsiString"}
 {"/procedure_size":52,"/rva":504569,"/size":52,"/vaddr":6442955513,"@id":"`NDRSRundownContextHandle'::`1'::filt$0"}
 {"/procedure_size":36,"/rva":879725,"/size":36,"/vaddr":6443330669,"@id":"`NdrMesProcDecode3'::`1'::fin$0"}

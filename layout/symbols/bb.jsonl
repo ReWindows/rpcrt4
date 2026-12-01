@@ -13,7 +13,7 @@
 {"/procedure_size":353,"/rva":356940,"/size":353,"/vaddr":6442807884,"@id":"COMMON_ListenForPNPNotifications"}
 {"/procedure_size":663,"/rva":288408,"/size":663,"/vaddr":6442739352,"@id":"LRPC_SASSOCIATION::AddBinding"}
 {"/procedure_size":411,"/rva":191368,"/size":411,"/vaddr":6442642312,"@id":"LRPC_SASSOCIATION::~LRPC_SASSOCIATION"}
-{"/rva":970184,"/size":0,"/vaddr":6443421128,"@id":"__imp_RegGetValueA"}
-{"/rva":971800,"/size":0,"/vaddr":6443422744,"@id":"__imp_RtlAcquireSRWLockShared"}
-{"/rva":972192,"/size":0,"/vaddr":6443423136,"@id":"__imp_RtlInitializeResource"}
+{"/rva":970168,"/size":0,"/vaddr":6443421112,"@id":"__imp_RegGetValueA"}
+{"/rva":971784,"/size":0,"/vaddr":6443422728,"@id":"__imp_RtlAcquireSRWLockShared"}
+{"/rva":972176,"/size":0,"/vaddr":6443423120,"@id":"__imp_RtlInitializeResource"}
 {"/rva":466628,"/size":18,"/vaddr":6442917572,"@id":"__imp_load_WSAGetOverlappedResult"}

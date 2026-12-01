@@ -2,7 +2,7 @@
 {"/rva":426336,"/size":40,"/vaddr":6442877280,"@id":"??0OSF_ASSOCIATION_DICT@@QEAA@XZ"}
 {"/rva":470552,"/size":56,"/vaddr":6442921496,"@id":"??4?$unique_ptr@XUprocess_heap_deleter@wil@@@wistd@@QEAAAEAV01@$$QEAV01@@Z"}
 {"/rva":922200,"/size":0,"/vaddr":6443373144,"@id":"??_7NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@6B@"}
-{"/rva":995808,"/size":0,"/vaddr":6443446752,"@id":"??_C@_1EM@BNGJCOOO@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
+{"/rva":995792,"/size":0,"/vaddr":6443446736,"@id":"??_C@_1EM@BNGJCOOO@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr@"}
 {"/rva":348800,"/size":136,"/vaddr":6442799744,"@id":"??_GRPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
 {"/rva":210416,"/size":0,"/vaddr":6442661360,"@id":"?DispatchToStub@RPC_INTERFACE@@QEAAJPEAU_RPC_MESSAGE@@IHPEAJPEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/rva":1102016,"/size":0,"/vaddr":6443552960,"@id":"?LrpcLingeredAssociations@@3JA"}

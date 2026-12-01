@@ -1,6 +1,6 @@
 {"/rva":335616,"/size":0,"/vaddr":6442786560,"@id":"??0DLL@@QEAA@PEAGPEAJ@Z"}
 {"/rva":327816,"/size":136,"/vaddr":6442778760,"@id":"??0RPC_ADDRESS@@IEAA@XZ"}
-{"/rva":990632,"/size":0,"/vaddr":6443441576,"@id":"??_C@_1BO@NICHNMAK@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAe?$AAp?$AAm?$AAa?$AAp?$AAp?$AAe?$AAr@"}
+{"/rva":990616,"/size":0,"/vaddr":6443441560,"@id":"??_C@_1BO@NICHNMAK@?$AA?2?$AAp?$AAi?$AAp?$AAe?$AA?2?$AAe?$AAp?$AAm?$AAa?$AAp?$AAp?$AAe?$AAr@"}
 {"/rva":653808,"/size":0,"/vaddr":6443104752,"@id":"??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"}
 {"/rva":401792,"/size":112,"/vaddr":6442852736,"@id":"??_GSVR_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":437568,"/size":16,"/vaddr":6442888512,"@id":"?GetCallStatus@CALL@@UEAAJXZ"}
@@ -19,8 +19,8 @@
 {"/rva":298992,"/size":128,"/vaddr":6442749936,"@id":"RpcBindingCopy"}
 {"/rva":464896,"/size":48,"/vaddr":6442915840,"@id":"RpcMgmtEnableIdleCleanup"}
 {"/procedure_size":260,"/rva":286964,"/size":260,"/vaddr":6442737908,"@id":"ValidateSecurityQOS"}
-{"/rva":1085044,"/size":0,"/vaddr":6443535988,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
+{"/rva":1085028,"/size":0,"/vaddr":6443535972,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-heap-l1-1-0"}
 {"/rva":1099784,"/size":0,"/vaddr":6443550728,"@id":"__hmod__ext_ms_win_core_winrt_remote_l1_1_0_dll"}
-{"/rva":971904,"/size":0,"/vaddr":6443422848,"@id":"__imp_NtQueueApcThreadEx"}
-{"/rva":970216,"/size":0,"/vaddr":6443421160,"@id":"__imp_RegOpenKeyExA"}
+{"/rva":971888,"/size":0,"/vaddr":6443422832,"@id":"__imp_NtQueueApcThreadEx"}
+{"/rva":970200,"/size":0,"/vaddr":6443421144,"@id":"__imp_RegOpenKeyExA"}
 {"/rva":1102200,"/size":0,"/vaddr":6443553144,"@id":"g_ListeningForPNPNotifications"}

@@ -20,8 +20,8 @@
 {"/procedure_size":75,"/rva":161968,"/size":75,"/vaddr":6442612912,"@id":"Ndr64pCheckCorrelation"}
 {"/rva":109520,"/size":2784,"/vaddr":6442560464,"@id":"NdrComplexStructMemorySize"}
 {"/rva":321776,"/size":96,"/vaddr":6442772720,"@id":"RpcBindingToStringBindingA"}
-{"/rva":971784,"/size":0,"/vaddr":6443422728,"@id":"__imp_WinSqmIncrementDWORD"}
-{"/rva":983472,"/size":0,"/vaddr":6443434416,"@id":"__sz_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
+{"/rva":971768,"/size":0,"/vaddr":6443422712,"@id":"__imp_WinSqmIncrementDWORD"}
+{"/rva":983456,"/size":0,"/vaddr":6443434400,"@id":"__sz_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
 {"/procedure_size":66,"/rva":916698,"/size":66,"/vaddr":6443367642,"@id":"`Ndr64AsyncServerWorker'::`1'::filt$0"}
 {"/procedure_size":353,"/rva":915960,"/size":353,"/vaddr":6443366904,"@id":"`Ndr64StubWorker'::`1'::fin$4"}
-{"/rva":969776,"/size":0,"/vaddr":6443420720,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":969760,"/size":0,"/vaddr":6443420704,"@id":"api-ms-win-core-io-l1-1-0_NULL_THUNK_DATA"}

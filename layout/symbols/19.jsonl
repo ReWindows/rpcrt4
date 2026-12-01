@@ -19,6 +19,6 @@
 {"/procedure_size":716,"/rva":202864,"/size":716,"/vaddr":6442653808,"@id":"OSF_BINDING_HANDLE::AllocateCCall"}
 {"/procedure_size":153,"/rva":446932,"/size":153,"/vaddr":6442897876,"@id":"OSF_SCONNECTION::AcceptThirdLeg"}
 {"/procedure_size":36,"/rva":425148,"/size":36,"/vaddr":6442876092,"@id":"WAITABLE_INTERLOCKED_INTEGER::Increment"}
-{"/rva":980176,"/size":0,"/vaddr":6443431120,"@id":"__guard_iat_table"}
-{"/rva":969872,"/size":0,"/vaddr":6443420816,"@id":"__imp_MapViewOfFileEx"}
+{"/rva":980160,"/size":0,"/vaddr":6443431104,"@id":"__guard_iat_table"}
+{"/rva":969856,"/size":0,"/vaddr":6443420800,"@id":"__imp_MapViewOfFileEx"}
 {"/rva":1159264,"/size":0,"/vaddr":6443610208,"@id":"__imp_SspiEncryptAuthIdentity"}

@@ -23,5 +23,5 @@
 {"/procedure_size":32,"/rva":370568,"/size":32,"/vaddr":6442821512,"@id":"LRPC_SCALL::PrepareViewDataForFreeing"}
 {"/procedure_size":1237,"/rva":92400,"/size":1237,"/vaddr":6442543344,"@id":"NdrpComplexArrayMarshall"}
 {"/procedure_size":28,"/rva":434460,"/size":28,"/vaddr":6442885404,"@id":"RPCP_ALPC_HANDLE_ATTR::Cleanup"}
-{"/rva":970592,"/size":0,"/vaddr":6443421536,"@id":"__imp_CloseThreadpoolIo"}
+{"/rva":970576,"/size":0,"/vaddr":6443421520,"@id":"__imp_CloseThreadpoolIo"}
 {"/rva":967736,"/size":0,"/vaddr":6443418680,"@id":"pfnSizeRoutines"}

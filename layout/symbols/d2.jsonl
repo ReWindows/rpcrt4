@@ -1,5 +1,5 @@
 {"/rva":929048,"/size":0,"/vaddr":6443379992,"@id":"??_7LRPC_SASSOCIATION_AVRF@@6B@"}
-{"/rva":995888,"/size":0,"/vaddr":6443446832,"@id":"??_C@_1EA@HFNFHMHE@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
+{"/rva":995872,"/size":0,"/vaddr":6443446816,"@id":"??_C@_1EA@HFNFHMHE@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
 {"/rva":708900,"/size":260,"/vaddr":6443159844,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
 {"/rva":179024,"/size":84,"/vaddr":6442629968,"@id":"?FreeObject@OSF_SCONNECTION@@UEAAXXZ"}
 {"/rva":339520,"/size":168,"/vaddr":6442790464,"@id":"?InitializeProcCount@SecurityCacheEntry@@QEAAJK@Z"}
@@ -14,9 +14,9 @@
 {"/procedure_size":173,"/rva":397568,"/size":173,"/vaddr":6442848512,"@id":"NMP_ConnectionQueryClientAddress"}
 {"/rva":808272,"/size":160,"/vaddr":6443259216,"@id":"NdrInterfacePointerBufferSize"}
 {"/rva":672544,"/size":96,"/vaddr":6443123488,"@id":"RpcServerInqDefaultPrincNameA"}
-{"/rva":970000,"/size":0,"/vaddr":6443420944,"@id":"__imp_CreateNamedPipeW"}
-{"/rva":972040,"/size":0,"/vaddr":6443422984,"@id":"__imp_NtSetInformationFile"}
-{"/rva":969648,"/size":0,"/vaddr":6443420592,"@id":"__imp_SetHandleInformation"}
+{"/rva":969984,"/size":0,"/vaddr":6443420928,"@id":"__imp_CreateNamedPipeW"}
+{"/rva":972024,"/size":0,"/vaddr":6443422968,"@id":"__imp_NtSetInformationFile"}
+{"/rva":969632,"/size":0,"/vaddr":6443420576,"@id":"__imp_SetHandleInformation"}
 {"/rva":1159488,"/size":0,"/vaddr":6443610432,"@id":"__imp_getsockopt"}
 {"/rva":466862,"/size":139,"/vaddr":6442917806,"@id":"__imp_load_GetBestRoute2"}
 {"/rva":466237,"/size":18,"/vaddr":6442917181,"@id":"__imp_load_SspiIsAuthIdentityEncrypted"}

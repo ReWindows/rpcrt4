@@ -1,4 +1,4 @@
-{"/rva":980648,"/size":0,"/vaddr":6443431592,"@id":"??_C@_1BA@IMNFKOC@?$AAd?$AAy?$AAn?$AAa?$AAm?$AAi?$AAc@"}
+{"/rva":980632,"/size":0,"/vaddr":6443431576,"@id":"??_C@_1BA@IMNFKOC@?$AAd?$AAy?$AAn?$AAa?$AAm?$AAi?$AAc@"}
 {"/rva":658024,"/size":276,"/vaddr":6443108968,"@id":"?ConvertToPipeCall@LRPC_SCALL@@QEAAJ_K@Z"}
 {"/rva":908936,"/size":0,"/vaddr":6443359880,"@id":"?Ndr64SetupClientContextVtbl@@YAXPEAU_NDR_PROC_CONTEXT@@@Z"}
 {"/rva":831712,"/size":160,"/vaddr":6443282656,"@id":"?NdrComplexArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
@@ -17,6 +17,6 @@
 {"/procedure_size":386,"/rva":914588,"/size":386,"/vaddr":6443365532,"@id":"Ndr64pCompleteAsyncClientCall"}
 {"/rva":387120,"/size":352,"/vaddr":6442838064,"@id":"NdrUnmarshallBasetypeInline"}
 {"/procedure_size":933,"/rva":211008,"/size":933,"/vaddr":6442661952,"@id":"RPC_INTERFACE::DispatchToStubWithObject"}
-{"/rva":969840,"/size":0,"/vaddr":6443420784,"@id":"__imp_FormatMessageW"}
-{"/rva":971256,"/size":0,"/vaddr":6443422200,"@id":"__imp_RtlCheckForOrphanedCriticalSections"}
+{"/rva":969824,"/size":0,"/vaddr":6443420768,"@id":"__imp_FormatMessageW"}
+{"/rva":971240,"/size":0,"/vaddr":6443422184,"@id":"__imp_RtlCheckForOrphanedCriticalSections"}
 {"/procedure_size":85,"/rva":811626,"/size":85,"/vaddr":6443262570,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$0"}

@@ -1,7 +1,7 @@
 {"/rva":184900,"/size":44,"/vaddr":6442635844,"@id":"??1LRPC_CLIENT_IO@@QEAA@XZ"}
 {"/rva":929096,"/size":0,"/vaddr":6443380040,"@id":"??_7LRPC_ADDRESS_AVRF@@6B@"}
 {"/rva":967096,"/size":0,"/vaddr":6443418040,"@id":"??_7WS_SAN_CLIENT_CONNECTION@@6B@"}
-{"/rva":984216,"/size":0,"/vaddr":6443435160,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":984200,"/size":0,"/vaddr":6443435144,"@id":"??_C@_1BE@GJOFHIHD@?$AAn?$AAt?$AAd?$AAl?$AAl?$AA?4?$AAd?$AAl?$AAl@"}
 {"/rva":752384,"/size":64,"/vaddr":6443203328,"@id":"??_GLRPC_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":446392,"/size":0,"/vaddr":6442897336,"@id":"?AcceptFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAU_SecBufferDesc@@1KKK@Z"}
 {"/rva":713924,"/size":156,"/vaddr":6443164868,"@id":"?DispatchQueuedCalls@OSF_SCONNECTION@@QEAAXXZ"}
@@ -15,7 +15,7 @@
 {"/rva":817328,"/size":80,"/vaddr":6443268272,"@id":"NdrProxyFreeBuffer"}
 {"/rva":112480,"/size":304,"/vaddr":6442563424,"@id":"NdrSimpleStructUnmarshall"}
 {"/rva":442016,"/size":144,"/vaddr":6442892960,"@id":"RpcBindingInqAuthClientExA"}
-{"/rva":996888,"/size":0,"/vaddr":6443447832,"@id":"RpcHttpLogEventStopEvent"}
-{"/rva":971432,"/size":0,"/vaddr":6443422376,"@id":"__imp_RtlFreeHeap"}
+{"/rva":996872,"/size":0,"/vaddr":6443447816,"@id":"RpcHttpLogEventStopEvent"}
+{"/rva":971416,"/size":0,"/vaddr":6443422360,"@id":"__imp_RtlFreeHeap"}
 {"/rva":930784,"/size":0,"/vaddr":6443381728,"@id":"_load_config_used"}
 {"/procedure_size":94,"/rva":502192,"/size":94,"/vaddr":6442953136,"@id":"`Ndr64pEnquePointerBufferSize'::`1'::fin$0"}

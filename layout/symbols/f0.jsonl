@@ -13,7 +13,7 @@
 {"/rva":437072,"/size":0,"/vaddr":6442888016,"@id":"?TransportProtocol__AssertProtocolListIntegrity@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":230080,"/size":80,"/vaddr":6442681024,"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"}
 {"/rva":1104016,"/size":0,"/vaddr":6443554960,"@id":"?gHttpExtensionState@@3W4HttpExtensionState@@A"}
-{"/rva":1000736,"/size":0,"/vaddr":6443451680,"@id":"HV_GUID_PARENT"}
+{"/rva":1000720,"/size":0,"/vaddr":6443451664,"@id":"HV_GUID_PARENT"}
 {"/rva":722816,"/size":32,"/vaddr":6443173760,"@id":"I_RpcTransGetThreadEvent"}
 {"/procedure_size":345,"/rva":153652,"/size":345,"/vaddr":6442604596,"@id":"LRPC_BASE_BINDING_HANDLE::SubmitResolveEndpointRequest"}
 {"/rva":412576,"/size":208,"/vaddr":6442863520,"@id":"McGenControlCallbackV2"}
@@ -24,8 +24,8 @@
 {"/procedure_size":332,"/rva":374296,"/size":332,"/vaddr":6442825240,"@id":"RPC_INTERFACE::SelectTransferSyntax"}
 {"/procedure_size":485,"/rva":345964,"/size":485,"/vaddr":6442796908,"@id":"RPC_SERVER::InquireBindings"}
 {"/rva":722960,"/size":96,"/vaddr":6443173904,"@id":"RpcCancelThreadEx"}
-{"/rva":969528,"/size":0,"/vaddr":6443420472,"@id":"__imp_OutputDebugStringW"}
-{"/rva":971176,"/size":0,"/vaddr":6443422120,"@id":"__imp_WinSqmIsOptedIn"}
+{"/rva":969512,"/size":0,"/vaddr":6443420456,"@id":"__imp_OutputDebugStringW"}
+{"/rva":971160,"/size":0,"/vaddr":6443422104,"@id":"__imp_WinSqmIsOptedIn"}
 {"/rva":466520,"/size":18,"/vaddr":6442917464,"@id":"__imp_load_WSAGetLastError"}
 {"/rva":1159464,"/size":0,"/vaddr":6443610408,"@id":"__imp_setsockopt"}
-{"/rva":983744,"/size":0,"/vaddr":6443434688,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}
+{"/rva":983728,"/size":0,"/vaddr":6443434672,"@id":"__sz_api_ms_win_security_sddl_l1_1_0_dll"}

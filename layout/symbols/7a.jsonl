@@ -1,4 +1,4 @@
-{"/rva":994808,"/size":0,"/vaddr":6443445752,"@id":"??_C@_0BB@LBEKIFNI@CorruptionInject@"}
+{"/rva":994792,"/size":0,"/vaddr":6443445736,"@id":"??_C@_0BB@LBEKIFNI@CorruptionInject@"}
 {"/rva":444944,"/size":0,"/vaddr":6442895888,"@id":"?AllocateCellSection@CellSection@@SAPEAV1@PEAJHPEAU_SECURITY_DESCRIPTOR@@PEAVCellHeap@@@Z"}
 {"/rva":763040,"/size":68,"/vaddr":6443213984,"@id":"?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ"}
 {"/rva":659892,"/size":288,"/vaddr":6443110836,"@id":"?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z"}
@@ -13,4 +13,4 @@
 {"/procedure_size":525,"/rva":43808,"/size":525,"/vaddr":6442494752,"@id":"Ndr64pEnquePointerUnmarshall"}
 {"/rva":735760,"/size":320,"/vaddr":6443186704,"@id":"RpcErrorAddRecord"}
 {"/procedure_size":387,"/rva":453808,"/size":387,"/vaddr":6442904752,"@id":"WS_SubmitAccept"}
-{"/rva":971688,"/size":0,"/vaddr":6443422632,"@id":"__imp_RtlInitializeGenericTableAvl"}
+{"/rva":971672,"/size":0,"/vaddr":6443422616,"@id":"__imp_RtlInitializeGenericTableAvl"}

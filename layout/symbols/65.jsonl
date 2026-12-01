@@ -1,6 +1,6 @@
 {"/rva":468876,"/size":144,"/vaddr":6442919820,"@id":"??$EnsureCoalescedTimerSRUM@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVFeatureStateManager@01@@Z"}
 {"/rva":461536,"/size":0,"/vaddr":6442912480,"@id":"??1OSF_ASSOCIATION_DICT@@QEAA@XZ"}
-{"/rva":990664,"/size":0,"/vaddr":6443441608,"@id":"??_C@_1DO@MGAPJNDK@?$AAU?$AAs?$AAe?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
+{"/rva":990648,"/size":0,"/vaddr":6443441592,"@id":"??_C@_1DO@MGAPJNDK@?$AAU?$AAs?$AAe?$AA?5?$AAt?$AAh?$AAe?$AA?5?$AAd?$AAe?$AAf?$AAa?$AAu?$AAl?$AAt@"}
 {"/rva":367472,"/size":0,"/vaddr":6442818416,"@id":"?AlpcAllocateSectionAndView@@YAJPEAX_KPEAPEAX2PEA_K@Z"}
 {"/rva":439440,"/size":80,"/vaddr":6442890384,"@id":"?HVSOCKET_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/rva":334344,"/size":0,"/vaddr":6442785288,"@id":"?InitializeRpcProtocolOfsClient@@YAHXZ"}
@@ -15,7 +15,7 @@
 {"/procedure_size":438,"/rva":194356,"/size":438,"/vaddr":6442645300,"@id":"OSF_CCONNECTION::FreeCCall"}
 {"/rva":741168,"/size":155,"/vaddr":6443192112,"@id":"RpcMgmtEpEltInqDone"}
 {"/procedure_size":145,"/rva":397144,"/size":145,"/vaddr":6442848088,"@id":"UTIL_WriteFile"}
-{"/rva":970344,"/size":0,"/vaddr":6443421288,"@id":"__imp_DeleteCriticalSection"}
-{"/rva":970784,"/size":0,"/vaddr":6443421728,"@id":"__imp_GetSecurityDescriptorLength"}
-{"/rva":969944,"/size":0,"/vaddr":6443420888,"@id":"api-ms-win-core-misc-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1065992,"/size":0,"/vaddr":6443516936,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":970328,"/size":0,"/vaddr":6443421272,"@id":"__imp_DeleteCriticalSection"}
+{"/rva":970768,"/size":0,"/vaddr":6443421712,"@id":"__imp_GetSecurityDescriptorLength"}
+{"/rva":969928,"/size":0,"/vaddr":6443420872,"@id":"api-ms-win-core-misc-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":1065976,"/size":0,"/vaddr":6443516920,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}

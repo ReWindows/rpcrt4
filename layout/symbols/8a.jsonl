@@ -27,6 +27,6 @@
 {"/procedure_size":51,"/rva":298480,"/size":51,"/vaddr":6442749424,"@id":"RpcpBindingHandleToSCall"}
 {"/procedure_size":256,"/rva":409972,"/size":256,"/vaddr":6442860916,"@id":"UuidGetValues"}
 {"/rva":302544,"/size":192,"/vaddr":6442753488,"@id":"UuidToStringW"}
-{"/rva":970712,"/size":0,"/vaddr":6443421656,"@id":"__imp_FileTimeToSystemTime"}
+{"/rva":970696,"/size":0,"/vaddr":6443421640,"@id":"__imp_FileTimeToSystemTime"}
 {"/rva":1159416,"/size":0,"/vaddr":6443610360,"@id":"__imp_GetNameInfoW"}
-{"/rva":971272,"/size":0,"/vaddr":6443422216,"@id":"__imp_NtImpersonateAnonymousToken"}
+{"/rva":971256,"/size":0,"/vaddr":6443422200,"@id":"__imp_NtImpersonateAnonymousToken"}

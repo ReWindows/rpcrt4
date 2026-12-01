@@ -1,6 +1,6 @@
 {"/rva":965776,"/size":0,"/vaddr":6443416720,"@id":"??_7CO_ADDRESS@@6B@"}
 {"/rva":965680,"/size":0,"/vaddr":6443416624,"@id":"??_7OICF_POINTER_QUEUE_STATE@@6B@"}
-{"/rva":981392,"/size":0,"/vaddr":6443432336,"@id":"??_C@_1CO@COHIJEAK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":981376,"/size":0,"/vaddr":6443432320,"@id":"??_C@_1CO@COHIJEAK@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":427840,"/size":112,"/vaddr":6442878784,"@id":"?ActualCancelCall@LRPC_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/rva":272576,"/size":0,"/vaddr":6442723520,"@id":"?CO_ConnectionThreadPoolCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX1K_KPEAU_TP_IO@@@Z"}
 {"/rva":323568,"/size":140,"/vaddr":6442774512,"@id":"?FindOrCreateInterface@RPC_SERVER@@QEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@PEAJ@Z"}
@@ -19,5 +19,5 @@
 {"/rva":674384,"/size":208,"/vaddr":6443125328,"@id":"RpcServerUseAllProtseqsIfEx"}
 {"/rva":442160,"/size":96,"/vaddr":6442893104,"@id":"RpcServerUseProtseqA"}
 {"/procedure_size":573,"/rva":447092,"/size":573,"/vaddr":6442898036,"@id":"SECURITY_CONTEXT::AcceptThirdLeg"}
-{"/rva":971912,"/size":0,"/vaddr":6443422856,"@id":"__imp_NtReadFile"}
+{"/rva":971896,"/size":0,"/vaddr":6443422840,"@id":"__imp_NtReadFile"}
 {"/rva":466219,"/size":18,"/vaddr":6442917163,"@id":"__imp_load_SspiCopyAuthIdentity"}

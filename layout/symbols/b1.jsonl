@@ -1,5 +1,5 @@
 {"/rva":809132,"/size":116,"/vaddr":6443260076,"@id":"??0NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@QEAA@PEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
-{"/rva":980496,"/size":0,"/vaddr":6443431440,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
+{"/rva":980480,"/size":0,"/vaddr":6443431424,"@id":"??_C@_1BA@EONDGCCM@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc@"}
 {"/rva":370208,"/size":0,"/vaddr":6442821152,"@id":"?AbortAsyncCall@LRPC_SCALL@@UEAAJK@Z"}
 {"/rva":356848,"/size":92,"/vaddr":6442807792,"@id":"?COMMON_ResubmitListen@@YAXPEAUBASE_ADDRESS@@@Z"}
 {"/rva":794916,"/size":108,"/vaddr":6443245860,"@id":"?EnableCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
@@ -21,4 +21,4 @@
 {"/rva":376368,"/size":144,"/vaddr":6442827312,"@id":"RpcRevertToSelf"}
 {"/rva":428576,"/size":120,"/vaddr":6442879520,"@id":"RpcSsDestroyClientContext"}
 {"/rva":1159624,"/size":0,"/vaddr":6443610568,"@id":"__imp_AuthziLogAuditEvent"}
-{"/rva":969624,"/size":0,"/vaddr":6443420568,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}
+{"/rva":969608,"/size":0,"/vaddr":6443420552,"@id":"api-ms-win-core-errorhandling-l1-1-2_NULL_THUNK_DATA"}

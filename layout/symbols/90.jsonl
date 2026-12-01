@@ -1,4 +1,4 @@
-{"/rva":981584,"/size":0,"/vaddr":6443432528,"@id":"??_C@_0CH@JEIFNJMB@Software?2Microsoft?2Rpc?2Security@"}
+{"/rva":981568,"/size":0,"/vaddr":6443432512,"@id":"??_C@_0CH@JEIFNJMB@Software?2Microsoft?2Rpc?2Security@"}
 {"/rva":319300,"/size":0,"/vaddr":6442770244,"@id":"?AllocateReservedNotificationInfoIfNecessary@CALL@@IEAAJW4_RPC_ASYNC_EVENT@@W4_RPC_NOTIFICATION_TYPES@@@Z"}
 {"/rva":410460,"/size":0,"/vaddr":6442861404,"@id":"?AlpcFreeSection@LRPC_ADDRESS@@QEAAXPEAX@Z"}
 {"/rva":289888,"/size":112,"/vaddr":6442740832,"@id":"?AlpcFreeSectionAndView@LRPC_CASSOCIATION@@QEAAX_KPEAX1H@Z"}
@@ -27,4 +27,4 @@
 {"/procedure_size":615,"/rva":337000,"/size":615,"/vaddr":6442787944,"@id":"RPC_SERVER::ActivateInterfaceGroup"}
 {"/rva":738608,"/size":96,"/vaddr":6443189552,"@id":"RpcCertGeneratePrincipalNameA"}
 {"/rva":739360,"/size":16,"/vaddr":6443190304,"@id":"RpcProtseqVectorFreeA"}
-{"/rva":971456,"/size":0,"/vaddr":6443422400,"@id":"__imp_RtlNewSecurityObjectEx"}
+{"/rva":971440,"/size":0,"/vaddr":6443422384,"@id":"__imp_RtlNewSecurityObjectEx"}

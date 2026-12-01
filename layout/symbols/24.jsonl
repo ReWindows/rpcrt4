@@ -11,7 +11,7 @@
 {"/rva":1102192,"/size":0,"/vaddr":6443553136,"@id":"?fEnableBCache2Cleanup@@3IA"}
 {"/procedure_size":191,"/rva":229600,"/size":191,"/vaddr":6442680544,"@id":"LRPC_FAST_CCALL::LRPC_FAST_CCALL"}
 {"/procedure_size":117,"/rva":161136,"/size":117,"/vaddr":6442612080,"@id":"NDRHash<_FULL_PTR_TO_REFID_ELEMENT>::Init"}
-{"/rva":980200,"/size":0,"/vaddr":6443431144,"@id":"NDR_TRANSFER_SYNTAX"}
+{"/rva":980184,"/size":0,"/vaddr":6443431128,"@id":"NDR_TRANSFER_SYNTAX"}
 {"/rva":108288,"/size":928,"/vaddr":6442559232,"@id":"NdrpMemoryIncrement"}
 {"/procedure_size":219,"/rva":398896,"/size":219,"/vaddr":6442849840,"@id":"OSF_SCONNECTION::TransSend"}
 {"/rva":180048,"/size":44,"/vaddr":6442630992,"@id":"RpcServerInterfaceGroupClose"}

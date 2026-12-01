@@ -1,4 +1,4 @@
-{"/rva":994500,"/size":0,"/vaddr":6443445444,"@id":"??_C@_03BCDACGFI@135@"}
+{"/rva":994484,"/size":0,"/vaddr":6443445428,"@id":"??_C@_03BCDACGFI@135@"}
 {"/rva":447092,"/size":0,"/vaddr":6442898036,"@id":"?AcceptThirdLeg@SECURITY_CONTEXT@@QEAAJKPEAU_SecBufferDesc@@0@Z"}
 {"/rva":713392,"/size":96,"/vaddr":6443164336,"@id":"?CommitDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/rva":439632,"/size":16,"/vaddr":6442890576,"@id":"?GetParamTypeFormat@NDR_PIPE_HELPER64@@UEAAPEBEXZ"}

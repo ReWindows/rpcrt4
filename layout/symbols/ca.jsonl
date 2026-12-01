@@ -11,7 +11,7 @@
 {"/procedure_size":560,"/rva":462516,"/size":560,"/vaddr":6442913460,"@id":"RPCP_INTERFACE_GROUP::PruneForEpRegistration"}
 {"/procedure_size":363,"/rva":149832,"/size":363,"/vaddr":6442600776,"@id":"RPC_SERVER::FindOrCreateInterfaceInternal"}
 {"/rva":323708,"/size":232,"/vaddr":6442774652,"@id":"RegisterRpcEndpointsA"}
-{"/rva":969808,"/size":0,"/vaddr":6443420752,"@id":"__imp_LoadLibraryExW"}
-{"/rva":971520,"/size":0,"/vaddr":6443422464,"@id":"__imp_NtWaitForSingleObject"}
+{"/rva":969792,"/size":0,"/vaddr":6443420736,"@id":"__imp_LoadLibraryExW"}
+{"/rva":971504,"/size":0,"/vaddr":6443422448,"@id":"__imp_NtWaitForSingleObject"}
 {"/rva":1101816,"/size":0,"/vaddr":6443552760,"@id":"g_wil_details_pfnNtQueryWnfStateData"}
-{"/rva":1065848,"/size":0,"/vaddr":6443516792,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLB"}
+{"/rva":1065832,"/size":0,"/vaddr":6443516776,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLB"}
