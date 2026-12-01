@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":346800,"/size":160,"@id":"?CreateOsfBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":258944,"/size":560,"@id":"?Ndr64EmbeddedPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":357552,"/size":16,"@id":"?SafeAllocFreeProc@@YAXPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":609512,"/size":112,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":609624,"/size":112,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53204,"/size":32,"@id":"?UnregisterForCancels@THREAD@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270896,"/size":76,"@id":"Ndr64pPointerLayoutMemorySizeCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":23632,"/size":160,"@id":"RpcServerUseProtseqW"}

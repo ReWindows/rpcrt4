@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":15976,"/size":68,"@id":"?InitTransportProtocols@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224528,"/size":1211,"@id":"?Ndr64ComplexStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":104032,"/size":423,"@id":"?Send@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":746348,"/size":296,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746460,"/size":296,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311504,"/size":100,"@id":"RpcServerSubscribeForNotification"}
-{"/cfg_edges":[],"/instructions":[],"/rva":783504,"/size":88,"@id":"RpcUserFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783616,"/size":88,"@id":"RpcUserFree"}

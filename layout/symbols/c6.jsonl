@@ -6,7 +6,7 @@
 {"/rva":381152,"/size":16,"/vaddr":6442832096,"@id":"?NdrpRangeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/procedure_size":141,"/rva":343864,"/size":141,"/vaddr":6442794808,"@id":"CloneEEInfoChain"}
 {"/procedure_size":98,"/rva":134348,"/size":98,"/vaddr":6442585292,"@id":"LRPC_FAST_BIND_CCALL::LRPC_FAST_BIND_CCALL"}
-{"/rva":428488,"/size":520,"/vaddr":6442879432,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqt_EtwEventWriteTransfer"}
+{"/rva":428600,"/size":520,"/vaddr":6442879544,"@id":"McTemplateU0jqkxqbr4qbr6qqqzzqt_EtwEventWriteTransfer"}
 {"/procedure_size":104,"/rva":104464,"/size":104,"/vaddr":6442555408,"@id":"OSF_SCALL::GetBuffer"}
-{"/rva":803264,"/size":48,"/vaddr":6443254208,"@id":"RpcSmFree"}
+{"/rva":803376,"/size":48,"/vaddr":6443254320,"@id":"RpcSmFree"}
 {"/procedure_size":644,"/rva":94488,"/size":644,"/vaddr":6442545432,"@id":"RpcpNormalizeSecurityDescriptor"}

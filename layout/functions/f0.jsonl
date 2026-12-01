@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":38112,"/size":12,"@id":"?TransAbortConnection@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381552,"/size":16,"@id":"?TransportProtocol__AssertProtocolListIntegrity@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":140624,"/size":61,"@id":"?Unbind@LRPC_FAST_BINDING_HANDLE@@UEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664800,"/size":32,"@id":"I_RpcTransGetThreadEvent"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664912,"/size":32,"@id":"I_RpcTransGetThreadEvent"}
 {"/cfg_edges":[],"/instructions":[],"/rva":350912,"/size":200,"@id":"McGenControlCallbackV2"}
-{"/cfg_edges":[],"/instructions":[],"/rva":664944,"/size":96,"@id":"RpcCancelThreadEx"}
-{"/cfg_edges":[],"/instructions":[],"/rva":413752,"/size":18,"@id":"__imp_load_WSAGetLastError"}
+{"/cfg_edges":[],"/instructions":[],"/rva":665056,"/size":96,"@id":"RpcCancelThreadEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":413800,"/size":18,"@id":"__imp_load_WSAGetLastError"}

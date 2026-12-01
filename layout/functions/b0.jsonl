@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":74928,"/size":1088,"@id":"?AllocateOrInitCCall@OSF_CASSOCIATION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCALL@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":71460,"/size":118,"@id":"?Delete@REFERENCED_OBJECT@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":692840,"/size":360,"@id":"?DispatchCallback@@YAJPEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692952,"/size":360,"@id":"?DispatchCallback@@YAJPEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298704,"/size":432,"@id":"?FreeObject@LRPC_SCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":409360,"/size":117,"@id":"?GetLoadedClientTransportInfoFromId@@YAPEAVTRANS_INFO@@G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":165056,"/size":591,"@id":"?HandleRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@0H@Z"}
@@ -10,11 +10,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":268912,"/size":394,"@id":"?NdrpConformantStringMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":90076,"/size":324,"@id":"?ProcessNextChunk@EP_LOOKUP_DATA@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":80316,"/size":55,"@id":"?SetCallState@OSF_CCALL@@IEAAXW4OSF_CCALL_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":651916,"/size":128,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652028,"/size":128,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390236,"/size":310,"@id":"?WS_Bind@@YAJ_KPEATWS_SOCKADDR@@HK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":25168,"/size":192,"@id":"I_RpcServerUseProtseqEp2W"}
 {"/cfg_edges":[],"/instructions":[],"/rva":251632,"/size":660,"@id":"NdrConformantStructUnmarshall"}
-{"/cfg_edges":[],"/instructions":[],"/rva":802512,"/size":128,"@id":"NdrRpcSmClientAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802624,"/size":128,"@id":"NdrRpcSmClientAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365328,"/size":100,"@id":"RpcServerListen"}
 {"/cfg_edges":[],"/instructions":[],"/rva":318308,"/size":52,"@id":"RpcpfAttachListToEmptyHead"}
-{"/cfg_edges":[],"/instructions":[],"/rva":412621,"/size":18,"@id":"__imp_load_GetLocalVmAliasName"}
+{"/cfg_edges":[],"/instructions":[],"/rva":412669,"/size":18,"@id":"__imp_load_GetLocalVmAliasName"}
