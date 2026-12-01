@@ -19,7 +19,7 @@
 {"/rva":369200,"/size":0,"/vaddr":6442820144,"@id":"?RpcpConvertToLongRunning@@YAJXZ"}
 {"/rva":867904,"/size":32,"/vaddr":6443318848,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
 {"/rva":740300,"/size":116,"/vaddr":6443191244,"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
-{"/procedure_size":167,"/rva":293100,"/size":167,"/vaddr":6442744044,"@id":"LRPC_CASSOCIATION::AlpcSendCancelMessage"}
+{"/procedure_size":174,"/rva":293100,"/size":174,"/vaddr":6442744044,"@id":"LRPC_CASSOCIATION::AlpcSendCancelMessage"}
 {"/procedure_size":174,"/rva":20832,"/size":174,"/vaddr":6442471776,"@id":"Ndr64pCommonTypeHeaderMarshall"}
 {"/procedure_size":585,"/rva":22096,"/size":585,"/vaddr":6442473040,"@id":"NdrComplexStructComputeConformanceSetup"}
 {"/procedure_size":417,"/rva":454196,"/size":417,"/vaddr":6442905140,"@id":"OSF_SCALL::SendRequestOrResponse"}
