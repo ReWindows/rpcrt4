@@ -5,7 +5,7 @@
 {"@id":"?SendReply@LRPC_SCALL@@QEAAXXZ","symbol_ids":["?SendReply@LRPC_SCALL@@QEAAXXZ","LRPC_SCALL::SendReply"]}
 {"@id":"?SubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@@Z","symbol_ids":["?SubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@@Z","SCALL::SubscribeForNotification"]}
 {"@id":"?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z","symbol_ids":["?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z","I_RpcTransConnectionFreePacket"]}
-{"@id":"?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z","symbol_ids":["?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z"]}
+{"@id":"?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z","symbol_ids":["?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z","RPC_SERVER::UpdateIfDictCopy"]}
 {"@id":"?WS_ServerListenCommon@@YAJPEAUWS_ADDRESS@@H@Z","symbol_ids":["?WS_ServerListenCommon@@YAJPEAUWS_ADDRESS@@H@Z","WS_ServerListenCommon"]}
 {"@id":"CStdStubBuffer_DebugServerQueryInterface","symbol_ids":["CStdStubBuffer_DebugServerQueryInterface"]}
 {"@id":"NdrComplexStructMarshall$fin$0","symbol_ids":["NdrComplexStructMarshall$fin$0"]}
