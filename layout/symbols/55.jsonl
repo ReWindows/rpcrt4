@@ -20,6 +20,6 @@
 {"/rva":164608,"/size":80,"/vaddr":6442615552,"@id":"NdrCStdStubBuffer_Release"}
 {"/rva":135664,"/size":112,"/vaddr":6442586608,"@id":"NdrConformantStringMemorySize"}
 {"/rva":170848,"/size":176,"/vaddr":6442621792,"@id":"NdrFixedArrayMarshall"}
-{"/rva":842208,"/size":224,"/vaddr":6443293152,"@id":"NdrMesSimpleTypeAlignSizeAll"}
+{"/rva":842128,"/size":224,"/vaddr":6443293072,"@id":"NdrMesSimpleTypeAlignSizeAll"}
 {"/rva":1067088,"/size":0,"/vaddr":6443518032,"@id":"__hmod__WS2_32_dll"}
 {"/rva":497872,"/size":32,"/vaddr":6442948816,"@id":"__imp_load_LogonUserExExW"}

@@ -1,5 +1,5 @@
 {"/rva":967192,"/size":0,"/vaddr":6443418136,"@id":"??_C@_0CM@KLGFBMJA@RPC?3?5Listening?5on?5protseq?3?5?$CFS?5en@"}
-{"/rva":503952,"/size":0,"/vaddr":6442954896,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":504176,"/size":0,"/vaddr":6442955120,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1070216,"/size":0,"/vaddr":6443521160,"@id":"?DefaultSecurityDLLRead@@3HA"}
 {"/rva":202880,"/size":0,"/vaddr":6442653824,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":672140,"/size":1108,"/vaddr":6443123084,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
@@ -10,7 +10,7 @@
 {"/rva":372368,"/size":224,"/vaddr":6442823312,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":485148,"/size":0,"/vaddr":6442936092,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/rva":474036,"/size":144,"/vaddr":6442924980,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/rva":738100,"/size":216,"/vaddr":6443189044,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/rva":738116,"/size":216,"/vaddr":6443189060,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
 {"/procedure_size":41,"/rva":311536,"/size":41,"/vaddr":6442762480,"@id":"LRPC_FAST_BINDING_HANDLE::SetTransportOption"}
 {"/procedure_size":289,"/rva":488884,"/size":289,"/vaddr":6442939828,"@id":"NMP_SetSecurity"}
 {"/rva":13792,"/size":208,"/vaddr":6442464736,"@id":"NdrClearOutParameters"}

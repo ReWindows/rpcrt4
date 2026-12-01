@@ -1,12 +1,12 @@
 {"/rva":429032,"/size":0,"/vaddr":6442879976,"@id":"??0OSF_SCALL@@QEAA@PEAVOSF_SCONNECTION@@PEAJ@Z"}
 {"/rva":950656,"/size":0,"/vaddr":6443401600,"@id":"??_C@_17KDPFNGJO@?$AA?2?$AA?2?$AA?4?$AA?$AA@"}
-{"/rva":743680,"/size":0,"/vaddr":6443194624,"@id":"??_ELRPC_C_IN_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
-{"/rva":769712,"/size":24,"/vaddr":6443220656,"@id":"?FwRtDisableUmFilteringForInterface@@YAXPEAU_GUID@@@Z"}
+{"/rva":743696,"/size":0,"/vaddr":6443194640,"@id":"??_ELRPC_C_IN_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
+{"/rva":769728,"/size":24,"/vaddr":6443220672,"@id":"?FwRtDisableUmFilteringForInterface@@YAXPEAU_GUID@@@Z"}
 {"/rva":495936,"/size":136,"/vaddr":6442946880,"@id":"?GenerateCorrelationID@LRPC_CCALL@@UEAAXAEAU_GUID@@@Z"}
 {"/rva":386112,"/size":52,"/vaddr":6442837056,"@id":"?Lookup@?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAPEAU_REFID_TO_FULLPTR_ELEMENT@@_K@Z"}
 {"/rva":22048,"/size":160,"/vaddr":6442472992,"@id":"?Ndr64PointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/rva":821716,"/size":212,"/vaddr":6443272660,"@id":"?NdrpArrayElements@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":832464,"/size":48,"/vaddr":6443283408,"@id":"?NdrpEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":821652,"/size":212,"/vaddr":6443272596,"@id":"?NdrpArrayElements@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":832400,"/size":48,"/vaddr":6443283344,"@id":"?NdrpEndComputeConformanceContext@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?NdrpNoopFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":1069148,"/size":0,"/vaddr":6443520092,"@id":"?PrivatePool@RPC_THREAD_POOL@@0HA"}
 {"/rva":678880,"/size":0,"/vaddr":6443129824,"@id":"?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
@@ -24,5 +24,5 @@
 {"/procedure_size":289,"/rva":230148,"/size":289,"/vaddr":6442681092,"@id":"OSF_CCONNECTION::TransOpen"}
 {"/rva":966680,"/size":0,"/vaddr":6443417624,"@id":"RPC_EVENTLOG_FW_EP_ADD_ERR"}
 {"/rva":187536,"/size":80,"/vaddr":6442638480,"@id":"RpcServerUseProtseqEpW"}
-{"/rva":503432,"/size":156,"/vaddr":6442954376,"@id":"__GSHandlerCheck_SEH"}
+{"/rva":503420,"/size":156,"/vaddr":6442954364,"@id":"__GSHandlerCheck_SEH"}
 {"/rva":500128,"/size":12,"/vaddr":6442951072,"@id":"_guard_check_icall_nop"}

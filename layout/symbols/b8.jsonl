@@ -8,7 +8,7 @@
 {"/rva":173808,"/size":40,"/vaddr":6442624752,"@id":"?SanitizeErrorCodeFromServer@@YAJJ@Z"}
 {"/rva":348016,"/size":32,"/vaddr":6442798960,"@id":"?SetSystemHandle@LRPC_BASE_CCALL@@UEAAJPEAXEKPEAK@Z"}
 {"/rva":407384,"/size":0,"/vaddr":6442858328,"@id":"?UnregisterIf@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@IPEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":709560,"/size":72,"/vaddr":6443160504,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
+{"/rva":709640,"/size":72,"/vaddr":6443160584,"@id":"?WaitForSend@OSF_CCONNECTION@@QEAAXXZ"}
 {"/rva":1069412,"/size":0,"/vaddr":6443520356,"@id":"?fEnableLrpcSecurityCacheCleanup@@3KA"}
 {"/procedure_size":52,"/rva":257528,"/size":52,"/vaddr":6442708472,"@id":"CLIENT_IO_PROVIDER::CompleteOnePart"}
 {"/procedure_size":132,"/rva":355008,"/size":132,"/vaddr":6442805952,"@id":"LRPC_CCALL::UnregisterCallForCancels"}
