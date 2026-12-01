@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":448724,"/size":273,"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":843120,"/size":88,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":205808,"/size":40,"@id":"?RpcpGetAndClearEEInfoFromThread@@YAPEAUtagExtendedErrorInfo@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708704,"/size":32,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":400084,"/size":93,"@id":"?UnregisterLrpcCallForCancels@THREAD@@QEAAXPEAVCCALL@@0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":208784,"/size":464,"@id":"NdrGetBuffer"}
-{"/cfg_edges":[],"/instructions":[],"/rva":414176,"/size":64,"@id":"RpcFreeAuthorizationContext"}
-{"/cfg_edges":[],"/instructions":[],"/rva":827350,"/size":85,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":448676,"/size":273,"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":843072,"/size":88,"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205760,"/size":40,"@id":"?RpcpGetAndClearEEInfoFromThread@@YAPEAUtagExtendedErrorInfo@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708656,"/size":32,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":400036,"/size":93,"@id":"?UnregisterLrpcCallForCancels@THREAD@@QEAAXPEAVCCALL@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208736,"/size":464,"@id":"NdrGetBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":414128,"/size":64,"@id":"RpcFreeAuthorizationContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827302,"/size":85,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
