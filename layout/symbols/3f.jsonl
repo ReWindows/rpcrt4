@@ -1,6 +1,6 @@
 {"/rva":468732,"/size":144,"/vaddr":6442919676,"@id":"??$EnsureCoalescedTimer@VFeatureStateManager@details@wil@@@details@wil@@YAXAEAV?$unique_any_t@V?$unique_storage@U?$resource_policy@PEAU_TP_TIMER@@P6AXPEAU1@@Z$1?Destroy@?$DestroyThreadPoolTimer@USystemThreadPoolMethods@details@wil@@$0A@@details@wil@@SAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAU1@PEAU1@$0A@$$T@details@wil@@@details@wil@@@1@AEA_NPEAVFeatureStateManager@01@@Z"}
 {"/rva":929664,"/size":0,"/vaddr":6443380608,"@id":"??_7OSF_SCALL_AVRF@@6B@"}
-{"/rva":983280,"/size":0,"/vaddr":6443434224,"@id":"??_C@_1EA@JAFNPGFJ@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
+{"/rva":983296,"/size":0,"/vaddr":6443434240,"@id":"??_C@_1EA@JAFNPGFJ@?$AAS?$AAo?$AAf?$AAt?$AAw?$AAa?$AAr?$AAe?$AA?2?$AAM?$AAi?$AAc?$AAr?$AAo?$AAs@"}
 {"/rva":420632,"/size":0,"/vaddr":6442871576,"@id":"?ConvertPrivateParamToPublicParam@@YAJPEAUtagParam@@HPEAUtagRPC_EE_INFO_PARAM@@@Z"}
 {"/rva":143516,"/size":0,"/vaddr":6442594460,"@id":"?DoPostDispatchProcessing@SCALL@@QEAAXXZ"}
 {"/rva":290900,"/size":692,"/vaddr":6442741844,"@id":"?GetSectionAndView@LRPC_SECTION_CACHE@@QEAAH_KP6AHPEAVLRPC_CACHED_SECTION@@PEAXPEAPEAX@Z2U_CLIENT_ID@@33PEA_K@Z"}
@@ -21,6 +21,6 @@
 {"/procedure_size":340,"/rva":195864,"/size":340,"/vaddr":6442646808,"@id":"OSF_CCONNECTION::~OSF_CCONNECTION"}
 {"/rva":426640,"/size":160,"/vaddr":6442877584,"@id":"RpcServerRegisterIfEx"}
 {"/procedure_size":154,"/rva":371024,"/size":154,"/vaddr":6442821968,"@id":"SetFaultPacket"}
-{"/rva":1085408,"/size":0,"/vaddr":6443536352,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":1085424,"/size":0,"/vaddr":6443536368,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/procedure_size":101,"/rva":825683,"/size":101,"/vaddr":6443276627,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MEMSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/procedure_size":28,"/rva":879010,"/size":28,"/vaddr":6443329954,"@id":"`Ndr64MesTypeFree'::`1'::fin$0"}

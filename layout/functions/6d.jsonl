@@ -12,4 +12,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":417136,"/size":328,"@id":"NdrMesTypeFree2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":86800,"/size":1824,"@id":"NdrPointerUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888084,"/size":344,"@id":"_resetstkoflw_static"}
-{"/cfg_edges":[],"/instructions":[],"/rva":496448,"/size":68,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}
+{"/cfg_edges":[],"/instructions":[],"/rva":496452,"/size":68,"@id":"wil_details_FeatureStateCache_TryEnableDeviceUsageFastPath"}

@@ -2,7 +2,7 @@
 {"/rva":678500,"/size":12,"/vaddr":6443129444,"@id":"??1SecurityCacheEntry_DICT2@@QEAA@XZ"}
 {"/rva":921696,"/size":0,"/vaddr":6443372640,"@id":"??_7LRPC_SCALL_BROKEN_FLOW@@6B@"}
 {"/rva":965656,"/size":0,"/vaddr":6443416600,"@id":"??_7NDR_MINICOMPUTE_QUEUE@@6B@"}
-{"/rva":997984,"/size":0,"/vaddr":6443448928,"@id":"??_C@_0BH@OOMJACGG@RPC?3?5Offending?5Stack?3?6@"}
+{"/rva":998000,"/size":0,"/vaddr":6443448944,"@id":"??_C@_0BH@OOMJACGG@RPC?3?5Offending?5Stack?3?6@"}
 {"/rva":773248,"/size":48,"/vaddr":6443224192,"@id":"??_GLRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
 {"/rva":446932,"/size":0,"/vaddr":6442897876,"@id":"?AcceptThirdLeg@OSF_SCONNECTION@@QEAAJKPEAU_SecBufferDesc@@0@Z"}
 {"/rva":306588,"/size":0,"/vaddr":6442757532,"@id":"?ActivateCallWithConnection@OSF_CCALL@@QEAAJPEAVOSF_BINDING@@0KW4OSF_CCALL_STATE@@PEAURPC_DISPATCH_TABLE@@PEAVOSF_CCONNECTION@@PEAVCSECURITY_CONTEXT@@@Z"}
@@ -22,4 +22,4 @@
 {"/rva":278448,"/size":208,"/vaddr":6442729392,"@id":"I_RpcReceive"}
 {"/procedure_size":935,"/rva":32656,"/size":935,"/vaddr":6442483600,"@id":"Ndr64ConformantStructFree"}
 {"/procedure_size":162,"/rva":192248,"/size":162,"/vaddr":6442643192,"@id":"OSF_CASSOCIATION::NotifyConnectionClosed"}
-{"/rva":969568,"/size":0,"/vaddr":6443420512,"@id":"__imp_SetLastError"}
+{"/rva":969584,"/size":0,"/vaddr":6443420528,"@id":"__imp_SetLastError"}

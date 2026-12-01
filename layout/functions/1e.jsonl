@@ -14,4 +14,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":380400,"/size":80,"@id":"NdrDllCanUnloadNow"}
 {"/cfg_edges":[],"/instructions":[],"/rva":298544,"/size":112,"@id":"RpcBindingBind"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692886,"/size":70,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":495512,"/size":356,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}
+{"/cfg_edges":[],"/instructions":[],"/rva":495512,"/size":360,"@id":"wil_details_FeatureReporting_RecordUsageInCache"}

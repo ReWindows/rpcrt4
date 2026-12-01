@@ -1,6 +1,6 @@
 {"/rva":469020,"/size":20,"/vaddr":6442919964,"@id":"??$invoke@P6AXPEAX@ZAEAPEAX@wistd@@YAX$$QEAP6AXPEAX@ZAEAPEAX@Z"}
 {"/rva":752872,"/size":136,"/vaddr":6443203816,"@id":"?CancelConnectOnePart@LRPC_CASSOCIATION@@QEAA?AW4tagLrpcCancelCleansing@@XZ"}
-{"/rva":497144,"/size":140,"/vaddr":6442948088,"@id":"?CheckAuditCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
+{"/rva":497148,"/size":140,"/vaddr":6442948092,"@id":"?CheckAuditCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
 {"/rva":783912,"/size":408,"/vaddr":6443234856,"@id":"?FwRtDoForAllInterfaces@@YAJW4FwRtDoForAllInterfacesAction@@PEAU_GUID@@PEAT_FwCommandData@@@Z"}
 {"/rva":727764,"/size":72,"/vaddr":6443178708,"@id":"?GetSelectedTransferSyntaxAndDispatchTable@RPC_INTERFACE@@QEAAXHPEAPEAU_RPC_SYNTAX_IDENTIFIER@@PEAPEAURPC_DISPATCH_TABLE@@@Z"}
 {"/rva":435808,"/size":0,"/vaddr":6442886752,"@id":"?I_RpcInitImports@@YAXPEAU_RPC_HELPER_FUNCTION_TABLE@@@Z"}

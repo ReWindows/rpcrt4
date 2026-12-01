@@ -18,5 +18,5 @@
 {"/rva":708336,"/size":128,"/vaddr":6443159280,"@id":"RpcBindingInqOption"}
 {"/rva":337696,"/size":116,"/vaddr":6442788640,"@id":"RpcServerUnregisterIfEx"}
 {"/rva":321872,"/size":492,"/vaddr":6442772816,"@id":"RpcStringBindingParseA"}
-{"/rva":971848,"/size":0,"/vaddr":6443422792,"@id":"__imp_NtCreateFile"}
-{"/rva":971480,"/size":0,"/vaddr":6443422424,"@id":"__imp_wcstoul"}
+{"/rva":971864,"/size":0,"/vaddr":6443422808,"@id":"__imp_NtCreateFile"}
+{"/rva":971496,"/size":0,"/vaddr":6443422440,"@id":"__imp_wcstoul"}
