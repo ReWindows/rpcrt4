@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":302460,"/size":52,"@id":"?AddEndpoint@DCE_BINDING@@QEAAXPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":503984,"/size":16,"@id":"?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":503936,"/size":16,"@id":"?GenerateCorrelationID@CALL@@UEAAXAEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311968,"/size":48,"@id":"?GetCallStatus@LRPC_FAST_BINDING_HANDLE@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":32592,"/size":323,"@id":"?Ndr64EvaluateExpr@@YA_JPEAU_MIDL_STUB_MESSAGE@@PEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844464,"/size":64,"@id":"?Ndr64SupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":797356,"/size":88,"@id":"?NdrpCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727884,"/size":132,"@id":"?StripComputerNameIfRedundant@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844448,"/size":64,"@id":"?Ndr64SupplementFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":797388,"/size":88,"@id":"?NdrpCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727916,"/size":132,"@id":"?StripComputerNameIfRedundant@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":255664,"/size":48,"@id":"?ThreadPoolInvokeCallback@LRPC_CLIENT_IO@@SAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":837920,"/size":208,"@id":"?WS_ServerAbortListen@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837904,"/size":208,"@id":"?WS_ServerAbortListen@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":91840,"/size":272,"@id":"NdrConformantArrayBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":499184,"/size":32,"@id":"__imp_load_AuthzFreeResourceManager"}
 {"/cfg_edges":[],"/instructions":[],"/rva":497264,"/size":32,"@id":"__imp_load_LookupAccountNameLocalW"}

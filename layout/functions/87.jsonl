@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":230088,"/size":60,"@id":"?TransClose@OSF_CCONNECTION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":413516,"/size":577,"@id":"?UpdateRpcInterfaceInformation@RPC_INTERFACE@@QEAAJPEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAVRPCP_INTERFACE_GROUP@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":508592,"/size":52,"@id":"I_RpcSystemFunction001$filt$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820416,"/size":32,"@id":"NdrRpcSmSetClientToOsf"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820448,"/size":32,"@id":"NdrRpcSmSetClientToOsf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":444856,"/size":368,"@id":"OsfTowerConstruct"}
-{"/cfg_edges":[],"/instructions":[],"/rva":851648,"/size":32,"@id":"SafeAllocaFreeToHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":851664,"/size":32,"@id":"SafeAllocaFreeToHeap"}
