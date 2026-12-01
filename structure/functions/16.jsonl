@@ -10,4 +10,3 @@
 {"@id":"NdrByteCountPointerBufferSize","symbol_ids":["NdrByteCountPointerBufferSize"]}
 {"@id":"RpcpDestroyEpmGroupRegistration","symbol_ids":["RpcpDestroyEpmGroupRegistration"]}
 {"@id":"`NdrpPullPipeForClient'::`1'::filt$0","symbol_ids":["`NdrpPullPipeForClient'::`1'::filt$0"]}
-{"@id":"wil_details_RecordCachedUsage","symbol_ids":["wil_details_RecordCachedUsage"]}

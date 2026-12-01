@@ -1,6 +1,4 @@
 {"@id":"?BindingReset@LRPC_BINDING_HANDLE@@UEAAJXZ","symbol_ids":["?BindingReset@LRPC_BINDING_HANDLE@@UEAAJXZ"]}
-{"@id":"?DebugBreak@details@wil@@YAXXZ","symbol_ids":["?DebugBreak@details@wil@@YAXXZ"]}
-{"@id":"?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ","symbol_ids":["?EnsureStateData@FeatureStateManager@details@wil@@AEAA_NXZ"]}
 {"@id":"?HandleBindRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z","symbol_ids":["?HandleBindRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z","LRPC_ADDRESS::HandleBindRequest"]}
 {"@id":"?I_RpcMgmtQueryDedicatedThreadPool@@YAEXZ","symbol_ids":["?I_RpcMgmtQueryDedicatedThreadPool@@YAEXZ","I_RpcMgmtQueryDedicatedThreadPool"]}
 {"@id":"?IsBindTimeFeatureNegotiationDisabled@@YAJPEAH@Z","symbol_ids":["?IsBindTimeFeatureNegotiationDisabled@@YAJPEAH@Z","IsBindTimeFeatureNegotiationDisabled"]}
@@ -11,7 +9,6 @@
 {"@id":"?NegotiateTransferSyntax@LRPC_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?NegotiateTransferSyntax@LRPC_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z","LRPC_BINDING_HANDLE::NegotiateTransferSyntax"]}
 {"@id":"?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
 {"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z","symbol_ids":["?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"]}
-{"@id":"?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@@Z","symbol_ids":["?create@?$semaphore_t@V?$unique_storage@U?$resource_policy@PEAXP6AXPEAX@Z$1?CloseHandle@details@wil@@YAX0@ZU?$integral_constant@_K$0A@@wistd@@PEAXPEAX$0A@$$T@details@wil@@@details@wil@@Uerr_returncode_policy@3@@wil@@QEAAJJJPEBGKPEAU_SECURITY_ATTRIBUTES@@@Z"]}
 {"@id":"DefaultAllocate","symbol_ids":["DefaultAllocate"]}
 {"@id":"I_RpcAllocate","symbol_ids":["I_RpcAllocate"]}
 {"@id":"NdrAllocate","symbol_ids":["NdrAllocate"]}
