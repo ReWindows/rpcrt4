@@ -1,9 +1,9 @@
-{"@id":"?IssueNotification@LRPC_FAST_BIND_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z","symbol_ids":["?IssueNotification@LRPC_FAST_BIND_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"]}
-{"@id":"?MapStatusCode@@YAJJQEBJI@Z","symbol_ids":["?MapStatusCode@@YAJJQEBJI@Z"]}
-{"@id":"?NdrpCheckClientTopLevelConformance@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE_J@Z","symbol_ids":["?NdrpCheckClientTopLevelConformance@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE_J@Z"]}
-{"@id":"?SendNextCalls@LRPC_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z","symbol_ids":["?SendNextCalls@LRPC_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z"]}
-{"@id":"?SetAssociation@LRPC_BASE_CCALL@@QEAAXPEAVLRPC_CASSOCIATION@@@Z","symbol_ids":["?SetAssociation@LRPC_BASE_CCALL@@QEAAXPEAVLRPC_CASSOCIATION@@@Z"]}
-{"@id":"?TurnOnOffKeepAlives@OSF_SCALL@@UEAAJHKK@Z","symbol_ids":["?TurnOnOffKeepAlives@OSF_SCALL@@UEAAJHKK@Z"]}
-{"@id":"?UnloadProtocol@TransportProtocol@@AEAAXH@Z","symbol_ids":["?UnloadProtocol@TransportProtocol@@AEAAXH@Z"]}
 {"@id":"NdrProxyErrorHandler","symbol_ids":["NdrProxyErrorHandler"]}
-{"@id":"RpcSsGetContextBinding$filt$0","symbol_ids":["RpcSsGetContextBinding$filt$0"]}
+{"@id":"sub_0002997C","symbol_ids":["sub_0002997C"]}
+{"@id":"sub_0002FF50","symbol_ids":["sub_0002FF50"]}
+{"@id":"sub_000383E0","symbol_ids":["sub_000383E0"]}
+{"@id":"sub_0004DEEC","symbol_ids":["sub_0004DEEC"]}
+{"@id":"sub_0009BF0C","symbol_ids":["sub_0009BF0C"]}
+{"@id":"sub_000B0268","symbol_ids":["sub_000B0268"]}
+{"@id":"sub_000B6D8C","symbol_ids":["sub_000B6D8C"]}
+{"@id":"sub_000DB47C","symbol_ids":["sub_000DB47C"]}

@@ -1,6 +1,10 @@
-{"@id":"?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z","symbol_ids":["?GetActualAuthService@OSF_SCALL@@QEAAJPEAK@Z"]}
-{"@id":"?InqRemoteConnAddress@OSF_SCONNECTION@@QEAAJPEAXPEAK1@Z","symbol_ids":["?InqRemoteConnAddress@OSF_SCONNECTION@@QEAAJPEAXPEAK1@Z"]}
-{"@id":"?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z","symbol_ids":["?InsertView@LRPC_VIEW_CACHE@@QEAAHPEAX0_K@Z"]}
-{"@id":"?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?ReallocPipeBuffer@OSF_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
 {"@id":"NdrFixedArrayMemorySize","symbol_ids":["NdrFixedArrayMemorySize"]}
 {"@id":"RpcSmDisableAllocate","symbol_ids":["RpcSmDisableAllocate"]}
+{"@id":"sub_0001128C","symbol_ids":["sub_0001128C"]}
+{"@id":"sub_000205E8","symbol_ids":["sub_000205E8"]}
+{"@id":"sub_0006C1A0","symbol_ids":["sub_0006C1A0"]}
+{"@id":"sub_0006DD10","symbol_ids":["sub_0006DD10"]}
+{"@id":"sub_00097430","symbol_ids":["sub_00097430"]}
+{"@id":"sub_0009D2F0","symbol_ids":["sub_0009D2F0"]}
+{"@id":"sub_000AC0A4","symbol_ids":["sub_000AC0A4"]}
+{"@id":"sub_000C01B0","symbol_ids":["sub_000C01B0"]}

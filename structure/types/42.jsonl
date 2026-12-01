@@ -1,1 +1,0 @@
-{"@id":"LRPC_CASSOCIATION","confidence":"certain","evidence_symbol":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ","identity":"constructor","kind":"allocation-size-evidence","name":"LRPC_CASSOCIATION","size":592,"source":"pe-allocation-constructor-dataflow"}

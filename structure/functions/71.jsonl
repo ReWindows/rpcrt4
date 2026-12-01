@@ -1,7 +1,12 @@
-{"@id":"?GetClientName@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAKPEAPEAG@Z","symbol_ids":["?GetClientName@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAKPEAPEAG@Z"]}
-{"@id":"?Ndr64SystemHandleUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64SystemHandleUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}
-{"@id":"?Ndr64VaryingArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64VaryingArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
-{"@id":"?NdrFixedArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrFixedArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
-{"@id":"?SignalAllIos@CLIENT_IO_PROVIDER@@QEAAXJPEAVMUTEX@@H@Z","symbol_ids":["?SignalAllIos@CLIENT_IO_PROVIDER@@QEAAXJPEAVMUTEX@@H@Z"]}
 {"@id":"NdrMesTypeAlignSize3","symbol_ids":["NdrMesTypeAlignSize3"]}
 {"@id":"NdrOleFree","symbol_ids":["NdrOleFree"]}
+{"@id":"sub_0001E770","symbol_ids":["sub_0001E770"]}
+{"@id":"sub_000436F4","symbol_ids":["sub_000436F4"]}
+{"@id":"sub_00067260","symbol_ids":["sub_00067260"]}
+{"@id":"sub_0007EDB0","symbol_ids":["sub_0007EDB0"]}
+{"@id":"sub_00089D50","symbol_ids":["sub_00089D50"]}
+{"@id":"sub_000903E4","symbol_ids":["sub_000903E4"]}
+{"@id":"sub_000AA4A8","symbol_ids":["sub_000AA4A8"]}
+{"@id":"sub_000B3B10","symbol_ids":["sub_000B3B10"]}
+{"@id":"sub_000C9EE0","symbol_ids":["sub_000C9EE0"]}
+{"@id":"sub_000CC650","symbol_ids":["sub_000CC650"]}

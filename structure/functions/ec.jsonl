@@ -1,8 +1,11 @@
-{"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z","symbol_ids":["?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"]}
-{"@id":"?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z","symbol_ids":["?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z"]}
 {"@id":"DceErrorInqTextW","symbol_ids":["DceErrorInqTextW"]}
-{"@id":"DestroyEventEntry","symbol_ids":["DestroyEventEntry"]}
 {"@id":"NdrMesTypeEncode","symbol_ids":["NdrMesTypeEncode"]}
 {"@id":"NdrPointerMemorySize","symbol_ids":["NdrPointerMemorySize"]}
 {"@id":"RpcBindingFree","symbol_ids":["RpcBindingFree"]}
-{"@id":"`Ndr64EnquePointeeFree'::`1'::fin$0","symbol_ids":["`Ndr64EnquePointeeFree'::`1'::fin$0"]}
+{"@id":"sub_00018A40","symbol_ids":["sub_00018A40"]}
+{"@id":"sub_000813C4","symbol_ids":["sub_000813C4"]}
+{"@id":"sub_000AB120","symbol_ids":["sub_000AB120"]}
+{"@id":"sub_000ADC76","symbol_ids":["sub_000ADC76"]}
+{"@id":"sub_000AEA38","symbol_ids":["sub_000AEA38"]}
+{"@id":"sub_000CDB80","symbol_ids":["sub_000CDB80"]}
+{"@id":"sub_000DAA70","symbol_ids":["sub_000DAA70"]}
