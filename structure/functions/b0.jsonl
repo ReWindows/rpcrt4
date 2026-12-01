@@ -11,7 +11,6 @@
 {"@id":"?ProcessNextChunk@EP_LOOKUP_DATA@@QEAAJXZ","symbol_ids":["?ProcessNextChunk@EP_LOOKUP_DATA@@QEAAJXZ"]}
 {"@id":"?RemoveObjectFromList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z","symbol_ids":["?RemoveObjectFromList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z"]}
 {"@id":"?SetCallState@OSF_CCALL@@IEAAXW4OSF_CCALL_STATE@@@Z","symbol_ids":["?SetCallState@OSF_CCALL@@IEAAXW4OSF_CCALL_STATE@@@Z"]}
-{"@id":"?ThreadSelfHelper@@YAPEAVTHREAD@@XZ","symbol_ids":["?ThreadSelfHelper@@YAPEAVTHREAD@@XZ"]}
 {"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ","symbol_ids":["?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"]}
 {"@id":"?WS_Bind@@YAJ_KPEATWS_SOCKADDR@@HK@Z","symbol_ids":["?WS_Bind@@YAJ_KPEATWS_SOCKADDR@@HK@Z"]}
 {"@id":"I_RpcServerUseProtseqEp2W","symbol_ids":["I_RpcServerUseProtseqEp2W"]}

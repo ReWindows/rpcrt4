@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":589816,"/size":72,"@id":"?IdlePeriodInSeconds@RPCP_INTERFACE_GROUP@@QEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780000,"/size":156,"@id":"?ProcessComplexTReceive@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":391112,"/size":72,"@id":"?RemoveReference@HashedSecurityCacheEntry@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":407136,"/size":168,"@id":"?TransAsyncReceive@OSF_CCONNECTION@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":535264,"/size":64,"@id":"NDRCContextBinding"}
-{"/cfg_edges":[],"/instructions":[],"/rva":895152,"/size":47,"@id":"Ndr64pClientUnMarshal$fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660384,"/size":96,"@id":"RpcMgmtSetServerStackSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":589016,"/size":72,"@id":"?IdlePeriodInSeconds@RPCP_INTERFACE_GROUP@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":779200,"/size":156,"@id":"?ProcessComplexTReceive@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":391016,"/size":72,"@id":"?RemoveReference@HashedSecurityCacheEntry@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":407056,"/size":168,"@id":"?TransAsyncReceive@OSF_CCONNECTION@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":534432,"/size":64,"@id":"NDRCContextBinding"}
+{"/cfg_edges":[],"/instructions":[],"/rva":890496,"/size":47,"@id":"Ndr64pClientUnMarshal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":659552,"/size":96,"@id":"RpcMgmtSetServerStackSize"}

@@ -1,4 +1,3 @@
-{"@id":"?CommonConstructor@THREAD@@QEAAXXZ","symbol_ids":["?CommonConstructor@THREAD@@QEAAXXZ"]}
 {"@id":"?DispatchHelper@OSF_SCALL@@QEAAXXZ","symbol_ids":["?DispatchHelper@OSF_SCALL@@QEAAXXZ"]}
 {"@id":"?GetEndpointUnsafe@OSF_BINDING_HANDLE@@UEAAPEAGXZ","symbol_ids":["?GetEndpointUnsafe@OSF_BINDING_HANDLE@@UEAAPEAGXZ"]}
 {"@id":"?InitCCallWithAssociation@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCALL@@HPEAH@Z","symbol_ids":["?InitCCallWithAssociation@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCALL@@HPEAH@Z"]}
