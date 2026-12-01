@@ -1,14 +1,14 @@
-{"/rva":949720,"/size":0,"/vaddr":6443400664,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension?$AA@"}
-{"/rva":500160,"/size":0,"/vaddr":6442951104,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
+{"/rva":949704,"/size":0,"/vaddr":6443400648,"@id":"??_C@_0BK@BPIMHILP@NdrOleInitializeExtension?$AA@"}
+{"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?GlobalMutexVerifyOwned@@YAXXZ"}
 {"/rva":18568,"/size":0,"/vaddr":6442469512,"@id":"?Ndr64pCommonTypeHeaderSize@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":173436,"/size":44,"/vaddr":6442624380,"@id":"?Request@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
 {"/rva":329072,"/size":0,"/vaddr":6442780016,"@id":"?RevertToSelf@LRPC_SCALL@@UEAAJXZ"}
-{"/rva":1069280,"/size":0,"/vaddr":6443520224,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
+{"/rva":1069264,"/size":0,"/vaddr":6443520208,"@id":"?gFwManStateNotification@@3PEAU_WNF_USER_SUBSCRIPTION@@EA"}
 {"/procedure_size":61,"/rva":175720,"/size":61,"/vaddr":6442626664,"@id":"LRPC_SCONTEXT::`scalar deleting destructor'"}
 {"/procedure_size":84,"/rva":189136,"/size":84,"/vaddr":6442640080,"@id":"Ndr64UserMarshalMemorySize"}
-{"/rva":389088,"/size":68,"/vaddr":6442840032,"@id":"NdrFreeBuffer"}
-{"/rva":954896,"/size":0,"/vaddr":6443405840,"@id":"NdrTypeFlags"}
-{"/rva":682384,"/size":48,"/vaddr":6443133328,"@id":"RpcMgmtWaitServerListen"}
-{"/rva":943144,"/size":0,"/vaddr":6443394088,"@id":"__imp_RtlIntegerToUnicodeString"}
-{"/rva":497936,"/size":32,"/vaddr":6442948880,"@id":"__imp_load_ntohs"}
-{"/procedure_size":52,"/rva":508384,"/size":52,"/vaddr":6442959328,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
+{"/rva":389056,"/size":68,"/vaddr":6442840000,"@id":"NdrFreeBuffer"}
+{"/rva":954672,"/size":0,"/vaddr":6443405616,"@id":"NdrTypeFlags"}
+{"/rva":682352,"/size":48,"/vaddr":6443133296,"@id":"RpcMgmtWaitServerListen"}
+{"/rva":942768,"/size":0,"/vaddr":6443393712,"@id":"__imp_RtlIntegerToUnicodeString"}
+{"/rva":497904,"/size":32,"/vaddr":6442948848,"@id":"__imp_load_ntohs"}
+{"/procedure_size":52,"/rva":508352,"/size":52,"/vaddr":6442959296,"@id":"`RPC_INTERFACE::DoSecurityCallbackHelper'::`1'::filt$0"}
