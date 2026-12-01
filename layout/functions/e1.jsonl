@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":381660,"/size":388,"@id":"?Cleanup@RPCP_INTERFACE_GROUP@@AEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747360,"/size":128,"@id":"?ConvertPrivateBlobToPublicBlob@@YAJPEAUtagBinaryEEInfo@@HPEAUtagBinaryParam@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":775264,"/size":320,"@id":"?DealWithLargeResponse@LRPC_CCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":745652,"/size":156,"@id":"?IsEndpointRegistered@RPC_SERVER@@QEAAHPEAG0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381452,"/size":388,"@id":"?Cleanup@RPCP_INTERFACE_GROUP@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":746864,"/size":128,"@id":"?ConvertPrivateBlobToPublicBlob@@YAJPEAUtagBinaryEEInfo@@HPEAUtagBinaryParam@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774768,"/size":320,"@id":"?DealWithLargeResponse@LRPC_CCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":745156,"/size":156,"@id":"?IsEndpointRegistered@RPC_SERVER@@QEAAHPEAG0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":49024,"/size":177,"@id":"?Ndr64FixedArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":366848,"/size":275,"@id":"?Ndr64pLateCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":784280,"/size":124,"@id":"?ProcessComplexTSend@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866176,"/size":32,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":806608,"/size":32,"@id":"?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":366640,"/size":275,"@id":"?Ndr64pLateCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783784,"/size":124,"@id":"?ProcessComplexTSend@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":865680,"/size":32,"@id":"?RpcpClearThreadHoldsParentLock@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806112,"/size":32,"@id":"?SetFlowOutOfSync@LRPC_FAST_CAUSAL_FLOW@@UEAAXK@Z"}
