@@ -6,11 +6,11 @@
 {"/rva":820000,"/size":192,"/vaddr":6443270944,"@id":"McTemplateU0zz_EtwEventWriteTransfer"}
 {"/rva":803952,"/size":32,"/vaddr":6443254896,"@id":"NDRSContextMarshallEx"}
 {"/procedure_size":47,"/rva":870986,"/size":47,"/vaddr":6443321930,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
-{"/rva":954520,"/size":0,"/vaddr":6443405464,"@id":"__imp_CreateThreadpool"}
-{"/rva":954544,"/size":0,"/vaddr":6443405488,"@id":"__imp_DeleteTimerQueueTimer"}
-{"/rva":954344,"/size":0,"/vaddr":6443405288,"@id":"__imp_GetComputerNameExW"}
-{"/rva":953568,"/size":0,"/vaddr":6443404512,"@id":"__imp_HeapReAlloc"}
-{"/rva":954856,"/size":0,"/vaddr":6443405800,"@id":"__imp_RtlEnterCriticalSection"}
-{"/rva":955360,"/size":0,"/vaddr":6443406304,"@id":"__imp_RtlInitUnicodeString"}
+{"/rva":954488,"/size":0,"/vaddr":6443405432,"@id":"__imp_CreateThreadpool"}
+{"/rva":954512,"/size":0,"/vaddr":6443405456,"@id":"__imp_DeleteTimerQueueTimer"}
+{"/rva":954312,"/size":0,"/vaddr":6443405256,"@id":"__imp_GetComputerNameExW"}
+{"/rva":953536,"/size":0,"/vaddr":6443404480,"@id":"__imp_HeapReAlloc"}
+{"/rva":954824,"/size":0,"/vaddr":6443405768,"@id":"__imp_RtlEnterCriticalSection"}
+{"/rva":955328,"/size":0,"/vaddr":6443406272,"@id":"__imp_RtlInitUnicodeString"}
 {"/rva":703919,"/size":18,"/vaddr":6443154863,"@id":"__imp_load_SspiDecryptAuthIdentity"}
 {"/procedure_size":52,"/rva":13869,"/size":52,"/vaddr":6442464813,"@id":"`Ndr64pCompleteAsyncCall'::`1'::filt$0"}

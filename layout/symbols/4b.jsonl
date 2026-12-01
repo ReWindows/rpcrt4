@@ -13,5 +13,5 @@
 {"/procedure_size":52,"/rva":868809,"/size":52,"/vaddr":6443319753,"@id":"I_RpcServerUnsubscribeForDisconnectNotification$filt$0"}
 {"/rva":831504,"/size":32,"/vaddr":6443282448,"@id":"NdrGetSimpleTypeBufferSize"}
 {"/rva":190912,"/size":1128,"/vaddr":6442641856,"@id":"RpcStringBindingParseW"}
-{"/rva":955472,"/size":0,"/vaddr":6443406416,"@id":"__imp_EtwEventWrite"}
-{"/rva":954440,"/size":0,"/vaddr":6443405384,"@id":"__imp_IsThreadpoolTimerSet"}
+{"/rva":955440,"/size":0,"/vaddr":6443406384,"@id":"__imp_EtwEventWrite"}
+{"/rva":954408,"/size":0,"/vaddr":6443405352,"@id":"__imp_IsThreadpoolTimerSet"}

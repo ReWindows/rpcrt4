@@ -11,4 +11,4 @@
 {"/rva":848816,"/size":64,"/vaddr":6443299760,"@id":"?TCP_QueryClientIpAddress@@YAJPEAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"}
 {"/rva":306544,"/size":864,"/vaddr":6442757488,"@id":"?Unbind@LRPC_BINDING_HANDLE@@UEAAXH@Z"}
 {"/rva":820768,"/size":32,"/vaddr":6443271712,"@id":"NdrServerInitializeUnmarshall"}
-{"/rva":945064,"/size":0,"/vaddr":6443396008,"@id":"pfnFreeRoutines"}
+{"/rva":945040,"/size":0,"/vaddr":6443395984,"@id":"pfnFreeRoutines"}

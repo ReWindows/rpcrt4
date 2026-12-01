@@ -6,7 +6,7 @@
 {"/rva":851008,"/size":48,"/vaddr":6443301952,"@id":"?ReleasePartialReceiveReserveIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
 {"/rva":623028,"/size":152,"/vaddr":6443073972,"@id":"?RemoveConnection@OSF_ASSOCIATION@@QEAAXXZ"}
 {"/rva":663616,"/size":72,"/vaddr":6443114560,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0@Z"}
-{"/rva":945064,"/size":0,"/vaddr":6443396008,"@id":"?pfnFreeRoutines@@3QEBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
+{"/rva":945040,"/size":0,"/vaddr":6443395984,"@id":"?pfnFreeRoutines@@3QEBQ6AXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@ZEB"}
 {"/rva":381764,"/size":140,"/vaddr":6442832708,"@id":"NDRCCopyContextHandle"}
 {"/rva":596736,"/size":176,"/vaddr":6443047680,"@id":"NdrUserMarshalFree"}
 {"/rva":705002,"/size":18,"/vaddr":6443155946,"@id":"__imp_load_AuthzInitializeContextFromAuthzContext"}

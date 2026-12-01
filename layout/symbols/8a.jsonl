@@ -18,6 +18,6 @@
 {"/rva":109264,"/size":528,"/vaddr":6442560208,"@id":"NdrPointerFree"}
 {"/rva":806768,"/size":400,"/vaddr":6443257712,"@id":"NdrXmitOrRepAsMarshall"}
 {"/rva":386208,"/size":112,"/vaddr":6442837152,"@id":"UuidToStringW"}
-{"/rva":954568,"/size":0,"/vaddr":6443405512,"@id":"__imp_FileTimeToSystemTime"}
+{"/rva":954536,"/size":0,"/vaddr":6443405480,"@id":"__imp_FileTimeToSystemTime"}
 {"/rva":1110264,"/size":0,"/vaddr":6443561208,"@id":"__imp_GetNameInfoW"}
-{"/rva":955520,"/size":0,"/vaddr":6443406464,"@id":"__imp_NtImpersonateAnonymousToken"}
+{"/rva":955488,"/size":0,"/vaddr":6443406432,"@id":"__imp_NtImpersonateAnonymousToken"}

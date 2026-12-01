@@ -1,5 +1,5 @@
 {"/rva":654568,"/size":136,"/vaddr":6443105512,"@id":"??1RPC_ADDRESS@@UEAA@XZ"}
-{"/rva":977200,"/size":0,"/vaddr":6443428144,"@id":"??_C@_0FI@NOIGGNEJ@Possible?5security?5threat?3?5Serve@"}
+{"/rva":977168,"/size":0,"/vaddr":6443428112,"@id":"??_C@_0FI@NOIGGNEJ@Possible?5security?5threat?3?5Serve@"}
 {"/rva":566340,"/size":276,"/vaddr":6443017284,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
 {"/rva":304824,"/size":328,"/vaddr":6442755768,"@id":"?GarbageCollectionNeeded@@YAHHK@Z"}
 {"/rva":686912,"/size":44,"/vaddr":6443137856,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
@@ -15,7 +15,7 @@
 {"/rva":398976,"/size":304,"/vaddr":6442849920,"@id":"RpcGetAuthorizationContextForClient"}
 {"/rva":804080,"/size":128,"/vaddr":6443255024,"@id":"RpcSsContextLockShared"}
 {"/rva":1110488,"/size":0,"/vaddr":6443561432,"@id":"__imp_AuthziInitializeAuditEvent"}
-{"/rva":956008,"/size":0,"/vaddr":6443406952,"@id":"__imp_RtlInitializeSRWLock"}
-{"/rva":954416,"/size":0,"/vaddr":6443405360,"@id":"__imp_WaitForThreadpoolWorkCallbacks"}
+{"/rva":955976,"/size":0,"/vaddr":6443406920,"@id":"__imp_RtlInitializeSRWLock"}
+{"/rva":954384,"/size":0,"/vaddr":6443405328,"@id":"__imp_WaitForThreadpoolWorkCallbacks"}
 {"/procedure_size":194,"/rva":898884,"/size":194,"/vaddr":6443349828,"@id":"`Ndr64AsyncServerWorker'::`1'::fin$2"}
 {"/procedure_size":70,"/rva":897568,"/size":70,"/vaddr":6443348512,"@id":"`Ndr64StubWorker'::`1'::filt$0"}

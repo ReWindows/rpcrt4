@@ -8,5 +8,5 @@
 {"/rva":159044,"/size":124,"/vaddr":6442609988,"@id":"?RemoveReference@OSF_BINDING@@QEAAHXZ"}
 {"/rva":641164,"/size":84,"/vaddr":6443092108,"@id":"?SignalSync@LRPC_CLIENT_IO@@QEAAXJ@Z"}
 {"/rva":138808,"/size":252,"/vaddr":6442589752,"@id":"McTemplateU0zdzj_EtwEventWriteTransfer"}
-{"/rva":954808,"/size":0,"/vaddr":6443405752,"@id":"__imp_EtwEventWriteTransfer"}
-{"/rva":955600,"/size":0,"/vaddr":6443406544,"@id":"__imp_NtAlertThreadByThreadId"}
+{"/rva":954776,"/size":0,"/vaddr":6443405720,"@id":"__imp_EtwEventWriteTransfer"}
+{"/rva":955568,"/size":0,"/vaddr":6443406512,"@id":"__imp_NtAlertThreadByThreadId"}

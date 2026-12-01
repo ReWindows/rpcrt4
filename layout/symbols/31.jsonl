@@ -1,4 +1,4 @@
-{"/rva":972848,"/size":0,"/vaddr":6443423792,"@id":"??_C@_0O@OGMIBIDF@CloseAlpcPort@"}
+{"/rva":972816,"/size":0,"/vaddr":6443423760,"@id":"??_C@_0O@OGMIBIDF@CloseAlpcPort@"}
 {"/rva":648056,"/size":116,"/vaddr":6443099000,"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ"}
 {"/rva":669716,"/size":108,"/vaddr":6443120660,"@id":"?AddObjectToList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":166244,"/size":592,"/vaddr":6442617188,"@id":"?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z"}
@@ -13,4 +13,4 @@
 {"/rva":557040,"/size":144,"/vaddr":6443007984,"@id":"I_RpcFreeBuffer"}
 {"/rva":583712,"/size":128,"/vaddr":6443034656,"@id":"NdrFixedArrayBufferSize"}
 {"/procedure_size":178,"/rva":898240,"/size":178,"/vaddr":6443349184,"@id":"NdrpClientCall3$fin$1"}
-{"/rva":955184,"/size":0,"/vaddr":6443406128,"@id":"__imp_NtAllocateUuids"}
+{"/rva":955152,"/size":0,"/vaddr":6443406096,"@id":"__imp_NtAllocateUuids"}

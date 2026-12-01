@@ -1,4 +1,4 @@
-{"/rva":966488,"/size":0,"/vaddr":6443417432,"@id":"??_C@_1BM@CCGGFJHC@?$AAi?$AAm?$AAp?$AAe?$AAr?$AAs?$AAo?$AAn?$AAa?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":966456,"/size":0,"/vaddr":6443417400,"@id":"??_C@_1BM@CCGGFJHC@?$AAi?$AAm?$AAp?$AAe?$AAr?$AAs?$AAo?$AAn?$AAa?$AAt?$AAi?$AAo?$AAn@"}
 {"/rva":123100,"/size":2892,"/vaddr":6442574044,"@id":"?AllocateOrInitCCall@OSF_CASSOCIATION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAU_RPC_MESSAGE@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCALL@@PEAH@Z"}
 {"/rva":1065952,"/size":0,"/vaddr":6443516896,"@id":"?CachedAuditPrivilegeResult@@3W4_NativeIdentityAuditPrivilege@@A"}
 {"/rva":153512,"/size":112,"/vaddr":6442604456,"@id":"?Delete@REFERENCED_OBJECT@@QEAAXXZ"}
@@ -22,5 +22,5 @@
 {"/rva":832848,"/size":112,"/vaddr":6443283792,"@id":"NdrRpcSmClientAllocate"}
 {"/rva":648496,"/size":96,"/vaddr":6443099440,"@id":"RpcServerListen"}
 {"/rva":620076,"/size":52,"/vaddr":6443071020,"@id":"RpcpfAttachListToEmptyHead"}
-{"/rva":955112,"/size":0,"/vaddr":6443406056,"@id":"__imp_RtlCaptureStackBackTrace"}
+{"/rva":955080,"/size":0,"/vaddr":6443406024,"@id":"__imp_RtlCaptureStackBackTrace"}
 {"/rva":703133,"/size":18,"/vaddr":6443154077,"@id":"__imp_load_GetLocalVmAliasName"}
