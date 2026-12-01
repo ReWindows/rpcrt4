@@ -1,8 +1,8 @@
 {"/rva":237728,"/size":0,"/vaddr":6442688672,"@id":"??1OSF_SCONNECTION@@UEAA@XZ"}
-{"/rva":729048,"/size":588,"/vaddr":6443179992,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
+{"/rva":729128,"/size":588,"/vaddr":6443180072,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
 {"/rva":56276,"/size":0,"/vaddr":6442507220,"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
-{"/rva":854164,"/size":108,"/vaddr":6443305108,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
-{"/rva":501524,"/size":36,"/vaddr":6442952468,"@id":"?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z"}
+{"/rva":854148,"/size":108,"/vaddr":6443305092,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
+{"/rva":501560,"/size":36,"/vaddr":6442952504,"@id":"?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z"}
 {"/rva":403184,"/size":252,"/vaddr":6442854128,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":976216,"/size":0,"/vaddr":6443427160,"@id":"?__MIDLFormatString@@3U_MIDL_FORMAT_STRING@@B"}
 {"/rva":1078288,"/size":0,"/vaddr":6443529232,"@id":"?fLoggedLegacyEventsError@@3PAHA"}

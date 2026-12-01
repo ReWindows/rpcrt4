@@ -1,7 +1,7 @@
 {"/rva":902000,"/size":0,"/vaddr":6443352944,"@id":"??_7LRPC_FAST_CCALL@@6B@"}
 {"/rva":61672,"/size":72,"/vaddr":6442512616,"@id":"?Attach@CHeapUnicode@@QEAAJPEAD@Z"}
 {"/rva":412336,"/size":48,"/vaddr":6442863280,"@id":"?Compare@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
-{"/rva":735352,"/size":112,"/vaddr":6443186296,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"}
+{"/rva":735432,"/size":112,"/vaddr":6443186376,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"}
 {"/rva":211756,"/size":0,"/vaddr":6442662700,"@id":"?DeactivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXHHH@Z"}
 {"/rva":226400,"/size":0,"/vaddr":6442677344,"@id":"?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z"}
 {"/rva":829004,"/size":160,"/vaddr":6443279948,"@id":"?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
@@ -11,7 +11,7 @@
 {"/procedure_size":1123,"/rva":272000,"/size":1123,"/vaddr":6442722944,"@id":"Ndr64ComplexArrayMarshall"}
 {"/procedure_size":304,"/rva":203684,"/size":304,"/vaddr":6442654628,"@id":"RPC_SERVER::DeactivateInterfaceGroupEndpoints"}
 {"/rva":440496,"/size":140,"/vaddr":6442891440,"@id":"RpcBindingVectorFree"}
-{"/rva":743856,"/size":128,"/vaddr":6443194800,"@id":"RpcNsBindingInqEntryNameA"}
+{"/rva":743936,"/size":128,"/vaddr":6443194880,"@id":"RpcNsBindingInqEntryNameA"}
 {"/rva":184576,"/size":376,"/vaddr":6442635520,"@id":"TowerExplode"}
 {"/rva":950504,"/size":0,"/vaddr":6443401448,"@id":"__imp_AlpcUnregisterCompletionList"}
 {"/rva":950416,"/size":0,"/vaddr":6443401360,"@id":"__imp_NtAlpcOpenSenderProcess"}

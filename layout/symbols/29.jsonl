@@ -9,9 +9,9 @@
 {"/rva":242384,"/size":56,"/vaddr":6442693328,"@id":"?NMP_Close@@YAJPEAXH@Z"}
 {"/rva":11216,"/size":72,"/vaddr":6442462160,"@id":"?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":456628,"/size":32,"/vaddr":6442907572,"@id":"?RemoveObjectFromProtocolList@TransportProtocol@@SAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/rva":738744,"/size":124,"/vaddr":6443189688,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
-{"/rva":845168,"/size":16,"/vaddr":6443296112,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/procedure_size":52,"/rva":691587,"/size":52,"/vaddr":6443142531,"@id":"I_RpcCompleteAndFree$filt$0"}
+{"/rva":738824,"/size":124,"/vaddr":6443189768,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
+{"/rva":845136,"/size":16,"/vaddr":6443296080,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/procedure_size":52,"/rva":691571,"/size":52,"/vaddr":6443142515,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/procedure_size":579,"/rva":394404,"/size":579,"/vaddr":6442845348,"@id":"NdrpUnionMemorySize"}
 {"/procedure_size":82,"/rva":219664,"/size":82,"/vaddr":6442670608,"@id":"RPC_INTERFACE::BeginAutoListenCall"}
 {"/procedure_size":316,"/rva":253640,"/size":316,"/vaddr":6442704584,"@id":"RPC_THREAD_POOL::InitializeCallbackEnvironmentIfNecessary"}

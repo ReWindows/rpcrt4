@@ -1,4 +1,4 @@
-{"/rva":753396,"/size":112,"/vaddr":6443204340,"@id":"?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/rva":753476,"/size":112,"/vaddr":6443204420,"@id":"?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/rva":408076,"/size":36,"/vaddr":6442859020,"@id":"?GenericHandleUnbind@@YAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
 {"/rva":143600,"/size":0,"/vaddr":6442594544,"@id":"?GetBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":21260,"/size":0,"/vaddr":6442472204,"@id":"?InitializeRpcServer@@YAHXZ"}
@@ -8,7 +8,7 @@
 {"/rva":442496,"/size":32,"/vaddr":6442893440,"@id":"DefaultMgmtAuthorizationFn"}
 {"/procedure_size":127,"/rva":408112,"/size":127,"/vaddr":6442859056,"@id":"ExplicitBindHandleMgr"}
 {"/procedure_size":490,"/rva":97816,"/size":490,"/vaddr":6442548760,"@id":"LRPC_CASSOCIATION::~LRPC_CASSOCIATION"}
-{"/rva":692928,"/size":144,"/vaddr":6443143872,"@id":"RpcImpersonateClientContainer"}
+{"/rva":692912,"/size":144,"/vaddr":6443143856,"@id":"RpcImpersonateClientContainer"}
 {"/rva":830784,"/size":144,"/vaddr":6443281728,"@id":"RpcSsAllocate"}
 {"/rva":830976,"/size":96,"/vaddr":6443281920,"@id":"RpcSsGetThreadHandle"}
 {"/rva":831344,"/size":128,"/vaddr":6443282288,"@id":"RpcSsSwapClientAllocFree"}

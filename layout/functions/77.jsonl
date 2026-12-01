@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":148304,"/size":292,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":244768,"/size":297,"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441524,"/size":76,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697072,"/size":32,"@id":"I_RpcEnableWmiTrace"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697056,"/size":32,"@id":"I_RpcEnableWmiTrace"}
 {"/cfg_edges":[],"/instructions":[],"/rva":358384,"/size":704,"@id":"MulNdrpInitializeContextFromProc"}
 {"/cfg_edges":[],"/instructions":[],"/rva":414720,"/size":208,"@id":"NdrGetUserMarshalInfo"}
 {"/cfg_edges":[],"/instructions":[],"/rva":507117,"/size":80,"@id":"NdrStubCall2$fin$1"}

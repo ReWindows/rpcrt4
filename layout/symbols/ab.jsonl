@@ -6,14 +6,14 @@
 {"/rva":234288,"/size":112,"/vaddr":6442685232,"@id":"?ImpersonateClient@OSF_SCONNECTION@@QEAAJXZ"}
 {"/rva":823300,"/size":684,"/vaddr":6443274244,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
 {"/rva":1077256,"/size":0,"/vaddr":6443528200,"@id":"?PoolStarted@RPC_THREAD_POOL@@0HA"}
-{"/rva":696688,"/size":384,"/vaddr":6443147632,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
+{"/rva":696672,"/size":384,"/vaddr":6443147616,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
 {"/rva":42184,"/size":196,"/vaddr":6442493128,"@id":"?ProcessReceivedPDU@OSF_CCALL@@AEAAHPEAXH@Z"}
 {"/rva":1077972,"/size":0,"/vaddr":6443528916,"@id":"?fEnableIdleConnectionCleanup@@3IA"}
 {"/rva":1076696,"/size":0,"/vaddr":6443527640,"@id":"?gLocalComputerName@@3PEAGEA"}
 {"/rva":1078116,"/size":0,"/vaddr":6443529060,"@id":"?g_fIgnoreDelegationFailure@@3HA"}
 {"/procedure_size":130,"/rva":84228,"/size":130,"/vaddr":6442535172,"@id":"LRPC_SASSOCIATION::MessageReceivedWithClosePending"}
 {"/rva":968880,"/size":0,"/vaddr":6443419824,"@id":"Microsoft_Windows_RPC_EventsKeywords"}
-{"/rva":721440,"/size":16,"/vaddr":6443172384,"@id":"RestoreTokenFromTransportIfNecessary"}
+{"/rva":721488,"/size":16,"/vaddr":6443172432,"@id":"RestoreTokenFromTransportIfNecessary"}
 {"/procedure_size":179,"/rva":470184,"/size":179,"/vaddr":6442921128,"@id":"SECURITY_CONTEXT::GetWireIdForSnego"}
 {"/rva":951296,"/size":0,"/vaddr":6443402240,"@id":"__imp_RtlCreateAcl"}
 {"/rva":950008,"/size":0,"/vaddr":6443400952,"@id":"__imp_SetSecurityDescriptorDacl"}

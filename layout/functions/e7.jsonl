@@ -1,11 +1,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":197520,"/size":56,"@id":"??_EOSF_ADDRESS@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":772480,"/size":132,"@id":"?ActualCancelCall@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":772560,"/size":132,"@id":"?ActualCancelCall@LRPC_FAST_CCALL@@EEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61776,"/size":74,"@id":"?BindingFree@SVR_BINDING_HANDLE@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708348,"/size":36,"@id":"?GetProtocolSequence@OSF_BINDING_HANDLE@@QEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":765084,"/size":132,"@id":"?HandleReply@LRPC_CASSOCIATION@@QEAAHJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":708384,"/size":32,"@id":"?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708380,"/size":36,"@id":"?GetProtocolSequence@OSF_BINDING_HANDLE@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":765164,"/size":132,"@id":"?HandleReply@LRPC_CASSOCIATION@@QEAAHJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":708416,"/size":32,"@id":"?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":182736,"/size":625,"@id":"?LookupNextChunk@EP_LOOKUP_DATA@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":111568,"/size":48,"@id":"?PrepareForRetry@LRPC_FAST_BINDING_HANDLE@@UEAAJJPEAVLRPC_BIND_CCALL@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":691648,"/size":48,"@id":"I_RpcGetNDRSlot"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691632,"/size":48,"@id":"I_RpcGetNDRSlot"}
 {"/cfg_edges":[],"/instructions":[],"/rva":399744,"/size":256,"@id":"NdrConformantVaryingArrayUnmarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496848,"/size":32,"@id":"__imp_load_WSAIoctl"}

@@ -11,4 +11,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":508361,"/size":52,"@id":"I_RpcSystemFunction001$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":830160,"/size":32,"@id":"NdrRpcSmSetClientToOsf"}
 {"/cfg_edges":[],"/instructions":[],"/rva":248444,"/size":368,"@id":"OsfTowerConstruct"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860976,"/size":32,"@id":"SafeAllocaFreeToHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861040,"/size":32,"@id":"SafeAllocaFreeToHeap"}

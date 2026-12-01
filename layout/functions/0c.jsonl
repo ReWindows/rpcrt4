@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":241684,"/size":32,"@id":"??1EVENT@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37360,"/size":335,"@id":"??1OSF_CCONNECTION@@UEAA@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":779984,"/size":64,"@id":"?AsyncSend@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723416,"/size":264,"@id":"?CleanupFailedCall@OSF_SCALL@@QEAAHJPEAUrpcconn_common@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780064,"/size":64,"@id":"?AsyncSend@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723464,"/size":264,"@id":"?CleanupFailedCall@OSF_SCALL@@QEAAHJPEAUrpcconn_common@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":154320,"/size":139,"@id":"?IssueNotification@LRPC_CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":415620,"/size":242,"@id":"?Ndr64UserMarshallUnmarshallInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":425912,"/size":110,"@id":"?Ndr64pCommonStringSize@@YAIPEAU_MIDL_STUB_MESSAGE@@PEAEPEBUNDR64_STRING_HEADER_FORMAT@@@Z"}
@@ -9,11 +9,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":827876,"/size":412,"@id":"?NdrShallowCopyInterpreterInfo@@YAJKPEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":220784,"/size":154,"@id":"?RevertToSelf@OSF_SCALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":259408,"/size":146,"@id":"?RpcpCopyEndpointTemplate@@YAJPEAURPC_ENDPOINT_TEMPLATEW@@PEBU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737824,"/size":72,"@id":"?RpcpErrorAddRecord@@YAXKJGK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716164,"/size":572,"@id":"?SendData@OSF_CCALL@@QEAAJPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737904,"/size":72,"@id":"?RpcpErrorAddRecord@@YAXKJGK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716196,"/size":572,"@id":"?SendData@OSF_CCALL@@QEAAJPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139152,"/size":32,"@id":"?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":487396,"/size":153,"@id":"?SubmitAddressChangeQuery@TransportProtocol@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":726620,"/size":36,"@id":"?TransSetSendBufferSize@OSF_SCONNECTION@@QEAAJK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726700,"/size":36,"@id":"?TransSetSendBufferSize@OSF_SCONNECTION@@QEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":416560,"/size":84,"@id":"CStdStubBuffer_Invoke"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827056,"/size":208,"@id":"NdrConvert2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":816912,"/size":96,"@id":"NdrEncapsulatedUnionMemorySize"}

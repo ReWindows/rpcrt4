@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":314224,"/size":160,"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807696,"/size":60,"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":841264,"/size":252,"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727216,"/size":240,"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727296,"/size":240,"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":270040,"/size":316,"@id":"Ndr64pPointerLayoutBufferSizeCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":505937,"/size":57,"@id":"`Ndr64pValidateMesHandle'::`1'::filt$0"}

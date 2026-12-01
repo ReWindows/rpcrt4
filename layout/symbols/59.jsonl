@@ -2,7 +2,7 @@
 {"/rva":959344,"/size":0,"/vaddr":6443410288,"@id":"??_C@_1BK@NHINDGCD@?$AAn?$AAc?$AAa?$AAd?$AAg?$AA_?$AAi?$AAp?$AA_?$AAu?$AAd?$AAp?$AA?$AA@"}
 {"/rva":975936,"/size":0,"/vaddr":6443426880,"@id":"??_C@_1O@DCILLBBA@?$AAm?$AAs?$AAw?$AAm?$AAs?$AAg?$AA?$AA@"}
 {"/rva":81264,"/size":64,"/vaddr":6442532208,"@id":"??_GLRPC_FAST_CCALL@@UEAAPEAXI@Z"}
-{"/rva":741600,"/size":64,"/vaddr":6443192544,"@id":"?AnsiToUnicodeString@@YAJPEAEPEAU_UNICODE_STRING@@@Z"}
+{"/rva":741680,"/size":64,"/vaddr":6443192624,"@id":"?AnsiToUnicodeString@@YAJPEAEPEAU_UNICODE_STRING@@@Z"}
 {"/rva":130408,"/size":0,"/vaddr":6442581352,"@id":"?AsyncSendFailure@LRPC_SCALL@@QEAAXJ@Z"}
 {"/rva":111616,"/size":80,"/vaddr":6442562560,"@id":"?GetErrorAndErrorClass@LRPC_FAST_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
 {"/rva":1076944,"/size":0,"/vaddr":6443527888,"@id":"?GlobalManagementInterface@@3PEAVRPC_INTERFACE@@EA"}

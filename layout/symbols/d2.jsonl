@@ -1,11 +1,11 @@
 {"/rva":943680,"/size":0,"/vaddr":6443394624,"@id":"??_7LRPC_SASSOCIATION_AVRF@@6B@"}
 {"/rva":971144,"/size":0,"/vaddr":6443422088,"@id":"??_C@_1CC@FEGBCKDH@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAF?$AAl?$AAa?$AAg?$AAs?$AA?$AA@"}
-{"/rva":722100,"/size":236,"/vaddr":6443173044,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
-{"/rva":851172,"/size":44,"/vaddr":6443302116,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
+{"/rva":722148,"/size":236,"/vaddr":6443173092,"@id":"?AbortCall@OSF_SCALL@@QEAAXXZ"}
+{"/rva":851156,"/size":44,"/vaddr":6443302100,"@id":"?CloseDbgSection@@YAXPEAX0@Z"}
 {"/rva":236992,"/size":128,"/vaddr":6442687936,"@id":"?FreeObject@OSF_SCONNECTION@@UEAAXXZ"}
 {"/rva":434204,"/size":160,"/vaddr":6442885148,"@id":"?InitializeProcCount@SecurityCacheEntry@@QEAAJK@Z"}
-{"/rva":708768,"/size":180,"/vaddr":6443159712,"@id":"?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"}
-{"/rva":857360,"/size":112,"/vaddr":6443308304,"@id":"?Ndr64UDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":708800,"/size":180,"/vaddr":6443159744,"@id":"?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z"}
+{"/rva":857424,"/size":112,"/vaddr":6443308368,"@id":"?Ndr64UDTSimpleTypeSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":400160,"/size":0,"/vaddr":6442851104,"@id":"?NdrExprComputeExpr@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":381712,"/size":2336,"/vaddr":6442832656,"@id":"?NdrpComplexArrayMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":457168,"/size":0,"/vaddr":6442908112,"@id":"?WS_NewConnection@@YAJPEAUCO_ADDRESS@@PEAPEAVBASE_CONNECTION@@@Z"}
@@ -22,4 +22,4 @@
 {"/rva":496528,"/size":32,"/vaddr":6442947472,"@id":"__imp_load_SspiIsAuthIdentityEncrypted"}
 {"/rva":496368,"/size":32,"/vaddr":6442947312,"@id":"__imp_load_SspiZeroAuthIdentity"}
 {"/procedure_size":85,"/rva":508270,"/size":85,"/vaddr":6442959214,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<OICF_POINTER_QUEUE_STATE>,NDR_FREE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
-{"/procedure_size":52,"/rva":736878,"/size":52,"/vaddr":6443187822,"@id":"`PickleEEInfo'::`1'::filt$0"}
+{"/procedure_size":52,"/rva":736958,"/size":52,"/vaddr":6443187902,"@id":"`PickleEEInfo'::`1'::filt$0"}
