@@ -10,9 +10,9 @@
 {"/rva":14700,"/size":564,"/vaddr":6442465644,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?ProcessResponse@CALL@@UEAAXH@Z"}
 {"/rva":664172,"/size":96,"/vaddr":6443115116,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":738368,"/size":48,"/vaddr":6443189312,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
+{"/rva":738352,"/size":48,"/vaddr":6443189296,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
 {"/procedure_size":633,"/rva":282364,"/size":633,"/vaddr":6442733308,"@id":"LRPC_SASSOCIATION::GetClientName"}
 {"/rva":490816,"/size":124,"/vaddr":6442941760,"@id":"NdrpGetProcFormatString"}
 {"/procedure_size":1524,"/rva":247228,"/size":1524,"/vaddr":6442698172,"@id":"OSF_CASSOCIATION::AllocateOrInitCCall"}
-{"/rva":504416,"/size":0,"/vaddr":6442955360,"@id":"SealMessage"}
+{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"SealMessage"}
 {"/rva":499792,"/size":336,"/vaddr":6442950736,"@id":"__report_gsfailure"}
