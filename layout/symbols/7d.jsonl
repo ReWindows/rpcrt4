@@ -1,7 +1,7 @@
 {"/rva":780124,"/size":64,"/vaddr":6443231068,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
 {"/rva":694912,"/size":112,"/vaddr":6443145856,"@id":"??1RPC_SERVER@@QEAA@XZ"}
-{"/rva":971664,"/size":0,"/vaddr":6443422608,"@id":"??_C@_1BC@GFJBEKJG@?$AAc?$AAh?$AAi?$AAl?$AAd?$AAr?$AAe?$AAn@"}
-{"/rva":974432,"/size":0,"/vaddr":6443425376,"@id":"??_C@_1EK@JGFKLCMC@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
+{"/rva":971648,"/size":0,"/vaddr":6443422592,"@id":"??_C@_1BC@GFJBEKJG@?$AAc?$AAh?$AAi?$AAl?$AAd?$AAr?$AAe?$AAn@"}
+{"/rva":974416,"/size":0,"/vaddr":6443425360,"@id":"??_C@_1EK@JGFKLCMC@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb@"}
 {"/rva":762724,"/size":248,"/vaddr":6443213668,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
 {"/rva":730944,"/size":1272,"/vaddr":6443181888,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":629044,"/size":316,"/vaddr":6443079988,"@id":"?IsSupportedAuthInfo@CLIENT_AUTH_INFO@@QEBAJPEBU1@W4tagNamedPipeType@@HPEAH@Z"}
@@ -10,8 +10,8 @@
 {"/rva":753024,"/size":176,"/vaddr":6443203968,"@id":"?PrepareDeactivateAddress@OSF_ADDRESS@@UEAAJXZ"}
 {"/rva":1065000,"/size":0,"/vaddr":6443515944,"@id":"?g_Overlapped@@3U_OVERLAPPED@@A"}
 {"/rva":103248,"/size":4176,"/vaddr":6442554192,"@id":"NdrComplexStructUnmarshall"}
-{"/rva":974872,"/size":0,"/vaddr":6443425816,"@id":"RpcHttpLogEventStartEvent"}
-{"/rva":954272,"/size":0,"/vaddr":6443405216,"@id":"__imp_AcquireSRWLockExclusive"}
+{"/rva":974856,"/size":0,"/vaddr":6443425800,"@id":"RpcHttpLogEventStartEvent"}
+{"/rva":954256,"/size":0,"/vaddr":6443405200,"@id":"__imp_AcquireSRWLockExclusive"}
 {"/rva":1110352,"/size":0,"/vaddr":6443561296,"@id":"__imp_bind"}
 {"/rva":702970,"/size":0,"/vaddr":6443153914,"@id":"__tailMerge_ext_ms_win_core_winrt_remote_l1_1_0_dll"}
-{"/rva":953952,"/size":0,"/vaddr":6443404896,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":953936,"/size":0,"/vaddr":6443404880,"@id":"api-ms-win-core-processenvironment-l1-1-0_NULL_THUNK_DATA"}

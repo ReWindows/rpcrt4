@@ -16,7 +16,7 @@
 {"/rva":656576,"/size":288,"/vaddr":6443107520,"@id":"NdrNonConformantStringMemorySize"}
 {"/rva":1066280,"/size":0,"/vaddr":6443517224,"@id":"__@@_PchSym_@00@KxulyqvxgPillgKxunrmrlUikxUifmgrnvUhszivwUwzbglmzUlyquivUznwGEUkivxlnkOlyq@shared"}
 {"/rva":632128,"/size":80,"/vaddr":6443083072,"@id":"__delayLoadHelper2"}
-{"/rva":955712,"/size":0,"/vaddr":6443406656,"@id":"__imp_RtlInitializeCriticalSectionAndSpinCount"}
+{"/rva":955696,"/size":0,"/vaddr":6443406640,"@id":"__imp_RtlInitializeCriticalSectionAndSpinCount"}
 {"/rva":1110056,"/size":0,"/vaddr":6443561000,"@id":"__imp_SspiCompareAuthIdentities"}
 {"/rva":704773,"/size":139,"/vaddr":6443155717,"@id":"__imp_load_GetIpAddrTable"}
 {"/rva":1066104,"/size":0,"/vaddr":6443517048,"@id":"pFirewallTable"}

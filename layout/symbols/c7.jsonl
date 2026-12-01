@@ -14,4 +14,4 @@
 {"/rva":539552,"/size":256,"/vaddr":6442990496,"@id":"NdrVaryingArrayBufferSize"}
 {"/rva":1064384,"/size":0,"/vaddr":6443515328,"@id":"__hmod__bcryptPrimitives_dll"}
 {"/rva":1110072,"/size":0,"/vaddr":6443561016,"@id":"__imp_LogonUserExExW"}
-{"/rva":955336,"/size":0,"/vaddr":6443406280,"@id":"__imp_TpCallbackIndependent"}
+{"/rva":955320,"/size":0,"/vaddr":6443406264,"@id":"__imp_TpCallbackIndependent"}

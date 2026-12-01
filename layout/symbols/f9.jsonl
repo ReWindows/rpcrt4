@@ -1,5 +1,5 @@
 {"/rva":686604,"/size":52,"/vaddr":6443137548,"@id":"??1IP_ADDRESS_RESOLVER@@QEAA@XZ"}
-{"/rva":967360,"/size":0,"/vaddr":6443418304,"@id":"??_C@_1BC@PHFBHPP@?$AAe?$AAp?$AAm?$AAa?$AAp?$AAp?$AAe?$AAr@"}
+{"/rva":967344,"/size":0,"/vaddr":6443418288,"@id":"??_C@_1BC@PHFBHPP@?$AAe?$AAp?$AAm?$AAa?$AAp?$AAp?$AAe?$AAr@"}
 {"/rva":608300,"/size":84,"/vaddr":6443059244,"@id":"?Attach@CHeapAnsi@@QEAAJPEAG@Z"}
 {"/rva":808176,"/size":1664,"/vaddr":6443259120,"@id":"?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z"}
@@ -9,7 +9,7 @@
 {"/rva":735968,"/size":128,"/vaddr":6443186912,"@id":"?ResetCallId@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/rva":864704,"/size":240,"/vaddr":6443315648,"@id":"I_RpcTransValidateOsfRpcHttpPacket"}
 {"/rva":66240,"/size":712,"/vaddr":6442517184,"@id":"NdrpServerMarshal"}
-{"/rva":955528,"/size":0,"/vaddr":6443406472,"@id":"__imp_NtDuplicateToken"}
-{"/rva":956104,"/size":0,"/vaddr":6443407048,"@id":"__imp_RtlAddAccessAllowedAce"}
+{"/rva":955512,"/size":0,"/vaddr":6443406456,"@id":"__imp_NtDuplicateToken"}
+{"/rva":956088,"/size":0,"/vaddr":6443407032,"@id":"__imp_RtlAddAccessAllowedAce"}
 {"/rva":703497,"/size":139,"/vaddr":6443154441,"@id":"__imp_load_ValidatePrincipalName"}
 {"/rva":866048,"/size":48,"/vaddr":6443316992,"@id":"_guard_xfg_dispatch_icall_nop"}

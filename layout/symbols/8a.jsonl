@@ -12,13 +12,12 @@
 {"/rva":495416,"/size":92,"/vaddr":6442946360,"@id":"?UpdateAdditionalSpaceForSecurity@SECURITY_CONTEXT@@QEAAXH@Z"}
 {"/rva":776688,"/size":36,"/vaddr":6443227632,"@id":"?WipeOutAuthIdentity@@YAXPEAX@Z"}
 {"/rva":581456,"/size":144,"/vaddr":6443032400,"@id":"ExtractStringFromUntrustedPacket"}
-{"/rva":974860,"/size":0,"/vaddr":6443425804,"@id":"Feature_Standalone_25_04_NonSec_logged_traits"}
 {"/rva":737952,"/size":128,"/vaddr":6443188896,"@id":"I_RpcBindingInqWireIdForSnego"}
 {"/rva":75312,"/size":704,"/vaddr":6442526256,"@id":"NdrMesTypeDecode"}
 {"/procedure_size":57,"/rva":869441,"/size":57,"/vaddr":6443320385,"@id":"NdrMesTypeDecode3$filt$0"}
 {"/rva":109264,"/size":528,"/vaddr":6442560208,"@id":"NdrPointerFree"}
 {"/rva":806768,"/size":400,"/vaddr":6443257712,"@id":"NdrXmitOrRepAsMarshall"}
 {"/rva":386208,"/size":112,"/vaddr":6442837152,"@id":"UuidToStringW"}
-{"/rva":954584,"/size":0,"/vaddr":6443405528,"@id":"__imp_FileTimeToSystemTime"}
+{"/rva":954568,"/size":0,"/vaddr":6443405512,"@id":"__imp_FileTimeToSystemTime"}
 {"/rva":1110264,"/size":0,"/vaddr":6443561208,"@id":"__imp_GetNameInfoW"}
-{"/rva":955536,"/size":0,"/vaddr":6443406480,"@id":"__imp_NtImpersonateAnonymousToken"}
+{"/rva":955520,"/size":0,"/vaddr":6443406464,"@id":"__imp_NtImpersonateAnonymousToken"}

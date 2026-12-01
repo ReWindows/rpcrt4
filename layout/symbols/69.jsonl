@@ -1,6 +1,6 @@
-{"/rva":977056,"/size":0,"/vaddr":6443428000,"@id":"??_C@_0GC@OMDIHPNF@Possible?5security?5threat?3?5Serve@"}
-{"/rva":975600,"/size":0,"/vaddr":6443426544,"@id":"??_C@_1CE@EMCBOADB@?$AAD?$AAo?$AAN?$AAo?$AAt?$AAD?$AAi?$AAs?$AAt?$AAu?$AAr?$AAb?$AA?$DN?$AAt?$AAr@"}
-{"/rva":970704,"/size":0,"/vaddr":6443421648,"@id":"??_C@_1CI@GPCAPMOI@?$AAE?$AAx?$AAt?$AAE?$AAr?$AAr?$AAo?$AAr?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa@"}
+{"/rva":977040,"/size":0,"/vaddr":6443427984,"@id":"??_C@_0GC@OMDIHPNF@Possible?5security?5threat?3?5Serve@"}
+{"/rva":975584,"/size":0,"/vaddr":6443426528,"@id":"??_C@_1CE@EMCBOADB@?$AAD?$AAo?$AAN?$AAo?$AAt?$AAD?$AAi?$AAs?$AAt?$AAu?$AAr?$AAb?$AA?$DN?$AAt?$AAr@"}
+{"/rva":970688,"/size":0,"/vaddr":6443421632,"@id":"??_C@_1CI@GPCAPMOI@?$AAE?$AAx?$AAt?$AAE?$AAr?$AAr?$AAo?$AAr?$AAI?$AAn?$AAf?$AAo?$AAr?$AAm?$AAa@"}
 {"/rva":696864,"/size":196,"/vaddr":6443147808,"@id":"?AcquireCredentials@RPC_SERVER@@QEAAJKKPEAPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/rva":725788,"/size":260,"/vaddr":6443176732,"@id":"?AddRecursiveEntry@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@PEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":293768,"/size":128,"/vaddr":6442744712,"@id":"?AllocateExtendedErrorInfoRecord@@YAPEAUtagExtendedErrorInfo@@K@Z"}
@@ -15,7 +15,7 @@
 {"/rva":634400,"/size":272,"/vaddr":6443085344,"@id":"?SwitchToTree@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAXXZ"}
 {"/rva":236448,"/size":192,"/vaddr":6442687392,"@id":"?TransformLrpcEndpointToAlpcPortName@@YAJPEAGPEAPEAG@Z"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?WaitForCalls@RPC_ADDRESS@@UEAAXXZ"}
-{"/rva":1025680,"/size":0,"/vaddr":6443476624,"@id":"Feature_TestGateImp__private_descriptor"}
+{"/rva":1025568,"/size":0,"/vaddr":6443476512,"@id":"Feature_TestGateImp__private_descriptor"}
 {"/rva":240384,"/size":144,"/vaddr":6442691328,"@id":"NDRCContextMarshall"}
 {"/rva":664576,"/size":688,"/vaddr":6443115520,"@id":"RpcMgmtEpEltInqBegin"}
 {"/rva":1110360,"/size":0,"/vaddr":6443561304,"@id":"__imp_connect"}

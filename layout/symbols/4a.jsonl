@@ -11,7 +11,7 @@
 {"/rva":248888,"/size":40,"/vaddr":6442699832,"@id":"?SetFlagInterlockedConditional@CompositeFlags@@QEAAHII@Z"}
 {"/rva":1061552,"/size":0,"/vaddr":6443512496,"@id":"?TCP_TransportInterface@@3URPC_CONNECTION_TRANSPORT@@A"}
 {"/rva":446960,"/size":84,"/vaddr":6442897904,"@id":"NdrCStdStubBuffer2_Release"}
-{"/rva":974776,"/size":0,"/vaddr":6443425720,"@id":"RpcAuditEtwGuid"}
-{"/rva":953624,"/size":0,"/vaddr":6443404568,"@id":"__imp_LocalAlloc"}
-{"/rva":954968,"/size":0,"/vaddr":6443405912,"@id":"__imp_NtDelayExecution"}
+{"/rva":974760,"/size":0,"/vaddr":6443425704,"@id":"RpcAuditEtwGuid"}
+{"/rva":953608,"/size":0,"/vaddr":6443404552,"@id":"__imp_LocalAlloc"}
+{"/rva":954952,"/size":0,"/vaddr":6443405896,"@id":"__imp_NtDelayExecution"}
 {"/procedure_size":28,"/rva":869561,"/size":28,"/vaddr":6443320505,"@id":"`Ndr64MesTypeDecode'::`1'::fin$1"}

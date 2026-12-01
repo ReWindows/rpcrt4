@@ -16,5 +16,5 @@
 {"/rva":212316,"/size":624,"/vaddr":6442663260,"@id":"?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z"}
 {"/rva":132936,"/size":164,"/vaddr":6442583880,"@id":"?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z"}
 {"/rva":1066024,"/size":0,"/vaddr":6443516968,"@id":"?gEnableTcpPortScaling@@3KA"}
-{"/rva":1048668,"/size":0,"/vaddr":6443499612,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":1048556,"/size":0,"/vaddr":6443499500,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":704490,"/size":18,"/vaddr":6443155434,"@id":"__imp_load_WSASend"}

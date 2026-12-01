@@ -1,4 +1,4 @@
-{"/rva":968072,"/size":0,"/vaddr":6443419016,"@id":"??_C@_0BH@DCJCBOGF@InitSecurityInterfaceW@"}
+{"/rva":968056,"/size":0,"/vaddr":6443419000,"@id":"??_C@_0BH@DCJCBOGF@InitSecurityInterfaceW@"}
 {"/rva":510204,"/size":516,"/vaddr":6442961148,"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
