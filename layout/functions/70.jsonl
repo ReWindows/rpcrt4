@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":801204,"/size":319,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491216,"/size":16,"@id":"?Cancel@CALL@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491360,"/size":16,"@id":"?Cancel@CALL@@UEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":454936,"/size":64,"@id":"?CleanupPac@OSF_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789136,"/size":208,"@id":"?FwRtUpdateIfDictCopy@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328528,"/size":92,"@id":"?GetAuthenticationService@BINDING_HANDLE@@QEAAKXZ"}
@@ -13,4 +13,4 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":53644,"/size":256,"@id":"RpcpInitializeExtension"}
 {"/cfg_edges":[],"/instructions":[],"/rva":752080,"/size":192,"@id":"UuidCompare"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493240,"/size":37,"@id":"`Ndr64pGetAllocateAllNodesContext'::`1'::fin$0"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840651,"/size":29,"@id":"`NdrPipeAlloc'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840619,"/size":29,"@id":"`NdrPipeAlloc'::`1'::filt$0"}

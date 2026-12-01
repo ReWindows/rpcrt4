@@ -5,7 +5,7 @@
 {"/rva":1091352,"/size":0,"/vaddr":6443542296,"@id":"?DefaultSecurityDLL@@3PEAGEA"}
 {"/rva":465096,"/size":132,"/vaddr":6442916040,"@id":"?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
 {"/rva":740284,"/size":20,"/vaddr":6443191228,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
-{"/rva":491296,"/size":0,"/vaddr":6442942240,"@id":"?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
+{"/rva":491056,"/size":0,"/vaddr":6442942000,"@id":"?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"}
 {"/rva":690592,"/size":56,"/vaddr":6443141536,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL_AVRF@@EEAAJJ@Z"}
 {"/rva":770508,"/size":92,"/vaddr":6443221452,"@id":"?HandleCallbackReply@LRPC_SCALL@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/rva":874480,"/size":0,"/vaddr":6443325424,"@id":"?Ndr64ClientInitialize@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEAU_MIDL_STUBLESS_PROXY_INFO@@I@Z"}

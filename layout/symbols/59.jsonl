@@ -7,7 +7,7 @@
 {"/rva":312752,"/size":80,"/vaddr":6442763696,"@id":"?GetErrorAndErrorClass@LRPC_FAST_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
 {"/rva":1093328,"/size":0,"/vaddr":6443544272,"@id":"?GlobalManagementInterface@@3PEAVRPC_INTERFACE@@EA"}
 {"/rva":30240,"/size":16,"/vaddr":6442481184,"@id":"?Ndr64EmbeddedUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/rva":843444,"/size":190,"/vaddr":6443294388,"@id":"?NdrpAsyncHandlePipeError@@YAXPEAXJ@Z"}
+{"/rva":843412,"/size":190,"/vaddr":6443294356,"@id":"?NdrpAsyncHandlePipeError@@YAXPEAXJ@Z"}
 {"/rva":227052,"/size":0,"/vaddr":6442677996,"@id":"?SetReservedMessageAvailable@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/rva":1091440,"/size":0,"/vaddr":6443542384,"@id":"?g_SbCachedModuleTable_AeNamespace@@3U_SWITCHBRANCH_CACHED_MODULE_TABLE@@A"}
 {"/procedure_size":1192,"/rva":189024,"/size":1192,"/vaddr":6442639968,"@id":"Ndr64ConformantArrayUnmarshall"}

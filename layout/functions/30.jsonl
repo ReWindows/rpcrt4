@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":249248,"/size":16,"@id":"?GetBindingHandle@LRPC_BASE_CCALL@@UEAAPEAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":761632,"/size":32,"@id":"?LrpcClientHandleBrokenFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_BROKEN_FLOWS_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":695408,"/size":32,"@id":"?LrpcServerHandleDeleteFlowsMessage@@YAXPEAXPEAU_PORT_MESSAGE@@PEAU_LRPC_DELETE_FLOWS_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839168,"/size":101,"@id":"?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839136,"/size":101,"@id":"?NdrAsyncPipePull@@YAJPEADPEAXKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789588,"/size":172,"@id":"?ObjectInqType@@YAJPEAVRPC_UUID@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":706288,"/size":100,"@id":"?RtlStringCchLengthW@@YAJPEBG_KPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491424,"/size":16,"@id":"?SetTransportAuthentication@BINDING_HANDLE@@UEAAHKKPEAJ@Z"}

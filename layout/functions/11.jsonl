@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":466496,"/size":157,"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":863152,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":878112,"/size":1150,"@id":"?Ndr64AsyncServerWorker@@YAXPEAU_RPC_MESSAGE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":839632,"/size":32,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839600,"/size":32,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":8348,"/size":52,"@id":"?NdrpFreeAsyncHandleAndMessage@@YAXPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229132,"/size":104,"@id":"?PostDispatchCleanup@LRPC_SCALL@@AEAAXJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":95296,"/size":96,"@id":"?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}

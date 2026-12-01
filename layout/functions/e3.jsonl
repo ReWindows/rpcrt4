@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":421092,"/size":128,"@id":"??1RPC_ADDRESS@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739540,"/size":268,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":423444,"/size":284,"@id":"?GarbageCollectionNeeded@@YAHHK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850728,"/size":40,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840992,"/size":536,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850696,"/size":40,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840960,"/size":536,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192636,"/size":100,"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333556,"/size":84,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":56760,"/size":64,"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":700072,"/size":120,"@id":"??_GRPC_SERVER@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54628,"/size":543,"@id":"?FindServerCredentials@@YAJP6AXPEAXPEAGKPEAPEAXPEAJ@Z0KK1PEAPEAVSECURITY_CREDENTIALS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":261296,"/size":1742,"@id":"?FreeBuffer@LRPC_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":838656,"/size":208,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838624,"/size":208,"@id":"?InitPipeStateWithType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":374752,"/size":427,"@id":"?InquireCallAttributes@OSF_SCALL@@UEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":704804,"/size":60,"@id":"?NDRVerifierGetExtendedRpcMessageBufferLength@@YAII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":719236,"/size":28,"@id":"?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ"}

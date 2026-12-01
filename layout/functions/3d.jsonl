@@ -9,7 +9,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":142676,"/size":257,"@id":"?NdrpCheckCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":818956,"/size":180,"@id":"?NdrpGetDisableClientHardeningAndLog@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":732752,"/size":96,"@id":"?PerformDelayedDispatch@OSF_SCALL@@UEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491472,"/size":80,"@id":"?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491488,"/size":80,"@id":"?PreDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":381632,"/size":2314,"@id":"?ProcessReceiveComplete@OSF_SCONNECTION@@QEAAXJPEAEI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":440100,"/size":268,"@id":"?_LockSpin@CSpinLock@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460288,"/size":80,"@id":"NdrConformantVaryingArrayMemorySize"}

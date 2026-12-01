@@ -12,7 +12,7 @@
 {"/rva":1093116,"/size":0,"/vaddr":6443544060,"@id":"?g_fRestrictRemoteClients@@3IA"}
 {"/rva":1093360,"/size":0,"/vaddr":6443544304,"@id":"?hRpcssContext@@3PEAXEA"}
 {"/procedure_size":120,"/rva":329608,"/size":120,"/vaddr":6442780552,"@id":"CaptureThreadToken"}
-{"/rva":491616,"/size":0,"/vaddr":6442942560,"@id":"FreeCredentialsHandle"}
+{"/rva":491632,"/size":0,"/vaddr":6442942576,"@id":"FreeCredentialsHandle"}
 {"/procedure_size":512,"/rva":136800,"/size":512,"/vaddr":6442587744,"@id":"Ndr64ConformantArrayBufferSize"}
 {"/rva":32816,"/size":64,"/vaddr":6442483760,"@id":"NdrOleAllocate"}
 {"/procedure_size":38,"/rva":267728,"/size":38,"/vaddr":6442718672,"@id":"REFERENCED_OBJECT::SingleThreadedAddReference"}

@@ -1,11 +1,11 @@
-{"/rva":492176,"/size":32,"/vaddr":6442943120,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":492192,"/size":32,"/vaddr":6442943136,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":735368,"/size":104,"/vaddr":6443186312,"@id":"?CancelCall@THREAD@@QEAAJHJ@Z"}
 {"/rva":87172,"/size":76,"/vaddr":6442538116,"@id":"?EnableLrpcSecurityCacheCleanup@@YAJXZ"}
 {"/rva":788880,"/size":32,"/vaddr":6443239824,"@id":"?FwRtEpAdd@@YAXPEAT_FwCommandData@@@Z"}
-{"/rva":848232,"/size":152,"/vaddr":6443299176,"@id":"?NdrpEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":848200,"/size":152,"/vaddr":6443299144,"@id":"?NdrpEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":116248,"/size":0,"/vaddr":6442567192,"@id":"?RpcpSetEEInfoUnsafe@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":335432,"/size":124,"/vaddr":6442786376,"@id":"?SetDisconnectNotificationEvent@LRPC_SASSOCIATION@@QEAAJPEAX@Z"}
-{"/rva":856340,"/size":60,"/vaddr":6443307284,"@id":"?SetStateToLoadedAndMonitorProtocolIfNecessary@TransportProtocol@@AEAAXH@Z"}
+{"/rva":856308,"/size":60,"/vaddr":6443307252,"@id":"?SetStateToLoadedAndMonitorProtocolIfNecessary@TransportProtocol@@AEAAXH@Z"}
 {"/procedure_size":905,"/rva":98528,"/size":905,"/vaddr":6442549472,"@id":"CO_ConnectionThreadPoolCallback"}
 {"/rva":78608,"/size":20,"/vaddr":6442529552,"@id":"I_RpcMgmtQueryDedicatedThreadPool"}
 {"/procedure_size":1970,"/rva":232384,"/size":1970,"/vaddr":6442683328,"@id":"LRPC_SCALL::FreeObject"}

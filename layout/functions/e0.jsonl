@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":368864,"/size":82,"@id":"?BeginAutoListenCall@RPC_INTERFACE@@QEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":460184,"/size":48,"@id":"?FwExtCliConnectToBFEIfNecessary@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":229616,"/size":96,"@id":"?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852164,"/size":104,"@id":"?HVSOCKET_SetSocketOptions@@YAJ_KPEATWS_SOCKADDR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852148,"/size":104,"@id":"?HVSOCKET_SetSocketOptions@@YAJ_KPEATWS_SOCKADDR@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":54216,"/size":112,"@id":"?NDRSContextInitializeCollection@@YAJPEAPEAVContextCollection@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":741464,"/size":168,"@id":"?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":305672,"/size":200,"@id":"FreeEEInfoRecord"}

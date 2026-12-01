@@ -6,7 +6,7 @@
 {"/rva":41664,"/size":32,"/vaddr":6442492608,"@id":"?Ndr64EmbeddedUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":695440,"/size":44,"/vaddr":6443146384,"@id":"?NegotiateTransferSyntax@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":351504,"/size":16,"/vaddr":6442802448,"@id":"?ServerStoppedListening@LRPC_ADDRESS@@UEAAXXZ"}
-{"/rva":847040,"/size":128,"/vaddr":6443297984,"@id":"?UnmarshallType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/rva":847008,"/size":128,"/vaddr":6443297952,"@id":"?UnmarshallType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/rva":1093120,"/size":0,"/vaddr":6443544064,"@id":"?gThreadTimeout@@3KA"}
 {"/procedure_size":205,"/rva":99552,"/size":205,"/vaddr":6442550496,"@id":"BASE_CONNECTION::RequestPartialReceiveQuota"}
 {"/procedure_size":260,"/rva":481104,"/size":260,"/vaddr":6442932048,"@id":"CompareAuthIdentity"}

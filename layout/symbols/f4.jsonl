@@ -7,7 +7,7 @@
 {"/rva":37684,"/size":0,"/vaddr":6442488628,"@id":"?NdrpUnionMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":683612,"/size":92,"/vaddr":6443134556,"@id":"?SANSend@SAN_CONNECTION@@QEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":368192,"/size":344,"/vaddr":6442819136,"@id":"?SelectTransferSyntax@RPC_INTERFACE@@QEAAIPEAU_RPC_SYNTAX_IDENTIFIER@@I0PEAH11@Z"}
-{"/rva":696912,"/size":148,"/vaddr":6443147856,"@id":"?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":698368,"/size":160,"/vaddr":6443149312,"@id":"?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":441680,"/size":16,"/vaddr":6442892624,"@id":"?WS_Initialize@@YAJPEAXPEAG1H@Z"}
 {"/procedure_size":107,"/rva":32944,"/size":107,"/vaddr":6442483888,"@id":"I_RpcBindingInqCurrentModifiedId"}
 {"/rva":93648,"/size":144,"/vaddr":6442544592,"@id":"I_RpcTransServerNewConnection"}

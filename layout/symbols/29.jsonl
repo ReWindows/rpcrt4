@@ -10,7 +10,7 @@
 {"/rva":5328,"/size":80,"/vaddr":6442456272,"@id":"?NdrValidateBoth@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":444820,"/size":44,"/vaddr":6442895764,"@id":"?RemoveObjectFromProtocolList@TransportProtocol@@SAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":746328,"/size":124,"/vaddr":6443197272,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0K@Z"}
-{"/rva":851056,"/size":16,"/vaddr":6443302000,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/rva":851040,"/size":16,"/vaddr":6443301984,"@id":"?TransportProtocol__AddObjectToProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/procedure_size":52,"/rva":699763,"/size":52,"/vaddr":6443150707,"@id":"I_RpcCompleteAndFree$filt$0"}
 {"/procedure_size":344,"/rva":28352,"/size":344,"/vaddr":6442479296,"@id":"Ndr64SimpleStructMemorySize"}
 {"/procedure_size":579,"/rva":37684,"/size":579,"/vaddr":6442488628,"@id":"NdrpUnionMemorySize"}

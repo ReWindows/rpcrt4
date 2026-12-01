@@ -4,7 +4,7 @@
 {"/rva":173568,"/size":0,"/vaddr":6442624512,"@id":"?Ndr64FixedArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":39692,"/size":0,"/vaddr":6442490636,"@id":"?NdrpArrayDimensions@@YAJPEAU_MIDL_STUB_MESSAGE@@PEBEH@Z"}
 {"/rva":832288,"/size":56,"/vaddr":6443283232,"@id":"?NdrpSystemHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":697140,"/size":416,"/vaddr":6443148084,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
+{"/rva":696988,"/size":416,"/vaddr":6443147932,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
 {"/rva":1094748,"/size":0,"/vaddr":6443545692,"@id":"?UnknownSecCallsMade@@3KA"}
 {"/rva":263984,"/size":0,"/vaddr":6442714928,"@id":"?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ"}
 {"/rva":757036,"/size":36,"/vaddr":6443207980,"@id":"?ValidateAuthIdentity@@YAJPEAX@Z"}

@@ -1,7 +1,7 @@
 {"/rva":422200,"/size":0,"/vaddr":6442873144,"@id":"??1CStackUnicode@@QEAA@XZ"}
 {"/rva":958872,"/size":0,"/vaddr":6443409816,"@id":"??_7NMP_CONNECTION@@6B@"}
 {"/rva":220776,"/size":0,"/vaddr":6442671720,"@id":"?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z"}
-{"/rva":711504,"/size":680,"/vaddr":6443162448,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
+{"/rva":711504,"/size":700,"/vaddr":6443162448,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
 {"/rva":457364,"/size":80,"/vaddr":6442908308,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
 {"/rva":82848,"/size":16,"/vaddr":6442533792,"@id":"?NMP_Abort@@YAJPEAX@Z"}
 {"/rva":723376,"/size":76,"/vaddr":6443174320,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}

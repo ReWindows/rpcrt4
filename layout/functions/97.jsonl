@@ -8,8 +8,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":445820,"/size":28,"@id":"?InitializeServerSideCellHeapIfNecessary@@YAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":41088,"/size":91,"@id":"?NdrpConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":488604,"/size":40,"@id":"?NdrpGetLHBackwardCompatOption@@YAKK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":786480,"/size":208,"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786544,"/size":208,"@id":"?Receive@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":306240,"/size":49,"@id":"?RpcpConvertToLongRunning@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":850944,"/size":32,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":850912,"/size":32,"@id":"?RpcpSetThreadHoldsParentLock@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":727708,"/size":116,"@id":"?SupportedPContextLocked@OSF_CCONNECTION@@QEAAHPEAHH0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":429792,"/size":128,"@id":"UuidToStringA"}

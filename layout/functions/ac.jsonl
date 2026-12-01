@@ -1,5 +1,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":317336,"/size":144,"@id":"?BasePrepareForRetry@LRPC_BASE_BINDING_HANDLE@@QEAAJJPEAVLRPC_BIND_CCALL@@PEAPEAVLRPC_CASSOCIATION@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":712620,"/size":100,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712640,"/size":112,"@id":"?CheckPipeSendForIncompleteBuffer@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":313488,"/size":48,"@id":"?FreeEndpoint@LRPC_FAST_BINDING_HANDLE@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":108012,"/size":63,"@id":"?InvokeCallback@LRPC_CLIENT_IO@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":84316,"/size":68,"@id":"?IsAccessDeniedError@@YAHJ@Z"}

@@ -5,7 +5,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454528,"/size":187,"@id":"?CleanupCall@OSF_SCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":241920,"/size":547,"@id":"?DoSendReceive@LRPC_BASE_CCALL@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":731632,"/size":112,"@id":"?FindCall@OSF_SCONNECTION@@QEAAPEAVOSF_SCALL@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714576,"/size":48,"@id":"?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714608,"/size":48,"@id":"?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":789040,"/size":32,"@id":"?FwRtSyncEpAddAddresses@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":762900,"/size":304,"@id":"?KillPipe@LRPC_C_IN_OUT_PIPE@@QEAAXJPEAUtagExtendedErrorInfo@@HPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":775632,"/size":1600,"@id":"?SendReceiveLoop@LRPC_CALLBACK@@QEAAJHPEAU_RPC_SYNTAX_IDENTIFIER@@PEAURPC_DISPATCH_TABLE@@PEAU_RPC_MESSAGE@@KHPEAVRPC_UUID@@PEAVLRPC_SBINDING@@@Z"}

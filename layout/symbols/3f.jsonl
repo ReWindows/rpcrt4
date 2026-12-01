@@ -11,11 +11,11 @@
 {"/rva":488228,"/size":236,"/vaddr":6442939172,"@id":"?NdrpEmbeddedPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":1093192,"/size":0,"/vaddr":6443544136,"@id":"?SecurityCritSect@@3PEAVMUTEX@@EA"}
 {"/rva":1093872,"/size":0,"/vaddr":6443544816,"@id":"?SyncCallsReceived@@3KA"}
-{"/rva":849640,"/size":236,"/vaddr":6443300584,"@id":"?cvt_ibm_d_to_ieee_double@@YAXPEAK@Z"}
+{"/rva":849608,"/size":236,"/vaddr":6443300552,"@id":"?cvt_ibm_d_to_ieee_double@@YAXPEAK@Z"}
 {"/procedure_size":575,"/rva":121676,"/size":575,"/vaddr":6442572620,"@id":"EP_LOOKUP_DATA::ResolveEndpoint"}
 {"/rva":799312,"/size":32,"/vaddr":6443250256,"@id":"NDRSContextUnmarshallEx"}
 {"/procedure_size":335,"/rva":396604,"/size":335,"/vaddr":6442847548,"@id":"OSF_CCONNECTION::~OSF_CCONNECTION"}
 {"/rva":82384,"/size":160,"/vaddr":6442533328,"@id":"RpcServerRegisterIfEx"}
 {"/procedure_size":156,"/rva":31788,"/size":156,"/vaddr":6442482732,"@id":"SetFaultPacket"}
 {"/procedure_size":101,"/rva":821557,"/size":101,"/vaddr":6443272501,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MEMSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
-{"/procedure_size":28,"/rva":857117,"/size":28,"/vaddr":6443308061,"@id":"`Ndr64MesTypeFree'::`1'::fin$0"}
+{"/procedure_size":28,"/rva":857085,"/size":28,"/vaddr":6443308029,"@id":"`Ndr64MesTypeFree'::`1'::fin$0"}

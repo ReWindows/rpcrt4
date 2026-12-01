@@ -10,7 +10,7 @@
 {"/rva":827616,"/size":136,"/vaddr":6443278560,"@id":"?NdrSimpleStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":772836,"/size":164,"/vaddr":6443223780,"@id":"?PrepareForCallbackIfNecessary@LRPC_BINDING_HANDLE@@QEAAJXZ"}
 {"/rva":727876,"/size":308,"/vaddr":6443178820,"@id":"?TransAsyncSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXI1@Z"}
-{"/rva":853696,"/size":112,"/vaddr":6443304640,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
+{"/rva":853664,"/size":112,"/vaddr":6443304608,"@id":"?WS_RevertDeactivateAddress@@YAXPEAX@Z"}
 {"/procedure_size":334,"/rva":447100,"/size":334,"/vaddr":6442898044,"@id":"CellHeap::FreeCell"}
 {"/rva":83280,"/size":128,"/vaddr":6442534224,"@id":"I_RpcTransConnectionReallocPacket"}
 {"/rva":482428,"/size":0,"/vaddr":6442933372,"@id":"IsGeneratePrincipalNamePresent"}

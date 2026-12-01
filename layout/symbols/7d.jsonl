@@ -1,6 +1,6 @@
 {"/rva":762340,"/size":60,"/vaddr":6443213284,"@id":"??0LRPC_PIPE_CHUNK_SEND_CONTEXT@@QEAA@PEAXH@Z"}
 {"/rva":739808,"/size":240,"/vaddr":6443190752,"@id":"?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
-{"/rva":714672,"/size":1276,"/vaddr":6443165616,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":714704,"/size":1276,"/vaddr":6443165648,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":328992,"/size":0,"/vaddr":6442779936,"@id":"?IsSupportedAuthInfo@CLIENT_AUTH_INFO@@QEBAJPEBU1@W4tagNamedPipeType@@HPEAH@Z"}
 {"/rva":485792,"/size":0,"/vaddr":6442936736,"@id":"?LockUnlockMachineAccountProvider@@YAXHPEAX@Z"}
 {"/rva":488840,"/size":232,"/vaddr":6442939784,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}

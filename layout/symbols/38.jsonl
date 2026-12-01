@@ -2,7 +2,7 @@
 {"/rva":794816,"/size":64,"/vaddr":6443245760,"@id":"??_GLRPC_FAST_BIND_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/rva":711052,"/size":88,"/vaddr":6443161996,"@id":"?CalculateSendLength@OSF_CCALL@@AEAAKXZ"}
 {"/rva":331664,"/size":0,"/vaddr":6442782608,"@id":"?FreeReservedNotificationInfo@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@@Z"}
-{"/rva":491216,"/size":0,"/vaddr":6442942160,"@id":"?GetCallStatus@LRPC_SCALL@@UEAAJXZ"}
+{"/rva":491360,"/size":0,"/vaddr":6442942304,"@id":"?GetCallStatus@LRPC_SCALL@@UEAAJXZ"}
 {"/rva":229936,"/size":16,"/vaddr":6442680880,"@id":"?InquireProcNum@LRPC_SCALL@@UEAAGXZ"}
 {"/rva":52396,"/size":0,"/vaddr":6442503340,"@id":"?Ndr64pCommonTypeHeaderMarshall@@YA_KPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":37040,"/size":0,"/vaddr":6442487984,"@id":"?NdrConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
