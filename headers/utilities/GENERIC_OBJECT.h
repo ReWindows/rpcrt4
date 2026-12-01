@@ -4,7 +4,7 @@
 // Reconstructed from rpcrt4.dll by Windissect. 2 member(s).
 class GENERIC_OBJECT {
 public:
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?DoNothing@GENERIC_OBJECT@@UEAAXXZ
     virtual void DoNothing();
     // Category: Method | Source: PDB Internal

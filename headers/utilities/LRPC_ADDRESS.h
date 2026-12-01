@@ -5,9 +5,6 @@
 class LRPC_ADDRESS {
 public:
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AlpcDeferredSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@@Z
-    long AlpcDeferredSend(_PORT_MESSAGE *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcFreeSection@LRPC_ADDRESS@@QEAAXPEAX@Z
     void AlpcFreeSection(void *);
     // Category: Method | Source: PDB Internal
@@ -146,6 +143,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z
     void RejectNewConnectionRequest(_PORT_MESSAGE *, RPCP_ALPC_MESSAGE_ATTRIBUTES *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RemoveAddressFromLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ
+    void RemoveAddressFromLrpcAddressList();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ShutdownAddress@LRPC_ADDRESS@@AEAAXH@Z
     void ShutdownAddress(int);

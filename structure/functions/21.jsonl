@@ -1,7 +1,7 @@
 {"@id":"??1SVR_BINDING_HANDLE@@UEAA@XZ","symbol_ids":["??1SVR_BINDING_HANDLE@@UEAA@XZ"]}
-{"@id":"?AlpcAllocateView@@YAJPEAX_K0PEAPEAXPEA_K@Z","symbol_ids":["?AlpcAllocateView@@YAJPEAX_K0PEAPEAXPEA_K@Z","AlpcAllocateView"]}
+{"@id":"?AlpcAllocateView@@YAJPEAX_K0PEAPEAXPEA_K@Z","symbol_ids":["?AlpcAllocateView@@YAJPEAX_K0PEAPEAXPEA_K@Z"]}
 {"@id":"?DuplicateBlob@@YAJPEAXFPEAPEAX@Z","symbol_ids":["?DuplicateBlob@@YAJPEAXFPEAPEAX@Z"]}
-{"@id":"?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","symbol_ids":["?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"]}
+{"@id":"?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","symbol_ids":["?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","?GetCurrentInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","?GetInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ","?GetInterface@OSF_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ"]}
 {"@id":"?GetCurrentModifiedId@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@PEAU_LUID@@@Z","symbol_ids":["?GetCurrentModifiedId@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@PEAU_LUID@@@Z"]}
 {"@id":"?GetNetworkAddressVector@LRPC_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ","symbol_ids":["?GetNetworkAddressVector@LRPC_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ"]}
 {"@id":"?HandleCallbackRequest@LRPC_CALLBACK@@QEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleCallbackRequest@LRPC_CALLBACK@@QEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
@@ -14,6 +14,5 @@
 {"@id":"?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ","symbol_ids":["?RevertContainerImpersonation@LRPC_SCALL@@UEAAJXZ"]}
 {"@id":"?RpcpGenerateIntegrityViolationAudit@@YAXPEAG0JH@Z","symbol_ids":["?RpcpGenerateIntegrityViolationAudit@@YAXPEAG0JH@Z"]}
 {"@id":"CStdStubBuffer_AddRef","symbol_ids":["CStdStubBuffer_AddRef"]}
-{"@id":"Feature_4077781305__private_IsEnabledFallback","symbol_ids":["Feature_4077781305__private_IsEnabledFallback"]}
 {"@id":"NdrMesProcEncodeDecode3","symbol_ids":["NdrMesProcEncodeDecode3"]}
 {"@id":"NdrpCreateStub","symbol_ids":["NdrpCreateStub"]}

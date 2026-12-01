@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 5 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 4 member(s).
 class BCACHE {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,8 +16,4 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Free@BCACHE@@QEAAXPEAX@Z
     void Free(void *);
-private:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocBlock@BCACHE@@AEAAPEAX_K@Z
-    void * AllocBlock(uint64_t);
 };

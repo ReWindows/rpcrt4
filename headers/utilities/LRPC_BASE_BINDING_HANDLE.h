@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 36 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 34 member(s).
 class LRPC_BASE_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,7 +25,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompleteOnePart@LRPC_BASE_BINDING_HANDLE@@QEAAXJJPEAVLRPC_CLIENT_IO@@HHPEAG@Z
     void CompleteOnePart(long, long, LRPC_CLIENT_IO *, int, int, unsigned short *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?CopyBindingHandleWithoutFailurePath@LRPC_BASE_BINDING_HANDLE@@UEAAXPEAV1@@Z
     virtual void CopyBindingHandleWithoutFailurePath(LRPC_BASE_BINDING_HANDLE *);
     // Category: Method | Source: PDB Internal
@@ -38,12 +38,9 @@ public:
     // Symbol: ?EnableAsyncIfNecessary@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ
     long EnableAsyncIfNecessary();
     // Category: Method | Source: PDB Internal
-    // Symbol: ?FreeCallToCache@LRPC_BASE_BINDING_HANDLE@@QEAAHW4_LrpcCachedCallTypes@@PEAVLRPC_BASE_CCALL@@@Z
-    int FreeCallToCache(int, LRPC_BASE_CCALL *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?FreeObject@LRPC_BASE_BINDING_HANDLE@@UEAAXXZ
     virtual void FreeObject();
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetBindingOptions@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ
     virtual unsigned short * const GetBindingOptions();
     // Category: Accessor | Source: PDB Internal
@@ -52,7 +49,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ
     virtual long GetCallStatus();
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetNetworkAddress@LRPC_BASE_BINDING_HANDLE@@UEAAQEAGXZ
     virtual unsigned short * const GetNetworkAddress();
     // Category: Accessor | Source: PDB Internal
@@ -101,9 +98,6 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeCachedCalls@LRPC_BASE_BINDING_HANDLE@@IEAAXXZ
     void FreeCachedCalls();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?GetCachedCall@LRPC_BASE_BINDING_HANDLE@@IEAAPEAVLRPC_BASE_CCALL@@W4_LrpcCachedCallTypes@@@Z
-    LRPC_BASE_CCALL * GetCachedCall(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsServerLocal@LRPC_BASE_BINDING_HANDLE@@MEAAJPEAI@Z
     virtual long IsServerLocal(unsigned int *);

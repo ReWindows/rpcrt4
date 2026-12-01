@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 9 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 10 member(s).
 class LRPC_SCAUSAL_FLOW {
 public:
     // Category: Method | Source: PDB Internal
@@ -19,6 +19,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RecordCausalFlowOOMDispatchFailure@LRPC_SCAUSAL_FLOW@@QEAAHK@Z
     int RecordCausalFlowOOMDispatchFailure(unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RecordDispatchedCall@LRPC_SCAUSAL_FLOW@@QEAAXXZ
+    void RecordDispatchedCall();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z
     long RecordGapInFlow(unsigned long, LRPC_SASSOCIATION *);

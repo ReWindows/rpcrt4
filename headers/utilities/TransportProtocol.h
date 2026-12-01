@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 20 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 24 member(s).
 class TransportProtocol {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddObjectToList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z
+    void AddObjectToList(BASE_ASYNC_OBJECT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddObjectToProtocolList@TransportProtocol@@SAXPEAUBASE_ASYNC_OBJECT@@@Z
     static void AddObjectToProtocolList(BASE_ASYNC_OBJECT *);
@@ -20,6 +23,12 @@ public:
     // Symbol: ?InitNewAddresses@TransportProtocol@@QEAAXH@Z
     void InitNewAddresses(int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?RemoveObjectFromList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z
+    void RemoveObjectFromList(BASE_ASYNC_OBJECT *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RemoveObjectFromProtocolList@TransportProtocol@@SAXPEAUBASE_ASYNC_OBJECT@@@Z
+    static void RemoveObjectFromProtocolList(BASE_ASYNC_OBJECT *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ResubmitQueriesIfNecessary@TransportProtocol@@SAHXZ
     static int ResubmitQueriesIfNecessary();
     // Category: Ctor | Source: PDB Internal
@@ -32,6 +41,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHH@Z
     int DoesAddressSocketHaveAddress(int);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?FirewallTableNeedsUpdating@TransportProtocol@@AEAAHXZ
+    int FirewallTableNeedsUpdating();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ
     int IsAddressChangeFnDefined();

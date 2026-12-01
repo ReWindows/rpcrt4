@@ -3,13 +3,11 @@
 {"@id":"?GarbageCollectionNeeded@@YAHHK@Z","symbol_ids":["?GarbageCollectionNeeded@@YAHHK@Z"]}
 {"@id":"?LongLongToLong@@YAJ_JPEAJ@Z","symbol_ids":["?LongLongToLong@@YAJ_JPEAJ@Z"]}
 {"@id":"?NdrPipePush@@YAXPEADPEAXK@Z","symbol_ids":["?NdrPipePush@@YAXPEADPEAXK@Z"]}
-{"@id":"?NdrpClientMiniComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?NdrpClientMiniComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","NdrpClientMiniComputeConformanceSetup"]}
-{"@id":"?NdrpUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE1@Z","symbol_ids":["?NdrpUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE1@Z"]}
+{"@id":"?NdrpClientMiniComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?NdrpClientMiniComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
 {"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ","symbol_ids":["?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"]}
 {"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z","symbol_ids":["?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"]}
-{"@id":"?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z","symbol_ids":["?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"]}
-{"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","symbol_ids":["?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","SECURITY_CREDENTIALS::ReferenceCredentials"]}
-{"@id":"?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z","symbol_ids":["?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z","RPC_INTERFACE::RegisterTypeManager"]}
+{"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","symbol_ids":["?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"]}
+{"@id":"?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z","symbol_ids":["?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z"]}
 {"@id":"?RpcpAsyncSetRuntimeInfo@@YAXPEAU_RPC_ASYNC_STATE@@PEAX@Z","symbol_ids":["?RpcpAsyncSetRuntimeInfo@@YAXPEAU_RPC_ASYNC_STATE@@PEAX@Z"]}
 {"@id":"NdrUserMarshalBufferSize","symbol_ids":["NdrUserMarshalBufferSize"]}
 {"@id":"RpcGetAuthorizationContextForClient","symbol_ids":["RpcGetAuthorizationContextForClient"]}

@@ -29,6 +29,9 @@ pub struct BCache2Stats { _opaque: [u8; 0] }
 pub struct BINDING_HANDLE { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct BITSET { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct BucketStats { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -74,6 +77,9 @@ pub struct CellSection { _opaque: [u8; 0] }
 pub struct CompositeFlags { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct ContextCollection { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct DCE_BINDING { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -99,6 +105,9 @@ pub struct GenericTable_class_OBJECT_ENTRY__4__int____cdecl_DefaultCompareKeys_c
 
 #[repr(C)]
 pub struct GenericTable_class_ServerContextHandle__4__int____cdecl_DefaultCompareKeys_class_WIRE_CONTEXT______class_WIRE_CONTEXT_const____class_ServerContextHandle { _opaque: [u8; 0] }
+
+#[repr(C)]
+pub struct HANDLE_TABLE { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct HashedSecurityCacheEntry { _opaque: [u8; 0] }
@@ -132,9 +141,6 @@ pub struct LRPC_BASE_MINI_THUNK { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct LRPC_BASE_RETRY_THUNK { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct LRPC_BINDING { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct LRPC_BINDING_HANDLE { _opaque: [u8; 0] }
@@ -356,6 +362,9 @@ pub struct NDR_POINTER_CONTEXT_class_OICF_POINTER_QUEUE_STATE { _opaque: [u8; 0]
 pub struct NDR_POINTER_QUEUE { _opaque: [u8; 0] }
 
 #[repr(C)]
+pub struct NDR_POINTER_QUEUE_ELEMENT { _opaque: [u8; 0] }
+
+#[repr(C)]
 pub struct NDR_UNMRSHL_POINTER_QUEUE_ELEMENT { _opaque: [u8; 0] }
 
 #[repr(C)]
@@ -510,9 +519,6 @@ pub struct SWMRLock { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct SecurityCacheEntry { _opaque: [u8; 0] }
-
-#[repr(C)]
-pub struct SecurityCacheEntry_DICT2 { _opaque: [u8; 0] }
 
 #[repr(C)]
 pub struct ServerContextHandle { _opaque: [u8; 0] }

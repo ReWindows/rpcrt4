@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 35 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 34 member(s).
 class RPC_SERVER {
 public:
     // Category: Method | Source: PDB Internal
@@ -52,9 +52,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z
     long InquireInterfaceIds(RPC_IF_ID_VECTOR * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?InquireManagerEpv@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAVRPC_UUID@@PEAPEAX@Z
-    long InquireManagerEpv(_RPC_SERVER_INTERFACE *, RPC_UUID *, void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InquirePrincipalName@RPC_SERVER@@QEAAJKPEAPEAG@Z
     long InquirePrincipalName(unsigned long, unsigned short * *);

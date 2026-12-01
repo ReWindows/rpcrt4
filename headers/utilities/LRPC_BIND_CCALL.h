@@ -19,9 +19,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleReply@LRPC_BIND_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z
     virtual int HandleReply(long, _LRPC_PACKET_HEADER *, RPCP_ALPC_MESSAGE_ATTRIBUTES *);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0LRPC_BIND_CCALL@@QEAA@PEAJPEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_CASSOCIATION@@HHKPEAU_RPC_CLIENT_INTERFACE@@@Z
-    LRPC_BIND_CCALL(long *, LRPC_BASE_BINDING_HANDLE *, LRPC_CASSOCIATION *, int, int, unsigned long, _RPC_CLIENT_INTERFACE *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?NotifyBHStateChange@LRPC_BIND_CCALL@@QEAAJW4tagLrpcBHStates@@PEAPEAVLRPC_CASSOCIATION@@@Z
     long NotifyBHStateChange(int, LRPC_CASSOCIATION * *);
@@ -32,4 +29,7 @@ protected:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ActualCancelCall@LRPC_BIND_CCALL@@MEAAXW4tagLrpcCallStates@@PEAVLRPC_CASSOCIATION@@PEAVLRPC_BASE_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@@Z
     virtual void ActualCancelCall(int, LRPC_CASSOCIATION *, LRPC_BASE_BINDING_HANDLE *, LRPC_FAST_CAUSAL_FLOW *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?BasePrepareCallForCaching@LRPC_BIND_CCALL@@IEAAHXZ
+    int BasePrepareCallForCaching();
 };

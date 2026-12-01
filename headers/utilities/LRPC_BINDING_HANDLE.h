@@ -19,7 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BindingReset@LRPC_BINDING_HANDLE@@UEAAJXZ
     virtual long BindingReset();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?CallStateChangeNotify@LRPC_BINDING_HANDLE@@UEAAXW4tagLrpcCallStates@@PEAVLRPC_BASE_CCALL@@@Z
     virtual void CallStateChangeNotify(int, LRPC_BASE_CCALL *);
     // Category: Method | Source: PDB Internal
@@ -34,7 +34,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeEndpoint@LRPC_BINDING_HANDLE@@UEAAXXZ
     virtual void FreeEndpoint();
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetDefaultEffectiveOnly@LRPC_BINDING_HANDLE@@UEAAHXZ
     virtual int GetDefaultEffectiveOnly();
     // Category: Accessor | Source: PDB Internal
@@ -52,7 +52,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ
     virtual CLIENT_AUTH_INFO * InquireAuthInformation();
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsFastBindingHandle@LRPC_BINDING_HANDLE@@UEAAHXZ
     virtual int IsFastBindingHandle();
     // Category: Ctor | Source: PDB Internal

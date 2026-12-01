@@ -1,8 +1,8 @@
 {"@id":"??_GRPC_THREAD_POOL_TIMER@@QEAAPEAXI@Z","symbol_ids":["??_GRPC_THREAD_POOL_TIMER@@QEAAPEAXI@Z"]}
-{"@id":"?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","OSF_SCALL::AsyncSend"]}
-{"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ","symbol_ids":["?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ","RPC_INTERFACE::EndNullManagerCall"]}
+{"@id":"?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AsyncSend@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ","symbol_ids":["?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ"]}
 {"@id":"?NextIndex@@YAKPEAPEAD@Z","symbol_ids":["?NextIndex@@YAKPEAPEAD@Z"]}
-{"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z","symbol_ids":["?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z","OSF_SCONNECTION::TransSend"]}
+{"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z","symbol_ids":["?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"]}
 {"@id":"McTemplateU0q_EtwEventWriteTransfer","symbol_ids":["McTemplateU0q_EtwEventWriteTransfer"]}
 {"@id":"NdrStubCall2$filt$0","symbol_ids":["NdrStubCall2$filt$0"]}
 {"@id":"__C_specific_handler","symbol_ids":["__C_specific_handler"]}

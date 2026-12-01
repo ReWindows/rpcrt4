@@ -17,7 +17,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandlePipeAckBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAJPEAU_LRPC_PIPE_ACK@@@Z
     virtual long HandlePipeAckBuffer(_LRPC_PIPE_ACK *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsClientSender@LRPC_SERVER_PIPE_SENDER@@EEAAHXZ
     virtual int IsClientSender();
     // Category: Method | Source: PDB Internal

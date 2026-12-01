@@ -1,12 +1,6 @@
-{"@id":"??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ","symbol_ids":["??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ","??1?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAA@XZ"]}
-{"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z","symbol_ids":["?BufferSizeChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"]}
-{"@id":"?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z","symbol_ids":["?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z","OSF_SCALL::CleanupCallAndSendFault"]}
-{"@id":"?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ","symbol_ids":["?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ"]}
+{"@id":"??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ","symbol_ids":["??1?$NDRHash@U_FULL_PTR_TO_REFID_ELEMENT@@@@QEAA@XZ"]}
+{"@id":"?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z","symbol_ids":["?CleanupCallAndSendFault@OSF_SCALL@@QEAAXJH@Z"]}
 {"@id":"?IsCurrentUserAdmin@@YAJXZ","symbol_ids":["?IsCurrentUserAdmin@@YAJXZ"]}
-{"@id":"?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z","symbol_ids":["?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z","Ndr64ServerInitializeCommon"]}
-{"@id":"?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z","symbol_ids":["?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z","NdrpUnionUnmarshall"]}
-{"@id":"?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z","symbol_ids":["?ReceiveMessage@@YAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAPEAU_PORT_MESSAGE@@PEAHPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z","ReceiveMessage"]}
-{"@id":"?Unbind@BINDING_HANDLE@@UEAAXXZ","symbol_ids":["?Unbind@BINDING_HANDLE@@UEAAXXZ"]}
+{"@id":"?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z","symbol_ids":["?Ndr64ServerInitializeCommon@@YAXPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"]}
+{"@id":"?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z","symbol_ids":["?NdrpUnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE2@Z"]}
 {"@id":"NdrFixedArrayFree","symbol_ids":["NdrFixedArrayFree"]}
-{"@id":"wil_details_FeatureReporting_ReportUsageToServiceDirect","symbol_ids":["wil_details_FeatureReporting_ReportUsageToServiceDirect"]}
-{"@id":"wil_details_MapReportingKind","symbol_ids":["wil_details_MapReportingKind"]}

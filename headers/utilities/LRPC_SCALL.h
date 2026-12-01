@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 76 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 79 member(s).
 class LRPC_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -17,6 +17,9 @@ public:
     // Symbol: ?AsyncSendFailure@LRPC_SCALL@@QEAAXJ@Z
     void AsyncSendFailure(long);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?AsyncSendFailureAndAbort@LRPC_SCALL@@QEAAXJ@Z
+    void AsyncSendFailureAndAbort(long);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?CleanupSystemHandles@LRPC_SCALL@@UEAAHK@Z
     virtual int CleanupSystemHandles(unsigned long);
     // Category: Method | Source: PDB Internal
@@ -31,10 +34,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
     virtual long FindOrCreateCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FreeAlpcView@LRPC_SCALL@@QEAAXXZ
-    void FreeAlpcView();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreeBuffer(_RPC_MESSAGE *);
     // Category: Method | Source: PDB Internal
@@ -58,9 +58,12 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z
     virtual long GetBuffer(_RPC_MESSAGE *, _GUID *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetCallStatus@LRPC_SCALL@@UEAAJXZ
     virtual long GetCallStatus();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetClientSid@LRPC_SCALL@@QEAAJPEAPEAX@Z
+    long GetClientSid(void * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCurrentInterface@LRPC_SCALL@@UEAAPEAVRPC_INTERFACE@@XZ
     virtual RPC_INTERFACE * GetCurrentInterface();
@@ -143,6 +146,9 @@ public:
     // Symbol: ?Receive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z
     virtual long Receive(_RPC_MESSAGE *, unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?ReclaimReceivedBuffer@LRPC_SCALL@@QEAAX_K@Z
+    void ReclaimReceivedBuffer(uint64_t);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ReleaseCacheEntry@LRPC_SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z
     virtual void ReleaseCacheEntry(SecurityCacheEntry *);
     // Category: Method | Source: PDB Internal
@@ -160,9 +166,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Send@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long Send(_RPC_MESSAGE *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?SendDeferredReply@LRPC_SCALL@@QEAAXPEAK@Z
-    void SendDeferredReply(unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long SendReceive(_RPC_MESSAGE *);
@@ -194,6 +197,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AsyncPipeSend@LRPC_SCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z
     long AsyncPipeSend(_RPC_MESSAGE *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ClearPipeMutex@LRPC_SCALL@@AEAAXXZ
+    void ClearPipeMutex();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreePipeChunk@LRPC_SCALL@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAX1K@Z
     void FreePipeChunk(_LRPC_REQUEST_MESSAGE *, void *, void *, unsigned long);
@@ -227,4 +233,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReplyWithPipeFault@LRPC_SCALL@@AEAAJPEAU_LRPC_FAULT_MESSAGE@@HJ@Z
     long ReplyWithPipeFault(_LRPC_FAULT_MESSAGE *, int, long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RequestPipeMutex@LRPC_SCALL@@AEAAXXZ
+    void RequestPipeMutex();
 };

@@ -7,7 +7,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BufferSizeChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z
     virtual void BufferSizeChunkCounter(_NDR_PIPE_MESSAGE *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?BufferSizeChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z
     virtual void BufferSizeChunkTailCounter(_NDR_PIPE_MESSAGE *);
     // Category: Method | Source: PDB Internal
@@ -43,7 +43,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?MarshallChunkCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z
     virtual void MarshallChunkCounter(_NDR_PIPE_MESSAGE *, unsigned long);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?MarshallChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z
     virtual void MarshallChunkTailCounter(_NDR_PIPE_MESSAGE *, unsigned long);
     // Category: Method | Source: PDB Internal

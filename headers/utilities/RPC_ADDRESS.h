@@ -4,16 +4,16 @@
 // Reconstructed from rpcrt4.dll by Windissect. 16 member(s).
 class RPC_ADDRESS {
 public:
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?CheckCompletionListUsage@RPC_ADDRESS@@UEAAXXZ
     virtual void CheckCompletionListUsage();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?CleanupIdleSContexts@RPC_ADDRESS@@UEAAXXZ
     virtual void CleanupIdleSContexts();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?CleanupSparsePipes@RPC_ADDRESS@@UEAAXXZ
     virtual void CleanupSparsePipes();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?EncourageCallCleanup@RPC_ADDRESS@@UEAAXPEAVRPC_INTERFACE@@@Z
     virtual void EncourageCallCleanup(RPC_INTERFACE *);
     // Category: Method | Source: PDB Internal
@@ -28,7 +28,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LinkToInterfaceIfNecessary@RPC_ADDRESS@@QEAAHPEAVMTMLinkSymmetric@@@Z
     int LinkToInterfaceIfNecessary(MTMLinkSymmetric *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?PnpNotify@RPC_ADDRESS@@UEAAXXZ
     virtual void PnpNotify();
     // Category: Method | Source: PDB Internal
@@ -43,7 +43,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetEndpointAndStuff@RPC_ADDRESS@@QEAAJPEAG00IIPEAXKKPEAVRPCP_INTERFACE_GROUP@@@Z
     long SetEndpointAndStuff(unsigned short *, unsigned short *, unsigned short *, unsigned int, unsigned int, void *, unsigned long, unsigned long, RPCP_INTERFACE_GROUP *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?WaitForCalls@RPC_ADDRESS@@UEAAXXZ
     virtual void WaitForCalls();
     // Category: Dtor | Source: PDB Internal

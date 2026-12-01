@@ -1,8 +1,7 @@
 {"@id":"??0SVR_BINDING_HANDLE@@QEAA@PEAVDCE_BINDING@@PEAGI@Z","symbol_ids":["??0SVR_BINDING_HANDLE@@QEAA@PEAVDCE_BINDING@@PEAGI@Z"]}
-{"@id":"??1SecurityCacheEntry@@QEAA@XZ","symbol_ids":["??1SecurityCacheEntry@@QEAA@XZ","SecurityCacheEntry::~SecurityCacheEntry"]}
-{"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z","symbol_ids":["?BindToServer@OSF_CCALL@@QEAAJH@Z","OSF_CCALL::BindToServer"]}
+{"@id":"??1SecurityCacheEntry@@QEAA@XZ","symbol_ids":["??1SecurityCacheEntry@@QEAA@XZ"]}
+{"@id":"?BindToServer@OSF_CCALL@@QEAAJH@Z","symbol_ids":["?BindToServer@OSF_CCALL@@QEAAJH@Z"]}
 {"@id":"?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR64_FREE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
-{"@id":"?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ","symbol_ids":["?IsSyncCall@MESSAGE_OBJECT@@UEAAHXZ"]}
 {"@id":"?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z","symbol_ids":["?NdrpDataBufferInit@@YAXPEAU_MIDL_ES_MESSAGE@@PEBE@Z"]}
 {"@id":"?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpEmbeddedRepeatPointerMarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z","symbol_ids":["?RpcpNamedPipeHandleDisableImpersonation@@YAJPEAX@Z"]}

@@ -1,9 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":319168,"/size":64,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":747800,"/size":52,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":21424,"/size":172,"@id":"?GetMaxRpcSize@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":382032,"/size":16,"@id":"?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":660780,"/size":228,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":346836,"/size":456,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":876080,"/size":12,"@id":"Ndr64pClientExceptionHandling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":800192,"/size":96,"@id":"NdrUserMarshalSimpleTypeConvert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":415300,"/size":18,"@id":"__imp_load_closesocket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":575184,"/size":64,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807564,"/size":52,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":488424,"/size":172,"@id":"?GetMaxRpcSize@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":652840,"/size":212,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376644,"/size":560,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":905888,"/size":16,"@id":"Ndr64pClientExceptionHandling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838752,"/size":96,"@id":"NdrUserMarshalSimpleTypeConvert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725020,"/size":18,"@id":"__imp_load_closesocket"}

@@ -16,10 +16,10 @@ public:
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0LRPC_CALLBACK@@QEAA@PEAVLRPC_ADDRESS@@PEAJ@Z
     LRPC_CALLBACK(LRPC_ADDRESS *, long *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?PostDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z
     virtual void PostDispatch(_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?PreDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z
     virtual void PreDispatch(_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA *);
     // Category: Method | Source: PDB Internal

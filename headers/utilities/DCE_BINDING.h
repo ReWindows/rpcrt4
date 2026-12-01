@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 16 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 14 member(s).
 class DCE_BINDING {
 public:
     // Category: Method | Source: PDB Internal
@@ -16,9 +16,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateBindingHandle@DCE_BINDING@@QEAAPEAVBINDING_HANDLE@@PEAJ@Z
     BINDING_HANDLE * CreateBindingHandle(long *);
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z
-    DCE_BINDING(unsigned short *, unsigned short const *, unsigned short const *, unsigned short const *, unsigned short const *, long *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0DCE_BINDING@@QEAA@PEAGPEAJ@Z
     DCE_BINDING(unsigned short *, long *);
@@ -46,7 +43,4 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?StringBindingCompose@DCE_BINDING@@QEAAPEAGPEAVRPC_UUID@@H@Z
     unsigned short * StringBindingCompose(RPC_UUID *, int);
-    // Category: Dtor | Source: PDB Internal
-    // Symbol: ??1DCE_BINDING@@QEAA@XZ
-    ~DCE_BINDING();
 };

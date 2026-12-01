@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 47 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 51 member(s).
 class OSF_CCONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -49,6 +49,12 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z
     void FreeCCall(OSF_CCALL *, long, unsigned long);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsIdle@OSF_CCONNECTION@@QEAAHXZ
+    int IsIdle();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z
+    int IsVerificationTrailerNecessary(CSECURITY_CONTEXT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?KeepConnectionOnAccessDenied@OSF_CCONNECTION@@QEAAHXZ
     int KeepConnectionOnAccessDenied();
@@ -98,17 +104,23 @@ public:
     // Symbol: ?TransAsyncSend@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXI1@Z
     long TransAsyncSend(OSF_BINDING_HANDLE *, void *, unsigned int, void *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?TransCheckForShutdown@OSF_CCONNECTION@@QEAAJXZ
+    long TransCheckForShutdown();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?TransClose@OSF_CCONNECTION@@QEAAXXZ
     void TransClose();
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z
     long TransGetBuffer(void * *, unsigned int);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?TransInitComplete@OSF_CCONNECTION@@QEAAXXZ
+    void TransInitComplete();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?TransOpen@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAG111PEAXHK@Z
     long TransOpen(OSF_BINDING_HANDLE *, unsigned short *, unsigned short *, unsigned short *, unsigned short *, void *, int, unsigned long);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?TransPostEvent@OSF_CCONNECTION@@QEAAJPEAX@Z
-    long TransPostEvent(void *);
+    // Symbol: ?TransReallocBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXII@Z
+    long TransReallocBuffer(void * *, unsigned int, unsigned int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAPEAXPEAIK@Z
     long TransReceive(OSF_BINDING_HANDLE *, void * *, unsigned int *, unsigned long);

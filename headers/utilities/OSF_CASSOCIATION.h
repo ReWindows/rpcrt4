@@ -11,6 +11,9 @@ public:
     // Symbol: ?CleanupConnectionList@OSF_CASSOCIATION@@QEAAXPEAVRPC_TOKEN@@@Z
     void CleanupConnectionList(RPC_TOKEN *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?CompareWithDceBinding@OSF_CASSOCIATION@@QEAAHPEAVDCE_BINDING@@PEAH@Z
+    int CompareWithDceBinding(DCE_BINDING *, int *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ConnectionAborted@OSF_CASSOCIATION@@QEAAHPEAVOSF_CCONNECTION@@@Z
     int ConnectionAborted(OSF_CCONNECTION *);
     // Category: Method | Source: PDB Internal
@@ -34,9 +37,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?IncrementCount@OSF_CASSOCIATION@@QEAAXXZ
     void IncrementCount();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z
-    void LockAssocGroupId(int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?NotifyConnectionBindCompleted@OSF_CASSOCIATION@@QEAAXXZ
     void NotifyConnectionBindCompleted();

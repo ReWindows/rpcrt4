@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 6 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 7 member(s).
 class RPC_THREAD_POOL {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,6 +13,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CreateTimer@RPC_THREAD_POOL@@SAJP6AXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z1PEAPEAVRPC_THREAD_POOL_TIMER@@@Z
     static long CreateTimer(void ( *)(_TP_CALLBACK_INSTANCE *, void *, _TP_TIMER *), void *, RPC_THREAD_POOL_TIMER * *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateWork@RPC_THREAD_POOL@@SAJP6AXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z1PEAPEAVRPC_THREAD_POOL_WORK@@@Z
+    static long CreateWork(void ( *)(_TP_CALLBACK_INSTANCE *, void *, _TP_WORK *), void *, RPC_THREAD_POOL_WORK * *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetStackSize@RPC_THREAD_POOL@@SAJ_K0@Z
     static long SetStackSize(uint64_t, uint64_t);

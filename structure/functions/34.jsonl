@@ -1,9 +1,9 @@
 {"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z","symbol_ids":["??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_BUFSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"]}
-{"@id":"?AbortCall@LRPC_CCALL@@UEAAXJ@Z","symbol_ids":["?AbortCall@LRPC_CCALL@@UEAAXJ@Z","LRPC_CCALL::AbortCall"]}
-{"@id":"?BaseUnbind@LRPC_BASE_BINDING_HANDLE@@QEAAXHPEAPEAVLRPC_CASSOCIATION@@@Z","symbol_ids":["?BaseUnbind@LRPC_BASE_BINDING_HANDLE@@QEAAXHPEAPEAVLRPC_CASSOCIATION@@@Z","LRPC_BASE_BINDING_HANDLE::BaseUnbind"]}
-{"@id":"?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z","symbol_ids":["?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z","RPC_INTERFACE::CheckForCachedSuccess"]}
-{"@id":"?CleanupCall@OSF_SCALL@@QEAAXXZ","symbol_ids":["?CleanupCall@OSF_SCALL@@QEAAXXZ","OSF_SCALL::CleanupCall"]}
-{"@id":"?DoSendReceive@LRPC_BASE_CCALL@@IEAAJXZ","symbol_ids":["?DoSendReceive@LRPC_BASE_CCALL@@IEAAJXZ","LRPC_BASE_CCALL::DoSendReceive"]}
+{"@id":"?AbortCall@LRPC_CCALL@@UEAAXJ@Z","symbol_ids":["?AbortCall@LRPC_CCALL@@UEAAXJ@Z"]}
+{"@id":"?BaseUnbind@LRPC_BASE_BINDING_HANDLE@@QEAAXHPEAPEAVLRPC_CASSOCIATION@@@Z","symbol_ids":["?BaseUnbind@LRPC_BASE_BINDING_HANDLE@@QEAAXHPEAPEAVLRPC_CASSOCIATION@@@Z"]}
+{"@id":"?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z","symbol_ids":["?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"]}
+{"@id":"?CleanupCall@OSF_SCALL@@QEAAXXZ","symbol_ids":["?CleanupCall@OSF_SCALL@@QEAAXXZ"]}
+{"@id":"?DoSendReceive@LRPC_BASE_CCALL@@IEAAJXZ","symbol_ids":["?DoSendReceive@LRPC_BASE_CCALL@@IEAAJXZ"]}
 {"@id":"?FindCall@OSF_SCONNECTION@@QEAAPEAVOSF_SCALL@@K@Z","symbol_ids":["?FindCall@OSF_SCONNECTION@@QEAAPEAVOSF_SCALL@@K@Z"]}
 {"@id":"?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?FreePipeBuffer@OSF_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"]}
 {"@id":"?FwRtSyncEpAddAddresses@@YAXXZ","symbol_ids":["?FwRtSyncEpAddAddresses@@YAXXZ"]}
@@ -13,6 +13,4 @@
 {"@id":"IUnknown_Release_Proxy","symbol_ids":["IUnknown_Release_Proxy"]}
 {"@id":"I_RpcServerCheckClientRestriction","symbol_ids":["I_RpcServerCheckClientRestriction"]}
 {"@id":"I_RpcTransIoCancelled","symbol_ids":["I_RpcTransIoCancelled"]}
-{"@id":"InitializeSecurityContextW","symbol_ids":["InitializeSecurityContextW"]}
 {"@id":"__imp_load_bind","symbol_ids":["__imp_load_bind"]}
-{"@id":"`Ndr64pEnquePointerMemorySize'::`1'::fin$0","symbol_ids":["`Ndr64pEnquePointerMemorySize'::`1'::fin$0"]}

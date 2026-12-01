@@ -59,9 +59,6 @@ public:
     // Symbol: ?SendReceive@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long SendReceive(_RPC_MESSAGE *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?SyncCancelCallback@LRPC_CCALL@@QEAAXXZ
-    void SyncCancelCallback();
-    // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ
     virtual void UnregisterCallForCancels();
     // Category: Dtor | Source: PDB Internal
@@ -93,4 +90,7 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?PrepareForCallbackIfNecessary@LRPC_CCALL@@AEAAJXZ
     long PrepareForCallbackIfNecessary();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RetryCall@LRPC_CCALL@@AEAAJXZ
+    long RetryCall();
 };

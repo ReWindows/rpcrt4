@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 23 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 25 member(s).
 class SECURITY_CONTEXT {
 public:
     // Category: Method | Source: PDB Internal
@@ -22,6 +22,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z
     long GetAccessToken(void * *, int *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ
+    unsigned int GetAdditionalSpaceForSecurityBestEffort();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDceInfo@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAK@Z
     long GetDceInfo(void * *, unsigned long *);
@@ -49,6 +52,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsServerNullSession@SECURITY_CONTEXT@@QEAAHXZ
     int IsServerNullSession();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?PacketMissedNotification@SECURITY_CONTEXT@@QEAAXXZ
+    void PacketMissedNotification();
     // Category: Method | Source: PDB Internal
     // Symbol: ?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ
     void RevertToSelf();

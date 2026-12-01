@@ -11,9 +11,6 @@ public:
     // Symbol: ?AckCallsWithPendingBrokenFlowAck@LRPC_CASSOCIATION@@QEAAXPEAU_LRPC_BROKEN_FLOWS_MESSAGE@@PEAH@Z
     void AckCallsWithPendingBrokenFlowAck(_LRPC_BROKEN_FLOWS_MESSAGE *, int *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_BINDING_HANDLE@@PEAVLRPC_CAUSAL_FLOW@@PEAPEAVLRPC_CCALL@@@Z
-    long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_BINDING_HANDLE *, LRPC_CAUSAL_FLOW *, LRPC_CCALL * *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_FAST_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@PEAPEAVLRPC_FAST_CCALL@@@Z
     long AllocateCall(_RPC_MESSAGE *, unsigned long, LRPC_FAST_BINDING_HANDLE *, LRPC_FAST_CAUSAL_FLOW *, LRPC_FAST_CCALL * *);
     // Category: Method | Source: PDB Internal
@@ -31,6 +28,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcFreeView@LRPC_CASSOCIATION@@QEAAXPEAX@Z
     void AlpcFreeView(void *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AlpcGetDirectMessageStatus@LRPC_CASSOCIATION@@QEAAJPEAVRPCP_ALPC_CONTEXT_ATTR@@@Z
+    long AlpcGetDirectMessageStatus(RPCP_ALPC_CONTEXT_ATTR *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z
     void AlpcSendCancelMessage(unsigned long);
@@ -68,6 +68,9 @@ public:
     // Symbol: ?DropMsgAttributes@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@K@Z
     void DropMsgAttributes(_PORT_MESSAGE *, unsigned long);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?DropUnwantedAttrIfNecessary@LRPC_CASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z
+    void DropUnwantedAttrIfNecessary(_PORT_MESSAGE *, RPCP_ALPC_MESSAGE_ATTRIBUTES *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ
     void EnableCallbacksIfNecessary();
     // Category: Accessor | Source: PDB Internal
@@ -91,9 +94,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?LrpcTrimCachedViews@LRPC_CASSOCIATION@@SAXXZ
     static void LrpcTrimCachedViews();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?OpenSecurityContext@LRPC_CASSOCIATION@@QEAAJW4tagLrpcIdentityTracking@@W4tagLrpcImpersonationType@@HPEAVLRPC_C_SECURITY_CONTEXT@@PEAX@Z
-    long OpenSecurityContext(int, int, int, LRPC_C_SECURITY_CONTEXT *, void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?OpenSecurityContextWorker@LRPC_CASSOCIATION@@QEAAJW4tagLrpcImpersonationType@@HPEAVLRPC_C_SECURITY_CONTEXT@@PEAX@Z
     long OpenSecurityContextWorker(int, int, LRPC_C_SECURITY_CONTEXT *, void *);

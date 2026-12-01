@@ -19,7 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Next@SIMPLE_DICT@@QEAAPEAXAEAI@Z
     void * Next(unsigned int &);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?NextWithKey@SIMPLE_DICT@@QEAAPEAXAEAIPEAI@Z
-    void * NextWithKey(unsigned int &, unsigned int *);
+    // Category: Dtor | Source: PDB Internal
+    // Symbol: ??1SIMPLE_DICT@@QEAA@XZ
+    ~SIMPLE_DICT();
 };

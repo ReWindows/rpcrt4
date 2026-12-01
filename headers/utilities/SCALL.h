@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 18 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 17 member(s).
 class SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -13,40 +13,37 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoPostDispatchProcessing@SCALL@@QEAAXXZ
     void DoPostDispatchProcessing();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?FindOrCreateAuditCacheEntry@SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
     virtual long FindOrCreateAuditCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ImpersonateClientContainer@SCALL@@UEAAJXZ
     virtual long ImpersonateClientContainer();
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?InqClientTransportIdentity@SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z
     virtual long InqClientTransportIdentity(RPC_CLIENT_TRANSPORT_SEC_IDENTIFIER *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?IssueNotification@SCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z
     virtual int IssueNotification(int);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ReleaseAuditCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z
     virtual void ReleaseAuditCacheEntry(SecurityCacheEntry *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z
     virtual void ReleaseCacheEntry(SecurityCacheEntry *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RemoveFromActiveContextHandles@SCALL@@QEAAPEAVServerContextHandle@@PEAV2@@Z
-    ServerContextHandle * RemoveFromActiveContextHandles(ServerContextHandle *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?RevertContainerImpersonation@SCALL@@UEAAJXZ
     virtual long RevertContainerImpersonation();
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0SCALL@@QEAA@XZ
     SCALL();
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?SetTransportOption@SCALL@@UEAAXK_K@Z
     virtual void SetTransportOption(unsigned long, uint64_t);
     // Category: Method | Source: PDB Internal
     // Symbol: ?SubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@@Z
     long SubscribeForNotification(int, int, _RPC_ASYNC_NOTIFICATION_INFO *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?TurnOnOffKeepAlives@SCALL@@UEAAJHKK@Z
     virtual long TurnOnOffKeepAlives(int, unsigned long, unsigned long);
     // Category: Method | Source: PDB Internal

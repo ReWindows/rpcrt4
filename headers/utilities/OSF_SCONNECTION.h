@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 35 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 36 member(s).
 class OSF_SCONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -35,8 +35,14 @@ public:
     // Symbol: ?FreeObject@OSF_SCONNECTION@@UEAAXXZ
     virtual void FreeObject();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?FreeSCall@OSF_SCONNECTION@@QEAAXPEAVOSF_SCALL@@H@Z
+    void FreeSCall(OSF_SCALL *, int);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?ImpersonateClient@OSF_SCONNECTION@@QEAAJXZ
     long ImpersonateClient();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?InqRemoteConnAddress@OSF_SCONNECTION@@QEAAJPEAXPEAK1@Z
+    long InqRemoteConnAddress(void *, unsigned long *, unsigned long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InqTransportType@OSF_SCONNECTION@@UEAAXPEAI@Z
     virtual void InqTransportType(unsigned int *);
@@ -73,18 +79,12 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransAsyncSend@OSF_SCONNECTION@@UEAAJPEAXI0@Z
     virtual long TransAsyncSend(void *, unsigned int, void *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?TransFreeBuffer@OSF_SCONNECTION@@UEAAXPEAX@Z
     virtual void TransFreeBuffer(void *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?TransGetBuffer@OSF_SCONNECTION@@QEAAJPEAPEAXI@Z
-    long TransGetBuffer(void * *, unsigned int);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?TransQueryClientIpAddress@OSF_SCONNECTION@@QEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z
     void TransQueryClientIpAddress(RPC_CLIENT_IP_ADDRESS *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TransQueryClientNetworkAddress@OSF_SCONNECTION@@QEAAJPEAPEAG@Z
-    long TransQueryClientNetworkAddress(unsigned short * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransQueryClientProcess@OSF_SCONNECTION@@QEAAHPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z
     int TransQueryClientProcess(RPC_CLIENT_PROCESS_IDENTIFIER *);
@@ -98,6 +98,9 @@ public:
     // Symbol: ??1OSF_SCONNECTION@@UEAA@XZ
     virtual ~OSF_SCONNECTION();
 private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CanPContextBeAdded@OSF_SCONNECTION@@AEAAHGPEAVRPC_INTERFACE@@HPEAH@Z
+    int CanPContextBeAdded(unsigned short, RPC_INTERFACE *, int, int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z
     long ProcessPContextList(OSF_ADDRESS *, p_cont_list_t *, unsigned int *, int, p_result_list_t *);

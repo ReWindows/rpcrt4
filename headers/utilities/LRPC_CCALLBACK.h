@@ -7,7 +7,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DealWithLargeResponse@LRPC_CCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long DealWithLargeResponse(_RPC_MESSAGE *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsLargeBufferInGetBuffer@LRPC_CCALLBACK@@UEAAHXZ
     virtual int IsLargeBufferInGetBuffer();
     // Category: Ctor | Source: PDB Internal

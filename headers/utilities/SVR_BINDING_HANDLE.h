@@ -16,19 +16,19 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeBuffer@SVR_BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreeBuffer(_RPC_MESSAGE *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetBindingOptions@SVR_BINDING_HANDLE@@UEAAQEAGXZ
     virtual unsigned short * const GetBindingOptions();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetBuffer@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z
     virtual long GetBuffer(_RPC_MESSAGE *, _GUID *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetEndpointUnsafe@SVR_BINDING_HANDLE@@UEAAPEAGXZ
     virtual unsigned short * GetEndpointUnsafe();
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetNetworkAddress@SVR_BINDING_HANDLE@@UEAAQEAGXZ
     virtual unsigned short * const GetNetworkAddress();
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ
     virtual unsigned long GetProtSeq();
     // Category: Method | Source: PDB Internal
@@ -40,7 +40,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z
     virtual long NegotiateTransferSyntax(_RPC_MESSAGE *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?PrepareBindingHandle@SVR_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z
     virtual long PrepareBindingHandle(TRANS_INFO *, DCE_BINDING *);
     // Category: Method | Source: PDB Internal

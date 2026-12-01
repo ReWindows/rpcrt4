@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 21 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 22 member(s).
 class OSF_ADDRESS {
 public:
     // Category: Method | Source: PDB Internal
@@ -25,6 +25,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetNetworkAddressVector@OSF_ADDRESS@@UEAAPEAUNETWORK_ADDRESS_VECTOR@@XZ
     virtual NETWORK_ADDRESS_VECTOR * GetNetworkAddressVector();
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?NewConnection@OSF_ADDRESS@@QEAAPEAVOSF_SCONNECTION@@XZ
+    OSF_SCONNECTION * NewConnection();
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0OSF_ADDRESS@@QEAA@PEAVTRANS_INFO@@PEAJ@Z
     OSF_ADDRESS(TRANS_INFO *, long *);

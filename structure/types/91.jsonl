@@ -1,1 +1,0 @@
-{"@id":"LRPC_CCALL","confidence":"certain","evidence_symbol":"LRPC_CASSOCIATION::AllocateCall","identity":"constructor","kind":"allocation-size-evidence","name":"LRPC_CCALL","size":848,"source":"pe-allocation-constructor-dataflow"}

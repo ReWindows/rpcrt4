@@ -1,1 +1,1 @@
-{"@id":"REFERENCED_CLIENT_IO","confidence":"certain","evidence_symbol":"LRPC_BASE_BINDING_HANDLE::ResolveBinding","identity":"vftable","kind":"allocation-size-evidence","name":"REFERENCED_CLIENT_IO","size":96,"source":"pe-allocation-vftable-dataflow"}
+{"@id":"REFERENCED_CLIENT_IO","confidence":"certain","evidence_symbol":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"REFERENCED_CLIENT_IO","size":96,"source":"pe-allocation-vftable-dataflow"}

@@ -1,15 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 31 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 30 member(s).
 class LRPC_FAST_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z
     virtual void AbortAssociation(long, LRPC_BASE_CCALL *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AllocateCall@LRPC_FAST_BINDING_HANDLE@@QEAAJHKPEAU_RPC_CLIENT_INTERFACE@@PEAPEAVLRPC_FAST_BIND_CCALL@@@Z
-    long AllocateCall(int, unsigned long, _RPC_CLIENT_INTERFACE *, LRPC_FAST_BIND_CCALL * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?Bind@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z
     virtual long Bind(_RPC_ASYNC_STATE *, void *);
@@ -37,7 +34,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDefaultEffectiveOnly@LRPC_FAST_BINDING_HANDLE@@UEAAHXZ
     virtual int GetDefaultEffectiveOnly();
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?GetDefaultIdentityTracking@LRPC_FAST_BINDING_HANDLE@@UEAA?AW4tagLrpcIdentityTracking@@XZ
     virtual int GetDefaultIdentityTracking();
     // Category: Accessor | Source: PDB Internal
@@ -76,7 +73,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetTransportOption@LRPC_FAST_BINDING_HANDLE@@UEAAJK_K@Z
     virtual long SetTransportOption(unsigned long, uint64_t);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ToStringBinding@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAG@Z
     virtual long ToStringBinding(unsigned short * *);
     // Category: Method | Source: PDB Internal

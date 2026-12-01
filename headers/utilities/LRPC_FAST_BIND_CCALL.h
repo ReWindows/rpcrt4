@@ -19,13 +19,13 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z
     virtual long CallBound(int);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ
     virtual long CopyLargeDataIfNecessary();
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeAPCInfo@LRPC_FAST_BIND_CCALL@@UEAAXPEAURPC_APC_INFO@@@Z
     virtual void FreeAPCInfo(RPC_APC_INFO *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?FreeBuffer@LRPC_FAST_BIND_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreeBuffer(_RPC_MESSAGE *);
     // Category: Accessor | Source: PDB Internal

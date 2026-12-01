@@ -1,6 +1,7 @@
 {"@id":"?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z","symbol_ids":["?DestroyContextHandlesForInterface@LRPC_ADDRESS@@EEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"]}
-{"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z","symbol_ids":["?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z","ImplicitBindHandleMgr"]}
-{"@id":"?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z","symbol_ids":["?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z","OSF_SCONNECTION::ProcessPContextList"]}
+{"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z","symbol_ids":["?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"]}
+{"@id":"?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z","symbol_ids":["?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z"]}
+{"@id":"?RpcpSetNDRSlot@@YAJPEAX@Z","symbol_ids":["?RpcpSetNDRSlot@@YAJPEAX@Z"]}
 {"@id":"?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z","symbol_ids":["?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z"]}
 {"@id":"I_RpcServerIsClientDisconnected","symbol_ids":["I_RpcServerIsClientDisconnected"]}
 {"@id":"NdrUserMarshalUnmarshall","symbol_ids":["NdrUserMarshalUnmarshall"]}

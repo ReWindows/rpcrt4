@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 71 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 77 member(s).
 class OSF_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -67,6 +67,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCallSecurityContext@OSF_CCALL@@QEAAPEAVCSECURITY_CONTEXT@@XZ
     CSECURITY_CONTEXT * GetCallSecurityContext();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetListOfAvaialbleBindings@OSF_CCALL@@QEAAPEAVOSF_BINDING@@PEAH@Z
+    OSF_BINDING * GetListOfAvaialbleBindings(int *);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ
     int IsAsyncPipeCallBeforePull();
@@ -162,12 +165,18 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetEffectiveTimeoutForBind@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@PEAH@Z
     unsigned long GetEffectiveTimeoutForBind(OSF_BINDING_HANDLE *, int *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetStatusForTimeout@OSF_CCALL@@AEAAJPEAVOSF_BINDING_HANDLE@@JH@Z
+    long GetStatusForTimeout(OSF_BINDING_HANDLE *, long, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InqSecurityContext@OSF_CCALL@@EEAAJPEAPEAX@Z
     virtual long InqSecurityContext(void * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z
     virtual long InqSecurityContextKeyInfo(void *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsBindingReset@OSF_CCALL@@AEAAHXZ
+    int IsBindingReset();
     // Category: Method | Source: PDB Internal
     // Symbol: ?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z
     virtual int IssueNotification(int);
@@ -186,6 +195,9 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReceiveReply@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z
     long ReceiveReply(rpcconn_request *, _RPC_MESSAGE *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?RegisterCallForCancels@OSF_CCALL@@AEAAJXZ
+    long RegisterCallForCancels();
     // Category: Method | Source: PDB Internal
     // Symbol: ?ReserveSpaceForSecurityIfNecessary@OSF_CCALL@@AEAAJXZ
     long ReserveSpaceForSecurityIfNecessary();
@@ -208,9 +220,15 @@ private:
     // Symbol: ?SizeVerificationTrailer@OSF_CCALL@@AEAAHXZ
     int SizeVerificationTrailer();
     // Category: Method | Source: PDB Internal
+    // Symbol: ?UnregisterCallForCancels@OSF_CCALL@@AEAAXXZ
+    void UnregisterCallForCancels();
+    // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z
     long UpdateBufferSize(void * *, int);
     // Category: Method | Source: PDB Internal
     // Symbol: ?UpdateMaxFragLength@OSF_CCALL@@AEAAXK@Z
     void UpdateMaxFragLength(unsigned long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?UpdateObjectUUIDInfo@OSF_CCALL@@AEAAXPEAU_GUID@@@Z
+    void UpdateObjectUUIDInfo(_GUID *);
 };

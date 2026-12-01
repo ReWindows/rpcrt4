@@ -13,7 +13,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z
     virtual void BufferSizeType(_NDR_PIPE_MESSAGE *, unsigned char *, unsigned long);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?ConvertType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z
     virtual void ConvertType(_NDR_PIPE_MESSAGE *, unsigned long);
     // Category: Accessor | Source: PDB Internal

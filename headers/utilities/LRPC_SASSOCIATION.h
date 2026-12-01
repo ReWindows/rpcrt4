@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 43 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 40 member(s).
 class LRPC_SASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,12 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddBinding@LRPC_SASSOCIATION@@QEAAJPEAU_LRPC_BIND_MESSAGE@@@Z
     long AddBinding(_LRPC_BIND_MESSAGE *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AlpcFreeCallbackSection@LRPC_SASSOCIATION@@QEAAXPEAX@Z
-    void AlpcFreeCallbackSection(void *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AlpcFreeCallbackView@LRPC_SASSOCIATION@@QEAAXPEAX@Z
-    void AlpcFreeCallbackView(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcSendWaitReceivePort@LRPC_SASSOCIATION@@QEAAJKPEAU_PORT_MESSAGE@@PEAU_ALPC_MESSAGE_ATTRIBUTES@@0PEA_K1PEAT_LARGE_INTEGER@@@Z
     long AlpcSendWaitReceivePort(unsigned long, _PORT_MESSAGE *, _ALPC_MESSAGE_ATTRIBUTES *, _PORT_MESSAGE *, uint64_t *, _ALPC_MESSAGE_ATTRIBUTES *, _LARGE_INTEGER *);
@@ -52,9 +46,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z
     long HandlePipeAckOrPull(_PORT_MESSAGE * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?HandleRequest@LRPC_SASSOCIATION@@QEAAXPEAU_PORT_MESSAGE@@0PEAX_KHPEAVRPCP_ALPC_TOKEN_ATTR@@PEAVRPCP_ALPC_HANDLE_ATTR@@PEAVRPCP_ALPC_WORK_ON_BEHALF_ATTR@@@Z
-    void HandleRequest(_PORT_MESSAGE *, _PORT_MESSAGE *, void *, uint64_t, int, RPCP_ALPC_TOKEN_ATTR *, RPCP_ALPC_HANDLE_ATTR *, RPCP_ALPC_WORK_ON_BEHALF_ATTR *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?HandleRumpMessage@LRPC_SASSOCIATION@@QEAAXPEAVLRPC_SCALL@@@Z
     void HandleRumpMessage(LRPC_SCALL *);

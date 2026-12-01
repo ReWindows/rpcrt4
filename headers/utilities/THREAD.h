@@ -1,12 +1,9 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 10 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 8 member(s).
 class THREAD {
 public:
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?AttemptConvertToLongRunning@THREAD@@QEAAJXZ
-    long AttemptConvertToLongRunning();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CancelCall@THREAD@@QEAAJHJ@Z
     long CancelCall(int, long);
@@ -25,9 +22,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?UnregisterForCancels@THREAD@@QEAAXXZ
     void UnregisterForCancels();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?UnregisterLrpcCallForCancels@THREAD@@QEAAXPEAVCCALL@@0@Z
-    void UnregisterLrpcCallForCancels(CCALL *, CCALL *);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1THREAD@@QEAA@XZ
     ~THREAD();

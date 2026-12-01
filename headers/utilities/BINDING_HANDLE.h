@@ -10,7 +10,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BaseClone@BINDING_HANDLE@@QEAAJPEAV1@@Z
     long BaseClone(BINDING_HANDLE *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?Bind@BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z
     virtual long Bind(_RPC_ASYNC_STATE *, void *);
     // Category: Method | Source: PDB Internal
@@ -19,7 +19,7 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z
     virtual long ConstructSPN(unsigned short * *);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?FreeBuffer@BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreeBuffer(_RPC_MESSAGE *);
     // Category: Accessor | Source: PDB Internal
@@ -43,13 +43,13 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InquireDynamicEndpoint@BINDING_HANDLE@@UEAAJPEAPEAG@Z
     virtual long InquireDynamicEndpoint(unsigned short * *);
-    // Category: Accessor | Source: PDB Internal
+    // Category: Accessor | Source: PE Export
     // Symbol: ?IsServerLocal@BINDING_HANDLE@@UEAAJPEAI@Z
     virtual long IsServerLocal(unsigned int *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z
     virtual unsigned long MapAuthenticationLevel(unsigned long);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?MarshalBindingHandleAndInterfaceForNDF@BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z
     virtual long MarshalBindingHandleAndInterfaceForNDF(_RPC_CLIENT_INTERFACE *, void * *, unsigned long *, void * *, unsigned long *);
     // Category: Method | Source: PDB Internal
@@ -79,7 +79,7 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetTransportOption@BINDING_HANDLE@@UEAAJK_K@Z
     virtual long SetTransportOption(unsigned long, uint64_t);
-    // Category: Method | Source: PDB Internal
+    // Category: Method | Source: PE Export
     // Symbol: ?Unbind@BINDING_HANDLE@@UEAAXXZ
     virtual void Unbind();
     // Category: Dtor | Source: PDB Internal

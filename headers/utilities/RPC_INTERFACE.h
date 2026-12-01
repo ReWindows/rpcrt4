@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 36 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
 class RPC_INTERFACE {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?BeginNullManagerCall@RPC_INTERFACE@@QEAAXXZ
     void BeginNullManagerCall();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CheckAuditCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z
-    int CheckAuditCachedSuccess(SCALL *, SecurityCacheEntry *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CheckForCachedSuccess@RPC_INTERFACE@@QEAAHPEAVSCALL@@PEAVSecurityCacheEntry@@@Z
     int CheckForCachedSuccess(SCALL *, SecurityCacheEntry *);
@@ -25,9 +22,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z
     long DoAsyncSecurityCallback(void *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?DoAuditCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z
-    void DoAuditCacheSuccess(SCALL *, SecurityCacheEntry *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z
     void DoCacheSuccess(SCALL *, SecurityCacheEntry *);
@@ -53,12 +47,6 @@ public:
     // Symbol: ?EpAdd@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z
     void EpAdd(_FwEp *);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?EpAddOn@RPC_INTERFACE@@QEAAXPEAU_FwEps@@@Z
-    void EpAddOn(_FwEps *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?EpDelete@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z
-    void EpDelete(_FwEp *);
-    // Category: Method | Source: PDB Internal
     // Symbol: ?FindInterfaceManager@RPC_INTERFACE@@QEAAPEAVRPC_INTERFACE_MANAGER@@PEAVRPC_UUID@@@Z
     RPC_INTERFACE_MANAGER * FindInterfaceManager(RPC_UUID *);
     // Category: Accessor | Source: PDB Internal
@@ -82,6 +70,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSecurityCallbackReqd@RPC_INTERFACE@@QEAAHPEAX@Z
     int IsSecurityCallbackReqd(void *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?MatchInterfaceIdentifier@RPC_INTERFACE@@QEAAIPEAU_RPC_SYNTAX_IDENTIFIER@@@Z
+    unsigned int MatchInterfaceIdentifier(_RPC_SYNTAX_IDENTIFIER *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z
     int NeedsUnregistration(RPC_UUID *);
