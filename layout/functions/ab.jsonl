@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":151588,"/size":255,"@id":"?CloneEEInfoRecord@@YAJPEAUtagExtendedErrorInfo@@PEAPEAU1@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":321876,"/size":83,"@id":"?CloseSecurityContext@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_C_SECURITY_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":411652,"/size":108,"@id":"?GetCachedCall@LRPC_BASE_BINDING_HANDLE@@IEAAPEAVLRPC_BASE_CCALL@@W4_LrpcCachedCallTypes@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":281592,"/size":52,"@id":"?GetEffectiveTimeoutForBind@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":394776,"/size":84,"@id":"?ImpersonateClient@OSF_SCONNECTION@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":811576,"/size":648,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":668256,"/size":384,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686260,"/size":208,"@id":"?ProcessReceivedPDU@OSF_CCALL@@AEAAHPEAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697968,"/size":16,"@id":"RestoreTokenFromTransportIfNecessary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":319844,"/size":83,"@id":"?CloseSecurityContext@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_C_SECURITY_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":410180,"/size":108,"@id":"?GetCachedCall@LRPC_BASE_BINDING_HANDLE@@IEAAPEAVLRPC_BASE_CCALL@@W4_LrpcCachedCallTypes@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":279560,"/size":52,"@id":"?GetEffectiveTimeoutForBind@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392936,"/size":84,"@id":"?ImpersonateClient@OSF_SCONNECTION@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817624,"/size":648,"@id":"?NdrpArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEJE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":676064,"/size":384,"@id":"?PrintCurrentStackTrace@@YAXII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":694068,"/size":208,"@id":"?ProcessReceivedPDU@OSF_CCALL@@AEAAHPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":705776,"/size":16,"@id":"RestoreTokenFromTransportIfNecessary"}
