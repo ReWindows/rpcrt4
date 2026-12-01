@@ -1,12 +1,12 @@
 {"/rva":134484,"/size":0,"/vaddr":6442585428,"@id":"?NDRCContextUnmarshallInternal@@YAXPEAPEAXPEAX11K@Z"}
-{"/rva":315232,"/size":0,"/vaddr":6442766176,"@id":"?Ndr64ConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/rva":730432,"/size":240,"/vaddr":6443181376,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":314192,"/size":0,"/vaddr":6442765136,"@id":"?Ndr64ConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/rva":730016,"/size":240,"/vaddr":6443180960,"@id":"?Send@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":107200,"/size":160,"/vaddr":6442558144,"@id":"I_RpcSend"}
-{"/rva":605088,"/size":256,"/vaddr":6443056032,"@id":"I_RpcServerTurnOnOffKeepalives"}
-{"/rva":776608,"/size":196,"/vaddr":6443227552,"@id":"McTemplateU0zz_EtwEventWriteTransfer"}
-{"/rva":750480,"/size":48,"/vaddr":6443201424,"@id":"NDRSContextMarshallEx"}
-{"/procedure_size":47,"/rva":756000,"/size":47,"/vaddr":6443206944,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
-{"/procedure_size":400,"/rva":291720,"/size":400,"/vaddr":6442742664,"@id":"NdrpFreeOlePointer"}
+{"/rva":604672,"/size":256,"/vaddr":6443055616,"@id":"I_RpcServerTurnOnOffKeepalives"}
+{"/rva":776192,"/size":196,"/vaddr":6443227136,"@id":"McTemplateU0zz_EtwEventWriteTransfer"}
+{"/rva":750064,"/size":48,"/vaddr":6443201008,"@id":"NDRSContextMarshallEx"}
+{"/procedure_size":47,"/rva":755584,"/size":47,"/vaddr":6443206528,"@id":"NdrXmitOrRepAsMarshall$fin$0"}
+{"/procedure_size":400,"/rva":290600,"/size":400,"/vaddr":6442741544,"@id":"NdrpFreeOlePointer"}
 {"/procedure_size":12,"/rva":42032,"/size":12,"/vaddr":6442492976,"@id":"OSF_CCONNECTION::TransAbortConnection"}
 {"/procedure_size":50,"/rva":123696,"/size":50,"/vaddr":6442574640,"@id":"OSF_SCALL::RemoveReference"}
 {"/rva":925704,"/size":0,"/vaddr":6443376648,"@id":"__imp_CreateThreadpool"}
@@ -15,5 +15,5 @@
 {"/rva":924776,"/size":0,"/vaddr":6443375720,"@id":"__imp_HeapReAlloc"}
 {"/rva":926024,"/size":0,"/vaddr":6443376968,"@id":"__imp_RtlEnterCriticalSection"}
 {"/rva":926512,"/size":0,"/vaddr":6443377456,"@id":"__imp_RtlInitUnicodeString"}
-{"/rva":416775,"/size":18,"/vaddr":6442867719,"@id":"__imp_load_SspiDecryptAuthIdentity"}
+{"/rva":415911,"/size":18,"/vaddr":6442866855,"@id":"__imp_load_SspiDecryptAuthIdentity"}
 {"/procedure_size":52,"/rva":10260,"/size":52,"/vaddr":6442461204,"@id":"`Ndr64pCompleteAsyncCall'::`1'::filt$0"}
