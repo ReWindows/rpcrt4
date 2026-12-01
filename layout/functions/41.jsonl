@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":369744,"/size":209,"@id":"?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":369056,"/size":209,"@id":"?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349792,"/size":202,"@id":"?CancelAsyncCall@LRPC_BASE_CCALL@@UEAAJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328420,"/size":232,"@id":"?CleanupOrphanedCasaulFlowEntries@LRPC_BINDING_HANDLE@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":382848,"/size":32,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":96448,"/size":333,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696776,"/size":2004,"@id":"?InitializeRpcVerifier@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":576856,"/size":196,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868848,"/size":32,"@id":"SafeAllocaAllocateFromHeap"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868880,"/size":32,"@id":"SafeAllocaAllocateFromHeap"}

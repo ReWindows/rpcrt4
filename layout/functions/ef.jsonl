@@ -4,11 +4,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":706212,"/size":1124,"@id":"?KillPipe@LRPC_SCALL@@QEAAXJHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":40208,"/size":376,"@id":"?Ndr64MesTypeDecode@@YAXPEAXPEBU_MIDL_TYPE_PICKLING_INFO@@PEBU_MIDL_STUB_DESC@@PEBE0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":42156,"/size":890,"@id":"?PerformRpcInitialization@@YAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":732192,"/size":224,"@id":"?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857200,"/size":16,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":732288,"/size":224,"@id":"?ProcessSendComplete@OSF_CCALL@@UEAAXJPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":857232,"/size":16,"@id":"?SAN_CONNECTION__SANReceive@@YAJPEAVSAN_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":266560,"/size":144,"@id":"I_RpcBindingInqLocalClientPID"}
 {"/cfg_edges":[],"/instructions":[],"/rva":202104,"/size":828,"@id":"RegisterEntries"}
 {"/cfg_edges":[],"/instructions":[],"/rva":265920,"/size":124,"@id":"RpcBindingUnbind"}
-{"/cfg_edges":[],"/instructions":[],"/rva":716528,"/size":208,"@id":"RpcServerUseAllProtseqsIfEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716544,"/size":208,"@id":"RpcServerUseAllProtseqsIfEx"}
 {"/cfg_edges":[],"/instructions":[],"/rva":523168,"/size":96,"@id":"RpcServerUseProtseqA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":573328,"/size":32,"@id":"__imp_load_SspiCopyAuthIdentity"}

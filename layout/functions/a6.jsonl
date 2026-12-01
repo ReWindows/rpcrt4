@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":85288,"/size":439,"@id":"??0LRPC_ADDRESS@@QEAA@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721708,"/size":308,"@id":"?AllocateCCall@OSF_CCONNECTION@@QEAAJPEAPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721804,"/size":308,"@id":"?AllocateCCall@OSF_CCONNECTION@@QEAAJPEAPEAVOSF_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":118804,"/size":72,"@id":"?EndCall@RPC_INTERFACE@@QEAAXIH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":579872,"/size":16,"@id":"?Free@NONOICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":579904,"/size":16,"@id":"?Free@NONOICF_POINTER_QUEUE_STATE@@UEAAXPEAVNDR_POINTER_QUEUE_ELEMENT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498224,"/size":104,"@id":"?Insert@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@QEAAXPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418592,"/size":168,"@id":"?Ndr64UDTSimpleTypeUnmarshall1@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":873968,"/size":480,"@id":"?Ndr64pCompleteAsyncClientCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
@@ -10,7 +10,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":257348,"/size":325,"@id":"?OsfDeleteLingeringAssociations@OSF_CASSOCIATION@@SAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":227200,"/size":64,"@id":"?PrepareSectionForUse@@YAHPEAVLRPC_CACHED_SECTION@@PEAXPEAPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":187264,"/size":906,"@id":"?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":860628,"/size":120,"@id":"DoFirewallUpdate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":860660,"/size":120,"@id":"DoFirewallUpdate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":268080,"/size":248,"@id":"I_RpcServerInqLocalConnAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":578720,"/size":32,"@id":"RpcInvokeCheckICall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496960,"/size":192,"@id":"RpcServerInqCallAttributesA"}

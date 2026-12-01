@@ -7,10 +7,10 @@
 {"/rva":691520,"/size":156,"/vaddr":6443142464,"@id":"?SetAsyncHandle@CALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":132240,"/size":76,"/vaddr":6442583184,"@id":"?SetSecurityContext@OSF_SCALL@@QEAAXPEAVSSECURITY_CONTEXT@@@Z"}
 {"/rva":1076352,"/size":0,"/vaddr":6443527296,"@id":"?gfServerPlatform@@3HA"}
-{"/rva":871232,"/size":100,"/vaddr":6443322176,"@id":"I_RpcTransValidateRpcHttpBindOrAlterContext"}
-{"/rva":765936,"/size":154,"/vaddr":6443216880,"@id":"RpcMgmtEpEltInqDone"}
+{"/rva":871264,"/size":100,"/vaddr":6443322208,"@id":"I_RpcTransValidateRpcHttpBindOrAlterContext"}
+{"/rva":765968,"/size":154,"/vaddr":6443216912,"@id":"RpcMgmtEpEltInqDone"}
 {"/procedure_size":148,"/rva":31540,"/size":148,"/vaddr":6442482484,"@id":"UTIL_WriteFile"}
 {"/rva":905968,"/size":0,"/vaddr":6443356912,"@id":"__imp_DeleteCriticalSection"}
 {"/rva":906368,"/size":0,"/vaddr":6443357312,"@id":"__imp_GetSecurityDescriptorLength"}
 {"/rva":905624,"/size":0,"/vaddr":6443356568,"@id":"api-ms-win-core-misc-l1-1-0_NULL_THUNK_DATA"}
-{"/rva":1040920,"/size":0,"/vaddr":6443491864,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1040960,"/size":0,"/vaddr":6443491904,"@id":"api-ms-win-security-sddl-l1-1-0_NULL_THUNK_DATA_DLB"}

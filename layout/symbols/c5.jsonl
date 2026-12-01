@@ -5,17 +5,17 @@
 {"/rva":77264,"/size":112,"/vaddr":6442528208,"@id":"?CleanupCachedSections@LRPC_ADDRESS@@EEAAXXZ"}
 {"/rva":702048,"/size":112,"/vaddr":6443152992,"@id":"?CleanupSparsePipes@LRPC_ADDRESS@@EEAAXXZ"}
 {"/rva":178368,"/size":0,"/vaddr":6442629312,"@id":"?InquireBinding@RPC_ADDRESS@@QEAAPEAVBINDING_HANDLE@@PEAG@Z"}
-{"/rva":798016,"/size":96,"/vaddr":6443248960,"@id":"?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":798048,"/size":96,"/vaddr":6443248992,"@id":"?NegotiateTransferSyntax@SVR_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":317088,"/size":448,"/vaddr":6442768032,"@id":"?SetTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"}
-{"/rva":857216,"/size":0,"/vaddr":6443308160,"@id":"?TransConnectionAllocatePacket@@YAPEAEPEAXI@Z"}
+{"/rva":857264,"/size":0,"/vaddr":6443308208,"@id":"?TransConnectionAllocatePacket@@YAPEAEPEAXI@Z"}
 {"/rva":56628,"/size":0,"/vaddr":6442507572,"@id":"?UseRpcProtocolSequence@RPC_SERVER@@QEAAJPEAG0I0PEAXKKPEAPEAGHPEAVMTMLinkSymmetric@@PEAVRPCP_INTERFACE_GROUP@@@Z"}
-{"/rva":817200,"/size":64,"/vaddr":6443268144,"@id":"CStdStubBuffer_CountRefs"}
+{"/rva":817232,"/size":64,"/vaddr":6443268176,"@id":"CStdStubBuffer_CountRefs"}
 {"/procedure_size":92,"/rva":46404,"/size":92,"/vaddr":6442497348,"@id":"GenericTable<OBJECT_ENTRY,4,&DefaultCompareKeys<RPC_UUID> >::Remove"}
 {"/procedure_size":367,"/rva":79136,"/size":367,"/vaddr":6442530080,"@id":"LRPC_ADDRESS::ServerSetupAddress"}
 {"/procedure_size":222,"/rva":337808,"/size":222,"/vaddr":6442788752,"@id":"LRPC_CCALL::AsyncSend"}
 {"/procedure_size":14,"/rva":153900,"/size":14,"/vaddr":6442604844,"@id":"LogEvent"}
 {"/procedure_size":406,"/rva":122272,"/size":406,"/vaddr":6442573216,"@id":"OSF_SCALL::Send"}
 {"/rva":517088,"/size":168,"/vaddr":6442968032,"@id":"RpcBindingServerFromClient"}
-{"/rva":842768,"/size":16,"/vaddr":6443293712,"@id":"RpcSsEnableAllocate"}
+{"/rva":842800,"/size":16,"/vaddr":6443293744,"@id":"RpcSsEnableAllocate"}
 {"/rva":1078088,"/size":0,"/vaddr":6443529032,"@id":"__@@_PchSym_@00@nrmrlUikxUifmgrnvUhszivwUwzbglmzUlyquivUznwGEUkivxlnkOlyq@shared"}
 {"/rva":906168,"/size":0,"/vaddr":6443357112,"@id":"__imp_WaitForThreadpoolTimerCallbacks"}

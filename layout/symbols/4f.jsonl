@@ -7,13 +7,13 @@
 {"/rva":707772,"/size":148,"/vaddr":6443158716,"@id":"?NewPipeCallIdSeen@LRPC_PIPE_HISTORY_INFORMATION@@QEAAH_K@Z"}
 {"/rva":524992,"/size":80,"/vaddr":6442975936,"@id":"?RpcpPurgeAndSetEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":547516,"/size":0,"/vaddr":6442998460,"@id":"?SectionCreatedNotify@CellHeap@@QEAAJPEAVCellSection@@PEAKPEAUtagDebugFreeCell@@2@Z"}
-{"/rva":770788,"/size":108,"/vaddr":6443221732,"@id":"?SqmCallRecvNdr@@YAXHH@Z"}
+{"/rva":770820,"/size":108,"/vaddr":6443221764,"@id":"?SqmCallRecvNdr@@YAXHH@Z"}
 {"/procedure_size":94,"/rva":89444,"/size":94,"/vaddr":6442540388,"@id":"LRPC_SASSOCIATION::ImpersonateClient"}
 {"/rva":494512,"/size":156,"/vaddr":6442945456,"@id":"NdrDllGetClassObject"}
 {"/rva":498336,"/size":48,"/vaddr":6442949280,"@id":"NdrServerCall2"}
 {"/rva":825880,"/size":136,"/vaddr":6443276824,"@id":"NdrpInitArrayInfo"}
-{"/rva":714672,"/size":96,"/vaddr":6443165616,"@id":"RpcRevertContainerImpersonation"}
-{"/rva":871332,"/size":128,"/vaddr":6443322276,"@id":"Template_xqb"}
+{"/rva":714688,"/size":96,"/vaddr":6443165632,"@id":"RpcRevertContainerImpersonation"}
+{"/rva":871364,"/size":128,"/vaddr":6443322308,"@id":"Template_xqb"}
 {"/rva":906192,"/size":0,"/vaddr":6443357136,"@id":"__imp_CancelThreadpoolIo"}
 {"/rva":905704,"/size":0,"/vaddr":6443356648,"@id":"__imp_GetCommandLineW"}
 {"/rva":905632,"/size":0,"/vaddr":6443356576,"@id":"__imp_ImpersonateNamedPipeClient"}

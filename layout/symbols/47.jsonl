@@ -1,10 +1,10 @@
 {"/rva":829972,"/size":284,"/vaddr":6443280916,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":184720,"/size":0,"/vaddr":6442635664,"@id":"??_EOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":176332,"/size":52,"/vaddr":6442627276,"@id":"?GetBindingHandleTimeout@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@@Z"}
-{"/rva":752988,"/size":184,"/vaddr":6443203932,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
+{"/rva":753084,"/size":184,"/vaddr":6443204028,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
 {"/rva":198032,"/size":48,"/vaddr":6442648976,"@id":"?IsNullUuid@RPC_UUID@@QEAAHXZ"}
 {"/rva":1077576,"/size":0,"/vaddr":6443528520,"@id":"?MachineAccountSidLastError@@3JA"}
-{"/rva":866604,"/size":36,"/vaddr":6443317548,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
+{"/rva":866636,"/size":36,"/vaddr":6443317580,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
 {"/rva":531652,"/size":0,"/vaddr":6442982596,"@id":"?NdrpPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":517768,"/size":168,"/vaddr":6442968712,"@id":"?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z"}
 {"/rva":107952,"/size":64,"/vaddr":6442558896,"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"}
@@ -12,9 +12,9 @@
 {"/rva":1076376,"/size":0,"/vaddr":6443527320,"@id":"?g_fRestrictRemoteClients@@3IA"}
 {"/rva":1076624,"/size":0,"/vaddr":6443527568,"@id":"?hRpcssContext@@3PEAXEA"}
 {"/procedure_size":120,"/rva":495780,"/size":120,"/vaddr":6442946724,"@id":"CaptureThreadToken"}
-{"/rva":579504,"/size":0,"/vaddr":6443030448,"@id":"FreeCredentialsHandle"}
+{"/rva":579520,"/size":0,"/vaddr":6443030464,"@id":"FreeCredentialsHandle"}
 {"/procedure_size":816,"/rva":460784,"/size":816,"/vaddr":6442911728,"@id":"Ndr64ConformantArrayBufferSize"}
 {"/procedure_size":150,"/rva":497600,"/size":150,"/vaddr":6442948544,"@id":"Ndr64CorrelationPass"}
 {"/rva":491552,"/size":80,"/vaddr":6442942496,"@id":"NdrOleAllocate"}
-{"/rva":717056,"/size":80,"/vaddr":6443168000,"@id":"RpcServerUseProtseqIfW"}
+{"/rva":717072,"/size":80,"/vaddr":6443168016,"@id":"RpcServerUseProtseqIfW"}
 {"/rva":907512,"/size":0,"/vaddr":6443358456,"@id":"__imp_TpSetPoolStackInformation"}
