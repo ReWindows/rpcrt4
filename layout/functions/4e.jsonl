@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":375628,"/size":88,"@id":"?GetAuthenticationLevel@BINDING_HANDLE@@QEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":189228,"/size":98,"@id":"?Ndr64UserMarshallPointeeMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":101456,"/size":1504,"@id":"?NdrpComplexArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832448,"/size":320,"@id":"?NdrpEmbeddedPointerUnmarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":832528,"/size":320,"@id":"?NdrpEmbeddedPointerUnmarshall@@YAPEBEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":215764,"/size":76,"@id":"?Unlock@CSECURITY_CONTEXT@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":390496,"/size":112,"@id":"EpCopyLookupHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":379968,"/size":200,"@id":"I_RpcOpenClientProcess"}
-{"/cfg_edges":[],"/instructions":[],"/rva":686288,"/size":112,"@id":"RpcCertGeneratePrincipalNameW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686304,"/size":112,"@id":"RpcCertGeneratePrincipalNameW"}

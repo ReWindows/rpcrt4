@@ -10,13 +10,13 @@
 {"/rva":781472,"/size":0,"/vaddr":6443232416,"@id":"?NdrFullPointerQueryRefId@@YAHPEAU_FULL_PTR_XLAT_TABLES@@KEPEAPEAXPEAPEAE@Z"}
 {"/rva":726380,"/size":192,"/vaddr":6443177324,"@id":"?RpcpErrorAddRecord@@YAXKJGKKPEAGK@Z"}
 {"/rva":285964,"/size":52,"/vaddr":6442736908,"@id":"?RpcpPurgeEEInfoFromThreadIfNecessary@@YAXPEAVTHREAD@@@Z"}
-{"/rva":707252,"/size":632,"/vaddr":6443158196,"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"}
+{"/rva":707268,"/size":632,"/vaddr":6443158212,"@id":"?SendMoreData@OSF_CCALL@@QEAAJPEAE@Z"}
 {"/rva":730292,"/size":44,"/vaddr":6443181236,"@id":"?SqmPortAllocation@@YAXXZ"}
 {"/rva":292516,"/size":0,"/vaddr":6442743460,"@id":"?TriggerCloseClientPort@LRPC_CASSOCIATION@@AEAAXXZ"}
 {"/procedure_size":52,"/rva":507760,"/size":52,"/vaddr":6442958704,"@id":"NdrGetUserMarshalInfo$filt$0"}
 {"/procedure_size":132,"/rva":471248,"/size":132,"/vaddr":6442922192,"@id":"OSF_BINDING_HANDLE::SetTransportOption"}
 {"/procedure_size":146,"/rva":233008,"/size":146,"/vaddr":6442683952,"@id":"OSF_CCALL::SizeVerificationTrailer"}
-{"/rva":820816,"/size":64,"/vaddr":6443271760,"@id":"RpcSmGetThreadHandle"}
+{"/rva":820896,"/size":64,"/vaddr":6443271840,"@id":"RpcSmGetThreadHandle"}
 {"/procedure_size":49,"/rva":257056,"/size":49,"/vaddr":6442708000,"@id":"RpcpConvertToLongRunning"}
 {"/rva":941800,"/size":0,"/vaddr":6443392744,"@id":"__imp_EqualSid"}
 {"/rva":942880,"/size":0,"/vaddr":6443393824,"@id":"__imp_TpWaitForAlpcCompletion"}

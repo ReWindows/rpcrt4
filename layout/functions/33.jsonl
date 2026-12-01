@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":689088,"/size":208,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689104,"/size":208,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":473544,"/size":132,"@id":"?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":721580,"/size":20,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":751804,"/size":92,"@id":"?HandleCallbackReply@LRPC_SCALL@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":738444,"/size":320,"@id":"?SqmCallMade@@YAXHHHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888720,"/size":100,"@id":"Ndr64ClientZeroOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":78016,"/size":80,"@id":"NdrConformantArrayFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":807280,"/size":304,"@id":"NdrNonConformantStringMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":807360,"/size":304,"@id":"NdrNonConformantStringMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191008,"/size":60,"@id":"__delayLoadHelper2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498992,"/size":32,"@id":"__imp_load_GetIpAddrTable"}
