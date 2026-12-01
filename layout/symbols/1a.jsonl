@@ -1,7 +1,7 @@
 {"/rva":974648,"/size":0,"/vaddr":6443425592,"@id":"??_7NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@6B@"}
 {"/rva":969312,"/size":0,"/vaddr":6443420256,"@id":"??_C@_1EG@IEJHNGKI@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAr?$AAo?$AAb?$AAR?$AAp?$AAc?$AAH?$AAe?$AAa?$AAd?$AAe?$AAr?$AAC?$AAo?$AAr?$AAr?$AAu?$AAp?$AAt?$AAi@"}
 {"/rva":66368,"/size":1792,"/vaddr":6442517312,"@id":"?Dispatch@NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/rva":519760,"/size":16,"/vaddr":6442970704,"@id":"?GetEndpointUnsafe@LRPC_FAST_BINDING_HANDLE@@UEAAPEAGXZ"}
+{"/rva":519728,"/size":16,"/vaddr":6442970672,"@id":"?GetEndpointUnsafe@LRPC_FAST_BINDING_HANDLE@@UEAAPEAGXZ"}
 {"/rva":795232,"/size":116,"/vaddr":6443246176,"@id":"?GetMachineAccountSidWorker@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":840480,"/size":48,"/vaddr":6443291424,"@id":"?GotoNextParam@NDR_PIPE_HELPER32@@UEAA_NXZ"}
 {"/rva":774652,"/size":276,"/vaddr":6443225596,"@id":"?IsRpcProtocolSequenceSupported@@YAJPEBG@Z"}

@@ -3,7 +3,7 @@
 {"/rva":336788,"/size":0,"/vaddr":6442787732,"@id":"?IsRetryErrorCode@LRPC_BASE_RETRY_THUNK@@QEAAHJ@Z"}
 {"/rva":415244,"/size":0,"/vaddr":6442866188,"@id":"?MapProtocol@LOADABLE_TRANSPORT@@QEAAJPEAGPEAPEAVTRANS_INFO@@@Z"}
 {"/rva":465500,"/size":0,"/vaddr":6442916444,"@id":"?Ndr64GenericHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
-{"/rva":850144,"/size":176,"/vaddr":6443301088,"@id":"?NdrConformantVaryingStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":850112,"/size":176,"/vaddr":6443301056,"@id":"?NdrConformantVaryingStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":73296,"/size":0,"/vaddr":6442524240,"@id":"?NdrpConformantStringUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEEE@Z"}
 {"/rva":277516,"/size":32,"/vaddr":6442728460,"@id":"?SleepTime@@YAKK@Z"}
 {"/rva":113860,"/size":0,"/vaddr":6442564804,"@id":"?UnpickleEEInfoFromFault@LRPC_CASSOCIATION@@QEAAPEAUtagExtendedErrorInfo@@PEAU_LRPC_FAULT_MESSAGE@@@Z"}

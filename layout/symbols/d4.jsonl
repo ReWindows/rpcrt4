@@ -12,7 +12,7 @@
 {"/rva":517436,"/size":112,"/vaddr":6442968380,"@id":"?RemoveFromFlow@LRPC_CAUSAL_FLOW@@QEAAXPEAVLRPC_CCALL@@@Z"}
 {"/rva":694956,"/size":84,"/vaddr":6443145900,"@id":"?RpcpGetFileDeviceType@@YAJPEAXPEAK@Z"}
 {"/rva":279328,"/size":48,"/vaddr":6442730272,"@id":"?SetThreadSecurityContext@@YAJPEAVSECURITY_CONTEXT@@@Z"}
-{"/rva":736544,"/size":32,"/vaddr":6443187488,"@id":"?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"}
+{"/rva":736576,"/size":32,"/vaddr":6443187520,"@id":"?SetTransportOption@OSF_SCALL@@UEAAXK_K@Z"}
 {"/rva":433584,"/size":56,"/vaddr":6442884528,"@id":"?TCP_ServerListen@@YAJPEAXPEAGPEAPEAGI0KK@Z"}
 {"/rva":1080640,"/size":0,"/vaddr":6443531584,"@id":"?gBufferCache2@@3PEAVBCache2@@EA"}
 {"/rva":349724,"/size":660,"/vaddr":6442800668,"@id":"BindToEpMapper"}
@@ -21,6 +21,6 @@
 {"/rva":700464,"/size":16,"/vaddr":6443151408,"@id":"I_RpcVerifierCorruptionExpected"}
 {"/procedure_size":125,"/rva":14576,"/size":125,"/vaddr":6442465520,"@id":"OSF_BINDING_HANDLE::RemoveRecursiveCall"}
 {"/rva":500480,"/size":144,"/vaddr":6442951424,"@id":"RpcServerInterfaceGroupCreateW"}
-{"/procedure_size":52,"/rva":859052,"/size":52,"/vaddr":6443309996,"@id":"UnpickleEEInfo$filt$0"}
+{"/procedure_size":52,"/rva":859020,"/size":52,"/vaddr":6443309964,"@id":"UnpickleEEInfo$filt$0"}
 {"/rva":905816,"/size":0,"/vaddr":6443356760,"@id":"__imp_QueryPerformanceCounter"}
 {"/rva":1139272,"/size":0,"/vaddr":6443590216,"@id":"__imp_RemoteWinRTActivation"}

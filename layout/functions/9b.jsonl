@@ -1,8 +1,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":161536,"/size":272,"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":714096,"/size":28,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":418000,"/size":40,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862228,"/size":92,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":519552,"/size":16,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862196,"/size":92,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":519536,"/size":16,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696880,"/size":64,"@id":"I_RpcSessionStrictContextHandle"}
 {"/cfg_edges":[],"/instructions":[],"/rva":484944,"/size":80,"@id":"NdrConformantVaryingArrayFree"}
 {"/cfg_edges":[],"/instructions":[],"/rva":502144,"/size":112,"@id":"NdrpGetTypeFormatString"}

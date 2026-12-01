@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":293536,"/size":384,"@id":"??1OSF_SCONNECTION@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":739620,"/size":588,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366092,"/size":71,"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862132,"/size":96,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":862100,"/size":96,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517696,"/size":36,"@id":"?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482976,"/size":252,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":521536,"/size":70,"@id":"NdrStubCall2$filt$2"}

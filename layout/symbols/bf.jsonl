@@ -9,7 +9,7 @@
 {"/rva":832500,"/size":180,"/vaddr":6443283444,"@id":"?NdrpEmbeddedPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":147024,"/size":0,"/vaddr":6442597968,"@id":"?NegotiateTransferSyntax@LRPC_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":692680,"/size":208,"/vaddr":6443143624,"@id":"?RejectNewConnectionRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
-{"/rva":853280,"/size":16,"/vaddr":6443304224,"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"}
+{"/rva":853248,"/size":16,"/vaddr":6443304192,"@id":"?TransConnectionReallocPacket@@YAJPEAXPEAPEAEII@Z"}
 {"/procedure_size":64,"/rva":836528,"/size":64,"/vaddr":6443287472,"@id":"DefaultAllocate"}
 {"/procedure_size":304,"/rva":59824,"/size":304,"/vaddr":6442510768,"@id":"EvaluateExpr"}
 {"/rva":328864,"/size":48,"/vaddr":6442779808,"@id":"I_RpcAllocate"}

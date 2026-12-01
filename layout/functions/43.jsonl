@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":764464,"/size":64,"@id":"??_ELRPC_CCALL_AVRF@@UEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":768180,"/size":124,"@id":"?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":766624,"/size":188,"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":733720,"/size":200,"@id":"?MaybeQueueThisCall@OSF_SCONNECTION@@QEAAHPEAVOSF_SCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733752,"/size":200,"@id":"?MaybeQueueThisCall@OSF_SCONNECTION@@QEAAHPEAVOSF_SCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":453744,"/size":149,"@id":"?Ndr64FixedArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":790564,"/size":280,"@id":"?PrepareForAuditEvent@@YAHHPEAW4_AuditEventPrepareActions@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":338676,"/size":60,"@id":"?ReinitAsync@LRPC_CLIENT_IO@@QEAAXP6AXPEAV1@@Z@Z"}

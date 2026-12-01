@@ -9,7 +9,7 @@
 {"/rva":1080488,"/size":0,"/vaddr":6443531432,"@id":"?pBaseNameUnicodeString@@3PEAU_UNICODE_STRING@@EA"}
 {"/procedure_size":281,"/rva":493848,"/size":281,"/vaddr":6442944792,"@id":"GetCurrentUserSid"}
 {"/rva":451024,"/size":152,"/vaddr":6442901968,"@id":"I_RpcSendReceive"}
-{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"I_RpcTransDatagramAllocate"}
+{"/rva":519376,"/size":0,"/vaddr":6442970320,"@id":"I_RpcTransDatagramAllocate"}
 {"/rva":818112,"/size":224,"/vaddr":6443269056,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":263488,"/size":288,"/vaddr":6442714432,"@id":"NdrMesTypeAlignSize"}
 {"/procedure_size":148,"/rva":279076,"/size":148,"/vaddr":6442730020,"@id":"UTIL_ReadFile"}

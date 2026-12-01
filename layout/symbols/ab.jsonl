@@ -14,7 +14,7 @@
 {"/procedure_size":31,"/rva":480620,"/size":31,"/vaddr":6442931564,"@id":"LRPC_CALLBACK::FreePeerResponseIfNecessary"}
 {"/procedure_size":130,"/rva":98796,"/size":130,"/vaddr":6442549740,"@id":"LRPC_SASSOCIATION::MessageReceivedWithClosePending"}
 {"/rva":950848,"/size":0,"/vaddr":6443401792,"@id":"Microsoft_Windows_RPC_EventsKeywords"}
-{"/rva":728496,"/size":16,"/vaddr":6443179440,"@id":"RestoreTokenFromTransportIfNecessary"}
+{"/rva":728528,"/size":16,"/vaddr":6443179472,"@id":"RestoreTokenFromTransportIfNecessary"}
 {"/procedure_size":189,"/rva":389656,"/size":189,"/vaddr":6442840600,"@id":"SECURITY_CONTEXT::GetWireIdForSnego"}
 {"/rva":907680,"/size":0,"/vaddr":6443358624,"@id":"__imp_RtlCreateAcl"}
 {"/rva":906424,"/size":0,"/vaddr":6443357368,"@id":"__imp_SetSecurityDescriptorDacl"}

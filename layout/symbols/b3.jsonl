@@ -1,4 +1,4 @@
-{"/rva":861232,"/size":64,"/vaddr":6443312176,"@id":"?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":861200,"/size":64,"/vaddr":6443312144,"@id":"?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":760240,"/size":28,"/vaddr":6443211184,"@id":"?FreeAuthIdentity@@YAXPEAX@Z"}
 {"/rva":415080,"/size":164,"/vaddr":6442866024,"@id":"?LoadableTransportInfo@@YAJPEAGPEAPEAVTRANS_INFO@@@Z"}
 {"/rva":865136,"/size":200,"/vaddr":6443316080,"@id":"?Ndr64XmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}

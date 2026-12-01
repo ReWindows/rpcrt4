@@ -9,10 +9,10 @@
 {"/rva":775364,"/size":100,"/vaddr":6443226308,"@id":"?ProcessConnectionClientReceiveEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":485296,"/size":288,"/vaddr":6442936240,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"}
 {"/rva":750336,"/size":492,"/vaddr":6443201280,"@id":"?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
-{"/rva":851508,"/size":156,"/vaddr":6443302452,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
-{"/rva":728960,"/size":32,"/vaddr":6443179904,"@id":"I_RpcDeleteMutex"}
+{"/rva":851476,"/size":156,"/vaddr":6443302420,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
+{"/rva":728992,"/size":32,"/vaddr":6443179936,"@id":"I_RpcDeleteMutex"}
 {"/rva":506208,"/size":48,"/vaddr":6442957152,"@id":"I_RpcInitImports"}
 {"/rva":406692,"/size":84,"/vaddr":6442857636,"@id":"InitializeEPMapperClient"}
 {"/rva":800160,"/size":112,"/vaddr":6443251104,"@id":"NdrConformantStructFree"}
-{"/rva":860416,"/size":368,"/vaddr":6443311360,"@id":"NdrMesSimpleTypeDecodeAll"}
+{"/rva":860384,"/size":368,"/vaddr":6443311328,"@id":"NdrMesSimpleTypeDecodeAll"}
 {"/rva":905808,"/size":0,"/vaddr":6443356752,"@id":"api-ms-win-core-processthreads-l1-1-2_NULL_THUNK_DATA"}

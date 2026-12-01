@@ -11,7 +11,7 @@
 {"/rva":463696,"/size":64,"/vaddr":6442914640,"@id":"?PrepareSectionForUse@@YAHPEAVLRPC_CACHED_SECTION@@PEAXPEAPEAX@Z"}
 {"/rva":347648,"/size":0,"/vaddr":6442798592,"@id":"?SetAuthInformation@BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
 {"/rva":1080920,"/size":0,"/vaddr":6443531864,"@id":"?g_fServerSideCellHeapInitialized@@3HA"}
-{"/rva":857572,"/size":120,"/vaddr":6443308516,"@id":"DoFirewallUpdate"}
+{"/rva":857540,"/size":120,"/vaddr":6443308484,"@id":"DoFirewallUpdate"}
 {"/rva":332160,"/size":224,"/vaddr":6442783104,"@id":"I_RpcServerInqLocalConnAddress"}
 {"/procedure_size":437,"/rva":111856,"/size":437,"/vaddr":6442562800,"@id":"LRPC_CASSOCIATION::OpenSecurityContextWorker"}
 {"/procedure_size":139,"/rva":160192,"/size":139,"/vaddr":6442611136,"@id":"LRPC_CCALL::IssueNotification"}

@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":485024,"/size":39,"@id":"?DecrementPeriodicGarbageCollectItems@@YAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":779424,"/size":128,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146944,"/size":80,"@id":"?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":854228,"/size":172,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":854196,"/size":172,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":692888,"/size":120,"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":315960,"/size":285,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":333616,"/size":144,"@id":"I_RpcBindingIsClientLocal"}

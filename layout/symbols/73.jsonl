@@ -21,10 +21,10 @@
 {"/procedure_size":227,"/rva":447568,"/size":227,"/vaddr":6442898512,"@id":"NdrComplexArrayComputeConformanceSetup"}
 {"/procedure_size":96,"/rva":522380,"/size":96,"/vaddr":6442973324,"@id":"NdrMesTypeDecode2$fin$1"}
 {"/rva":272736,"/size":992,"/vaddr":6442723680,"@id":"NdrNonEncapsulatedUnionBufferSize"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"QuerySecurityPackageInfoW"}
+{"/rva":519648,"/size":0,"/vaddr":6442970592,"@id":"QuerySecurityPackageInfoW"}
 {"/rva":977736,"/size":0,"/vaddr":6443428680,"@id":"RpcPacketSentEvent"}
 {"/rva":839040,"/size":16,"/vaddr":6443289984,"@id":"RpcSsDisableAllocate"}
-{"/rva":858908,"/size":144,"/vaddr":6443309852,"@id":"UnpickleEEInfo"}
+{"/rva":858876,"/size":144,"/vaddr":6443309820,"@id":"UnpickleEEInfo"}
 {"/rva":905448,"/size":0,"/vaddr":6443356392,"@id":"__imp_InitializeSListHead"}
 {"/procedure_size":128,"/rva":11696,"/size":128,"/vaddr":6442462640,"@id":"`NdrpClientCall2'::`1'::filt$0"}
 {"/rva":906296,"/size":0,"/vaddr":6443357240,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}

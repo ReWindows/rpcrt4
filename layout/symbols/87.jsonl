@@ -6,7 +6,7 @@
 {"/rva":339844,"/size":124,"/vaddr":6442790788,"@id":"?GetListNetworkAddress@RPC_ADDRESS@@QEAAPEAGI@Z"}
 {"/rva":104832,"/size":160,"/vaddr":6442555776,"@id":"?IncreaseNumberOfItemsInCache@LRPC_VIEW_CACHE_BASE@@IEAAXXZ"}
 {"/rva":122448,"/size":128,"/vaddr":6442573392,"@id":"?InquireAuthClient@LRPC_SCALL@@UEAAJPEAPEAXPEAPEAGPEAK22K@Z"}
-{"/rva":849904,"/size":112,"/vaddr":6443300848,"@id":"?InternalAllocate@NONOICF_POINTER_QUEUE_STATE@@AEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/rva":849872,"/size":112,"/vaddr":6443300816,"@id":"?InternalAllocate@NONOICF_POINTER_QUEUE_STATE@@AEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/rva":497248,"/size":160,"/vaddr":6442948192,"@id":"?TCP_QueryClientId@@YAJPEAXPEAVRPC_CLIENT_PROCESS_IDENTIFIER@@@Z"}
 {"/rva":383280,"/size":84,"/vaddr":6442834224,"@id":"?TransClose@OSF_CCONNECTION@@QEAAXXZ"}
 {"/rva":308472,"/size":0,"/vaddr":6442759416,"@id":"?UpdateRpcInterfaceInformation@RPC_INTERFACE@@QEAAJPEAU_RPC_SERVER_INTERFACE@@IIIP6AJPEAX1@Z1PEAVRPCP_INTERFACE_GROUP@@@Z"}

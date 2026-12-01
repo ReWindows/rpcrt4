@@ -10,11 +10,11 @@
 {"/rva":164904,"/size":0,"/vaddr":6442615848,"@id":"?SingleThreadedAddReference@REFERENCED_OBJECT@@QEAAXXZ"}
 {"/rva":449824,"/size":112,"/vaddr":6442900768,"@id":"?StringCopyEscapeCharacters@@YAPEAGPEAG0@Z"}
 {"/rva":1082104,"/size":0,"/vaddr":6443533048,"@id":"?WmiTraceFn@@3P6AKIPEBU_GUID@@_KZZEA"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"AcceptSecurityContext"}
+{"/rva":519648,"/size":0,"/vaddr":6442970592,"@id":"AcceptSecurityContext"}
 {"/procedure_size":278,"/rva":428916,"/size":278,"/vaddr":6442879860,"@id":"LRPC_SCONTEXT::LookupUser"}
 {"/procedure_size":388,"/rva":469132,"/size":388,"/vaddr":6442920076,"@id":"LRPC_VIEW_CACHE::GetView"}
 {"/procedure_size":275,"/rva":73984,"/size":275,"/vaddr":6442524928,"@id":"Ndr64ConformantVaryingArrayComputeConformanceSetup"}
 {"/procedure_size":127,"/rva":293088,"/size":127,"/vaddr":6442744032,"@id":"OSF_SCONNECTION::TransAsyncReceive"}
-{"/rva":728512,"/size":16,"/vaddr":6443179456,"@id":"SwapTokenFromTransportIfNecessary"}
+{"/rva":728544,"/size":16,"/vaddr":6443179488,"@id":"SwapTokenFromTransportIfNecessary"}
 {"/rva":1077264,"/size":0,"/vaddr":6443528208,"@id":"__security_cookie"}
 {"/procedure_size":101,"/rva":825544,"/size":101,"/vaddr":6443276488,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_CONVERT_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}

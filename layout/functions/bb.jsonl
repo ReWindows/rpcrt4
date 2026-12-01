@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":853408,"/size":48,"@id":"?CO_RecvInlineCompletion@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853376,"/size":48,"@id":"?CO_RecvInlineCompletion@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":105692,"/size":191,"@id":"?CaptureModifiedIdEx@@YAJPEAU_LUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":743688,"/size":20,"@id":"?FwEpEndpointFlags@@YAKPEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":785552,"/size":80,"@id":"?FwRtBindToFwMan@@YAJPEAPEAX@Z"}
@@ -8,5 +8,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":495976,"/size":50,"@id":"?Ndr64pFindUnionArm@@YAPEBXPEAU_MIDL_STUB_MESSAGE@@PEBU_NDR64_UNION_ARM_SELECTOR@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823072,"/size":152,"@id":"?NdrUDTSimpleTypeMemsize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":451796,"/size":60,"@id":"?StringCopyWithEscape@@YAXPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":727648,"/size":192,"@id":"?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":727680,"/size":192,"@id":"?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":513872,"/size":32,"@id":"__imp_load_WSAGetOverlappedResult"}

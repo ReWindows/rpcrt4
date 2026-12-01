@@ -11,7 +11,7 @@
 {"/rva":774400,"/size":176,"/vaddr":6443225344,"@id":"?ReplyWithSmallData@LRPC_SCALLBACK@@UEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAU_LRPC_RESPONSE_MESSAGE@@H@Z"}
 {"/rva":413504,"/size":64,"/vaddr":6442864448,"@id":"?Send@WS_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/rva":299968,"/size":0,"/vaddr":6442750912,"@id":"?SetAsyncHandle@OSF_SCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":519680,"/size":0,"/vaddr":6442970624,"@id":"FreeContextBuffer"}
+{"/rva":519648,"/size":0,"/vaddr":6442970592,"@id":"FreeContextBuffer"}
 {"/procedure_size":570,"/rva":142784,"/size":570,"/vaddr":6442593728,"@id":"LRPC_BASE_CCALL::AsyncReceive"}
 {"/procedure_size":422,"/rva":503824,"/size":422,"/vaddr":6442954768,"@id":"NMP_CompleteListenAbort"}
 {"/rva":487328,"/size":80,"/vaddr":6442938272,"@id":"NdrByteCountPointerFree"}

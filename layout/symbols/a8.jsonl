@@ -4,7 +4,7 @@
 {"/rva":484512,"/size":48,"/vaddr":6442935456,"@id":"?ClearThreadSecurityContext@@YAPEAVSECURITY_CONTEXT@@XZ"}
 {"/rva":305984,"/size":0,"/vaddr":6442756928,"@id":"?FreeObject@OSF_SCALL@@UEAAXXZ"}
 {"/rva":1081396,"/size":0,"/vaddr":6443532340,"@id":"?SChannelCallsMade@@3KA"}
-{"/rva":855372,"/size":132,"/vaddr":6443306316,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
+{"/rva":855340,"/size":132,"/vaddr":6443306284,"@id":"?WS_P_SetKeepAliveTimeout@@YAX_KHII@Z"}
 {"/rva":505568,"/size":176,"/vaddr":6442956512,"@id":"I_RpcGetPortAllocationData"}
 {"/rva":745696,"/size":0,"/vaddr":6443196640,"@id":"I_RpcNsBindingSetEntryNameW"}
 {"/procedure_size":174,"/rva":144944,"/size":174,"/vaddr":6442595888,"@id":"LRPC_BINDING_HANDLE::AbortAssociation"}

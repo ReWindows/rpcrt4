@@ -7,7 +7,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":830448,"/size":256,"@id":"?NdrVaryingArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":464656,"/size":111,"@id":"?NdrpInitUserMarshalCB@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEW4_USER_MARSHAL_CB_TYPE@@PEAU_USER_MARSHAL_CB@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":482496,"/size":195,"@id":"?RpcpLookupAccountNameDirect@@YAJPEBGPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853200,"/size":48,"@id":"?RpcpTestThreadHoldsParentLock@@YAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853168,"/size":48,"@id":"?RpcpTestThreadHoldsParentLock@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":142496,"/size":126,"@id":"?SetAsyncHandle@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":430640,"/size":1452,"@id":"?TCPOrHTTP_Open@@YAJPEAVWS_CONNECTION@@PEAGGIIIPEAVTCPResolverHint@@HKHP6AJ11K@Z@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":750224,"/size":112,"@id":"?TrimEEInfoToLength@@YAX_KPEA_K@Z"}

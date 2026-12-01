@@ -2,7 +2,7 @@
 {"/rva":416040,"/size":0,"/vaddr":6442866984,"@id":"??1CStackAnsi@@QEAA@XZ"}
 {"/rva":923480,"/size":0,"/vaddr":6443374424,"@id":"?AnonymousSid@@3U_SID@@B"}
 {"/rva":368248,"/size":0,"/vaddr":6442819192,"@id":"?FreeCCall@OSF_CCALL@@QEAAXJ@Z"}
-{"/rva":519728,"/size":0,"/vaddr":6442970672,"@id":"?GetDefaultEffectiveOnly@LRPC_BINDING_HANDLE@@UEAAHXZ"}
+{"/rva":519664,"/size":0,"/vaddr":6442970608,"@id":"?GetDefaultEffectiveOnly@LRPC_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":143408,"/size":0,"/vaddr":6442594352,"@id":"?GetErrorAndErrorClass@LRPC_BINDING_HANDLE@@UEAA?AVLRPC_ERROR_CLASS@@PEAJPEAVLRPC_BASE_CCALL@@@Z"}
 {"/rva":433144,"/size":0,"/vaddr":6442884088,"@id":"?IP_BuildAddressVector@@YAJPEAPEAUNETWORK_ADDRESS_VECTOR@@KPEAGPEAUWS_ADDRESS@@@Z"}
 {"/rva":38928,"/size":0,"/vaddr":6442489872,"@id":"?Ndr64UnionFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
@@ -10,7 +10,7 @@
 {"/rva":500164,"/size":0,"/vaddr":6442951108,"@id":"?ParseReservedMessage@@YAHPEAXPEAU_PORT_MESSAGE@@PEBU_LRPC_PARSE_RESERVED_MSG_CALLBACK_IF@@@Z"}
 {"/rva":760964,"/size":156,"/vaddr":6443211908,"@id":"?QueueIOCompletion@CALL@@IEAAXW4_RPC_ASYNC_EVENT@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":367320,"/size":0,"/vaddr":6442818264,"@id":"?SetSendBufferSizeIfNecessary@OSF_CCALL@@AEAAXXZ"}
-{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"?ToStringBinding@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":519376,"/size":0,"/vaddr":6442970320,"@id":"?ToStringBinding@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/procedure_size":117,"/rva":425840,"/size":117,"/vaddr":6442876784,"@id":"RPC_THREAD_POOL::CreateTimer"}
 {"/rva":703200,"/size":96,"/vaddr":6443154144,"@id":"RpcBindingReset"}
 {"/rva":515236,"/size":44,"/vaddr":6442966180,"@id":"_DllMainCRTStartupForGS2"}

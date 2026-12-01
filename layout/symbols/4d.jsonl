@@ -1,12 +1,12 @@
-{"/rva":519408,"/size":0,"/vaddr":6442970352,"@id":"?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":519376,"/size":0,"/vaddr":6442970320,"@id":"?AsyncSend@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1081024,"/size":0,"/vaddr":6443531968,"@id":"?AvailableProviders@@3KA"}
-{"/rva":862640,"/size":144,"/vaddr":6443313584,"@id":"?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/rva":862608,"/size":144,"/vaddr":6443313552,"@id":"?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
 {"/rva":321872,"/size":188,"/vaddr":6442772816,"@id":"?InterfaceExported@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAU_UUID_VECTOR@@PEAEH@Z"}
 {"/rva":473392,"/size":0,"/vaddr":6442924336,"@id":"?NdrSystemHandleMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":199664,"/size":48,"/vaddr":6442650608,"@id":"?NdrpSimpleTypeLongMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":22332,"/size":0,"/vaddr":6442473276,"@id":"?ProcessFaultPacket@@YAJPEAUrpcconn_fault@@I@Z"}
 {"/rva":1081904,"/size":0,"/vaddr":6443532848,"@id":"?ReserveStackSize@RPC_THREAD_POOL@@0_KA"}
-{"/rva":860096,"/size":96,"/vaddr":6443311040,"@id":"?ValidateMesSimpleTypeAll@@YAXPEBU_MIDL_STUBLESS_PROXY_INFO@@W4MIDL_ES_CODE@@@Z"}
+{"/rva":860064,"/size":96,"/vaddr":6443311008,"@id":"?ValidateMesSimpleTypeAll@@YAXPEBU_MIDL_STUBLESS_PROXY_INFO@@W4MIDL_ES_CODE@@@Z"}
 {"/rva":1081528,"/size":0,"/vaddr":6443532472,"@id":"?gPartialReceiveAlloc@@3_KC"}
 {"/procedure_size":79,"/rva":118416,"/size":79,"/vaddr":6442569360,"@id":"LRPC_CASSOCIATION::MessageReceived"}
 {"/procedure_size":137,"/rva":187568,"/size":137,"/vaddr":6442638512,"@id":"LRPC_FAST_BINDING_HANDLE::BindingCopy"}
