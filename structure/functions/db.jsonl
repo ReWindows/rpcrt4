@@ -7,3 +7,4 @@
 {"@id":"?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z","symbol_ids":["?ReleaseCacheEntry@SCALL@@UEAAXPEAVSecurityCacheEntry@@@Z"]}
 {"@id":"?ShouldSkipLogging@@YAHK@Z","symbol_ids":["?ShouldSkipLogging@@YAHK@Z"]}
 {"@id":"?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z","symbol_ids":["?TransQueryServerIpAddress@OSF_CCONNECTION@@AEAAXPEAVRPC_CLIENT_IP_ADDRESS@@@Z"]}
+{"@id":"Feature_1159694650__private_IsEnabledDeviceUsage","symbol_ids":["Feature_1159694650__private_IsEnabledDeviceUsage"]}
