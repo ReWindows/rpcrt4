@@ -2,7 +2,7 @@
 {"/rva":936472,"/size":0,"/vaddr":6443387416,"@id":"??_C@_0L@PBIADCOK@MaxRpcSize@"}
 {"/rva":945944,"/size":0,"/vaddr":6443396888,"@id":"??_C@_1CI@DMDKHNIO@?$AAA?$AAl?$AAg?$AAo?$AAr?$AAi?$AAt?$AAh?$AAm?$AAM?$AAi?$AAt?$AAi?$AAg?$AAa@"}
 {"/rva":1044344,"/size":0,"/vaddr":6443495288,"@id":"?AssocDictMutex@@3PEAVMUTEX@@EA"}
-{"/rva":658144,"/size":108,"/vaddr":6443109088,"@id":"?CancelExAPCRoutine@@YAX_K@Z"}
+{"/rva":658160,"/size":108,"/vaddr":6443109104,"@id":"?CancelExAPCRoutine@@YAX_K@Z"}
 {"/rva":163232,"/size":0,"/vaddr":6442614176,"@id":"?Free@BCACHE@@QEAAXPEAX@Z"}
 {"/rva":379792,"/size":32,"/vaddr":6442830736,"@id":"?GetAssociationID@OSF_SCALL@@UEAAKXZ"}
 {"/rva":382288,"/size":0,"/vaddr":6442833232,"@id":"?GetPipeDesc@NDR_PIPE_HELPER32@@UEAAPEAU_NDR_PIPE_DESC@@XZ"}
@@ -10,13 +10,13 @@
 {"/rva":93348,"/size":0,"/vaddr":6442544292,"@id":"?ResolveEndpoint@EP_LOOKUP_DATA@@QEAAJPEAG00IKKPEAVRPC_HTTP_RDR_DATA@@PEAPEAG@Z"}
 {"/rva":44784,"/size":96,"/vaddr":6442495728,"@id":"?TransSecondary@OSF_ADDRESS@@UEAAJPEAEI@Z"}
 {"/rva":961832,"/size":0,"/vaddr":6443412776,"@id":"ActivityTransfer"}
-{"/rva":613504,"/size":144,"/vaddr":6443064448,"@id":"DceErrorInqTextA"}
+{"/rva":613520,"/size":144,"/vaddr":6443064464,"@id":"DceErrorInqTextA"}
 {"/rva":330400,"/size":96,"/vaddr":6442781344,"@id":"IUnknown_QueryInterface_Proxy"}
 {"/rva":272368,"/size":104,"/vaddr":6442723312,"@id":"I_RpcBCacheAllocate"}
-{"/rva":776852,"/size":232,"/vaddr":6443227796,"@id":"McTemplateU0zzjd_EtwEventWriteTransfer"}
+{"/rva":776868,"/size":232,"/vaddr":6443227812,"@id":"McTemplateU0zzjd_EtwEventWriteTransfer"}
 {"/procedure_size":233,"/rva":865348,"/size":233,"/vaddr":6443316292,"@id":"Ndr64ServerInitializeCommon"}
 {"/procedure_size":41,"/rva":59536,"/size":41,"/vaddr":6442510480,"@id":"OSF_CCONNECTION::TransferDefaultSecurityContextToCall"}
-{"/rva":613840,"/size":96,"/vaddr":6443064784,"@id":"RpcMgmtInqComTimeout"}
+{"/rva":613856,"/size":96,"/vaddr":6443064800,"@id":"RpcMgmtInqComTimeout"}
 {"/rva":1098224,"/size":0,"/vaddr":6443549168,"@id":"__imp_AuthzInitializeResourceManager"}
 {"/rva":926968,"/size":0,"/vaddr":6443377912,"@id":"__imp_atol"}
 {"/rva":415499,"/size":18,"/vaddr":6442866443,"@id":"__imp_load_SspiLocalFree"}

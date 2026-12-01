@@ -1,6 +1,6 @@
 {"/rva":882464,"/size":0,"/vaddr":6443333408,"@id":"??_7NMP_ADDRESS@@6B@"}
 {"/rva":959856,"/size":0,"/vaddr":6443410800,"@id":"??_C@_0BB@BAELBLNO@LsaIAllocateHeap@"}
-{"/rva":686928,"/size":40,"/vaddr":6443137872,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
+{"/rva":686944,"/size":40,"/vaddr":6443137888,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
 {"/rva":418160,"/size":112,"/vaddr":6442869104,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1045712,"/size":0,"/vaddr":6443496656,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/procedure_size":204,"/rva":138636,"/size":204,"/vaddr":6442589580,"@id":"CaptureModifiedIdEx"}
