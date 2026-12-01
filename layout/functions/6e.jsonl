@@ -1,11 +1,11 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":187776,"/size":613,"@id":"?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAVLRPC_SYSTEM_HANDLE_DATA@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":852960,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":767372,"/size":132,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":187648,"/size":613,"@id":"?AlpcSend@LRPC_ADDRESS@@QEAAJPEAU_PORT_MESSAGE@@HPEAX1_KPEAVLRPC_SYSTEM_HANDLE_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852912,"/size":96,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767356,"/size":132,"@id":"?HandleAckOrNackCallback@LRPC_SCALL@@QEAAXPEAU_LRPC_SHORT_CTRL_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":57884,"/size":119,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":7720,"/size":32,"@id":"?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":59056,"/size":64,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":759328,"/size":48,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":759312,"/size":48,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":700160,"/size":144,"@id":"I_RpcTransCertMatchPrincipalName"}
 {"/cfg_edges":[],"/instructions":[],"/rva":58672,"/size":276,"@id":"NdrComplexArrayMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":416048,"/size":184,"@id":"ResolveEndpointIfNecessary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":415920,"/size":184,"@id":"ResolveEndpointIfNecessary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":696720,"/size":64,"@id":"RpcMgmtStatsVectorFree"}
