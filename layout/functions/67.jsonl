@@ -1,14 +1,14 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":28016,"/size":668,"@id":"??0RPCP_INTERFACE_GROUP@@QEAA@PEAURPC_INTERFACE_TEMPLATEW@@KPEAURPC_ENDPOINT_TEMPLATEW@@KKP6AXPEAX2K@Z2PEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":361520,"/size":423,"@id":"??_ELRPC_FAST_BINDING_HANDLE@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523424,"/size":12,"@id":"?Allocate@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523296,"/size":16,"@id":"?Allocate@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":491804,"/size":48,"@id":"?AlpcToRpcHandleType@@YA?AW4_system_handle_t@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":286500,"/size":301,"@id":"?AskForReservedMessage@LRPC_CASSOCIATION@@QEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":872928,"/size":80,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":872960,"/size":80,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":34152,"/size":171,"@id":"?CreateAlpc@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@0PEAU_TP_ALPC@@0@Z0PEAPEAVRPC_THREAD_POOL_ALPC@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":708416,"/size":16,"@id":"?I_RpcVerifierCorruptionExpected@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":60960,"/size":14,"@id":"?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353264,"/size":40,"@id":"?IsNamedPipeTransport@DCE_BINDING@@QEAAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":776256,"/size":128,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":776272,"/size":128,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355696,"/size":74,"@id":"?ObjectUuidCompose@DCE_BINDING@@QEAAPEAGPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":117016,"/size":472,"@id":"?TestAndAddNotification@NotificationSubscriptionInformation@@QEAAXW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@PEAVSCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":252916,"/size":184,"@id":"?UnsubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@PEAK@Z"}

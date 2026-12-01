@@ -4,7 +4,7 @@
 {"/rva":504016,"/size":0,"/vaddr":6442954960,"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z"}
 {"/rva":875472,"/size":32,"/vaddr":6443326416,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":888336,"/size":0,"/vaddr":6443339280,"@id":"?Ndr64AsyncServerWorker@@YAXPEAU_RPC_MESSAGE@@K@Z"}
-{"/rva":852000,"/size":32,"/vaddr":6443302944,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
+{"/rva":852048,"/size":32,"/vaddr":6443302992,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
 {"/rva":5576,"/size":56,"/vaddr":6442456520,"@id":"?NdrpFreeAsyncHandleAndMessage@@YAXPEAU_RPC_ASYNC_STATE@@@Z"}
 {"/rva":293512,"/size":0,"/vaddr":6442744456,"@id":"?PostDispatchCleanup@LRPC_SCALL@@AEAAXJH@Z"}
 {"/rva":113472,"/size":160,"/vaddr":6442564416,"@id":"?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
@@ -16,7 +16,7 @@
 {"/rva":980608,"/size":0,"/vaddr":6443431552,"@id":"NDR64_TRANSFER_SYNTAX"}
 {"/procedure_size":44,"/rva":526586,"/size":44,"/vaddr":6442977530,"@id":"NDRCContextBinding$filt$0"}
 {"/procedure_size":501,"/rva":363184,"/size":501,"/vaddr":6442814128,"@id":"Ndr64pPointerLayoutMarshallCallback"}
-{"/procedure_size":322,"/rva":843384,"/size":322,"/vaddr":6443294328,"@id":"NdrpEnableAllocate"}
+{"/procedure_size":322,"/rva":843400,"/size":322,"/vaddr":6443294344,"@id":"NdrpEnableAllocate"}
 {"/procedure_size":61,"/rva":483056,"/size":61,"/vaddr":6442934000,"@id":"NdrpSimpleTypeEnum16Marshall"}
 {"/rva":918200,"/size":0,"/vaddr":6443369144,"@id":"__imp_CompareStringW"}
 {"/rva":919336,"/size":0,"/vaddr":6443370280,"@id":"__imp_EtwEventActivityIdControl"}

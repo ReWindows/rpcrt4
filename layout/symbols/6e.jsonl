@@ -1,5 +1,5 @@
 {"/rva":988144,"/size":0,"/vaddr":6443439088,"@id":"??_C@_0HC@NPLICNLI@RPC?3?5To?5determine?5the?5symbolic?5s@"}
-{"/rva":864544,"/size":96,"/vaddr":6443315488,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
+{"/rva":864576,"/size":96,"/vaddr":6443315520,"@id":"?CompleteConnectionRelocation@NMP_CONNECTION@@UEAAXXZ"}
 {"/rva":198112,"/size":0,"/vaddr":6442649056,"@id":"?Ndr64pValidateComputeConformanceValue@@YAXPEAU_MIDL_STUB_MESSAGE@@_KPEBEH@Z"}
 {"/rva":7648,"/size":36,"/vaddr":6442458592,"@id":"?NdrpRegisterAsyncHandle@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAX@Z"}
 {"/rva":26704,"/size":64,"/vaddr":6442477648,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}

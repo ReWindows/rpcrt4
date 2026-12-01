@@ -9,7 +9,7 @@
 {"/rva":873440,"/size":80,"/vaddr":6443324384,"@id":"?MarshallChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":459152,"/size":0,"/vaddr":6442910096,"@id":"?NdrpRecordCustomUnmarshal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEBEE@Z"}
 {"/rva":323424,"/size":0,"/vaddr":6442774368,"@id":"?PrepareBindingHandle@LRPC_BINDING_HANDLE@@UEAAJPEAVTRANS_INFO@@PEAVDCE_BINDING@@@Z"}
-{"/rva":796000,"/size":36,"/vaddr":6443246944,"@id":"?RpcpClearEEInfo@@YAXXZ"}
+{"/rva":796016,"/size":36,"/vaddr":6443246960,"@id":"?RpcpClearEEInfo@@YAXXZ"}
 {"/procedure_size":97,"/rva":68604,"/size":97,"/vaddr":6442519548,"@id":"CLIENT_AUTH_INFO::CompareSPNAndSID"}
 {"/procedure_size":109,"/rva":179732,"/size":109,"/vaddr":6442630676,"@id":"NMP_ConnectNamedPipe"}
 {"/rva":492304,"/size":128,"/vaddr":6442943248,"@id":"NdrByteCountPointerMarshall"}

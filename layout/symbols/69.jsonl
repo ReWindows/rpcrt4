@@ -6,10 +6,10 @@
 {"/rva":251984,"/size":132,"/vaddr":6442702928,"@id":"?AllocateExtendedErrorInfoRecord@@YAPEAUtagExtendedErrorInfo@@K@Z"}
 {"/rva":1093712,"/size":0,"/vaddr":6443544656,"@id":"?AsyncCallsMade@@3KA"}
 {"/rva":880352,"/size":180,"/vaddr":6443331296,"@id":"?DbgPrintUUID@@YAXPEAU_GUID@@@Z"}
-{"/rva":781648,"/size":68,"/vaddr":6443232592,"@id":"?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":781664,"/size":68,"/vaddr":6443232608,"@id":"?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":496784,"/size":0,"/vaddr":6442947728,"@id":"?I_RpcInitNdrImports@@YAXPEAPEBU_NDR_CALLBACK_ROUTINES_TABLE@@@Z"}
-{"/rva":835584,"/size":80,"/vaddr":6443286528,"@id":"?NdrUDTSimpeTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/rva":856972,"/size":411,"/vaddr":6443307916,"@id":"?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z"}
+{"/rva":835600,"/size":80,"/vaddr":6443286544,"@id":"?NdrUDTSimpeTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":857020,"/size":411,"/vaddr":6443307964,"@id":"?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z"}
 {"/rva":683016,"/size":120,"/vaddr":6443133960,"@id":"?RemoveFromActiveContextHandles@SCALL@@QEAAPEAVServerContextHandle@@PEAV2@@Z"}
 {"/rva":171968,"/size":48,"/vaddr":6442622912,"@id":"?RpcpCloneAndAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":462228,"/size":48,"/vaddr":6442913172,"@id":"?StringCharSearchWithEscape@@YAPEAGPEAGI@Z"}
@@ -19,8 +19,8 @@
 {"/rva":365920,"/size":112,"/vaddr":6442816864,"@id":"NDRCContextMarshall"}
 {"/procedure_size":66,"/rva":204736,"/size":66,"/vaddr":6442655680,"@id":"Ndr64FixedArrayFree"}
 {"/procedure_size":44,"/rva":152616,"/size":44,"/vaddr":6442603560,"@id":"RPC_INTERFACE::EndNullManagerCall"}
-{"/rva":764096,"/size":688,"/vaddr":6443215040,"@id":"RpcMgmtEpEltInqBegin"}
+{"/rva":764112,"/size":688,"/vaddr":6443215056,"@id":"RpcMgmtEpEltInqBegin"}
 {"/procedure_size":180,"/rva":29280,"/size":180,"/vaddr":6442480224,"@id":"RpcpCopyInterfaceTemplate"}
-{"/rva":749104,"/size":312,"/vaddr":6443200048,"@id":"Template_zqzzjq"}
+{"/rva":749120,"/size":312,"/vaddr":6443200064,"@id":"Template_zqzzjq"}
 {"/rva":1151320,"/size":0,"/vaddr":6443602264,"@id":"__imp_connect"}
 {"/rva":516688,"/size":32,"/vaddr":6442967632,"@id":"__imp_load_freeaddrinfo"}

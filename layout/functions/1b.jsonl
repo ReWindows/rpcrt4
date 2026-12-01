@@ -3,6 +3,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":500804,"/size":28,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":524128,"/size":79,"@id":"DispatchToStubInCNoAvrf$filt$0"}
 {"/cfg_edges":[],"/instructions":[],"/rva":911008,"/size":788,"@id":"Ndr64pFreeParams"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810128,"/size":352,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810144,"/size":352,"@id":"NdrConformantVaryingStructBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516400,"/size":32,"@id":"__imp_load_htons"}
 {"/cfg_edges":[],"/instructions":[],"/rva":525364,"/size":85,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}
