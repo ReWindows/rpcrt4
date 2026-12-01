@@ -4,7 +4,7 @@
 {"/rva":712496,"/size":100,"/vaddr":6443163440,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1070128,"/size":0,"/vaddr":6443521072,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/procedure_size":191,"/rva":376416,"/size":191,"/vaddr":6442827360,"@id":"CaptureModifiedIdEx"}
-{"/rva":504400,"/size":0,"/vaddr":6442955344,"@id":"EnumerateSecurityPackagesW"}
+{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"EnumerateSecurityPackagesW"}
 {"/procedure_size":187,"/rva":374120,"/size":187,"/vaddr":6442825064,"@id":"LPC_NORMALIZED_SID::Compare"}
 {"/procedure_size":64,"/rva":486176,"/size":64,"/vaddr":6442937120,"@id":"NMP_ServerAbortListen"}
 {"/procedure_size":110,"/rva":459088,"/size":110,"/vaddr":6442910032,"@id":"OSF_SCALL::AsyncSend"}

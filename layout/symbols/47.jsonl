@@ -1,10 +1,10 @@
-{"/rva":808452,"/size":270,"/vaddr":6443259396,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/rva":808372,"/size":270,"/vaddr":6443259316,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VOICF_POINTER_QUEUE_STATE@@@@VNDR_CONVERT_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
 {"/rva":242656,"/size":0,"/vaddr":6442693600,"@id":"??_EOSF_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":239680,"/size":64,"/vaddr":6442690624,"@id":"?GetBindingHandleTimeout@OSF_CCALL@@AEAAKPEAVOSF_BINDING_HANDLE@@@Z"}
 {"/rva":721568,"/size":184,"/vaddr":6443172512,"@id":"?GetEpAddAddrForEp@RPC_INTERFACE@@QEAAPEAVRPC_ADDRESS@@PEAU_FwEp@@@Z"}
 {"/rva":401248,"/size":48,"/vaddr":6442852192,"@id":"?IsNullUuid@RPC_UUID@@QEAAHXZ"}
 {"/rva":1068892,"/size":0,"/vaddr":6443519836,"@id":"?MachineAccountSidLastError@@3JA"}
-{"/rva":847260,"/size":36,"/vaddr":6443298204,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
+{"/rva":847180,"/size":36,"/vaddr":6443298124,"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"}
 {"/rva":200660,"/size":296,"/vaddr":6442651604,"@id":"?NdrpPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":214116,"/size":164,"/vaddr":6442665060,"@id":"?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z"}
 {"/rva":338784,"/size":64,"/vaddr":6442789728,"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"}
@@ -12,7 +12,7 @@
 {"/rva":1068620,"/size":0,"/vaddr":6443519564,"@id":"?g_fRestrictRemoteClients@@3IA"}
 {"/rva":1068864,"/size":0,"/vaddr":6443519808,"@id":"?hRpcssContext@@3PEAXEA"}
 {"/procedure_size":120,"/rva":376616,"/size":120,"/vaddr":6442827560,"@id":"CaptureThreadToken"}
-{"/rva":504400,"/size":0,"/vaddr":6442955344,"@id":"FreeCredentialsHandle"}
+{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"FreeCredentialsHandle"}
 {"/rva":158128,"/size":64,"/vaddr":6442609072,"@id":"NdrOleAllocate"}
 {"/procedure_size":38,"/rva":358784,"/size":38,"/vaddr":6442809728,"@id":"REFERENCED_OBJECT::SingleThreadedAddReference"}
 {"/rva":684912,"/size":80,"/vaddr":6443135856,"@id":"RpcServerUseProtseqIfW"}
