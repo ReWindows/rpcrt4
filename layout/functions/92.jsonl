@@ -1,9 +1,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":147924,"/size":798,"@id":"?EnforceInterfaceSecurityDescriptor@RPC_INTERFACE@@QEAAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522256,"/size":16,"@id":"?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523056,"/size":16,"@id":"?MapAuthenticationLevel@BINDING_HANDLE@@UEAAKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":16104,"/size":256,"@id":"?SetDebugClientCallInformation@CCALL@@IEAAJPEAPEAUtagDebugClientCallInfo@@PEAHPEAPEAUtagDebugCallTargetInfo@@1PEAU_RPC_MESSAGE@@PEAUtagDebugThreadInfo@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":65476,"/size":68,"@id":"?SetObjectUuid@BINDING_HANDLE@@QEAAXPEAVRPC_UUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":353000,"/size":518,"@id":"?StringBindingCompose@DCE_BINDING@@QEAAPEAGPEAVRPC_UUID@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710592,"/size":32,"@id":"I_RpcTurnOnEEInfoPropagation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840832,"/size":36,"@id":"NdrPartialIgnoreServerInitialize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844240,"/size":32,"@id":"RpcSmSetClientAllocFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":471312,"/size":80,"@id":"UuidCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":353304,"/size":518,"@id":"?StringBindingCompose@DCE_BINDING@@QEAAPEAGPEAVRPC_UUID@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":711072,"/size":32,"@id":"I_RpcTurnOnEEInfoPropagation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":841360,"/size":36,"@id":"NdrPartialIgnoreServerInitialize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844768,"/size":32,"@id":"RpcSmSetClientAllocFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":471712,"/size":80,"@id":"UuidCreate"}
