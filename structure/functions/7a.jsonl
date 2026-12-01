@@ -1,0 +1,9 @@
+{"@id":"?AllocateCellSection@CellSection@@SAPEAV1@PEAJHPEAU_SECURITY_DESCRIPTOR@@PEAVCellHeap@@@Z","symbol_ids":["?AllocateCellSection@CellSection@@SAPEAV1@PEAJHPEAU_SECURITY_DESCRIPTOR@@PEAVCellHeap@@@Z","CellSection::AllocateCellSection"]}
+{"@id":"?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ","symbol_ids":["?FreePeerResponseIfNecessary@LRPC_CALLBACK@@QEAAXXZ"]}
+{"@id":"?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z","symbol_ids":["?HandlePipeAckOrPull@LRPC_SASSOCIATION@@QEAAJPEAPEAU_PORT_MESSAGE@@@Z"]}
+{"@id":"?Ndr64pCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z","symbol_ids":["?Ndr64pCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z","Ndr64pCleanupServerContextHandles"]}
+{"@id":"?NdrSupplementComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrSupplementComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
+{"@id":"?TCP_ServerListenEx@@YAJPEAXPEAGPEAPEAGI0KKH@Z","symbol_ids":["?TCP_ServerListenEx@@YAJPEAXPEAGPEAPEAGI0KKH@Z","TCP_ServerListenEx"]}
+{"@id":"McTemplateU0uuxxx","symbol_ids":["McTemplateU0uuxxx"]}
+{"@id":"McTemplateU0zzzqqq","symbol_ids":["McTemplateU0zzzqqq"]}
+{"@id":"RpcErrorAddRecord","symbol_ids":["RpcErrorAddRecord"]}

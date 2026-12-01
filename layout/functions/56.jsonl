@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":764296,"/size":184,"@id":"?AlpcSetPortFlags@@YAXPEAXK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":313660,"/size":104,"@id":"?DuplicatePrivateString@@YAJPEAUtagEEUString@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":314908,"/size":320,"@id":"?InitializeDefaultSecurityDescriptor@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":68912,"/size":2383,"@id":"?Ndr64ComplexStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":333364,"/size":64,"@id":"?ReplaceToken@@YAHPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804048,"/size":28,"@id":"?RollbackBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":461900,"/size":252,"@id":"?SendBindNak@OSF_SCONNECTION@@QEAAHGK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":477400,"/size":54,"@id":"?VerifyProtocolIsFunctional@TransportProtocol@@AEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738000,"/size":208,"@id":"I_RpcFilterDCOMActivation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":751968,"/size":32,"@id":"RpcErrorResetEnumeration"}
+{"/cfg_edges":[],"/instructions":[],"/rva":479872,"/size":48,"@id":"RpcServerUseProtseqEpExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":164944,"/size":64,"@id":"UuidFromStringW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":489616,"/size":16,"@id":"_guard_dispatch_icall_nop"}

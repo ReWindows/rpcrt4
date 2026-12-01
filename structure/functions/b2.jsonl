@@ -1,0 +1,16 @@
+{"@id":"??1BINDING_HANDLE@@UEAA@XZ","symbol_ids":["??1BINDING_HANDLE@@UEAA@XZ","BINDING_HANDLE::~BINDING_HANDLE"]}
+{"@id":"??1CLIENT_AUTH_INFO@@QEAA@XZ","symbol_ids":["??1CLIENT_AUTH_INFO@@QEAA@XZ","CLIENT_AUTH_INFO::~CLIENT_AUTH_INFO"]}
+{"@id":"?I_RpcOpenClientThread@@YAJPEAXKPEAPEAX@Z","symbol_ids":["?I_RpcOpenClientThread@@YAJPEAXKPEAPEAX@Z","I_RpcOpenClientThread"]}
+{"@id":"?ImpersonateFromCallbackData@LRPC_SCALL@@AEAAJXZ","symbol_ids":["?ImpersonateFromCallbackData@LRPC_SCALL@@AEAAJXZ"]}
+{"@id":"?Ndr64ConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","symbol_ids":["?Ndr64ConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","Ndr64ConformantVaryingArrayComputeConformanceSetup"]}
+{"@id":"?Ndr64EmbeddedXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?Ndr64TopLevelUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64TopLevelUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}
+{"@id":"?OsfCreateRpcAddress@@YAPEAVRPC_ADDRESS@@PEAVTRANS_INFO@@@Z","symbol_ids":["?OsfCreateRpcAddress@@YAPEAVRPC_ADDRESS@@PEAVTRANS_INFO@@@Z","OsfCreateRpcAddress"]}
+{"@id":"?RemoveReference@SSECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?RemoveReference@SSECURITY_CONTEXT@@QEAAXXZ","SSECURITY_CONTEXT::RemoveReference"]}
+{"@id":"?cvt_vax_f_to_ieee_single@@YAXQEAEJ0@Z","symbol_ids":["?cvt_vax_f_to_ieee_single@@YAXQEAEJ0@Z"]}
+{"@id":"I_RpcServerUseProtseqEp2A","symbol_ids":["I_RpcServerUseProtseqEp2A"]}
+{"@id":"I_RpcSetSystemHandle","symbol_ids":["I_RpcSetSystemHandle"]}
+{"@id":"McTemplateU0zd","symbol_ids":["McTemplateU0zd"]}
+{"@id":"NdrDcomAsyncClientCall","symbol_ids":["NdrDcomAsyncClientCall"]}
+{"@id":"VerifyFloorLHSAndRHS","symbol_ids":["VerifyFloorLHSAndRHS"]}
+{"@id":"`EP_LOOKUP_DATA::LookupNextChunk'::`1'::filt$0","symbol_ids":["`EP_LOOKUP_DATA::LookupNextChunk'::`1'::filt$0"]}

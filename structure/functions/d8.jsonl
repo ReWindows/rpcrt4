@@ -1,0 +1,15 @@
+{"@id":"?AlpcSend@LRPC_BASE_CCALL@@QEAAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?AlpcSend@LRPC_BASE_CCALL@@QEAAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","LRPC_BASE_CCALL::AlpcSend"]}
+{"@id":"?CreateIoEx@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@00K_KPEAU_TP_IO@@@Z0HPEAPEAVRPC_THREAD_POOL_IO@@@Z","symbol_ids":["?CreateIoEx@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@00K_KPEAU_TP_IO@@@Z0HPEAPEAVRPC_THREAD_POOL_IO@@@Z","RPC_THREAD_POOL::CreateIoEx"]}
+{"@id":"?FindInterface@RPC_SERVER@@QEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@@Z","symbol_ids":["?FindInterface@RPC_SERVER@@QEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@@Z"]}
+{"@id":"?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ","symbol_ids":["?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ"]}
+{"@id":"?Lookup@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAPEAU_CONTEXT_HANDLE_ELEMENT@@_K@Z","symbol_ids":["?Lookup@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAPEAU_CONTEXT_HANDLE_ELEMENT@@_K@Z"]}
+{"@id":"?Ndr64FixedArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64FixedArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64FixedArrayFree"]}
+{"@id":"?Ndr64TopLevelPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64TopLevelPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","Ndr64TopLevelPointerUnmarshall"]}
+{"@id":"?Ndr64pRangedCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z","symbol_ids":["?Ndr64pRangedCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z","Ndr64pRangedCorrelation"]}
+{"@id":"?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z","symbol_ids":["?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"]}
+{"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z","symbol_ids":["?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"]}
+{"@id":"?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ","symbol_ids":["?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ"]}
+{"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z","symbol_ids":["?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z","?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z","?TransGetBuffer@OSF_SCONNECTION@@QEAAJPEAPEAXI@Z"]}
+{"@id":"NdrFullPointerXlatFree","symbol_ids":["NdrFullPointerXlatFree"]}
+{"@id":"NdrpClientMarshal","symbol_ids":["NdrpClientMarshal"]}
+{"@id":"__imp_load_ConvertStringSidToSidW","symbol_ids":["__imp_load_ConvertStringSidToSidW"]}

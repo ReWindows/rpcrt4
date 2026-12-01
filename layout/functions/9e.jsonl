@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":808452,"/size":236,"@id":"??0?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@QEAA@PEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":784920,"/size":124,"@id":"??0LRPC_C_IN_OUT_PIPE@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":703984,"/size":56,"@id":"??_EOSF_CCALL_AVRF@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":376944,"/size":387,"@id":"?AddSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXEKPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":260256,"/size":107,"@id":"?AddToActiveContextHandles@SCALL@@QEAAJPEAVServerContextHandle@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337520,"/size":100,"@id":"?Insert@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAXPEAVHashedSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392592,"/size":388,"@id":"?NMP_SyncSendRecv@@YAJPEAXIPEAEPEAIPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874992,"/size":16,"@id":"?Ndr64TopLevelXmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363380,"/size":334,"@id":"?Ndr64pFreeOlePointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":838576,"/size":416,"@id":"?NdrConformantStructConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809228,"/size":424,"@id":"?NdrpEmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":205440,"/size":311,"@id":"?ProcessRequestOrResponse@OSF_CCALL@@AEAAJPEAUrpcconn_request@@IHPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":823040,"/size":80,"@id":"NdrCreateServerInterfaceFromStub"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830960,"/size":128,"@id":"NdrSendReceive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490266,"/size":80,"@id":"NdrStubCall2$fin$4"}
+{"/cfg_edges":[],"/instructions":[],"/rva":824736,"/size":84,"@id":"NdrpReleaseTypeFormatString"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482740,"/size":18,"@id":"__imp_load_WSAProviderConfigChange"}

@@ -1,0 +1,13 @@
+{"@id":"??0CSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z","symbol_ids":["??0CSECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"]}
+{"@id":"?CancelExAPCRoutine@@YAX_K@Z","symbol_ids":["?CancelExAPCRoutine@@YAX_K@Z"]}
+{"@id":"?Free@BCACHE@@QEAAXPEAX@Z","symbol_ids":["?Free@BCACHE@@QEAAXPEAX@Z","BCACHE::Free"]}
+{"@id":"?GetPipeDesc@NDR_PIPE_HELPER32@@UEAAPEAU_NDR_PIPE_DESC@@XZ","symbol_ids":["?GetPipeDesc@NDR_PIPE_HELPER32@@UEAAPEAU_NDR_PIPE_DESC@@XZ","?GetPipeDesc@NDR_PIPE_HELPER64@@UEAAPEAU_NDR_PIPE_DESC@@XZ"]}
+{"@id":"?InitializeAsyncLrpc@@YAJXZ","symbol_ids":["?InitializeAsyncLrpc@@YAJXZ"]}
+{"@id":"?ResolveEndpoint@EP_LOOKUP_DATA@@QEAAJPEAG00IKKPEAVRPC_HTTP_RDR_DATA@@PEAPEAG@Z","symbol_ids":["?ResolveEndpoint@EP_LOOKUP_DATA@@QEAAJPEAG00IKKPEAVRPC_HTTP_RDR_DATA@@PEAPEAG@Z","EP_LOOKUP_DATA::ResolveEndpoint"]}
+{"@id":"?TransSecondary@OSF_ADDRESS@@UEAAJPEAEI@Z","symbol_ids":["?TransSecondary@OSF_ADDRESS@@UEAAJPEAEI@Z"]}
+{"@id":"DceErrorInqTextA","symbol_ids":["DceErrorInqTextA"]}
+{"@id":"IUnknown_QueryInterface_Proxy","symbol_ids":["IUnknown_QueryInterface_Proxy"]}
+{"@id":"I_RpcBCacheAllocate","symbol_ids":["I_RpcBCacheAllocate"]}
+{"@id":"RpcMgmtInqComTimeout","symbol_ids":["RpcMgmtInqComTimeout"]}
+{"@id":"__imp_load_SspiLocalFree","symbol_ids":["__imp_load_SspiLocalFree"]}
+{"@id":"__imp_load_setsockopt","symbol_ids":["__imp_load_setsockopt"]}

@@ -1,0 +1,17 @@
+{"@id":"??0RPC_HTTP_RDR_DATA@@QEAA@PEBV0@PEAJ@Z","symbol_ids":["??0RPC_HTTP_RDR_DATA@@QEAA@PEBV0@PEAJ@Z"]}
+{"@id":"?FreeAllBindings@OSF_CASSOCIATION@@QEAAXXZ","symbol_ids":["?FreeAllBindings@OSF_CASSOCIATION@@QEAAXXZ","OSF_CASSOCIATION::FreeAllBindings"]}
+{"@id":"?FreeAlpcSectionAndView@LRPC_BASE_CCALL@@IEAAXH@Z","symbol_ids":["?FreeAlpcSectionAndView@LRPC_BASE_CCALL@@IEAAXH@Z"]}
+{"@id":"?GetBucketIndex@LRPC_VIEW_CACHE_BASE@@QEAAK_K@Z","symbol_ids":["?GetBucketIndex@LRPC_VIEW_CACHE_BASE@@QEAAK_K@Z"]}
+{"@id":"?InitializeInPipeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z","symbol_ids":["?InitializeInPipeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"]}
+{"@id":"?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z","symbol_ids":["?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z"]}
+{"@id":"?Ndr64EmbeddedUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?Ndr64SimpleStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64SimpleStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64SimpleStructBufferSize"]}
+{"@id":"?Ndr64TopLevelUserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64TopLevelUserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
+{"@id":"?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"]}
+{"@id":"?RevertDeactivateAddress@OSF_ADDRESS@@UEAAXXZ","symbol_ids":["?RevertDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"]}
+{"@id":"?SendCausalFlowListForCleanup@LRPC_CASSOCIATION@@QEAAXPEAU_LIST_ENTRY@@@Z","symbol_ids":["?SendCausalFlowListForCleanup@LRPC_CASSOCIATION@@QEAAXPEAU_LIST_ENTRY@@@Z","LRPC_CASSOCIATION::SendCausalFlowListForCleanup"]}
+{"@id":"?ServerStartingToListen@OSF_ADDRESS@@UEAAJII@Z","symbol_ids":["?ServerStartingToListen@OSF_ADDRESS@@UEAAJII@Z"]}
+{"@id":"NdrClientGetSupportedSyntaxes","symbol_ids":["NdrClientGetSupportedSyntaxes"]}
+{"@id":"NdrPointerMarshall","symbol_ids":["NdrPointerMarshall"]}
+{"@id":"RpcAsyncAbortCall$filt$0","symbol_ids":["RpcAsyncAbortCall$filt$0"]}
+{"@id":"RpcNetworkIsProtseqValidA","symbol_ids":["RpcNetworkIsProtseqValidA"]}
