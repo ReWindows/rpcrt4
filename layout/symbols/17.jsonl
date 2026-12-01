@@ -1,12 +1,12 @@
-{"/rva":590948,"/size":76,"/vaddr":6443041892,"@id":"??1LRPC_S_OUT_PIPE@@QEAA@XZ"}
+{"/rva":590932,"/size":76,"/vaddr":6443041876,"@id":"??1LRPC_S_OUT_PIPE@@QEAA@XZ"}
 {"/rva":111656,"/size":0,"/vaddr":6442562600,"@id":"?BeginActivity@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/rva":122544,"/size":56,"/vaddr":6442573488,"@id":"?Clear@RPC_SRWLOCK@@QEAAXW4LockMode@1@@Z"}
-{"/rva":376992,"/size":16,"/vaddr":6442827936,"@id":"?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":597500,"/size":268,"/vaddr":6443048444,"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z"}
+{"/rva":376960,"/size":16,"/vaddr":6442827904,"@id":"?HandleCallbackSequence@LRPC_BASE_CCALL@@MEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":597484,"/size":268,"/vaddr":6443048428,"@id":"?HandleCancelMessage@LRPC_SASSOCIATION@@QEAAXK@Z"}
 {"/rva":42644,"/size":0,"/vaddr":6442493588,"@id":"?Ndr64UserMarshallBufferSizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":805748,"/size":128,"/vaddr":6443256692,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
-{"/rva":675492,"/size":144,"/vaddr":6443126436,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
-{"/rva":324672,"/size":0,"/vaddr":6442775616,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
+{"/rva":805732,"/size":128,"/vaddr":6443256676,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
+{"/rva":675476,"/size":144,"/vaddr":6443126420,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
+{"/rva":324640,"/size":0,"/vaddr":6442775584,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
 {"/procedure_size":97,"/rva":72064,"/size":97,"/vaddr":6442523008,"@id":"LRPC_CCALL::NotifyPreStateChange"}
 {"/rva":1049408,"/size":0,"/vaddr":6443500352,"@id":"Microsoft_Windows_RPCEnableBits"}
 {"/rva":29792,"/size":84,"/vaddr":6442480736,"@id":"NdrNonEncapsulatedUnionFree"}
@@ -15,4 +15,4 @@
 {"/rva":930424,"/size":0,"/vaddr":6443381368,"@id":"__imp_NtWaitForAlertByThreadId"}
 {"/rva":929048,"/size":0,"/vaddr":6443379992,"@id":"__imp_VirtualProtect"}
 {"/procedure_size":36,"/rva":873334,"/size":36,"/vaddr":6443324278,"@id":"`Ndr64StubWorker'::`1'::filt$1"}
-{"/procedure_size":39,"/rva":418176,"/size":39,"/vaddr":6442869120,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}
+{"/procedure_size":39,"/rva":418240,"/size":39,"/vaddr":6442869184,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}
