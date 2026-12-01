@@ -8,6 +8,7 @@
 {"@id":"?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","symbol_ids":["?ReferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ","SECURITY_CREDENTIALS::ReferenceCredentials"]}
 {"@id":"?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z","symbol_ids":["?RegisterTypeManager@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@PEAX@Z","RPC_INTERFACE::RegisterTypeManager"]}
 {"@id":"?RpcpAsyncSetRuntimeInfo@@YAXPEAU_RPC_ASYNC_STATE@@PEAX@Z","symbol_ids":["?RpcpAsyncSetRuntimeInfo@@YAXPEAU_RPC_ASYNC_STATE@@PEAX@Z"]}
+{"@id":"?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RpcBufferAuditing@@@details@wil@@QEAA_NXZ","symbol_ids":["?__private_IsEnabled@?$FeatureImpl@U__WilFeatureTraits_Feature_Servicing_RpcBufferAuditing@@@details@wil@@QEAA_NXZ"]}
 {"@id":"NdrUserMarshalBufferSize","symbol_ids":["NdrUserMarshalBufferSize"]}
 {"@id":"RpcGetAuthorizationContextForClient","symbol_ids":["RpcGetAuthorizationContextForClient"]}
 {"@id":"RpcSsContextLockShared","symbol_ids":["RpcSsContextLockShared"]}

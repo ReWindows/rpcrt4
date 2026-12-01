@@ -1,4 +1,3 @@
-{"@id":"??3@YAXPEAX@Z","symbol_ids":["??3@YAXPEAX@Z","MIDL_user_free","NdrRpcSsDefaultFree"]}
 {"@id":"??_ELRPC_FAST_CCALL@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_FAST_CCALL@@UEAAPEAXI@Z","??_GLRPC_FAST_CCALL@@UEAAPEAXI@Z"]}
 {"@id":"?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z","symbol_ids":["?AbortAsyncCall@OSF_SCALL@@UEAAJK@Z"]}
 {"@id":"?AlpcSendReply@@YAJPEAXPEAU_PORT_MESSAGE@@H00_K@Z","symbol_ids":["?AlpcSendReply@@YAJPEAXPEAU_PORT_MESSAGE@@H00_K@Z"]}
