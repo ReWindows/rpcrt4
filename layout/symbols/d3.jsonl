@@ -10,6 +10,7 @@
 {"/rva":477992,"/size":1824,"/vaddr":6442928936,"@id":"?NdrStubCall2Stack@@YAJPEAX0PEAU_RPC_MESSAGE@@PEAK@Z"}
 {"/rva":305248,"/size":0,"/vaddr":6442756192,"@id":"?NdrpCheckMaybeNULLSizeisPointer@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":1091544,"/size":0,"/vaddr":6443542488,"@id":"?g_AuditCacheEnabled@@3HA"}
+{"/rva":1094144,"/size":0,"/vaddr":6443545088,"@id":"Feature_1910196541__private_reporting"}
 {"/rva":681696,"/size":144,"/vaddr":6443132640,"@id":"I_RpcCertProcessAndProvision"}
 {"/rva":90316,"/size":84,"/vaddr":6442541260,"@id":"InternalVerifyStackAvailable"}
 {"/procedure_size":77,"/rva":373988,"/size":77,"/vaddr":6442824932,"@id":"LRPC_BASE_CCALL::SetAssociation"}

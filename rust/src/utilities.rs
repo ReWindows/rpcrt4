@@ -11535,8 +11535,8 @@ pub unsafe fn NdrpCleanupClientOrphaning(p0: *mut ::core::ffi::c_void, p1: *mut 
     f(p0, p1, p2)
 }
 
-/// CFunc | PDB Internal | ABI __cdecl | ?Feature_MSRC71389_RpcEncapsulatedUnionCorrFlags__private_IsEnabled@@YAHXZ
-pub unsafe fn Feature_MSRC71389_RpcEncapsulatedUnionCorrFlags__private_IsEnabled() -> i32 {
+/// CFunc | PDB Internal | ABI __cdecl | ?Feature_1910196541__private_IsEnabled@@YAHXZ
+pub unsafe fn Feature_1910196541__private_IsEnabled() -> i32 {
     let address = crate::resolve(0x73988);
     assert!(!address.is_null(), "target module is unavailable, mismatched, or RVA is out of bounds");
     let f: unsafe extern "C" fn() -> i32 = ::core::mem::transmute(address);

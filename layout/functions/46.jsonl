@@ -1,5 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":435040,"/size":16,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":109136,"/size":90,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":473480,"/size":104,"@id":"?Feature_1910196541__private_IsEnabled@@YAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":665392,"/size":1136,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":792212,"/size":1132,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":408160,"/size":76,"@id":"?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}

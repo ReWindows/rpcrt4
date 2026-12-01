@@ -13,6 +13,7 @@
 {"/rva":1093324,"/size":0,"/vaddr":6443544268,"@id":"?g_fRestrictRemoteClients@@3IA"}
 {"/rva":1093824,"/size":0,"/vaddr":6443544768,"@id":"?hRpcssContext@@3PEAXEA"}
 {"/procedure_size":120,"/rva":365112,"/size":120,"/vaddr":6442816056,"@id":"CaptureThreadToken"}
+{"/rva":1094152,"/size":0,"/vaddr":6443545096,"@id":"Feature_1910196541__private_featureState"}
 {"/rva":436064,"/size":0,"/vaddr":6442887008,"@id":"FreeCredentialsHandle"}
 {"/procedure_size":832,"/rva":290464,"/size":832,"/vaddr":6442741408,"@id":"Ndr64ConformantArrayBufferSize"}
 {"/rva":350368,"/size":80,"/vaddr":6442801312,"@id":"NdrOleAllocate"}
