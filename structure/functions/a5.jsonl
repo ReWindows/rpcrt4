@@ -13,3 +13,4 @@
 {"@id":"Ndr64pSizing","symbol_ids":["Ndr64pSizing"]}
 {"@id":"NdrpClientCall3","symbol_ids":["NdrpClientCall3"]}
 {"@id":"NdrpServerInit","symbol_ids":["NdrpServerInit"]}
+{"@id":"`NdrStubCall2Heap'::`1'::filt$2","symbol_ids":["`NdrStubCall2Heap'::`1'::filt$2"]}

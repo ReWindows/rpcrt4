@@ -2,6 +2,7 @@
 {"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z","symbol_ids":["?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"]}
 {"@id":"?AllocateCall@LRPC_FAST_BINDING_HANDLE@@QEAAJHKPEAU_RPC_CLIENT_INTERFACE@@PEAPEAVLRPC_FAST_BIND_CCALL@@@Z","symbol_ids":["?AllocateCall@LRPC_FAST_BINDING_HANDLE@@QEAAJHKPEAU_RPC_CLIENT_INTERFACE@@PEAPEAVLRPC_FAST_BIND_CCALL@@@Z","LRPC_FAST_BINDING_HANDLE::AllocateCall"]}
 {"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ","symbol_ids":["?CompleteListen@OSF_ADDRESS@@UEAAJXZ","OSF_ADDRESS::CompleteListen"]}
+{"@id":"?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z","symbol_ids":["?EvaluateCurrentState@@YAHPEBUreg_FeatureDescriptor@@@Z"]}
 {"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ","symbol_ids":["?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"]}
 {"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ","symbol_ids":["?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"]}
 {"@id":"?Ndr64SimpleStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64SimpleStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","Ndr64SimpleStructUnmarshall"]}
