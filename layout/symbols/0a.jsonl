@@ -1,17 +1,17 @@
 {"/rva":985952,"/size":0,"/vaddr":6443436896,"@id":"??_C@_1O@PHBPFLKB@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_?$AA?$AA@"}
-{"/rva":773952,"/size":0,"/vaddr":6443224896,"@id":"??_ELRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
+{"/rva":774032,"/size":0,"/vaddr":6443224976,"@id":"??_ELRPC_S_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
 {"/rva":63808,"/size":16,"/vaddr":6442514752,"@id":"?GetTransportSecurityDescriptor@OSF_SCALL@@UEAAPEAXXZ"}
-{"/rva":803212,"/size":188,"/vaddr":6443254156,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
-{"/rva":436304,"/size":32,"/vaddr":6442887248,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":803292,"/size":188,"/vaddr":6443254236,"@id":"?ImpersonateClient@SECURITY_CONTEXT@@QEAAJXZ"}
+{"/rva":436384,"/size":32,"/vaddr":6442887328,"@id":"?Ndr64ContextHandleSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":311460,"/size":0,"/vaddr":6442762404,"@id":"?NdrpReadPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
 {"/rva":1105504,"/size":0,"/vaddr":6443556448,"@id":"?pNdrOleExtensionsTable@@3PEBU_NDROLE_EXTENSION_ROUTINES_TABLE@@EB"}
 {"/rva":309408,"/size":176,"/vaddr":6442760352,"@id":"I_RpcAsyncAbortCall"}
 {"/rva":326208,"/size":16,"/vaddr":6442777152,"@id":"I_RpcLogEvent"}
 {"/procedure_size":489,"/rva":119840,"/size":489,"/vaddr":6442570784,"@id":"LRPC_BINDING_HANDLE::PrepareBindingHandle"}
 {"/procedure_size":319,"/rva":121456,"/size":319,"/vaddr":6442572400,"@id":"LRPC_CCALL::`scalar deleting destructor'"}
-{"/procedure_size":254,"/rva":390672,"/size":254,"/vaddr":6442841616,"@id":"Ndr64ConformantArrayMemorySize"}
+{"/procedure_size":254,"/rva":390752,"/size":254,"/vaddr":6442841696,"@id":"Ndr64ConformantArrayMemorySize"}
 {"/procedure_size":1656,"/rva":302976,"/size":1656,"/vaddr":6442753920,"@id":"Ndr64SimpleStructMarshall"}
-{"/procedure_size":471,"/rva":398780,"/size":471,"/vaddr":6442849724,"@id":"NdrSaveContextHandle"}
-{"/procedure_size":211,"/rva":444384,"/size":211,"/vaddr":6442895328,"@id":"OSF_SCONNECTION::TransAsyncSend"}
+{"/procedure_size":471,"/rva":398860,"/size":471,"/vaddr":6442849804,"@id":"NdrSaveContextHandle"}
+{"/procedure_size":211,"/rva":444464,"/size":211,"/vaddr":6442895408,"@id":"OSF_SCONNECTION::TransAsyncSend"}
 {"/rva":187072,"/size":112,"/vaddr":6442638016,"@id":"RpcServerTestCancel"}
 {"/rva":975904,"/size":0,"/vaddr":6443426848,"@id":"__imp_NtCreateWnfStateName"}
