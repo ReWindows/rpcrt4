@@ -1,12 +1,12 @@
 {"/rva":898336,"/size":0,"/vaddr":6443349280,"@id":"??_7NMP_ADDRESS@@6B@"}
 {"/rva":972912,"/size":0,"/vaddr":6443423856,"@id":"??_C@_0BB@BAELBLNO@LsaIAllocateHeap@"}
-{"/rva":735680,"/size":40,"/vaddr":6443186624,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
+{"/rva":735664,"/size":40,"/vaddr":6443186608,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
 {"/rva":1074176,"/size":0,"/vaddr":6443525120,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
 {"/procedure_size":155,"/rva":18684,"/size":155,"/vaddr":6442469628,"@id":"BCache2Stats::UpdateStatsIfNecessary"}
-{"/procedure_size":283,"/rva":209156,"/size":283,"/vaddr":6442660100,"@id":"CaptureModifiedIdEx"}
-{"/rva":440752,"/size":0,"/vaddr":6442891696,"@id":"EnumerateSecurityPackagesW"}
-{"/procedure_size":64,"/rva":476608,"/size":64,"/vaddr":6442927552,"@id":"NMP_ServerAbortListen"}
-{"/procedure_size":110,"/rva":463280,"/size":110,"/vaddr":6442914224,"@id":"OSF_SCALL::AsyncSend"}
+{"/procedure_size":283,"/rva":209764,"/size":283,"/vaddr":6442660708,"@id":"CaptureModifiedIdEx"}
+{"/rva":442944,"/size":0,"/vaddr":6442893888,"@id":"EnumerateSecurityPackagesW"}
+{"/procedure_size":64,"/rva":478800,"/size":64,"/vaddr":6442929744,"@id":"NMP_ServerAbortListen"}
+{"/procedure_size":110,"/rva":465472,"/size":110,"/vaddr":6442916416,"@id":"OSF_SCALL::AsyncSend"}
 {"/rva":975408,"/size":0,"/vaddr":6443426352,"@id":"__ResolveDelayLoadedAPIFlags"}
 {"/rva":945624,"/size":0,"/vaddr":6443396568,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":1127040,"/size":0,"/vaddr":6443577984,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLA"}
