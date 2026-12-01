@@ -13,5 +13,4 @@
 {"@id":"?RestartIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ","symbol_ids":["?RestartIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"]}
 {"@id":"?SendNextFragment@OSF_SCALL@@QEAAJXZ","symbol_ids":["?SendNextFragment@OSF_SCALL@@QEAAJXZ","OSF_SCALL::SendNextFragment"]}
 {"@id":"McTemplateU0d_EtwEventWriteTransfer","symbol_ids":["McTemplateU0d_EtwEventWriteTransfer"]}
-{"@id":"NdrStubCall2$filt$1","symbol_ids":["NdrStubCall2$filt$1"]}
 {"@id":"RpcEpRegisterA","symbol_ids":["RpcEpRegisterA"]}

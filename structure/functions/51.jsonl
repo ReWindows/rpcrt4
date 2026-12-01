@@ -11,6 +11,7 @@
 {"@id":"?RpcpErrorAddRecord@@YAXKJGK_K0@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGK_K0@Z"]}
 {"@id":"?SetTransportOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z","symbol_ids":["?SetTransportOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"]}
 {"@id":"?WS_SyncSend@@YAJPEAXIPEAEHHK@Z","symbol_ids":["?WS_SyncSend@@YAJPEAXIPEAEHHK@Z","WS_SyncSend"]}
+{"@id":"I_RpcBCacheFree","symbol_ids":["I_RpcBCacheFree"]}
 {"@id":"I_RpcTransGetThreadEventThreadOptional","symbol_ids":["I_RpcTransGetThreadEventThreadOptional"]}
 {"@id":"McTemplateU0jjqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jjqq_EtwEventWriteTransfer"]}
 {"@id":"UuidFromStringA","symbol_ids":["UuidFromStringA"]}
