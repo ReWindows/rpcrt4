@@ -1,6 +1,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":384116,"/size":220,"@id":"??0EP_LOOKUP_DATA@@QEAA@P6AXPEAVEP_LOOKUP@@@ZPEAXPEAUCLIENT_AUTH_INFO@@HPEAU_GUID@@PEAG5PEAU_RPC_CLIENT_INTERFACE@@PEAVMUTEX@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":309708,"/size":957,"@id":"??0LRPC_FAST_BINDING_HANDLE@@QEAA@PEAU_RPC_BINDING_HANDLE_TEMPLATE_V1_W@@PEAU_RPC_BINDING_HANDLE_SECURITY_V1_W@@PEAU_RPC_BINDING_HANDLE_OPTIONS_V1@@PEAJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":743936,"/size":96,"@id":"?AllocateSentPipeChunkInfo@LRPC_SERVER_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":743920,"/size":96,"@id":"?AllocateSentPipeChunkInfo@LRPC_SERVER_PIPE_SENDER@@EEAAPEAVLRPC_SENT_PIPE_BUFFER_INFO@@_KKPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177152,"/size":27,"@id":"?AsyncCliCallStateTransition@@YAHPEAU_RPC_ASYNC_STATE@@W4_CLI_ASYNC_CALL_STATE@@1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":377488,"/size":88,"@id":"?Bind@LRPC_BIND_CCALL@@UEAAJHKHPEAVLRPC_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":326816,"/size":16,"@id":"?CommitBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}

@@ -8,6 +8,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":176320,"/size":144,"@id":"I_RpcServerInqRemoteConnAddress"}
 {"/cfg_edges":[],"/instructions":[],"/rva":92112,"/size":1440,"@id":"NdrComplexArrayMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":148400,"/size":80,"@id":"NdrConformantArrayMemorySize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":820384,"/size":16,"@id":"NdrRpcSsDefaultAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820448,"/size":16,"@id":"NdrRpcSsDefaultAllocate"}
 {"/cfg_edges":[],"/instructions":[],"/rva":682720,"/size":80,"@id":"RpcServerInqIf"}
-{"/cfg_edges":[],"/instructions":[],"/rva":735840,"/size":80,"@id":"rpc_mgmt_inq_if_ids"}
+{"/cfg_edges":[],"/instructions":[],"/rva":735824,"/size":80,"@id":"rpc_mgmt_inq_if_ids"}
