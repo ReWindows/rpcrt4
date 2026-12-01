@@ -6,9 +6,9 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":783332,"/size":100,"@id":"?ProcessConnectionClientReceiveEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":177784,"/size":280,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAG0KK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":758304,"/size":492,"@id":"?TrimEEInfoToLengthByRemovingRecords@@YAJPEAUtagExtendedErrorInfo@@_KPEAHPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":862052,"/size":156,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":737008,"/size":32,"@id":"I_RpcDeleteMutex"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861972,"/size":156,"@id":"?cvt_ibm_f_to_ieee_single@@YAXPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737040,"/size":32,"@id":"I_RpcDeleteMutex"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176420,"/size":84,"@id":"InitializeEPMapperClient"}
 {"/cfg_edges":[],"/instructions":[],"/rva":214696,"/size":1747,"@id":"Ndr64pPointerLayoutUnmarshallCallback"}
 {"/cfg_edges":[],"/instructions":[],"/rva":806656,"/size":112,"@id":"NdrConformantStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":870944,"/size":368,"@id":"NdrMesSimpleTypeDecodeAll"}
+{"/cfg_edges":[],"/instructions":[],"/rva":870864,"/size":368,"@id":"NdrMesSimpleTypeDecodeAll"}

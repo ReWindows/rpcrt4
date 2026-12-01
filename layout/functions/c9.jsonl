@@ -1,6 +1,6 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":827348,"/size":316,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842996,"/size":108,"@id":"?GetAllocContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":523344,"/size":16,"@id":"?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":827268,"/size":316,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842916,"/size":108,"@id":"?GetAllocContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":523360,"/size":16,"@id":"?GetEndpoint@LRPC_BINDING_HANDLE@@UEAAPEAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":802720,"/size":44,"@id":"?IsClientIoInList@CLIENT_IO_PROVIDER@@IEAAHPEAVLRPC_CLIENT_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":492800,"/size":88,"@id":"?LrpcCreateRpcAddress@@YAPEAVRPC_ADDRESS@@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":725928,"/size":712,"@id":"?ProcessResponse@OSF_CCALL@@AEAAJPEAUrpcconn_response@@PEAU_RPC_MESSAGE@@PEAH@Z"}
@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":29280,"/size":180,"@id":"?RpcpCopyInterfaceTemplate@@YAJPEAURPC_INTERFACE_TEMPLATEW@@PEBU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":796052,"/size":208,"@id":"?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":710688,"/size":160,"@id":"I_RpcBindingInqSecurityContextKeyInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":810672,"/size":144,"@id":"NdrEncapsulatedUnionBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":810592,"/size":144,"@id":"NdrEncapsulatedUnionBufferSize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":806928,"/size":128,"@id":"NdrEncapsulatedUnionFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":844832,"/size":32,"@id":"RpcSmSwapClientAllocFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":814353,"/size":51,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":844752,"/size":32,"@id":"RpcSmSwapClientAllocFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814273,"/size":51,"@id":"`NdrpXmitOrRepAsPtrUnmarshall'::`1'::fin$1"}

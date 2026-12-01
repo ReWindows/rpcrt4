@@ -4,8 +4,8 @@
 {"/rva":491380,"/size":136,"/vaddr":6442942324,"@id":"??_GSSECURITY_CONTEXT@@IEAAPEAXI@Z"}
 {"/rva":255064,"/size":36,"/vaddr":6442706008,"@id":"?Delete@SIMPLE_DICT@@QEAAPEAXI@Z"}
 {"/rva":84256,"/size":16,"/vaddr":6442535200,"@id":"?GetBindingHandle@OSF_CCALL@@UEAAPEAXXZ"}
-{"/rva":523232,"/size":0,"/vaddr":6442974176,"@id":"?GetBuffer@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/rva":523184,"/size":4,"/vaddr":6442974128,"@id":"?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ"}
+{"/rva":523056,"/size":0,"/vaddr":6442974000,"@id":"?GetBuffer@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":523200,"/size":4,"/vaddr":6442974144,"@id":"?GetPresentationContext@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/rva":704048,"/size":0,"/vaddr":6443154992,"@id":"?I_RpcServerTurnOnOffKeepalives@@YAJPEAXHKK@Z"}
 {"/rva":293632,"/size":0,"/vaddr":6442744576,"@id":"?InquireCallAttributes@LRPC_SCALL@@UEAAJPEAX@Z"}
 {"/rva":768404,"/size":184,"/vaddr":6443219348,"@id":"?IsEqual@RPC_HTTP_RDR_DATA@@QEAAHPEBV1@@Z"}

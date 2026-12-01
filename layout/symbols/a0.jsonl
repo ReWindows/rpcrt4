@@ -1,8 +1,8 @@
 {"/rva":133792,"/size":0,"/vaddr":6442584736,"@id":"??1OSF_SCONNECTION@@UEAA@XZ"}
 {"/rva":747668,"/size":588,"/vaddr":6443198612,"@id":"?IsThisProcessAnException@@YAJPEAUHKEY__@@PEAH@Z"}
 {"/rva":102748,"/size":0,"/vaddr":6442553692,"@id":"?LockAssocGroupId@OSF_CASSOCIATION@@QEAAXW4AssocGroupIdLockMode@@@Z"}
-{"/rva":872660,"/size":108,"/vaddr":6443323604,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
-{"/rva":520424,"/size":36,"/vaddr":6442971368,"@id":"?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z"}
+{"/rva":872580,"/size":108,"/vaddr":6443323524,"@id":"?Ndr64XmitOrRepAsMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX_N@Z"}
+{"/rva":520392,"/size":36,"/vaddr":6442971336,"@id":"?NdrUnmarshallExceptionFlag@@YAHPEAU_EXCEPTION_POINTERS@@@Z"}
 {"/rva":490256,"/size":252,"/vaddr":6442941200,"@id":"?NdrpRangeMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":990376,"/size":0,"/vaddr":6443441320,"@id":"?__MIDLFormatString@@3U_MIDL_FORMAT_STRING@@B"}
 {"/rva":1094400,"/size":0,"/vaddr":6443545344,"@id":"?fLoggedLegacyEventsError@@3PAHA"}
@@ -10,7 +10,7 @@
 {"/procedure_size":248,"/rva":474160,"/size":248,"/vaddr":6442925104,"@id":"NdrpUserMarshalMarshall"}
 {"/procedure_size":798,"/rva":147924,"/size":798,"/vaddr":6442598868,"@id":"RPC_INTERFACE::EnforceInterfaceSecurityDescriptor"}
 {"/procedure_size":70,"/rva":523928,"/size":70,"/vaddr":6442974872,"@id":"RegisterEntries$filt$1"}
-{"/rva":844800,"/size":32,"/vaddr":6443295744,"@id":"RpcSmSetThreadHandle"}
+{"/rva":844720,"/size":32,"/vaddr":6443295664,"@id":"RpcSmSetThreadHandle"}
 {"/rva":976784,"/size":0,"/vaddr":6443427728,"@id":"SimpleTypeBufferSize"}
 {"/rva":1078560,"/size":0,"/vaddr":6443529504,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-2-0"}
 {"/rva":917840,"/size":0,"/vaddr":6443368784,"@id":"__imp_VirtualAlloc"}

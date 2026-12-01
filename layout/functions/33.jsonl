@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":770268,"/size":320,"@id":"?SqmCallMade@@YAXHHHKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":916928,"/size":112,"@id":"Ndr64ClientZeroOut"}
 {"/cfg_edges":[],"/instructions":[],"/rva":389040,"/size":80,"@id":"NdrConformantArrayFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":830128,"/size":304,"@id":"NdrNonConformantStringMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830048,"/size":304,"@id":"NdrNonConformantStringMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":493904,"/size":60,"@id":"__delayLoadHelper2"}
 {"/cfg_edges":[],"/instructions":[],"/rva":516976,"/size":32,"@id":"__imp_load_GetIpAddrTable"}

@@ -1,7 +1,7 @@
 {"/rva":99320,"/size":0,"/vaddr":6442550264,"@id":"??0OSF_CASSOCIATION@@QEAA@PEAVDCE_BINDING@@PEAVTRANS_INFO@@PEAVRPC_HTTP_RDR_DATA@@PEAJ@Z"}
 {"/rva":489044,"/size":0,"/vaddr":6442939988,"@id":"??1LRPC_CALLBACK@@QEAA@XZ"}
 {"/rva":712528,"/size":192,"/vaddr":6443163472,"@id":"?AddToSequenceForThisThread@OsfCCallSequence@@SAJPEAU_LIST_ENTRY@@@Z"}
-{"/rva":523696,"/size":16,"/vaddr":6442974640,"@id":"?GetParamArgument@NDR_PIPE_HELPER64@@UEAAPEADXZ"}
+{"/rva":523712,"/size":16,"/vaddr":6442974656,"@id":"?GetParamArgument@NDR_PIPE_HELPER64@@UEAAPEADXZ"}
 {"/rva":775600,"/size":68,"/vaddr":6443226544,"@id":"?HandlePipeAckBuffer@LRPC_SERVER_PIPE_SENDER@@EEAAJPEAU_LRPC_PIPE_ACK@@@Z"}
 {"/rva":284156,"/size":0,"/vaddr":6442735100,"@id":"?HandleReservedMessageReply@LRPC_CASSOCIATION@@AEAAXPEAU_PORT_MESSAGE@@@Z"}
 {"/rva":460064,"/size":0,"/vaddr":6442911008,"@id":"?I_RpcBindingInqCurrentModifiedId@@YAJPEAXPEAU_LUID@@@Z"}

@@ -10,12 +10,12 @@
 {"/rva":491744,"/size":60,"/vaddr":6442942688,"@id":"?GetErrorClass@LRPC_CASSOCIATION@@SA?AVLRPC_ERROR_CLASS@@J@Z"}
 {"/rva":455204,"/size":108,"/vaddr":6442906148,"@id":"?I_NdrMesMessageInit@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"}
 {"/rva":116292,"/size":124,"/vaddr":6442567236,"@id":"?Initialize@BASE_CONNECTION@@QEAAXXZ"}
-{"/rva":523152,"/size":0,"/vaddr":6442974096,"@id":"?IsClientSender@LRPC_PIPE_SENDER@@EEAAHXZ"}
-{"/rva":523680,"/size":0,"/vaddr":6442974624,"@id":"?IsFastBindingHandle@LRPC_BINDING_HANDLE@@UEAAHXZ"}
+{"/rva":523168,"/size":0,"/vaddr":6442974112,"@id":"?IsClientSender@LRPC_PIPE_SENDER@@EEAAHXZ"}
+{"/rva":523328,"/size":0,"/vaddr":6442974272,"@id":"?IsFastBindingHandle@LRPC_BINDING_HANDLE@@UEAAHXZ"}
 {"/rva":685244,"/size":220,"/vaddr":6443136188,"@id":"?IsInterfaceNegotiated@LRPC_BINDING@@QEAAHPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":22728,"/size":0,"/vaddr":6442473672,"@id":"?LoadHttpExtensionIfNecessary@@YAJXZ"}
 {"/rva":192688,"/size":0,"/vaddr":6442643632,"@id":"?Ndr64ConformantStringComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
-{"/rva":833856,"/size":512,"/vaddr":6443284800,"@id":"?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":833776,"/size":512,"/vaddr":6443284720,"@id":"?NdrNonConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":42192,"/size":0,"/vaddr":6442493136,"@id":"?NdrSystemHandleUnmarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/rva":364704,"/size":64,"/vaddr":6442815648,"@id":"?NdrpSimpleTypeShortMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":328336,"/size":0,"/vaddr":6442779280,"@id":"?PrepareForCallbackIfNecessary@LRPC_CCALL@@AEAAJXZ"}
@@ -35,7 +35,7 @@
 {"/rva":502000,"/size":100,"/vaddr":6442952944,"@id":"NdrpVarVtOfTypeDesc"}
 {"/procedure_size":64,"/rva":186280,"/size":64,"/vaddr":6442637224,"@id":"SECURITY_CREDENTIALS::ReferenceCredentials"}
 {"/procedure_size":252,"/rva":255428,"/size":252,"/vaddr":6442706372,"@id":"THREAD::CommonConstructor"}
-{"/rva":827036,"/size":312,"/vaddr":6443277980,"@id":"Template_zzzz"}
+{"/rva":826956,"/size":312,"/vaddr":6443277900,"@id":"Template_zzzz"}
 {"/procedure_size":57,"/rva":37584,"/size":57,"/vaddr":6442488528,"@id":"WS_CONNECTION::RestoreKeepAlivesIfNecessary"}
 {"/rva":917808,"/size":0,"/vaddr":6443368752,"@id":"__imp_FormatMessageA"}
 {"/rva":920128,"/size":0,"/vaddr":6443371072,"@id":"__imp_memset"}

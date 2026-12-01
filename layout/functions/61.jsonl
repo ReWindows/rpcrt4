@@ -3,7 +3,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":253840,"/size":96,"@id":"??0SCALL@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22684,"/size":44,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":441120,"/size":112,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":809808,"/size":256,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":842160,"/size":224,"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699264,"/size":576,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":809728,"/size":256,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842080,"/size":224,"@id":"?QueryFeatureOverride@@YAHIPEAW4reg_FeatureEnabledState@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699264,"/size":572,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456496,"/size":192,"@id":"I_RpcBindingInqTransportType"}

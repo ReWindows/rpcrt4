@@ -11,9 +11,9 @@
 {"/rva":48016,"/size":96,"/vaddr":6442498960,"@id":"?Ndr64SystemHandleMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":461356,"/size":0,"/vaddr":6442912300,"@id":"?Ndr64UserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
 {"/rva":505440,"/size":0,"/vaddr":6442956384,"@id":"?NdrpPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEAEPEAJPEBE@Z"}
-{"/rva":821048,"/size":364,"/vaddr":6443271992,"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":820968,"/size":364,"/vaddr":6443271912,"@id":"?NdrpProcHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":376352,"/size":0,"/vaddr":6442827296,"@id":"?NdrpRangeMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/rva":840672,"/size":128,"/vaddr":6443291616,"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/rva":840592,"/size":128,"/vaddr":6443291536,"@id":"?NdrpUserMemoryValidate@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
 {"/rva":778096,"/size":564,"/vaddr":6443229040,"@id":"?RequestBufferReceived@LRPC_PIPE_RECEIVER@@QEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAXKPEAU_PORT_MESSAGE@@PEAH3@Z"}
 {"/rva":1094484,"/size":0,"/vaddr":6443545428,"@id":"?SyncPipeCallsMade@@3KA"}
 {"/procedure_size":255,"/rva":178752,"/size":255,"/vaddr":6442629696,"@id":"CloneEEInfoRecord"}
@@ -24,8 +24,8 @@
 {"/rva":415936,"/size":1032,"/vaddr":6442866880,"@id":"NdrNonEncapsulatedUnionBufferSize"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"QuerySecurityPackageInfoW"}
 {"/rva":990040,"/size":0,"/vaddr":6443440984,"@id":"RpcPacketSentEvent"}
-{"/rva":845008,"/size":16,"/vaddr":6443295952,"@id":"RpcSsDisableAllocate"}
-{"/rva":869436,"/size":144,"/vaddr":6443320380,"@id":"UnpickleEEInfo"}
+{"/rva":844928,"/size":16,"/vaddr":6443295872,"@id":"RpcSsDisableAllocate"}
+{"/rva":869356,"/size":144,"/vaddr":6443320300,"@id":"UnpickleEEInfo"}
 {"/rva":917736,"/size":0,"/vaddr":6443368680,"@id":"__imp_InitializeSListHead"}
 {"/procedure_size":128,"/rva":12608,"/size":128,"/vaddr":6442463552,"@id":"`NdrpClientCall2'::`1'::filt$0"}
 {"/rva":918584,"/size":0,"/vaddr":6443369528,"@id":"api-ms-win-core-timezone-l1-1-0_NULL_THUNK_DATA"}

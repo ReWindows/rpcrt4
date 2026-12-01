@@ -4,8 +4,8 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":880352,"/size":180,"@id":"?DbgPrintUUID@@YAXPEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":781664,"/size":68,"@id":"?DealWithLargeResponse@LRPC_SCALLBACK@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":496784,"/size":20,"@id":"?I_RpcInitNdrImports@@YAXPEAPEBU_NDR_CALLBACK_ROUTINES_TABLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":835680,"/size":80,"@id":"?NdrUDTSimpeTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":857068,"/size":411,"@id":"?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":835600,"/size":80,"@id":"?NdrUDTSimpeTypeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":856988,"/size":411,"@id":"?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":683016,"/size":120,"@id":"?RemoveFromActiveContextHandles@SCALL@@QEAAPEAVServerContextHandle@@PEAV2@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":171968,"/size":48,"@id":"?RpcpCloneAndAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":462228,"/size":48,"@id":"?StringCharSearchWithEscape@@YAPEAGPEAGI@Z"}

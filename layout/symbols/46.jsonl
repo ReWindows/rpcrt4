@@ -1,7 +1,7 @@
 {"/rva":989528,"/size":0,"/vaddr":6443440472,"@id":"??_C@_0CM@KLGFBMJA@RPC?3?5Listening?5on?5protseq?3?5?$CFS?5en@"}
-{"/rva":523232,"/size":0,"/vaddr":6442974176,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
+{"/rva":523056,"/size":0,"/vaddr":6442974000,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1094456,"/size":0,"/vaddr":6443545400,"@id":"?DefaultSecurityDLLRead@@3HA"}
-{"/rva":864272,"/size":320,"/vaddr":6443315216,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
+{"/rva":864192,"/size":320,"/vaddr":6443315136,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
 {"/rva":694420,"/size":1116,"/vaddr":6443145364,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
 {"/rva":107468,"/size":0,"/vaddr":6442558412,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
 {"/rva":60528,"/size":80,"/vaddr":6442511472,"@id":"?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":106880,"/size":189,"@id":"?GetWireIdForSnego@SECURITY_CONTEXT@@QEAAJPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":68520,"/size":75,"@id":"?IsSupportedHttpTransAuthInfo@CLIENT_AUTH_INFO@@QEBAHPEBU1@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":362316,"/size":100,"@id":"?Ndr64pSimpleTypeToExprValue@@YA_JEPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":834416,"/size":112,"@id":"?NdrPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":834336,"/size":112,"@id":"?NdrPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":53940,"/size":211,"@id":"?NdrReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@KH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":756936,"/size":240,"@id":"?RpcpErrorAddRecord@@YAXKJGPEAD0G@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191796,"/size":324,"@id":"?RpcpLoadExtensionDll@@YAJW4RPC_EXTENSION_POINT_TYPE@@PEBGPEAXPEAPEAVDLL@@@Z"}

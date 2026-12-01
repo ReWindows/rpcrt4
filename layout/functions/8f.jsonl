@@ -4,12 +4,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":768016,"/size":192,"@id":"?EncodeAuthIdentityAsStrings@@YAJPEAXPEAPEBG11@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":703576,"/size":104,"@id":"?FwExtFilter@@YAJW4_FwLayerType@@PEAU_FwRpcFilteringData@@PEAH2PEAU_GUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":693056,"/size":92,"@id":"?GetBuffer@LRPC_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":740840,"/size":600,"@id":"?GetCoalescedBuffer@OSF_SCALL@@QEAAJPEAU_RPC_MESSAGE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740872,"/size":600,"@id":"?GetCoalescedBuffer@OSF_SCALL@@QEAAJPEAU_RPC_MESSAGE@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":29620,"/size":220,"@id":"?HandlePnPStateChange@TransportProtocol@@SAHXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":868416,"/size":324,"@id":"?InitNewAddresses@TransportProtocol@@QEAAXH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":741440,"/size":112,"@id":"?InqClientTransportIdentity@OSF_SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868336,"/size":324,"@id":"?InitNewAddresses@TransportProtocol@@QEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":741472,"/size":112,"@id":"?InqClientTransportIdentity@OSF_SCALL@@UEAAJPEAVRPC_CLIENT_TRANSPORT_SEC_IDENTIFIER@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":888128,"/size":181,"@id":"?Ndr64ClearOutParameters@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":825188,"/size":120,"@id":"?NdrpCheckPossibleIncorrectWireFormat@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEPEAW4UDTAlignmentWorkaroundAction@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":825108,"/size":120,"@id":"?NdrpCheckPossibleIncorrectWireFormat@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEPEAW4UDTAlignmentWorkaroundAction@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":807696,"/size":32,"@id":"?NdrpSimpleTypeInvalidMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":522848,"/size":12,"@id":"I_RpcTransIsClientConnectionAsync"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522832,"/size":12,"@id":"I_RpcTransIsClientConnectionAsync"}
 {"/cfg_edges":[],"/instructions":[],"/rva":477504,"/size":76,"@id":"InitializeDLL"}

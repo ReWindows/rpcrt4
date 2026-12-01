@@ -5,6 +5,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":492600,"/size":37,"@id":"?EnableGCOnCounter@@YAJKPEAK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":311668,"/size":115,"@id":"?RemoveFromCausalFlowNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":753340,"/size":252,"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":863872,"/size":16,"@id":"?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":863792,"/size":16,"@id":"?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":745920,"/size":112,"@id":"I_RpcReallocPipeBuffer"}
 {"/cfg_edges":[],"/instructions":[],"/rva":455792,"/size":492,"@id":"MesEncodeFixedBufferHandleCreate"}

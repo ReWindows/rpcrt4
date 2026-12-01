@@ -13,7 +13,7 @@
 {"/procedure_size":325,"/rva":248652,"/size":325,"/vaddr":6442699596,"@id":"EP_LOOKUP_DATA::ProcessNextChunk"}
 {"/procedure_size":90,"/rva":45980,"/size":90,"/vaddr":6442496924,"@id":"NMP_IsLocalAlias"}
 {"/rva":478608,"/size":112,"/vaddr":6442929552,"@id":"RpcServerSubscribeForNotification"}
-{"/rva":826752,"/size":88,"/vaddr":6443277696,"@id":"RpcUserFree"}
+{"/rva":826672,"/size":88,"/vaddr":6443277616,"@id":"RpcUserFree"}
 {"/rva":523296,"/size":0,"/vaddr":6442974240,"@id":"UnsealMessage"}
 {"/rva":919360,"/size":0,"/vaddr":6443370304,"@id":"__imp_NtAlpcDeleteSecurityContext"}
 {"/rva":1151304,"/size":0,"/vaddr":6443602248,"@id":"__imp_listen"}

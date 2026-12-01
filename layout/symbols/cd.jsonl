@@ -1,7 +1,7 @@
 {"/rva":327792,"/size":0,"/vaddr":6442778736,"@id":"??_ELRPC_CCALL@@UEAAPEAXI@Z"}
 {"/rva":71520,"/size":0,"/vaddr":6442522464,"@id":"?BindingAndIfToTower@@YAJPEAX0PEAPEAU_twr_t@@@Z"}
 {"/rva":766948,"/size":188,"/vaddr":6443217892,"@id":"?CaptureModifiedId@@YAJPEAU_LUID@@@Z"}
-{"/rva":867692,"/size":284,"/vaddr":6443318636,"@id":"?ConvertAndSaveHelper@@YAHPEAUVER_INDICES_SETTINGS@@PEAU_MIB_IPADDRTABLE@@@Z"}
+{"/rva":867612,"/size":284,"/vaddr":6443318556,"@id":"?ConvertAndSaveHelper@@YAHPEAUVER_INDICES_SETTINGS@@PEAU_MIB_IPADDRTABLE@@@Z"}
 {"/rva":96692,"/size":0,"/vaddr":6442547636,"@id":"?DestroyBinding@OSF_CASSOCIATION@@QEAAXPEAVOSF_BINDING@@@Z"}
 {"/rva":987188,"/size":0,"/vaddr":6443438132,"@id":"?EtwEventSubjectFilter@?1??LogEventToEtw@@YAXEE_J00@Z@4QBEB"}
 {"/rva":138016,"/size":0,"/vaddr":6442588960,"@id":"?ImpersonateClient@OSF_SCALL@@UEAAJK@Z"}
@@ -9,14 +9,14 @@
 {"/rva":419520,"/size":0,"/vaddr":6442870464,"@id":"?NdrConformantArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":464212,"/size":0,"/vaddr":6442915156,"@id":"?NdrExtGetCallMethod@@YAXPEAXPEAPEAU_MIDL_SERVER_INFO_@@PEAPEBQ6AJXZ@Z"}
 {"/rva":518112,"/size":0,"/vaddr":6442969056,"@id":"?ProcessEvent@CALL@@UEAAXXZ"}
-{"/rva":523136,"/size":16,"/vaddr":6442974080,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
+{"/rva":523152,"/size":16,"/vaddr":6442974096,"@id":"?SbFilterProcedure_AeNamespace@@YAPEAXPEAX@Z"}
 {"/rva":1093704,"/size":0,"/vaddr":6443544648,"@id":"?TCPCallsMade@@3KA"}
 {"/procedure_size":29,"/rva":337588,"/size":29,"/vaddr":6442788532,"@id":"CALL::SetActivityIDFromThread"}
 {"/rva":702784,"/size":156,"/vaddr":6443153728,"@id":"I_RpcFixTransferSyntax"}
 {"/rva":24112,"/size":352,"/vaddr":6442475056,"@id":"I_RpcServerAllocateIpPort"}
 {"/rva":514716,"/size":0,"/vaddr":6442965660,"@id":"IsMatchPrincipalNamePresent"}
 {"/procedure_size":196,"/rva":358656,"/size":196,"/vaddr":6442809600,"@id":"LRPC_FAST_BINDING_HANDLE::SetAuthInformation"}
-{"/procedure_size":57,"/rva":821970,"/size":57,"/vaddr":6443272914,"@id":"MesInqProcEncodingId$filt$0"}
+{"/procedure_size":57,"/rva":821890,"/size":57,"/vaddr":6443272834,"@id":"MesInqProcEncodingId$filt$0"}
 {"/rva":808144,"/size":144,"/vaddr":6443259088,"@id":"NdrEncapsulatedUnionMarshall"}
 {"/rva":447856,"/size":272,"/vaddr":6442898800,"@id":"NdrVaryingArrayMarshall"}
 {"/procedure_size":137,"/rva":159348,"/size":137,"/vaddr":6442610292,"@id":"RPC_SERVER::InquirePrincipalName"}

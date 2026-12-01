@@ -3,7 +3,7 @@
 {"/rva":720080,"/size":1320,"/vaddr":6443171024,"@id":"?GetBuffer@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":68324,"/size":0,"/vaddr":6442519268,"@id":"?IsSupportedAuthInfo@CLIENT_AUTH_INFO@@QEBAJPEBU1@W4tagNamedPipeType@@HPEAH@Z"}
 {"/rva":518112,"/size":0,"/vaddr":6442969056,"@id":"?LockUnlockMachineAccountProvider@@YAXHPEAX@Z"}
-{"/rva":828808,"/size":232,"/vaddr":6443279752,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/rva":828728,"/size":232,"/vaddr":6443279672,"@id":"?NdrpEmbeddedPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/rva":112896,"/size":0,"/vaddr":6442563840,"@id":"?PrepareDeactivateAddress@OSF_ADDRESS@@UEAAJXZ"}
 {"/rva":1092976,"/size":0,"/vaddr":6443543920,"@id":"?g_Overlapped@@3U_OVERLAPPED@@A"}
 {"/rva":393680,"/size":3840,"/vaddr":6442844624,"@id":"NdrComplexStructUnmarshall"}

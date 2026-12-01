@@ -6,7 +6,7 @@
 {"/rva":522928,"/size":0,"/vaddr":6442973872,"@id":"?InquireIfUuid@LRPC_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/rva":490544,"/size":0,"/vaddr":6442941488,"@id":"?Ndr64pCleanupClientOrphaning@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBE@Z"}
 {"/rva":487088,"/size":128,"/vaddr":6442938032,"@id":"?PostDispatch@LRPC_CCALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
-{"/rva":701264,"/size":32,"/vaddr":6443152208,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
+{"/rva":701104,"/size":32,"/vaddr":6443152048,"@id":"?RevertDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":38240,"/size":0,"/vaddr":6442489184,"@id":"?WS_ConvertClientAddress@@YAJPEBUsockaddr@@KPEAPEAG@Z"}
 {"/procedure_size":172,"/rva":309576,"/size":172,"/vaddr":6442760520,"@id":"LRPC_BASE_CCALL::SetState"}
 {"/procedure_size":638,"/rva":103040,"/size":638,"/vaddr":6442553984,"@id":"MTSyntaxBinding::FindOrCreateBinding"}

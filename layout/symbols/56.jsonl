@@ -6,8 +6,8 @@
 {"/rva":368608,"/size":0,"/vaddr":6442819552,"@id":"?Ndr64ComplexStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":494784,"/size":64,"/vaddr":6442945728,"@id":"?ReplaceToken@@YAHPEAX@Z"}
 {"/rva":801936,"/size":28,"/vaddr":6443252880,"@id":"?RollbackBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAX@Z"}
-{"/rva":743748,"/size":316,"/vaddr":6443194692,"@id":"?SendBindNak@OSF_SCONNECTION@@QEAAHGK@Z"}
-{"/rva":869204,"/size":172,"/vaddr":6443320148,"@id":"?VerifyProtocolIsFunctional@TransportProtocol@@AEAAHH@Z"}
+{"/rva":743780,"/size":316,"/vaddr":6443194724,"@id":"?SendBindNak@OSF_SCONNECTION@@QEAAHGK@Z"}
+{"/rva":869124,"/size":172,"/vaddr":6443320068,"@id":"?VerifyProtocolIsFunctional@TransportProtocol@@AEAAHH@Z"}
 {"/rva":703012,"/size":108,"/vaddr":6443153956,"@id":"I_RpcClntChkSystemHandleLeak"}
 {"/rva":745584,"/size":180,"/vaddr":6443196528,"@id":"I_RpcFilterDCOMActivation"}
 {"/procedure_size":153,"/rva":283996,"/size":153,"/vaddr":6442734940,"@id":"LRPC_CASSOCIATION::TriggerCloseClientPort"}

@@ -7,7 +7,7 @@
 {"/rva":803696,"/size":240,"/vaddr":6443254640,"@id":"?LrpcCompleteVerify@@YAXPEAVLRPC_CLIENT_IO@@@Z"}
 {"/rva":270672,"/size":0,"/vaddr":6442721616,"@id":"?MaybeQueueCall@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAHPEAPEAVLRPC_SCAUSAL_FLOW@@@Z"}
 {"/rva":460576,"/size":160,"/vaddr":6442911520,"@id":"?Ndr64UserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
-{"/rva":523680,"/size":0,"/vaddr":6442974624,"@id":"?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"}
+{"/rva":523328,"/size":0,"/vaddr":6442974272,"@id":"?PrepareCallForCaching@LRPC_BASE_CCALL@@MEAAHXZ"}
 {"/rva":116060,"/size":0,"/vaddr":6442567004,"@id":"?RequestPartialReceiveQuota@BASE_CONNECTION@@QEAAHK@Z"}
 {"/rva":704640,"/size":192,"/vaddr":6443155584,"@id":"I_RpcServerStartService"}
 {"/procedure_size":274,"/rva":202168,"/size":274,"/vaddr":6442653112,"@id":"Ndr64pCheckMaybeNULLSizeisPointer"}

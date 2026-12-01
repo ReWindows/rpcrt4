@@ -1,4 +1,4 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":522860,"/size":36,"@id":"?ByteSwapUuid@@YAXPEAVRPC_UUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522844,"/size":36,"@id":"?ByteSwapUuid@@YAXPEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27944,"/size":72,"@id":"?CancelIdleTimer@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":72976,"/size":624,"@id":"?ConvertToString@RPC_UUID@@QEAAPEAGPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":146944,"/size":36,"@id":"?DeactivateCall@OSF_SCALL@@QEAAXXZ"}
@@ -11,5 +11,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":295488,"/size":149,"@id":"?NotifyAssociationClosePending@LRPC_SCALL@@QEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":37712,"/size":64,"@id":"?Receive@NMP_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":176232,"/size":181,"@id":"?SetAutoPolicySettings@@YAXW4tagStateInformationPolicyValues@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":736576,"/size":144,"@id":"I_RpcBindingToStaticStringBindingW"}
-{"/cfg_edges":[],"/instructions":[],"/rva":819856,"/size":96,"@id":"NdrStubGetBuffer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":736608,"/size":144,"@id":"I_RpcBindingToStaticStringBindingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":819776,"/size":96,"@id":"NdrStubGetBuffer"}

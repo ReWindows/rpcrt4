@@ -9,8 +9,8 @@
 {"/rva":1092776,"/size":0,"/vaddr":6443543720,"@id":"?pBaseNameUnicodeString@@3PEAU_UNICODE_STRING@@EA"}
 {"/procedure_size":281,"/rva":498096,"/size":281,"/vaddr":6442949040,"@id":"GetCurrentUserSid"}
 {"/rva":460160,"/size":152,"/vaddr":6442911104,"@id":"I_RpcSendReceive"}
-{"/rva":522704,"/size":0,"/vaddr":6442973648,"@id":"I_RpcTransDatagramAllocate"}
-{"/rva":824128,"/size":224,"/vaddr":6443275072,"@id":"NdrMesSimpleTypeEncode"}
+{"/rva":522672,"/size":0,"/vaddr":6442973616,"@id":"I_RpcTransDatagramAllocate"}
+{"/rva":824048,"/size":224,"/vaddr":6443274992,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":433168,"/size":288,"/vaddr":6442884112,"@id":"NdrMesTypeAlignSize"}
 {"/procedure_size":148,"/rva":119376,"/size":148,"/vaddr":6442570320,"@id":"UTIL_ReadFile"}
 {"/rva":1150976,"/size":0,"/vaddr":6443601920,"@id":"__imp_GetUnicastIpAddressTable"}

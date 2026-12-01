@@ -3,7 +3,7 @@
 {"/rva":722128,"/size":28,"/vaddr":6443173072,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
 {"/rva":39568,"/size":40,"/vaddr":6442490512,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
 {"/rva":521548,"/size":80,"/vaddr":6442972492,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/rva":523168,"/size":16,"/vaddr":6442974112,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/rva":523184,"/size":16,"/vaddr":6442974128,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
 {"/rva":1092936,"/size":0,"/vaddr":6443543880,"@id":"?gNdrOleLoaded@@3W4_NdrOleStatus@@A"}
 {"/procedure_size":168,"/rva":26528,"/size":168,"/vaddr":6442477472,"@id":"GetSelectiveBindingSettings"}
 {"/rva":704832,"/size":64,"/vaddr":6443155776,"@id":"I_RpcSessionStrictContextHandle"}
@@ -12,3 +12,4 @@
 {"/rva":505328,"/size":112,"/vaddr":6442956272,"@id":"NdrpGetTypeFormatString"}
 {"/rva":1151088,"/size":0,"/vaddr":6443602032,"@id":"__imp_SeciAllocateAndSetIPAddress"}
 {"/rva":514672,"/size":32,"/vaddr":6442965616,"@id":"__imp_load_WaitRemotePipe"}
+{"/rva":1056512,"/size":0,"/vaddr":6443507456,"@id":"g_Feature_3722922302_42870761_FeatureDescriptorDetails"}

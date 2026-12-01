@@ -4,7 +4,7 @@
 {"/rva":754392,"/size":112,"/vaddr":6443205336,"@id":"?ConvertPrivateStringToPublicString@@YAJPEAUtagEEAString@@HPEAPEAD@Z"}
 {"/rva":161272,"/size":0,"/vaddr":6442612216,"@id":"?DeactivateInterfaceGroup@RPC_SERVER@@QEAAJPEAXHHH@Z"}
 {"/rva":143072,"/size":1536,"/vaddr":6442594016,"@id":"?EatAuthInfoFromPacket@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z"}
-{"/rva":843104,"/size":160,"/vaddr":6443294048,"@id":"?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
+{"/rva":843024,"/size":160,"/vaddr":6443293968,"@id":"?GetCreateAllocationContext@@YAPEAU_ALLOCATION_CONTEXT@@XZ"}
 {"/rva":146928,"/size":16,"/vaddr":6442597872,"@id":"?InquireProcNum@OSF_SCALL@@UEAAGXZ"}
 {"/rva":518112,"/size":0,"/vaddr":6442969056,"@id":"?MarshallChunkTailCounter@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":119600,"/size":0,"/vaddr":6442570544,"@id":"?NMP_ConnectionRevertToSelf@@YAJPEAX@Z"}
