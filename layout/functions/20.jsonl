@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":310016,"/size":348,"@id":"??0LRPC_BASE_BINDING_HANDLE@@QEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":485504,"/size":140,"@id":"?AbortAssociation@LRPC_CASSOCIATION@@QEAAXJ@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":710284,"/size":484,"@id":"?AlpcPipeSend@LRPC_SCALL@@AEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":619712,"/size":16,"@id":"?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":710316,"/size":484,"@id":"?AlpcPipeSend@LRPC_SCALL@@AEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KK_KH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":618800,"/size":16,"@id":"?BindingHandleIsDestroyed@CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":206424,"/size":352,"@id":"?CO_SubmitSyncRead@@YAJPEAVBASE_CONNECTION@@PEAPEAEPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":565576,"/size":56,"@id":"?CloseCapturedToken@@YAXPEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":517060,"/size":452,"@id":"?ConvertPrivateEEInfoToPublicEEInfo@@YAJPEAUtagExtendedErrorInfo@@HPEAUtagRPC_EXTENDED_ERROR_INFO@@@Z"}
@@ -9,10 +9,10 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":525760,"/size":744,"@id":"?Ndr64pEnquePointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEAPEAEPEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":139872,"/size":32,"@id":"?NdrUDTSimpleTypeUnmarshall1@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459256,"/size":396,"@id":"?SendFault@OSF_SCONNECTION@@QEAAXJHKG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":774848,"/size":100,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":848768,"/size":292,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":723248,"/size":96,"@id":"I_RpcBindingInqSecurityContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":774880,"/size":100,"@id":"?SetSessionId@RPC_HTTP_RDR_DATA@@QEAAJPEBU_GUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849008,"/size":292,"@id":"?WS_PrepareDeactivateAddress@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723280,"/size":96,"@id":"I_RpcBindingInqSecurityContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13188,"/size":140,"@id":"NdrClientMapCommFault"}
-{"/cfg_edges":[],"/instructions":[],"/rva":771888,"/size":80,"@id":"RpcServerUseProtseqIfA"}
-{"/cfg_edges":[],"/instructions":[],"/rva":701641,"/size":18,"@id":"__imp_load_RemoteWinRTActivation"}
-{"/cfg_edges":[],"/instructions":[],"/rva":866745,"/size":68,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":771920,"/size":80,"@id":"RpcServerUseProtseqIfA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701673,"/size":18,"@id":"__imp_load_RemoteWinRTActivation"}
+{"/cfg_edges":[],"/instructions":[],"/rva":867065,"/size":68,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_BUFSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
