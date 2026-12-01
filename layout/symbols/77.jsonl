@@ -3,11 +3,11 @@
 {"/rva":348064,"/size":0,"/vaddr":6442799008,"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
 {"/rva":219776,"/size":0,"/vaddr":6442670720,"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"}
 {"/rva":193600,"/size":80,"/vaddr":6442644544,"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z"}
-{"/rva":685808,"/size":32,"/vaddr":6443136752,"@id":"I_RpcEnableWmiTrace"}
+{"/rva":685776,"/size":32,"/vaddr":6443136720,"@id":"I_RpcEnableWmiTrace"}
 {"/procedure_size":412,"/rva":263568,"/size":412,"/vaddr":6442714512,"@id":"LRPC_ADDRESS::ShutdownAddress"}
 {"/rva":89168,"/size":704,"/vaddr":6442540112,"@id":"MulNdrpInitializeContextFromProc"}
 {"/rva":158528,"/size":208,"/vaddr":6442609472,"@id":"NdrGetUserMarshalInfo"}
-{"/procedure_size":80,"/rva":506699,"/size":80,"/vaddr":6442957643,"@id":"NdrStubCall2$fin$1"}
+{"/procedure_size":80,"/rva":506667,"/size":80,"/vaddr":6442957611,"@id":"NdrStubCall2$fin$1"}
 {"/procedure_size":211,"/rva":237704,"/size":211,"/vaddr":6442688648,"@id":"OSF_CCALL::ActivateCallWithConnection"}
-{"/procedure_size":350,"/rva":423056,"/size":350,"/vaddr":6442874000,"@id":"OSF_SCALL::DispatchRPCCall"}
-{"/rva":942552,"/size":0,"/vaddr":6443393496,"@id":"__imp_NtAlpcCreateSectionView"}
+{"/procedure_size":350,"/rva":423024,"/size":350,"/vaddr":6442873968,"@id":"OSF_SCALL::DispatchRPCCall"}
+{"/rva":942560,"/size":0,"/vaddr":6443393504,"@id":"__imp_NtAlpcCreateSectionView"}
