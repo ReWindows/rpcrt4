@@ -1,9 +1,9 @@
 {"/rva":292720,"/size":160,"/vaddr":6442743664,"@id":"??1RPC_ADDRESS@@UEAA@XZ"}
-{"/rva":965760,"/size":0,"/vaddr":6443416704,"@id":"??_C@_1EA@GDFDKEGN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs?$AAe?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAP?$AAa?$AAu?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
-{"/rva":717268,"/size":280,"/vaddr":6443168212,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
+{"/rva":965808,"/size":0,"/vaddr":6443416752,"@id":"??_C@_1EA@GDFDKEGN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs?$AAe?$AAI?$AAn?$AAj?$AAe?$AAc?$AAt?$AAP?$AAa?$AAu?$AAs?$AAe?$AAT?$AAy?$AAp?$AAe?$AA?$AA@"}
+{"/rva":717588,"/size":280,"/vaddr":6443168532,"@id":"?DoAsyncSecurityCallback@RPC_INTERFACE@@QEAAJPEAX@Z"}
 {"/rva":371148,"/size":308,"/vaddr":6442822092,"@id":"?GarbageCollectionNeeded@@YAHHK@Z"}
-{"/rva":840516,"/size":44,"/vaddr":6443291460,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
-{"/rva":829824,"/size":596,"/vaddr":6443280768,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
+{"/rva":840836,"/size":44,"/vaddr":6443291780,"@id":"?LongLongToLong@@YAJ_JPEAJ@Z"}
+{"/rva":830144,"/size":596,"/vaddr":6443281088,"@id":"?NdrPipePush@@YAXPEADPEAXK@Z"}
 {"/rva":19780,"/size":76,"/vaddr":6442470724,"@id":"?NewContext@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVMINICOMPUTE_QUEUE_CONTEXT@@XZ"}
 {"/rva":404812,"/size":84,"/vaddr":6442855756,"@id":"?Next@SIMPLE_DICT2@@QEAAPEAXAEAIH@Z"}
 {"/rva":430208,"/size":0,"/vaddr":6442881152,"@id":"?ReallocPipeBuffer@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
@@ -14,7 +14,7 @@
 {"/procedure_size":157,"/rva":247864,"/size":157,"/vaddr":6442698808,"@id":"OSF_BINDING_HANDLE::~OSF_BINDING_HANDLE"}
 {"/procedure_size":701,"/rva":247096,"/size":701,"/vaddr":6442698040,"@id":"OSF_CASSOCIATION::LookForExistingConnection"}
 {"/rva":419840,"/size":320,"/vaddr":6442870784,"@id":"RpcGetAuthorizationContextForClient"}
-{"/rva":780832,"/size":136,"/vaddr":6443231776,"@id":"RpcSsContextLockShared"}
+{"/rva":781152,"/size":136,"/vaddr":6443232096,"@id":"RpcSsContextLockShared"}
 {"/procedure_size":113,"/rva":156648,"/size":113,"/vaddr":6442607592,"@id":"THREAD::AttemptConvertToLongRunning"}
 {"/rva":1122768,"/size":0,"/vaddr":6443573712,"@id":"__imp_AuthziInitializeAuditEvent"}
 {"/rva":943112,"/size":0,"/vaddr":6443394056,"@id":"__imp_RtlInitializeSRWLock"}

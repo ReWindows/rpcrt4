@@ -1,5 +1,5 @@
-{"/rva":488196,"/size":1604,"/vaddr":6442939140,"@id":"?EatAuthInfoFromPacket_old@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z"}
-{"/rva":739824,"/size":124,"/vaddr":6443190768,"@id":"?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ"}
+{"/rva":488516,"/size":1604,"/vaddr":6442939460,"@id":"?EatAuthInfoFromPacket_old@OSF_SCALL@@QEAAJPEAUrpcconn_request@@PEAKH@Z"}
+{"/rva":740144,"/size":124,"/vaddr":6443191088,"@id":"?EnableCallbacksIfNecessary@LRPC_CASSOCIATION@@QEAAXXZ"}
 {"/rva":223976,"/size":40,"/vaddr":6442674920,"@id":"?GenericHandleUnbind@@YAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z"}
 {"/rva":196560,"/size":0,"/vaddr":6442647504,"@id":"?GetBuffer@LRPC_BASE_CCALL@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":264704,"/size":0,"/vaddr":6442715648,"@id":"?InitializeRpcServer@@YAHXZ"}
@@ -9,10 +9,10 @@
 {"/rva":429248,"/size":20,"/vaddr":6442880192,"@id":"DefaultMgmtAuthorizationFn"}
 {"/procedure_size":138,"/rva":224016,"/size":138,"/vaddr":6442674960,"@id":"ExplicitBindHandleMgr"}
 {"/procedure_size":518,"/rva":218824,"/size":518,"/vaddr":6442669768,"@id":"LRPC_CASSOCIATION::~LRPC_CASSOCIATION"}
-{"/rva":672496,"/size":176,"/vaddr":6443123440,"@id":"RpcImpersonateClientContainer"}
-{"/rva":825552,"/size":144,"/vaddr":6443276496,"@id":"RpcSsAllocate"}
-{"/rva":825744,"/size":96,"/vaddr":6443276688,"@id":"RpcSsGetThreadHandle"}
-{"/rva":826160,"/size":128,"/vaddr":6443277104,"@id":"RpcSsSwapClientAllocFree"}
+{"/rva":672816,"/size":176,"/vaddr":6443123760,"@id":"RpcImpersonateClientContainer"}
+{"/rva":825872,"/size":144,"/vaddr":6443276816,"@id":"RpcSsAllocate"}
+{"/rva":826064,"/size":96,"/vaddr":6443277008,"@id":"RpcSsGetThreadHandle"}
+{"/rva":826480,"/size":128,"/vaddr":6443277424,"@id":"RpcSsSwapClientAllocFree"}
 {"/procedure_size":46,"/rva":324832,"/size":46,"/vaddr":6442775776,"@id":"RpcpStrictAlpcToRpcStatus"}
 {"/rva":941848,"/size":0,"/vaddr":6443392792,"@id":"__imp_AllocateAndInitializeSid"}
 {"/rva":942584,"/size":0,"/vaddr":6443393528,"@id":"__imp_NtAlpcCreateResourceReserve"}

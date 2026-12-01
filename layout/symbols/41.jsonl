@@ -1,11 +1,11 @@
-{"/rva":747308,"/size":156,"/vaddr":6443198252,"@id":"??1LRPC_SCALLBACK@@QEAA@XZ"}
+{"/rva":747628,"/size":156,"/vaddr":6443198572,"@id":"??1LRPC_SCALLBACK@@QEAA@XZ"}
 {"/rva":327856,"/size":0,"/vaddr":6442778800,"@id":"?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/rva":422816,"/size":0,"/vaddr":6442873760,"@id":"?CancelAsyncCall@LRPC_BASE_CCALL@@UEAAJH@Z"}
 {"/rva":386612,"/size":0,"/vaddr":6442837556,"@id":"?CleanupOrphanedCasaulFlowEntries@LRPC_BINDING_HANDLE@@AEAAXXZ"}
 {"/rva":431888,"/size":32,"/vaddr":6442882832,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
 {"/rva":326416,"/size":0,"/vaddr":6442777360,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
-{"/rva":651944,"/size":2180,"/vaddr":6443102888,"@id":"?InitializeRpcVerifier@@YAXXZ"}
-{"/rva":804748,"/size":228,"/vaddr":6443255692,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":652264,"/size":2180,"/vaddr":6443103208,"@id":"?InitializeRpcVerifier@@YAXXZ"}
+{"/rva":805068,"/size":228,"/vaddr":6443256012,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/procedure_size":739,"/rva":189920,"/size":739,"/vaddr":6442640864,"@id":"LRPC_BASE_BINDING_HANDLE::PickAssociation"}
 {"/procedure_size":235,"/rva":159312,"/size":235,"/vaddr":6442610256,"@id":"LRPC_FAST_BIND_CCALL::`scalar deleting destructor'"}
 {"/rva":1069888,"/size":0,"/vaddr":6443520832,"@id":"Microsoft_Windows_RPC_EventsEnableBits"}
@@ -14,6 +14,6 @@
 {"/procedure_size":120,"/rva":251552,"/size":120,"/vaddr":6442702496,"@id":"OSF_BINDING_HANDLE::Unbind"}
 {"/procedure_size":24,"/rva":229936,"/size":24,"/vaddr":6442680880,"@id":"ValidatePacket"}
 {"/procedure_size":982,"/rva":435088,"/size":982,"/vaddr":6442886032,"@id":"WS_NewConnection"}
-{"/rva":942288,"/size":0,"/vaddr":6443393232,"@id":"__imp_NtAlpcDisconnectPort"}
-{"/rva":941344,"/size":0,"/vaddr":6443392288,"@id":"__imp_RegSetValueExA"}
+{"/rva":942088,"/size":0,"/vaddr":6443393032,"@id":"__imp_NtAlpcDisconnectPort"}
+{"/rva":941304,"/size":0,"/vaddr":6443392248,"@id":"__imp_RegSetValueExA"}
 {"/rva":1066904,"/size":0,"/vaddr":6443517848,"@id":"__security_cookie_complement"}

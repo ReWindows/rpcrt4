@@ -2,11 +2,11 @@
 {"/rva":159312,"/size":0,"/vaddr":6442610256,"@id":"??_GLRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
 {"/rva":430496,"/size":0,"/vaddr":6442881440,"@id":"?AsyncReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":439752,"/size":104,"/vaddr":6442890696,"@id":"?InitializeNewPage@CellSection@@AEAAXPEAX@Z"}
-{"/rva":718784,"/size":264,"/vaddr":6443169728,"@id":"?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z"}
+{"/rva":719104,"/size":264,"/vaddr":6443170048,"@id":"?InquireInterfaceIds@RPC_SERVER@@QEAAJPEAPEAURPC_IF_ID_VECTOR@@@Z"}
 {"/rva":169360,"/size":32,"/vaddr":6442620304,"@id":"?LrpcServerIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"}
-{"/rva":818848,"/size":176,"/vaddr":6443269792,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":819168,"/size":176,"/vaddr":6443270112,"@id":"?NdrpConformantArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":430784,"/size":16,"/vaddr":6442881728,"@id":"?ServerStoppedListening@OSF_ADDRESS@@UEAAXXZ"}
-{"/rva":1069712,"/size":0,"/vaddr":6443520656,"@id":"?gpstrComputerName@@3PAGA"}
+{"/rva":1069728,"/size":0,"/vaddr":6443520672,"@id":"?gpstrComputerName@@3PAGA"}
 {"/procedure_size":137,"/rva":401324,"/size":137,"/vaddr":6442852268,"@id":"BCache2::AllocFromTheHeap"}
 {"/procedure_size":95,"/rva":146292,"/size":95,"/vaddr":6442597236,"@id":"LrpcCreateBindingHandle"}
 {"/procedure_size":676,"/rva":34608,"/size":676,"/vaddr":6442485552,"@id":"NDR_MRSHL_POINTER_QUEUE_ELEMENT::Dispatch"}
@@ -14,6 +14,6 @@
 {"/rva":26080,"/size":288,"/vaddr":6442477024,"@id":"NdrUserMarshalMarshall"}
 {"/rva":62592,"/size":672,"/vaddr":6442513536,"@id":"NdrpFreeParams"}
 {"/rva":431232,"/size":0,"/vaddr":6442882176,"@id":"QueryContextAttributesW"}
-{"/rva":943424,"/size":0,"/vaddr":6443394368,"@id":"__guard_dispatch_icall_fptr"}
+{"/rva":943440,"/size":0,"/vaddr":6443394384,"@id":"__guard_dispatch_icall_fptr"}
 {"/rva":941576,"/size":0,"/vaddr":6443392520,"@id":"__imp_SubmitThreadpoolWork"}
 {"/rva":1122616,"/size":0,"/vaddr":6443573560,"@id":"__imp_WSASocketW"}

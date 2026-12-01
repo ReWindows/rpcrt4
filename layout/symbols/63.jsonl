@@ -1,6 +1,6 @@
 {"/rva":258336,"/size":0,"/vaddr":6442709280,"@id":"??_EOSF_ASSOCIATION@@UEAAPEAXI@Z"}
-{"/rva":716460,"/size":708,"/vaddr":6443167404,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
-{"/rva":685200,"/size":656,"/vaddr":6443136144,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
+{"/rva":716780,"/size":708,"/vaddr":6443167724,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
+{"/rva":685520,"/size":656,"/vaddr":6443136464,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
 {"/rva":26368,"/size":32,"/vaddr":6442477312,"@id":"?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":422388,"/size":76,"/vaddr":6442873332,"@id":"?FindInterfaceManager@RPC_INTERFACE@@QEAAPEAVRPC_INTERFACE_MANAGER@@PEAVRPC_UUID@@@Z"}
 {"/rva":409696,"/size":0,"/vaddr":6442860640,"@id":"?HandleConnectionClose@LRPC_CASSOCIATION@@AEAAXKH@Z"}
@@ -10,13 +10,13 @@
 {"/rva":112144,"/size":0,"/vaddr":6442563088,"@id":"?Ndr64SimpleStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":430080,"/size":0,"/vaddr":6442881024,"@id":"?NdrpSimpleTypeIgnoreMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":7024,"/size":0,"/vaddr":6442457968,"@id":"?NdrpValidateAsyncHandle@@YAJPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/rva":1069132,"/size":0,"/vaddr":6443520076,"@id":"?gdwComputerNameLength@@3KA"}
+{"/rva":1069148,"/size":0,"/vaddr":6443520092,"@id":"?gdwComputerNameLength@@3KA"}
 {"/rva":206576,"/size":160,"/vaddr":6442657520,"@id":"I_RpcAsyncSetHandle"}
 {"/rva":220096,"/size":308,"/vaddr":6442671040,"@id":"I_RpcNegotiateTransferSyntax"}
 {"/procedure_size":526,"/rva":378020,"/size":526,"/vaddr":6442828964,"@id":"LRPC_BASE_BINDING_HANDLE::NormalizeServerSid"}
-{"/rva":798288,"/size":112,"/vaddr":6443249232,"@id":"NdrDllUnregisterProxy"}
+{"/rva":798608,"/size":112,"/vaddr":6443249552,"@id":"NdrDllUnregisterProxy"}
 {"/rva":324560,"/size":120,"/vaddr":6442775504,"@id":"NdrMapCommAndFaultStatus"}
-{"/rva":789920,"/size":64,"/vaddr":6443240864,"@id":"NdrPartialIgnoreClientBufferSize"}
+{"/rva":790240,"/size":64,"/vaddr":6443241184,"@id":"NdrPartialIgnoreClientBufferSize"}
 {"/rva":20880,"/size":48,"/vaddr":6442471824,"@id":"NdrTypeMarshall"}
 {"/procedure_size":18,"/rva":288144,"/size":18,"/vaddr":6442739088,"@id":"QUEUE::TakeOffQueue"}
 {"/rva":478640,"/size":12,"/vaddr":6442929584,"@id":"__chkstk"}
