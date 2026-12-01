@@ -1,10 +1,10 @@
 {"/rva":963696,"/size":0,"/vaddr":6443414640,"@id":"??_C@_1CG@JCDAOFAB@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?3?$AA?$FL?$AAe?$AAp?$AAm?$AAa?$AAp?$AAp?$AAe?$AAr?$AA?$FN?$AA?$AA@"}
 {"/rva":836624,"/size":160,"/vaddr":6443287568,"@id":"?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":186244,"/size":0,"/vaddr":6442637188,"@id":"?CopyAssociationDictionary@LRPC_ADDRESS@@AEAAJPEAVLRPC_SASSOCIATION_DICT@@@Z"}
-{"/rva":318192,"/size":0,"/vaddr":6442769136,"@id":"?ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"}
-{"/rva":411332,"/size":0,"/vaddr":6442862276,"@id":"?FailQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXJH@Z"}
+{"/rva":318320,"/size":0,"/vaddr":6442769264,"@id":"?ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"}
+{"/rva":411460,"/size":0,"/vaddr":6442862404,"@id":"?FailQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXJH@Z"}
 {"/rva":228240,"/size":0,"/vaddr":6442679184,"@id":"?IsCallbackDataPresent@LRPC_CCALL@@UEAAHXZ"}
-{"/rva":472848,"/size":0,"/vaddr":6442923792,"@id":"?NMP_CompleteListenAbort@@YAXPEAX@Z"}
+{"/rva":472976,"/size":0,"/vaddr":6442923920,"@id":"?NMP_CompleteListenAbort@@YAXPEAX@Z"}
 {"/rva":31916,"/size":0,"/vaddr":6442482860,"@id":"?NdrpRaisePipeException@@YAXPEAU_NDR_PIPE_DESC@@J@Z"}
 {"/rva":137716,"/size":0,"/vaddr":6442588660,"@id":"?ResetAssociation@OSF_CASSOCIATION@@QEAAXXZ"}
 {"/rva":852800,"/size":320,"/vaddr":6443303744,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
@@ -12,7 +12,7 @@
 {"/procedure_size":84,"/rva":895666,"/size":84,"/vaddr":6443346610,"@id":"Ndr64AsyncClientCall$filt$0"}
 {"/procedure_size":129,"/rva":41272,"/size":129,"/vaddr":6442492216,"@id":"Ndr64UserMarshalMarshall"}
 {"/procedure_size":83,"/rva":74236,"/size":83,"/vaddr":6442525180,"@id":"Ndr64UserMarshallPointeeMemorySize"}
-{"/rva":345920,"/size":1120,"/vaddr":6442796864,"@id":"NdrMesTypeEncode2"}
+{"/rva":346048,"/size":1120,"/vaddr":6442796992,"@id":"NdrMesTypeEncode2"}
 {"/rva":1143408,"/size":0,"/vaddr":6443594352,"@id":"__imp_MatchPrincipalName"}
 {"/rva":954864,"/size":0,"/vaddr":6443405808,"@id":"__imp_NtAlpcConnectPortEx"}
-{"/rva":477779,"/size":12,"/vaddr":6442928723,"@id":"__imp_load_ProcessAndProvisionCertificate"}
+{"/rva":477907,"/size":12,"/vaddr":6442928851,"@id":"__imp_load_ProcessAndProvisionCertificate"}

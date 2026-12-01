@@ -1,7 +1,7 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":455852,"/size":1737,"@id":"?AlterContextRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":393988,"/size":144,"@id":"?CleanupBindingsUsedForBind@LRPC_CASSOCIATION@@AEAAXHPEAPEAVLRPC_BINDING@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":468680,"/size":100,"@id":"?CompareSPNAndSID@CLIENT_AUTH_INFO@@QEBAJPEBU1@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":738728,"/size":96,"@id":"?EpDelete@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":455980,"/size":1737,"@id":"?AlterContextRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":394116,"/size":144,"@id":"?CleanupBindingsUsedForBind@LRPC_CASSOCIATION@@AEAAXHPEAPEAVLRPC_BINDING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":468808,"/size":100,"@id":"?CompareSPNAndSID@CLIENT_AUTH_INFO@@QEBAJPEBU1@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":738760,"/size":96,"@id":"?EpDelete@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":262608,"/size":192,"@id":"?LrpcTowerConstruct@@YAJPEADPEFAGPEFAKPEFAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":837668,"/size":172,"@id":"?NdrGetPartialBuffer@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":85672,"/size":72,"@id":"?NdrpCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
@@ -9,6 +9,6 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":233576,"/size":608,"@id":"?ResolveEndpoint@LRPC_BASE_BINDING_HANDLE@@QEAAJPEAVLRPC_CLIENT_IO@@PEAU_RPC_CLIENT_INTERFACE@@HK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":99232,"/size":16,"@id":"?SafeAllocAllocateProc@@YAPEAX_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":192704,"/size":178,"@id":"?ToStringBinding@LRPC_SCALL@@UEAAJPEAPEAG@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":756280,"/size":44,"@id":"?UpdateDataPoint@@YAXPECKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":756248,"/size":44,"@id":"?UpdateDataPoint@@YAXPECKK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":264480,"/size":192,"@id":"RpcAsyncGetCallStatus"}
 {"/cfg_edges":[],"/instructions":[],"/rva":834768,"/size":32,"@id":"RpcSmClientFree"}

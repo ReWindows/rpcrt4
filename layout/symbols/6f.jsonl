@@ -6,7 +6,7 @@
 {"/procedure_size":1814,"/rva":224624,"/size":1814,"/vaddr":6442675568,"@id":"LRPC_CCALL::FreeBuffer"}
 {"/procedure_size":613,"/rva":194688,"/size":613,"/vaddr":6442645632,"@id":"LRPC_SCALL::FindOrCreateCacheEntry"}
 {"/procedure_size":319,"/rva":7400,"/size":319,"/vaddr":6442458344,"@id":"NdrpFreeAsyncMsg"}
-{"/rva":480112,"/size":77,"/vaddr":6442931056,"@id":"RpcpReportFatalError"}
+{"/rva":480240,"/size":77,"/vaddr":6442931184,"@id":"RpcpReportFatalError"}
 {"/procedure_size":271,"/rva":150824,"/size":271,"/vaddr":6442601768,"@id":"SCALL::IssueCallStatusChangeNotification"}
 {"/procedure_size":114,"/rva":121132,"/size":114,"/vaddr":6442572076,"@id":"UTIL_GetOverlappedResultEx"}
 {"/rva":954520,"/size":0,"/vaddr":6443405464,"@id":"__imp_NtClose"}

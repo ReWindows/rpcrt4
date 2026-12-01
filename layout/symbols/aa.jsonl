@@ -2,7 +2,7 @@
 {"/rva":260544,"/size":144,"/vaddr":6442711488,"@id":"??_G?$NDRHash@U_REFID_TO_FULLPTR_ELEMENT@@@@QEAAPEAXI@Z"}
 {"/rva":74056,"/size":40,"/vaddr":6442525000,"@id":"??_GRPC_TOKEN@@QEAAPEAXI@Z"}
 {"/rva":44964,"/size":0,"/vaddr":6442495908,"@id":"?NDRSContextEmergencyCleanup@@YAXPEAXPEAU<unnamed-type-NDR_SCONTEXT>@@P6AX0@Z0H@Z"}
-{"/rva":280288,"/size":0,"/vaddr":6442731232,"@id":"?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/rva":280416,"/size":0,"/vaddr":6442731360,"@id":"?Ndr64UnionUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":43832,"/size":0,"/vaddr":6442494776,"@id":"?Ndr64UserMarshallPointeeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":54848,"/size":0,"/vaddr":6442505792,"@id":"?Ndr64pDcomClientExceptionHandling@@YAXPEAU_MIDL_STUB_MESSAGE@@KJPEAT_CLIENT_CALL_RETURN@@@Z"}
 {"/rva":59912,"/size":0,"/vaddr":6442510856,"@id":"?PerformIdleChangeNotification@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
@@ -10,10 +10,10 @@
 {"/rva":1084872,"/size":0,"/vaddr":6443535816,"@id":"?pBaseNameUnicodeString@@3PEAU_UNICODE_STRING@@EA"}
 {"/procedure_size":281,"/rva":77724,"/size":281,"/vaddr":6442528668,"@id":"GetCurrentUserSid"}
 {"/rva":30784,"/size":584,"/vaddr":6442481728,"@id":"I_RpcSendReceive"}
-{"/rva":431056,"/size":0,"/vaddr":6442882000,"@id":"I_RpcTransDatagramAllocate"}
-{"/rva":814736,"/size":224,"/vaddr":6443265680,"@id":"NdrMesSimpleTypeEncode"}
+{"/rva":431184,"/size":0,"/vaddr":6442882128,"@id":"I_RpcTransDatagramAllocate"}
+{"/rva":814704,"/size":224,"/vaddr":6443265648,"@id":"NdrMesSimpleTypeEncode"}
 {"/rva":63232,"/size":228,"/vaddr":6442514176,"@id":"NdrMesTypeAlignSize"}
 {"/procedure_size":2302,"/rva":172624,"/size":2302,"/vaddr":6442623568,"@id":"OSF_SCONNECTION::ProcessReceiveComplete"}
 {"/rva":1142784,"/size":0,"/vaddr":6443593728,"@id":"__imp_GetUnicastIpAddressTable"}
 {"/rva":953120,"/size":0,"/vaddr":6443404064,"@id":"__imp_InterlockedPushEntrySList"}
-{"/rva":486499,"/size":6,"/vaddr":6442937443,"@id":"memcpy"}
+{"/rva":486627,"/size":6,"/vaddr":6442937571,"@id":"memcpy"}
