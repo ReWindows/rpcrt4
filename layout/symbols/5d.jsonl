@@ -8,11 +8,11 @@
 {"/rva":448176,"/size":0,"/vaddr":6442899120,"@id":"?NMP_FlushPipe@@YAJPEAVNMP_PIPE_INSTANCE@@PEAUNMP_ADDRESS@@@Z"}
 {"/rva":393204,"/size":0,"/vaddr":6442844148,"@id":"?NdrpSystemHandleUnmarshallCommon@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEEK@Z"}
 {"/rva":206960,"/size":0,"/vaddr":6442657904,"@id":"?TransGetBuffer@OSF_SCALL@@QEAAJPEAPEAXI@Z"}
-{"/rva":865280,"/size":128,"/vaddr":6443316224,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
-{"/rva":496544,"/size":40,"/vaddr":6442947488,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
+{"/rva":865376,"/size":128,"/vaddr":6443316320,"@id":"?TransportProtocol__RemoveObjectFromProtocolList@@YAXPEAUBASE_ASYNC_OBJECT@@@Z"}
+{"/rva":496640,"/size":40,"/vaddr":6442947584,"@id":"?ULongLongMult@@YAJ_K0PEA_K@Z"}
 {"/rva":1111848,"/size":0,"/vaddr":6443562792,"@id":"?g_pfnGetContextAndNotifyFailure@details@wil@@3P6AXPEAUFailureInfo@2@PEAD_K@ZEA"}
 {"/procedure_size":243,"/rva":412072,"/size":243,"/vaddr":6442863016,"@id":"LRPC_BIND_CCALL::BaseBind"}
-{"/rva":676384,"/size":1008,"/vaddr":6443127328,"@id":"RpcServerInterfaceGroupCreateA"}
+{"/rva":676480,"/size":1008,"/vaddr":6443127424,"@id":"RpcServerInterfaceGroupCreateA"}
 {"/rva":1089321,"/size":0,"/vaddr":6443540265,"@id":"RpcSsDontSerializeContext"}
 {"/rva":975792,"/size":0,"/vaddr":6443426736,"@id":"__imp_RtlSetAllBits"}
 {"/rva":975032,"/size":0,"/vaddr":6443425976,"@id":"__imp_TpCallbackSendPendingAlpcMessage"}
