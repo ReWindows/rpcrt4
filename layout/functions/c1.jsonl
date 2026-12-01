@@ -3,11 +3,11 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":774740,"/size":172,"@id":"?KillPipe@LRPC_C_IN_PIPE@@QEAAXJHPEAVLRPC_C_KILL_PIPE_OUTPUT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":760804,"/size":40,"@id":"?LookupFailedCleanup@EP_LOOKUP_DATA@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":840560,"/size":64,"@id":"?NdrByteCountPointerConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":421248,"/size":114,"@id":"?NdrpConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":354832,"/size":101,"@id":"?PrepareDeactivateAddress@LRPC_ADDRESS@@UEAAJXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":318864,"/size":448,"@id":"?SetAuthInformation@LRPC_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":690604,"/size":124,"@id":"?SetSendBufferSizeIfNecessary@OSF_SCALL@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":483360,"/size":12,"@id":"I_RpcServerSetAddressChangeFn"}
+{"/cfg_edges":[],"/instructions":[],"/rva":421104,"/size":114,"@id":"?NdrpConformantArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":354688,"/size":101,"@id":"?PrepareDeactivateAddress@LRPC_ADDRESS@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318720,"/size":448,"@id":"?SetAuthInformation@LRPC_BINDING_HANDLE@@UEAAJPEAGKKPEAX1KPEAVSECURITY_CREDENTIALS@@KKKKK11HH1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690636,"/size":124,"@id":"?SetSendBufferSizeIfNecessary@OSF_SCALL@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":483248,"/size":12,"@id":"I_RpcServerSetAddressChangeFn"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14517,"/size":155,"@id":"NdrAsyncClientCall$fin$1"}
-{"/cfg_edges":[],"/instructions":[],"/rva":492240,"/size":104,"@id":"NdrInterfacePointerMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":492128,"/size":104,"@id":"NdrInterfacePointerMemorySize"}
 {"/cfg_edges":[],"/instructions":[],"/rva":827120,"/size":128,"@id":"NdrProxyInitialize"}

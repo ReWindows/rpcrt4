@@ -2,7 +2,6 @@
 {"@id":"?Dispatch@NDR_POINTER_QUEUE@@QEAAXXZ","symbol_ids":["?Dispatch@NDR_POINTER_QUEUE@@QEAAXXZ","NDR_POINTER_QUEUE::Dispatch"]}
 {"@id":"?EnumerateAndCallEachAddress@RPC_SERVER@@QEAAJW4AddressCallbackType@1@PEAX@Z","symbol_ids":["?EnumerateAndCallEachAddress@RPC_SERVER@@QEAAJW4AddressCallbackType@1@PEAX@Z","RPC_SERVER::EnumerateAndCallEachAddress"]}
 {"@id":"?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z","symbol_ids":["?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"]}
-{"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER@@@Z","symbol_ids":["?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER@@@Z","NMP_GetClientProcessBuffer"]}
 {"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z","symbol_ids":["?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z","NdrpAllocPicklingBuffer"]}
 {"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z","symbol_ids":["?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"]}
 {"@id":"NdrXmitOrRepAsBufferSize$fin$0","symbol_ids":["NdrXmitOrRepAsBufferSize$fin$0"]}
