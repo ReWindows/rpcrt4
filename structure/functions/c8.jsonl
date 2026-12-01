@@ -11,6 +11,7 @@
 {"@id":"?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ","symbol_ids":["?QueueOrDispatchCall@LRPC_SCALL@@AEAAXXZ"]}
 {"@id":"?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z","symbol_ids":["?SetSystemHandle@CALL@@UEAAJPEAXEKPEAK@Z","NdrNsGetBuffer","NdrNsSendReceive"]}
 {"@id":"CreateNewEventEntry","symbol_ids":["CreateNewEventEntry"]}
+{"@id":"Feature_1611546937__private_IsEnabledDeviceUsageNoInline","symbol_ids":["Feature_1611546937__private_IsEnabledDeviceUsageNoInline"]}
 {"@id":"McTemplateU0zdzzjd_EtwEventWriteTransfer","symbol_ids":["McTemplateU0zdzzjd_EtwEventWriteTransfer"]}
 {"@id":"NdrConformantStructMemorySize","symbol_ids":["NdrConformantStructMemorySize"]}
 {"@id":"__GSHandlerCheck","symbol_ids":["__GSHandlerCheck"]}

@@ -1,8 +1,8 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":547968,"/size":56,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":799980,"/size":52,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":145576,"/size":184,"@id":"?GetMaxRpcSize@@YAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":699716,"/size":220,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":613876,"/size":560,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":898256,"/size":16,"@id":"Ndr64pClientExceptionHandling"}
-{"/cfg_edges":[],"/instructions":[],"/rva":832000,"/size":96,"@id":"NdrUserMarshalSimpleTypeConvert"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709117,"/size":18,"@id":"__imp_load_closesocket"}
+{"/cfg_edges":[],"/instructions":[],"/rva":560032,"/size":56,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":790972,"/size":52,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":386956,"/size":184,"@id":"?GetMaxRpcSize@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":690124,"/size":180,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":381392,"/size":568,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":886976,"/size":16,"@id":"Ndr64pClientExceptionHandling"}
+{"/cfg_edges":[],"/instructions":[],"/rva":820944,"/size":112,"@id":"NdrUserMarshalSimpleTypeConvert"}
+{"/cfg_edges":[],"/instructions":[],"/rva":701295,"/size":18,"@id":"__imp_load_closesocket"}

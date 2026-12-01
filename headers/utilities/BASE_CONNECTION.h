@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 10 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 9 member(s).
 class BASE_CONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -10,9 +10,6 @@ public:
     // Category: Method | Source: PE Export
     // Symbol: ?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ
     virtual void CompleteConnectionRelocation();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsIoStarting@BASE_CONNECTION@@QEAAHXZ
-    int IsIoStarting();
     // Category: Method | Source: PE Export
     // Symbol: ?PrepareConnectionRelocation@BASE_CONNECTION@@UEAAXXZ
     virtual void PrepareConnectionRelocation();

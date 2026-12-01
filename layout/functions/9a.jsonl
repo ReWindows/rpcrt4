@@ -1,2 +1,3 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":591204,"/size":48,"@id":"?AsyncCliCallStateTransitionCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":805376,"/size":32,"@id":"I_RpcNDRSContextEmergencyCleanup"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852920,"/size":328,"@id":"??$__GetV3FrameOffset@U_GsFailureOnError@__gshandler_internal@@@@YA_KPEBUUNWIND_INFO_V3@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":601940,"/size":48,"@id":"?AsyncCliCallStateTransitionCompletion@@YAHPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796192,"/size":32,"@id":"I_RpcNDRSContextEmergencyCleanup"}
