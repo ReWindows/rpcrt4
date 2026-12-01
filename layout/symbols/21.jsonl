@@ -19,7 +19,7 @@
 {"/rva":811152,"/size":104,"/vaddr":6443262096,"@id":"NdrpCreateStub"}
 {"/procedure_size":306,"/rva":104560,"/size":306,"/vaddr":6442555504,"@id":"OSF_ADDRESS::OSF_ADDRESS"}
 {"/procedure_size":192,"/rva":134640,"/size":192,"/vaddr":6442585584,"@id":"OSF_CASSOCIATION::CleanupConnectionList"}
-{"/rva":1047476,"/size":0,"/vaddr":6443498420,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_authz_context_l1_1_0_dll"}
+{"/rva":1047484,"/size":0,"/vaddr":6443498428,"@id":"__DELAY_IMPORT_DESCRIPTOR_ext_ms_win_authz_context_l1_1_0_dll"}
 {"/rva":953024,"/size":0,"/vaddr":6443403968,"@id":"__imp_CloseHandle"}
 {"/rva":954184,"/size":0,"/vaddr":6443405128,"@id":"__imp_GetSidSubAuthority"}
 {"/rva":1142976,"/size":0,"/vaddr":6443593920,"@id":"__imp_WSAProviderConfigChange"}

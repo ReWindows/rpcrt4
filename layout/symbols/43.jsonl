@@ -21,6 +21,6 @@
 {"/rva":809440,"/size":128,"/vaddr":6443260384,"@id":"Ndr64DcomAsyncStubCall"}
 {"/procedure_size":83,"/rva":260688,"/size":83,"/vaddr":6442711632,"@id":"NdrFullPointerFree"}
 {"/rva":814496,"/size":240,"/vaddr":6443265440,"@id":"NdrMesSimpleTypeDecode"}
-{"/rva":1069204,"/size":0,"/vaddr":6443520148,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
+{"/rva":1069220,"/size":0,"/vaddr":6443520164,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-interlocked-l1-1-0"}
 {"/rva":954952,"/size":0,"/vaddr":6443405896,"@id":"__imp_NtAlpcSendWaitReceivePort"}
 {"/procedure_size":52,"/rva":11264,"/size":52,"/vaddr":6442462208,"@id":"`NdrpCompleteAsyncServerCall'::`1'::filt$0"}

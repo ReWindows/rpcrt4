@@ -14,6 +14,6 @@
 {"/procedure_size":114,"/rva":61264,"/size":114,"/vaddr":6442512208,"@id":"RPC_THREAD_POOL::CreateTimer"}
 {"/rva":703024,"/size":92,"/vaddr":6443153968,"@id":"RpcBindingReset"}
 {"/rva":479264,"/size":32,"/vaddr":6442930208,"@id":"_DllMainCRTStartupForGS2"}
-{"/rva":1069104,"/size":0,"/vaddr":6443520048,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
-{"/rva":1069644,"/size":0,"/vaddr":6443520588,"@id":"__NULL_IMPORT_DESCRIPTOR"}
+{"/rva":1069120,"/size":0,"/vaddr":6443520064,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
+{"/rva":1069660,"/size":0,"/vaddr":6443520604,"@id":"__NULL_IMPORT_DESCRIPTOR"}
 {"/rva":953216,"/size":0,"/vaddr":6443404160,"@id":"api-ms-win-core-localization-l1-2-0_NULL_THUNK_DATA"}

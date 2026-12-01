@@ -17,6 +17,6 @@
 {"/procedure_size":388,"/rva":115724,"/size":388,"/vaddr":6442566668,"@id":"OSF_CCONNECTION::~OSF_CCONNECTION"}
 {"/rva":81216,"/size":160,"/vaddr":6442532160,"@id":"RpcServerRegisterIfEx"}
 {"/procedure_size":156,"/rva":31368,"/size":156,"/vaddr":6442482312,"@id":"SetFaultPacket"}
-{"/rva":1069524,"/size":0,"/vaddr":6443520468,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
+{"/rva":1069540,"/size":0,"/vaddr":6443520484,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-security-base-l1-1-0"}
 {"/procedure_size":101,"/rva":818125,"/size":101,"/vaddr":6443269069,"@id":"`EnQueueElement<NDR_POINTER_CONTEXT<NONOICF_POINTER_QUEUE_STATE>,NDR_MEMSIZE_POINTER_QUEUE_ELEMENT>'::`1'::fin$0"}
 {"/procedure_size":28,"/rva":855725,"/size":28,"/vaddr":6443306669,"@id":"`Ndr64MesTypeFree'::`1'::fin$0"}

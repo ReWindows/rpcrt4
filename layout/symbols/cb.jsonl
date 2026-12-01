@@ -18,4 +18,4 @@
 {"/procedure_size":34,"/rva":489542,"/size":34,"/vaddr":6442940486,"@id":"NdrStubCall2$filt$1"}
 {"/rva":86656,"/size":28,"/vaddr":6442537600,"@id":"RpcEpRegisterA"}
 {"/rva":1083376,"/size":0,"/vaddr":6443534320,"@id":"__hmod__ext_ms_win_authz_context_l1_1_0_dll"}
-{"/rva":1050184,"/size":0,"/vaddr":6443501128,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}
+{"/rva":1050192,"/size":0,"/vaddr":6443501136,"@id":"ext-ms-win-authz-context-l1-1-0_NULL_THUNK_DATA_DLB"}

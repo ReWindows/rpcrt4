@@ -21,5 +21,5 @@
 {"/rva":1086224,"/size":0,"/vaddr":6443537168,"@id":"?gEnableTcpPortScaling@@3KA"}
 {"/procedure_size":829,"/rva":112036,"/size":829,"/vaddr":6442562980,"@id":"OSF_CCONNECTION::ActuallyDoBinding"}
 {"/procedure_size":460,"/rva":145820,"/size":460,"/vaddr":6442596764,"@id":"RPC_SERVER::EnumerateAndCallEachAddress"}
-{"/rva":1069384,"/size":0,"/vaddr":6443520328,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":1069400,"/size":0,"/vaddr":6443520344,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":478574,"/size":12,"/vaddr":6442929518,"@id":"__imp_load_WSASend"}

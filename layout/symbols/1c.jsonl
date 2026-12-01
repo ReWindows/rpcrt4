@@ -14,4 +14,4 @@
 {"/procedure_size":213,"/rva":289152,"/size":213,"/vaddr":6442740096,"@id":"Ndr64ConformantStringBufferSize"}
 {"/procedure_size":51,"/rva":808607,"/size":51,"/vaddr":6443259551,"@id":"NdrXmitOrRepAsUnmarshall$fin$0"}
 {"/rva":726608,"/size":144,"/vaddr":6443177552,"@id":"RpcMgmtInqDefaultProtectLevel"}
-{"/rva":1069604,"/size":0,"/vaddr":6443520548,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}
+{"/rva":1069620,"/size":0,"/vaddr":6443520564,"@id":"__IMPORT_DESCRIPTOR_KERNELBASE"}

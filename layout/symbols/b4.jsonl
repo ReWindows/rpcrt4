@@ -15,5 +15,5 @@
 {"/procedure_size":59,"/rva":470996,"/size":59,"/vaddr":6442921940,"@id":"RPC_INTERFACE::GetSelectedTransferSyntaxAndDispatchTable"}
 {"/rva":81568,"/size":80,"/vaddr":6442532512,"@id":"RpcErrorStartEnumeration"}
 {"/rva":72800,"/size":60,"/vaddr":6442523744,"@id":"RpcMgmtSetCancelTimeout"}
-{"/rva":1069484,"/size":0,"/vaddr":6443520428,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
+{"/rva":1069500,"/size":0,"/vaddr":6443520444,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-timezone-l1-1-0"}
 {"/rva":1142920,"/size":0,"/vaddr":6443593864,"@id":"__imp_SspiGetComputerNameForSPN"}

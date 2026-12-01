@@ -11,6 +11,6 @@
 {"/rva":477256,"/size":0,"/vaddr":6442928200,"@id":"IsGetLocalVmAliasNamePresent"}
 {"/procedure_size":667,"/rva":59244,"/size":667,"/vaddr":6442510188,"@id":"RPCP_INTERFACE_GROUP::RPCP_INTERFACE_GROUP"}
 {"/rva":981064,"/size":0,"/vaddr":6443432008,"@id":"SE_AUDITID_ETW_RPC_INBOUND_CALL"}
-{"/rva":1069124,"/size":0,"/vaddr":6443520068,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":1069140,"/size":0,"/vaddr":6443520084,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
 {"/rva":953664,"/size":0,"/vaddr":6443404608,"@id":"__imp_SetEvent"}
 {"/procedure_size":57,"/rva":489168,"/size":57,"/vaddr":6442940112,"@id":"`NdrpValidateMesHandle'::`1'::filt$0"}

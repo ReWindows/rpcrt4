@@ -21,7 +21,7 @@
 {"/procedure_size":263,"/rva":488768,"/size":263,"/vaddr":6442939712,"@id":"NdrComplexStructMarshall$fin$0"}
 {"/procedure_size":293,"/rva":467708,"/size":293,"/vaddr":6442918652,"@id":"OSF_BINDING_HANDLE::ResolveBindingWorker"}
 {"/procedure_size":54,"/rva":444608,"/size":54,"/vaddr":6442895552,"@id":"TransportProtocol::VerifyProtocolIsFunctional"}
-{"/rva":1069584,"/size":0,"/vaddr":6443520528,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
+{"/rva":1069600,"/size":0,"/vaddr":6443520544,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-threadpool-l1-2-0"}
 {"/rva":1083344,"/size":0,"/vaddr":6443534288,"@id":"__hmod__api_ms_win_security_lsalookup_l1_1_0_dll"}
 {"/rva":1143416,"/size":0,"/vaddr":6443594360,"@id":"__imp_GeneratePrincipalName"}
 {"/rva":954344,"/size":0,"/vaddr":6443405288,"@id":"__imp_RtlSetThreadSubProcessTag"}
