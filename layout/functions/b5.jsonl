@@ -1,9 +1,9 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":404292,"/size":136,"@id":"?ActivateCall@OSF_CCALL@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAVOSF_BINDING@@1KW4OSF_CCALL_STATE@@PEAURPC_DISPATCH_TABLE@@PEAVOSF_CCONNECTION@@PEAVCSECURITY_CONTEXT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":427808,"/size":741,"@id":"?COMMON_TowerConstruct@@YAJPEAD00PEAGPEAKPEAPEAE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":87472,"/size":48,"@id":"?GenerateRandomNumber@@YAJPEAEH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":491184,"/size":420,"@id":"?Ndr64pPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":320528,"/size":733,"@id":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":404532,"/size":136,"@id":"?ActivateCall@OSF_CCALL@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAVOSF_BINDING@@1KW4OSF_CCALL_STATE@@PEAURPC_DISPATCH_TABLE@@PEAVOSF_CCONNECTION@@PEAVCSECURITY_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":428048,"/size":741,"@id":"?COMMON_TowerConstruct@@YAJPEAD00PEAGPEAKPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":87536,"/size":48,"@id":"?GenerateRandomNumber@@YAJPEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":491424,"/size":420,"@id":"?Ndr64pPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":320768,"/size":733,"@id":"?PickAssociation@LRPC_BASE_BINDING_HANDLE@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":22304,"/size":32,"@id":"NdrConformantVaryingArrayBufferSize"}
-{"/cfg_edges":[],"/instructions":[],"/rva":748144,"/size":414,"@id":"RpcErrorSaveErrorInfo"}
-{"/cfg_edges":[],"/instructions":[],"/rva":836608,"/size":16,"@id":"RpcSsFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":472320,"/size":176,"@id":"rpc_mgmt_inq_princ_name"}
+{"/cfg_edges":[],"/instructions":[],"/rva":748256,"/size":414,"@id":"RpcErrorSaveErrorInfo"}
+{"/cfg_edges":[],"/instructions":[],"/rva":836752,"/size":16,"@id":"RpcSsFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":472560,"/size":176,"@id":"rpc_mgmt_inq_princ_name"}
