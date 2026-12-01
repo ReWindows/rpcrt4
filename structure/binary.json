@@ -6,8 +6,8 @@
   "file": "rpcrt4.dll",
   "machine": "0x8664",
   "pdb_age": 1,
-  "pdb_guid": "ED60235A95E73A9F71240206448F6F64",
+  "pdb_guid": "EA776A5834ED2DBEFBA9A7592FA3D668",
   "pdb_name": "rpcrt4.pdb",
-  "sha256": "35d113208ff5098f222e0b42e01eea2fd412939404979ce78755e8ccadf14a43",
-  "timestamp": "3809226690"
+  "sha256": "bc1bbbe3a18b9450ac48140e2bd96de3e8ebde7d70d0ed6a0e30a06f62bb2168",
+  "timestamp": "3667621058"
 }
