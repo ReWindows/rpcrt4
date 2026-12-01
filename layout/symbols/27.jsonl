@@ -4,10 +4,10 @@
 {"/rva":411472,"/size":152,"/vaddr":6442862416,"@id":"?CreateOsfBinding@@YAPEAVMTSyntaxBinding@@PEAU_RPC_SYNTAX_IDENTIFIER@@PEAVTRANSFER_SYNTAX_STUB_INFO@@H@Z"}
 {"/rva":326592,"/size":0,"/vaddr":6442777536,"@id":"?Ndr64EmbeddedPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":410384,"/size":0,"/vaddr":6442861328,"@id":"?SafeAllocFreeProc@@YAXPEAX@Z"}
-{"/rva":686024,"/size":108,"/vaddr":6443136968,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
+{"/rva":686040,"/size":108,"/vaddr":6443136984,"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"}
 {"/rva":256696,"/size":32,"/vaddr":6442707640,"@id":"?UnregisterForCancels@THREAD@@QEAAXXZ"}
 {"/rva":990496,"/size":0,"/vaddr":6443441440,"@id":"HV_GUID_LOOPBACK"}
-{"/procedure_size":847,"/rva":468176,"/size":847,"/vaddr":6442919120,"@id":"NMP_ServerListen"}
+{"/procedure_size":847,"/rva":468192,"/size":847,"/vaddr":6442919136,"@id":"NMP_ServerListen"}
 {"/procedure_size":520,"/rva":116944,"/size":520,"/vaddr":6442567888,"@id":"Ndr64RangeUnmarshall"}
 {"/procedure_size":881,"/rva":255312,"/size":881,"/vaddr":6442706256,"@id":"OSF_CCALL::FastSendReceive"}
 {"/rva":422896,"/size":160,"/vaddr":6442873840,"@id":"RpcServerUseProtseqW"}

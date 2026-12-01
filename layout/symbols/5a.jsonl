@@ -1,9 +1,9 @@
 {"/rva":984272,"/size":0,"/vaddr":6443435216,"@id":"??_C@_0BK@BAMLPMAB@VerifierQueryRuntimeFlags?$AA@"}
 {"/rva":436624,"/size":0,"/vaddr":6442887568,"@id":"?InqPrivateOption@BINDING_HANDLE@@UEAAJKPEA_K@Z"}
-{"/rva":796432,"/size":32,"/vaddr":6443247376,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
+{"/rva":796448,"/size":32,"/vaddr":6443247392,"@id":"?InqTransportOption@LRPC_BASE_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":137232,"/size":0,"/vaddr":6442588176,"@id":"?LrpcIoComplete@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_ALPC@@1@Z"}
 {"/rva":219728,"/size":0,"/vaddr":6442670672,"@id":"?LrpcTowerExplode@@YAJPEFAU_FLOOR_234@@PEAEKPEAPEAD22@Z"}
-{"/rva":872544,"/size":16,"/vaddr":6443323488,"@id":"?Ndr64TopLevelXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":872560,"/size":16,"/vaddr":6443323504,"@id":"?Ndr64TopLevelXmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":398736,"/size":0,"/vaddr":6442849680,"@id":"?NdrComplexArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":56416,"/size":0,"/vaddr":6442507360,"@id":"?NdrpComputeConformance@@YA_KPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":427020,"/size":68,"/vaddr":6442877964,"@id":"?PostIdleChangeNotification@RPCP_INTERFACE_GROUP@@AEAAXXZ"}
@@ -17,6 +17,6 @@
 {"/procedure_size":49,"/rva":439108,"/size":49,"/vaddr":6442890052,"@id":"Ndr64pCommonTypeHeaderSize"}
 {"/procedure_size":293,"/rva":142708,"/size":293,"/vaddr":6442593652,"@id":"NdrpCheckClientTopLevelConformance"}
 {"/procedure_size":96,"/rva":297216,"/size":96,"/vaddr":6442748160,"@id":"OSF_CASSOCIATION::NotifyConnectionBindCompleted"}
-{"/procedure_size":673,"/rva":462232,"/size":673,"/vaddr":6442913176,"@id":"SECURITY_CONTEXT::InitializeFirstTime"}
+{"/procedure_size":678,"/rva":462232,"/size":678,"/vaddr":6442913176,"@id":"SECURITY_CONTEXT::InitializeFirstTime"}
 {"/rva":962344,"/size":0,"/vaddr":6443413288,"@id":"__imp_GetTokenInformation"}
 {"/rva":1143160,"/size":0,"/vaddr":6443594104,"@id":"WS2_32_NULL_THUNK_DATA_DLA"}

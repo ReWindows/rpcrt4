@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":393080,"/size":144,"@id":"??0LRPC_CAUSAL_FLOW@@QEAA@PEAVLRPC_BINDING_HANDLE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":861652,"/size":216,"@id":"?HVSOCKET_ResolveServerEndpoint@@YAJPEAGPEATWS_SOCKADDR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":769052,"/size":120,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861668,"/size":216,"@id":"?HVSOCKET_ResolveServerEndpoint@@YAJPEAGPEATWS_SOCKADDR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":769068,"/size":120,"@id":"?HandleCallbackReplyResponse@LRPC_CCALL@@QEAAHJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":394752,"/size":32,"@id":"?NotifyPreStateChange@LRPC_FAST_BIND_CCALL@@EEAAXW4tagLrpcCallStates@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459632,"/size":48,"@id":"?Receive@WS_CONNECTION@@UEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":459888,"/size":192,"@id":"?TCP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764140,"/size":92,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":689232,"/size":112,"@id":"I_RpcBindingIsServerLocal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764156,"/size":92,"@id":"?UpdateSequentialSegment@LRPC_PIPE_RECEIVER@@AEAAXPEAVLRPC_RECV_PIPE_BUFFER_DESCRIPTOR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689248,"/size":112,"@id":"I_RpcBindingIsServerLocal"}
 {"/cfg_edges":[],"/instructions":[],"/rva":900672,"/size":528,"@id":"Ndr64pClientFinally"}
 {"/cfg_edges":[],"/instructions":[],"/rva":26096,"/size":48,"@id":"NdrConformantVaryingArrayMarshall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":125536,"/size":1088,"@id":"NdrpServerUnMarshal"}
-{"/cfg_edges":[],"/instructions":[],"/rva":853246,"/size":22,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853262,"/size":22,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}

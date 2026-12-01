@@ -1,13 +1,13 @@
 {"/rva":972624,"/size":0,"/vaddr":6443423568,"@id":"??_C@_1CG@JCDAOFAB@?$AAn?$AAc?$AAa?$AAl?$AAr?$AAp?$AAc?$AA?3?$AA?$FL?$AAe?$AAp?$AAm?$AAa?$AAp?$AAp?$AAe?$AAr?$AA?$FN?$AA?$AA@"}
-{"/rva":845504,"/size":176,"/vaddr":6443296448,"@id":"?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/rva":845520,"/size":176,"/vaddr":6443296464,"@id":"?ConvertType@NDR_PIPE_HELPER32@@UEAAXPEAU_NDR_PIPE_MESSAGE@@K@Z"}
 {"/rva":198352,"/size":0,"/vaddr":6442649296,"@id":"?CopyAssociationDictionary@LRPC_ADDRESS@@AEAAJPEAVLRPC_SASSOCIATION_DICT@@@Z"}
 {"/rva":230544,"/size":0,"/vaddr":6442681488,"@id":"?ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"}
 {"/rva":227044,"/size":0,"/vaddr":6442677988,"@id":"?FailQueuedCalls@LRPC_SCAUSAL_FLOW@@QEAAXJH@Z"}
 {"/rva":349456,"/size":0,"/vaddr":6442800400,"@id":"?IsCallbackDataPresent@LRPC_CCALL@@UEAAHXZ"}
-{"/rva":465680,"/size":0,"/vaddr":6442916624,"@id":"?NMP_CompleteListenAbort@@YAXPEAX@Z"}
+{"/rva":465696,"/size":0,"/vaddr":6442916640,"@id":"?NMP_CompleteListenAbort@@YAXPEAX@Z"}
 {"/rva":329596,"/size":0,"/vaddr":6442780540,"@id":"?NdrpRaisePipeException@@YAXPEAU_NDR_PIPE_DESC@@J@Z"}
 {"/rva":298924,"/size":0,"/vaddr":6442749868,"@id":"?ResetAssociation@OSF_CASSOCIATION@@QEAAXXZ"}
-{"/rva":864432,"/size":336,"/vaddr":6443315376,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
+{"/rva":864448,"/size":336,"/vaddr":6443315392,"@id":"?WS_ServerCompleteListenAbort@@YAXPEAX@Z"}
 {"/rva":439264,"/size":80,"/vaddr":6442890208,"@id":"I_RpcGetNDRClientHardeningOption"}
 {"/procedure_size":84,"/rva":907575,"/size":84,"/vaddr":6443358519,"@id":"Ndr64AsyncClientCall$filt$0"}
 {"/procedure_size":118,"/rva":327504,"/size":118,"/vaddr":6442778448,"@id":"Ndr64UserMarshalMarshall"}
@@ -16,4 +16,4 @@
 {"/procedure_size":145,"/rva":442636,"/size":145,"/vaddr":6442893580,"@id":"WS_SetSockOptForConnection"}
 {"/rva":1143408,"/size":0,"/vaddr":6443594352,"@id":"__imp_MatchPrincipalName"}
 {"/rva":963096,"/size":0,"/vaddr":6443414040,"@id":"__imp_NtAlpcConnectPortEx"}
-{"/rva":485231,"/size":18,"/vaddr":6442936175,"@id":"__imp_load_ProcessAndProvisionCertificate"}
+{"/rva":485247,"/size":18,"/vaddr":6442936191,"@id":"__imp_load_ProcessAndProvisionCertificate"}

@@ -7,13 +7,13 @@
 {"/rva":971632,"/size":0,"/vaddr":6443422576,"@id":"?LocalSystem@@3U_SID@@B"}
 {"/rva":94864,"/size":0,"/vaddr":6442545808,"@id":"?Ndr64ComplexStructFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":237936,"/size":0,"/vaddr":6442688880,"@id":"?Send@OSF_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":792468,"/size":284,"/vaddr":6443243412,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
+{"/rva":792484,"/size":284,"/vaddr":6443243428,"@id":"?ToStaticStringBinding@SVR_BINDING_HANDLE@@QEAAJPEAPEAG@Z"}
 {"/rva":1089332,"/size":0,"/vaddr":6443540276,"@id":"?gGarbageCollectionPeriod@@3KA"}
 {"/procedure_size":180,"/rva":352828,"/size":180,"/vaddr":6442803772,"@id":"CreateLrpcBinding"}
 {"/procedure_size":325,"/rva":218960,"/size":325,"/vaddr":6442669904,"@id":"EP_LOOKUP_DATA::ProcessNextChunk"}
 {"/procedure_size":102,"/rva":320640,"/size":102,"/vaddr":6442771584,"@id":"NMP_IsLocalAlias"}
 {"/rva":266176,"/size":100,"/vaddr":6442717120,"@id":"RpcServerSubscribeForNotification"}
-{"/rva":825584,"/size":88,"/vaddr":6443276528,"@id":"RpcUserFree"}
+{"/rva":825600,"/size":88,"/vaddr":6443276544,"@id":"RpcUserFree"}
 {"/rva":437024,"/size":0,"/vaddr":6442887968,"@id":"UnsealMessage"}
 {"/rva":963080,"/size":0,"/vaddr":6443414024,"@id":"__imp_NtAlpcDeleteSecurityContext"}
 {"/rva":1143040,"/size":0,"/vaddr":6443593984,"@id":"__imp_listen"}
