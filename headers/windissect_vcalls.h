@@ -1912,6 +1912,14 @@ inline void OSF_CASSOCIATION_vslot_3_FreeObject(void* self) {
     return function_ptr(self, p0, p1);
 }
 
+// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
+inline void NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
+    using Fn = void (*)(void*, void*);
+    auto table = *reinterpret_cast<const void* const* const*>(self);
+    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
+    function_ptr(self, p0);
+}
+
 // Slot 1; identity_ambiguous=true; ABI-equivalent=true.
 [[nodiscard]] inline void* LRPC_BINDING_HANDLE_vslot_1_abi_equivalent(void* self, std::uint32_t p0) {
     using Fn = void* (*)(void*, std::uint32_t);
@@ -2166,14 +2174,6 @@ inline void LRPC_BINDING_HANDLE_vslot_60_AssociationReady(void* self) {
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[60]));
     function_ptr(self);
-}
-
-// Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void NDR64_UNMRSHL_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
-    using Fn = void (*)(void*, void*);
-    auto table = *reinterpret_cast<const void* const* const*>(self);
-    auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
-    function_ptr(self, p0);
 }
 
 // Slot 1; identity_ambiguous=true; ABI-equivalent=true.
@@ -3113,7 +3113,7 @@ inline void LRPC_S_IN_PIPE_vslot_0_KillPipe(void* self, std::int32_t p0, std::in
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void NDR_FREE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
+inline void NDR64_FREE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
@@ -3177,7 +3177,7 @@ inline void OICF_POINTER_QUEUE_STATE_vslot_1_Free(void* self, void* p0) {
 }
 
 // Slot 0; identity_ambiguous=false; ABI-equivalent=true.
-inline void NDR64_FREE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
+inline void NDR_FREE_POINTER_QUEUE_ELEMENT_vslot_0_Dispatch(void* self, void* p0) {
     using Fn = void (*)(void*, void*);
     auto table = *reinterpret_cast<const void* const* const*>(self);
     auto function_ptr = reinterpret_cast<Fn>(const_cast<void*>(table[0]));
