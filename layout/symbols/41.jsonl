@@ -1,19 +1,19 @@
-{"/rva":739580,"/size":156,"/vaddr":6443190524,"@id":"??1LRPC_SCALLBACK@@QEAA@XZ"}
-{"/rva":330416,"/size":0,"/vaddr":6442781360,"@id":"?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
-{"/rva":424912,"/size":0,"/vaddr":6442875856,"@id":"?CancelAsyncCall@LRPC_BASE_CCALL@@UEAAJH@Z"}
-{"/rva":389188,"/size":0,"/vaddr":6442840132,"@id":"?CleanupOrphanedCasaulFlowEntries@LRPC_BINDING_HANDLE@@AEAAXXZ"}
-{"/rva":434016,"/size":32,"/vaddr":6442884960,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
-{"/rva":329088,"/size":0,"/vaddr":6442780032,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
-{"/rva":642700,"/size":2180,"/vaddr":6443093644,"@id":"?InitializeRpcVerifier@@YAXXZ"}
-{"/rva":797660,"/size":228,"/vaddr":6443248604,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
-{"/procedure_size":739,"/rva":190704,"/size":739,"/vaddr":6442641648,"@id":"LRPC_BASE_BINDING_HANDLE::PickAssociation"}
-{"/procedure_size":235,"/rva":160624,"/size":235,"/vaddr":6442611568,"@id":"LRPC_FAST_BIND_CCALL::`scalar deleting destructor'"}
+{"/rva":739500,"/size":156,"/vaddr":6443190444,"@id":"??1LRPC_SCALLBACK@@QEAA@XZ"}
+{"/rva":329904,"/size":0,"/vaddr":6442780848,"@id":"?Allocate@OICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
+{"/rva":424416,"/size":0,"/vaddr":6442875360,"@id":"?CancelAsyncCall@LRPC_BASE_CCALL@@UEAAJH@Z"}
+{"/rva":388692,"/size":0,"/vaddr":6442839636,"@id":"?CleanupOrphanedCasaulFlowEntries@LRPC_BINDING_HANDLE@@AEAAXXZ"}
+{"/rva":433488,"/size":32,"/vaddr":6442884432,"@id":"?Free@NDR_MINICOMPUTE_QUEUE@@UEAAXPEAX@Z"}
+{"/rva":328576,"/size":0,"/vaddr":6442779520,"@id":"?ImpersonateClient@LRPC_SCALL@@UEAAJK@Z"}
+{"/rva":642584,"/size":2180,"/vaddr":6443093528,"@id":"?InitializeRpcVerifier@@YAXXZ"}
+{"/rva":797564,"/size":228,"/vaddr":6443248508,"@id":"?NdrpLogAllocateLeakEvent@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/procedure_size":739,"/rva":190192,"/size":739,"/vaddr":6442641136,"@id":"LRPC_BASE_BINDING_HANDLE::PickAssociation"}
+{"/procedure_size":235,"/rva":160112,"/size":235,"/vaddr":6442611056,"@id":"LRPC_FAST_BIND_CCALL::`scalar deleting destructor'"}
 {"/rva":1061568,"/size":0,"/vaddr":6443512512,"@id":"Microsoft_Windows_RPC_EventsEnableBits"}
 {"/procedure_size":1159,"/rva":876096,"/size":1159,"/vaddr":6443327040,"@id":"Ndr64AsyncServerWorker"}
-{"/procedure_size":359,"/rva":452832,"/size":359,"/vaddr":6442903776,"@id":"OSF_BINDING_HANDLE::BindingCopy"}
-{"/procedure_size":120,"/rva":251664,"/size":120,"/vaddr":6442702608,"@id":"OSF_BINDING_HANDLE::Unbind"}
-{"/procedure_size":24,"/rva":232648,"/size":24,"/vaddr":6442683592,"@id":"ValidatePacket"}
-{"/procedure_size":982,"/rva":437216,"/size":982,"/vaddr":6442888160,"@id":"WS_NewConnection"}
+{"/procedure_size":359,"/rva":452304,"/size":359,"/vaddr":6442903248,"@id":"OSF_BINDING_HANDLE::BindingCopy"}
+{"/procedure_size":120,"/rva":251152,"/size":120,"/vaddr":6442702096,"@id":"OSF_BINDING_HANDLE::Unbind"}
+{"/procedure_size":24,"/rva":232136,"/size":24,"/vaddr":6442683080,"@id":"ValidatePacket"}
+{"/procedure_size":982,"/rva":436688,"/size":982,"/vaddr":6442887632,"@id":"WS_NewConnection"}
 {"/rva":934528,"/size":0,"/vaddr":6443385472,"@id":"__imp_NtAlpcDisconnectPort"}
 {"/rva":933120,"/size":0,"/vaddr":6443384064,"@id":"__imp_RegSetValueExA"}
 {"/rva":1058616,"/size":0,"/vaddr":6443509560,"@id":"__security_cookie_complement"}
