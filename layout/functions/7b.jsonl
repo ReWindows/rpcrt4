@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":720544,"/size":48,"@id":"?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":720352,"/size":48,"@id":"?InquireObjectUuid@OSF_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203496,"/size":191,"@id":"?InsertView@LRPC_VIEW_CACHE_BASE@@IEAAXPEAVLRPC_CACHED_VIEW_BASE@@K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":855296,"/size":80,"@id":"?Lock@KASettings@@QEAAXXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":791504,"/size":132,"@id":"?MachineAccountRetryFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855104,"/size":80,"@id":"?Lock@KASettings@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791312,"/size":132,"@id":"?MachineAccountRetryFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":77472,"/size":432,"@id":"?Ndr64ConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":79232,"/size":709,"@id":"?Ndr64ConformantVaryingArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":891128,"/size":136,"@id":"?Ndr64GetBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":2485,"@id":"?NdrpClientCall2@@YA?AT_CLIENT_CALL_RETURN@@PEBU_MIDL_STUB_DESC@@PEBEPEAEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":15612,"/size":229,"@id":"?NdrpProcHeaderMarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":482224,"/size":175,"@id":"?OpenAddressChangeRequestSocket@TransportProtocol@@AEAAHH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":482928,"/size":175,"@id":"?OpenAddressChangeRequestSocket@TransportProtocol@@AEAAHH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":224708,"/size":172,"@id":"?RemoveFromAddressDictionary@LRPC_SASSOCIATION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":12458,"/size":86,"@id":"`NdrpCompleteAsyncClientCall'::`1'::filt$0"}
