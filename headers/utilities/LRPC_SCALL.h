@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 73 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 74 member(s).
 class LRPC_SCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -194,6 +194,9 @@ private:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetRpcpStrictAlpcToRpcStatus@LRPC_SCALL@@EEAAJJ@Z
     virtual long GetRpcpStrictAlpcToRpcStatus(long);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?ImpersonateFromCallbackData@LRPC_SCALL@@AEAAJXZ
+    long ImpersonateFromCallbackData();
     // Category: Method | Source: PDB Internal
     // Symbol: ?InitOutPipeData@LRPC_SCALL@@AEAAJXZ
     long InitOutPipeData();

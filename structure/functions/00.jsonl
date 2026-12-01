@@ -6,7 +6,7 @@
 {"@id":"?CommitBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z","symbol_ids":["?CommitBindingCopy@LRPC_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"]}
 {"@id":"?ConvertRuntimeTimeoutToWSTimeout@@YAKK@Z","symbol_ids":["?ConvertRuntimeTimeoutToWSTimeout@@YAKK@Z"]}
 {"@id":"?GenericHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z","symbol_ids":["?GenericHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEIPEAPEAX@Z","GenericHandleMgr"]}
-{"@id":"?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z","symbol_ids":["?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z"]}
+{"@id":"?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z","symbol_ids":["?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z","SECURITY_CONTEXT::GetAccessToken"]}
 {"@id":"?GetBufferWithoutCleanup@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z","symbol_ids":["?GetBufferWithoutCleanup@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z","OSF_CCALL::GetBufferWithoutCleanup"]}
 {"@id":"?InitializeRpcProtocolLrpc@@YAJXZ","symbol_ids":["?InitializeRpcProtocolLrpc@@YAJXZ","InitializeRpcProtocolLrpc"]}
 {"@id":"?Ndr64TopLevelXmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64TopLevelXmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}

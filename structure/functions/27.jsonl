@@ -3,6 +3,5 @@
 {"@id":"?SafeAllocFreeProc@@YAXPEAX@Z","symbol_ids":["?SafeAllocFreeProc@@YAXPEAX@Z","I_RpcFree"]}
 {"@id":"?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z","symbol_ids":["?SparsePipeDetected@LRPC_SASSOCIATION@@AEAAJPEAVLRPC_SCALL@@@Z"]}
 {"@id":"?UnregisterForCancels@THREAD@@QEAAXXZ","symbol_ids":["?UnregisterForCancels@THREAD@@QEAAXXZ"]}
-{"@id":"Ndr64pPointerLayoutMemorySizeCallback","symbol_ids":["Ndr64pPointerLayoutMemorySizeCallback"]}
 {"@id":"RpcServerUseProtseqW","symbol_ids":["RpcServerUseProtseqW"]}
 {"@id":"RpcpGenerateEpmGroupRegistrationId","symbol_ids":["RpcpGenerateEpmGroupRegistrationId"]}

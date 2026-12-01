@@ -26,6 +26,9 @@ public:
     // Symbol: ?GetAccessToken@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAH@Z
     long GetAccessToken(void * *, int *);
     // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAdditionalSpaceForSecurityBestEffort@SECURITY_CONTEXT@@QEAAIXZ
+    unsigned int GetAdditionalSpaceForSecurityBestEffort();
+    // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetDceInfo@SECURITY_CONTEXT@@QEAAJPEAPEAXPEAK@Z
     long GetDceInfo(void * *, unsigned long *);
     // Category: Accessor | Source: PDB Internal
@@ -52,9 +55,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsServerNullSession@SECURITY_CONTEXT@@QEAAHXZ
     int IsServerNullSession();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?RevertToSelf@SECURITY_CONTEXT@@QEAAXXZ
-    void RevertToSelf();
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z
     SECURITY_CONTEXT(CLIENT_AUTH_INFO *, unsigned int, int, long *);

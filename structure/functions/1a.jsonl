@@ -8,7 +8,6 @@
 {"@id":"?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrEncapsulatedUnionConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
 {"@id":"?NdrpValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z","symbol_ids":["?NdrpValidateMesHandle@@YAXPEAU_MIDL_ES_MESSAGE_EX@@@Z"]}
 {"@id":"?PrepareMachineAccountSid@@YAJXZ","symbol_ids":["?PrepareMachineAccountSid@@YAJXZ","PrepareMachineAccountSid"]}
-{"@id":"?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z","symbol_ids":["?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z"]}
 {"@id":"CStdStubBuffer_IsIIDSupported","symbol_ids":["CStdStubBuffer_IsIIDSupported"]}
 {"@id":"NdrClientInitialize","symbol_ids":["NdrClientInitialize"]}
 {"@id":"RpcBindingInqAuthClientW","symbol_ids":["RpcBindingInqAuthClientW"]}

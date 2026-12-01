@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 34 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
 class OSF_SCONNECTION {
 public:
     // Category: Method | Source: PDB Internal
@@ -88,9 +88,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z
     virtual long TransSend(void *, unsigned int);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TransSetSendBufferSize@OSF_SCONNECTION@@QEAAJK@Z
-    long TransSetSendBufferSize(unsigned long);
     // Category: Dtor | Source: PDB Internal
     // Symbol: ??1OSF_SCONNECTION@@UEAA@XZ
     virtual ~OSF_SCONNECTION();

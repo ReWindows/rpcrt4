@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 53 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 54 member(s).
 class LRPC_CASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -46,6 +46,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?Bind@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@HPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@PEAVLRPC_BASE_CCALL@@KH_KHPEAPEAVLRPC_BINDING@@PEAUtagLRPC_BIND_DATA@@@Z
     long Bind(_RPC_CLIENT_INTERFACE *, int, RPCP_ALPC_MESSAGE_ATTRIBUTES *, LRPC_BASE_CCALL *, unsigned long, int, uint64_t, int, LRPC_BINDING * *, tagLRPC_BIND_DATA *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CancelConnectOnePart@LRPC_CASSOCIATION@@QEAA?AW4tagLrpcCancelCleansing@@XZ
+    int CancelConnectOnePart();
     // Category: Method | Source: PDB Internal
     // Symbol: ?CloseSecurityContext@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_C_SECURITY_CONTEXT@@@Z
     void CloseSecurityContext(LRPC_C_SECURITY_CONTEXT *);

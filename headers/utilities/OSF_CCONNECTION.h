@@ -49,6 +49,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FreeCCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@JK@Z
     void FreeCCall(OSF_CCALL *, long, unsigned long);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsVerificationTrailerNecessary@OSF_CCONNECTION@@QEAAHPEAVCSECURITY_CONTEXT@@@Z
+    int IsVerificationTrailerNecessary(CSECURITY_CONTEXT *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?KeepConnectionOnAccessDenied@OSF_CCONNECTION@@QEAAHXZ
     int KeepConnectionOnAccessDenied();
@@ -121,9 +124,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransSendReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIPEAPEAXPEAIK@Z
     long TransSendReceive(OSF_BINDING_HANDLE *, void *, unsigned int, void * *, unsigned int *, unsigned long);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z
-    long TransSetSendBufferSize(unsigned long);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z
     void TransferDefaultSecurityContextToCall(OSF_CCALL *);

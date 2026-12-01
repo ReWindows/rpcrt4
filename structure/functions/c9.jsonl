@@ -4,7 +4,7 @@
 {"@id":"?IsClientIoInList@CLIENT_IO_PROVIDER@@IEAAHPEAVLRPC_CLIENT_IO@@@Z","symbol_ids":["?IsClientIoInList@CLIENT_IO_PROVIDER@@IEAAHPEAVLRPC_CLIENT_IO@@@Z"]}
 {"@id":"?LrpcCreateRpcAddress@@YAPEAVRPC_ADDRESS@@XZ","symbol_ids":["?LrpcCreateRpcAddress@@YAPEAVRPC_ADDRESS@@XZ","LrpcCreateRpcAddress"]}
 {"@id":"?ProcessResponse@OSF_CCALL@@AEAAJPEAUrpcconn_response@@PEAU_RPC_MESSAGE@@PEAH@Z","symbol_ids":["?ProcessResponse@OSF_CCALL@@AEAAJPEAUrpcconn_response@@PEAU_RPC_MESSAGE@@PEAH@Z"]}
-{"@id":"?ResolveBindingWorker@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@KK@Z","symbol_ids":["?ResolveBindingWorker@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@KK@Z"]}
+{"@id":"?ResolveBindingWorker@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@KK@Z","symbol_ids":["?ResolveBindingWorker@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@KK@Z","OSF_BINDING_HANDLE::ResolveBindingWorker"]}
 {"@id":"?RpcpCopyInterfaceTemplate@@YAJPEAURPC_INTERFACE_TEMPLATEW@@PEBU1@@Z","symbol_ids":["?RpcpCopyInterfaceTemplate@@YAJPEAURPC_INTERFACE_TEMPLATEW@@PEBU1@@Z","RpcpCopyInterfaceTemplate"]}
 {"@id":"?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ","symbol_ids":["?VerifyCertificate@SECURITY_CONTEXT@@IEAAJXZ"]}
 {"@id":"I_RpcBindingInqSecurityContextKeyInfo","symbol_ids":["I_RpcBindingInqSecurityContextKeyInfo"]}

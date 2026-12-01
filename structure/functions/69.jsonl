@@ -8,7 +8,7 @@
 {"@id":"?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z","symbol_ids":["?NdrpPullPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJPEAH@Z"]}
 {"@id":"?RpcpCloneAndAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?RpcpCloneAndAddEEInfoChain@@YAXPEAUtagExtendedErrorInfo@@@Z"]}
 {"@id":"?StringCharSearchWithEscape@@YAPEAGPEAGI@Z","symbol_ids":["?StringCharSearchWithEscape@@YAPEAGPEAGI@Z"]}
-{"@id":"?SwitchToTree@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAXXZ","GenericTable<HashedSecurityCacheEntry,4,&HashedSecurityCacheEntry::CompareLuid>::SwitchToTree"]}
+{"@id":"?SwitchToTree@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@AEAAXXZ"]}
 {"@id":"?TransformLrpcEndpointToAlpcPortName@@YAJPEAGPEAPEAG@Z","symbol_ids":["?TransformLrpcEndpointToAlpcPortName@@YAJPEAGPEAPEAG@Z"]}
 {"@id":"McTemplateU0zz","symbol_ids":["McTemplateU0zz"]}
 {"@id":"NDRCContextMarshall","symbol_ids":["NDRCContextMarshall"]}

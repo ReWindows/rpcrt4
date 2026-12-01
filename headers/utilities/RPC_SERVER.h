@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 35 member(s).
 class RPC_SERVER {
 public:
     // Category: Method | Source: PDB Internal
@@ -44,6 +44,9 @@ public:
     // Symbol: ?FindInterfaceTransfer@RPC_SERVER@@QEAAJPEAU_RPC_SYNTAX_IDENTIFIER@@0I0PEAPEAVRPC_INTERFACE@@PEAH22@Z
     long FindInterfaceTransfer(_RPC_SYNTAX_IDENTIFIER *, _RPC_SYNTAX_IDENTIFIER *, unsigned int, _RPC_SYNTAX_IDENTIFIER *, RPC_INTERFACE * *, int *, int *, int *);
     // Category: Method | Source: PDB Internal
+    // Symbol: ?FindOrCreateInterface@RPC_SERVER@@QEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@PEAJ@Z
+    RPC_INTERFACE * FindOrCreateInterface(_RPC_SERVER_INTERFACE *, long *);
+    // Category: Method | Source: PDB Internal
     // Symbol: ?InquireBindings@RPC_SERVER@@QEAAJPEAPEAU_RPC_BINDING_VECTOR@@PEAVRPCP_INTERFACE_GROUP@@PEAX@Z
     long InquireBindings(_RPC_BINDING_VECTOR * *, RPCP_INTERFACE_GROUP *, void *);
     // Category: Method | Source: PDB Internal
@@ -58,6 +61,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InterfaceExported@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAU_UUID_VECTOR@@PEAEH@Z
     long InterfaceExported(_RPC_SERVER_INTERFACE *, _UUID_VECTOR *, unsigned char *, int);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsEndpointRegistered@RPC_SERVER@@QEAAHPEAG0@Z
+    int IsEndpointRegistered(unsigned short *, unsigned short *);
     // Category: Ctor | Source: PDB Internal
     // Symbol: ??0RPC_SERVER@@QEAA@PEAJ@Z
     RPC_SERVER(long *);

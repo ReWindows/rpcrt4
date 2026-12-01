@@ -11,7 +11,6 @@
 {"@id":"?SendData@OSF_CCALL@@QEAAJPEAE@Z","symbol_ids":["?SendData@OSF_CCALL@@QEAAJPEAE@Z"]}
 {"@id":"?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z","symbol_ids":["?SetSystemHandle@LRPC_SCALL@@UEAAJPEAXEKPEAK@Z"]}
 {"@id":"?SubmitAddressChangeQuery@TransportProtocol@@AEAAHXZ","symbol_ids":["?SubmitAddressChangeQuery@TransportProtocol@@AEAAHXZ","TransportProtocol::SubmitAddressChangeQuery"]}
-{"@id":"?TransSetSendBufferSize@OSF_SCONNECTION@@QEAAJK@Z","symbol_ids":["?TransSetSendBufferSize@OSF_SCONNECTION@@QEAAJK@Z"]}
 {"@id":"CStdStubBuffer_Invoke","symbol_ids":["CStdStubBuffer_Invoke"]}
 {"@id":"NdrConvert2","symbol_ids":["NdrConvert2"]}
 {"@id":"NdrEncapsulatedUnionMemorySize","symbol_ids":["NdrEncapsulatedUnionMemorySize"]}

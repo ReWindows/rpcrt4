@@ -1,4 +1,4 @@
-{"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ","symbol_ids":["?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ"]}
+{"@id":"?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ","symbol_ids":["?AddAddressToLrpcAddressList@LRPC_ADDRESS@@AEAAXXZ","LRPC_ADDRESS::AddAddressToLrpcAddressList"]}
 {"@id":"?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z","symbol_ids":["?AddVerificationTrailer@OSF_CCALL@@AEAAXPEAU_RPC_MESSAGE@@@Z","OSF_CCALL::AddVerificationTrailer"]}
 {"@id":"?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z","symbol_ids":["?ConvertPublicStringToPrivateString@@YAJPEAGPEAUtagEEUString@@@Z"]}
 {"@id":"?DestroyContextHandlesForGuard@@YAXPEAXH0@Z","symbol_ids":["?DestroyContextHandlesForGuard@@YAXPEAXH0@Z","DestroyContextHandlesForGuard"]}
@@ -7,6 +7,5 @@
 {"@id":"?ThreadFreed@OsfCCallSequence@@QEAAXXZ","symbol_ids":["?ThreadFreed@OsfCCallSequence@@QEAAXXZ"]}
 {"@id":"?WS_SubmitAccept@@YAXPEAUBASE_ADDRESS@@@Z","symbol_ids":["?WS_SubmitAccept@@YAXPEAUBASE_ADDRESS@@@Z","WS_SubmitAccept"]}
 {"@id":"I_RpcFreeBuffer","symbol_ids":["I_RpcFreeBuffer"]}
-{"@id":"Ndr64ClientNegotiateTransferSyntax","symbol_ids":["Ndr64ClientNegotiateTransferSyntax"]}
 {"@id":"NdrFixedArrayBufferSize","symbol_ids":["NdrFixedArrayBufferSize"]}
 {"@id":"NdrpClientCall3$fin$1","symbol_ids":["NdrpClientCall3$fin$1"]}

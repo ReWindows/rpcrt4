@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 71 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 70 member(s).
 class OSF_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -165,9 +165,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z
     virtual long InqSecurityContextKeyInfo(void *);
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsBindingReset@OSF_CCALL@@AEAAHXZ
-    int IsBindingReset();
     // Category: Method | Source: PDB Internal
     // Symbol: ?IssueNotification@OSF_CCALL@@EEAAHW4_RPC_ASYNC_EVENT@@@Z
     virtual int IssueNotification(int);

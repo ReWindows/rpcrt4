@@ -8,5 +8,4 @@
 {"@id":"?RestartAddress@RPC_ADDRESS@@QEAAJII@Z","symbol_ids":["?RestartAddress@RPC_ADDRESS@@QEAAJII@Z"]}
 {"@id":"?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z","symbol_ids":["?WS_CONNECTION__Abort@@YAJPEAVWS_CONNECTION@@@Z"]}
 {"@id":"I_RpcReallocPipeBuffer","symbol_ids":["I_RpcReallocPipeBuffer"]}
-{"@id":"McTemplateU0xqb","symbol_ids":["McTemplateU0xqb"]}
 {"@id":"MesEncodeFixedBufferHandleCreate","symbol_ids":["MesEncodeFixedBufferHandleCreate"]}

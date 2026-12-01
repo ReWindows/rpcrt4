@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 40 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 41 member(s).
 class OSF_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -97,6 +97,9 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?ResolveEndpointWithEpMapper@OSF_BINDING_HANDLE@@QEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z
     long ResolveEndpointWithEpMapper(_RPC_CLIENT_INTERFACE *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?SetPrivateOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z
+    virtual long SetPrivateOption(unsigned long, uint64_t);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?SetRdrData@OSF_BINDING_HANDLE@@QEAAJPEBVRPC_HTTP_RDR_DATA@@@Z
     long SetRdrData(RPC_HTTP_RDR_DATA const *);

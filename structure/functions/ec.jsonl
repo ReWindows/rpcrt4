@@ -1,7 +1,6 @@
 {"@id":"?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z","symbol_ids":["?CallCancelled@OSF_CCONNECTION@@QEAAJPEAK@Z"]}
 {"@id":"?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z","symbol_ids":["?Clone@BINDING_HANDLE@@QEAAJPEAV1@@Z"]}
 {"@id":"DceErrorInqTextW","symbol_ids":["DceErrorInqTextW"]}
-{"@id":"McTemplateU0zqzzjq","symbol_ids":["McTemplateU0zqzzjq"]}
 {"@id":"NdrMesTypeEncode","symbol_ids":["NdrMesTypeEncode"]}
 {"@id":"NdrPointerMemorySize","symbol_ids":["NdrPointerMemorySize"]}
 {"@id":"RpcBindingFree","symbol_ids":["RpcBindingFree"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 32 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 33 member(s).
 class RPC_INTERFACE {
 public:
     // Category: Method | Source: PDB Internal
@@ -73,6 +73,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsSecure@RPC_INTERFACE@@QEAAHXZ
     int IsSecure();
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?IsSecurityCallbackReqd@RPC_INTERFACE@@QEAAHPEAX@Z
+    int IsSecurityCallbackReqd(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?NeedsUnregistration@RPC_INTERFACE@@QEAAHPEAVRPC_UUID@@@Z
     int NeedsUnregistration(RPC_UUID *);

@@ -1,9 +1,12 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 9 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 10 member(s).
 class BASE_CONNECTION {
 public:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CleanupPartialReceiveQuotaIfNecessary@BASE_CONNECTION@@QEAAXXZ
+    void CleanupPartialReceiveQuotaIfNecessary();
     // Category: Method | Source: PE Export
     // Symbol: ?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ
     virtual void CompleteConnectionRelocation();

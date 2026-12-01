@@ -1,4 +1,4 @@
-{"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z","symbol_ids":["?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z"]}
+{"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z","symbol_ids":["?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z","SECURITY_CREDENTIALS::AcquireCredentialsForClient"]}
 {"@id":"?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z","symbol_ids":["?NdrIsAppDoneWithPipes@@YAXPEAU_NDR_PIPE_DESC@@@Z"]}
 {"@id":"?RpcpGetAndClearEEInfoFromThread@@YAPEAUtagExtendedErrorInfo@@XZ","symbol_ids":["?RpcpGetAndClearEEInfoFromThread@@YAPEAUtagExtendedErrorInfo@@XZ"]}
 {"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ","symbol_ids":["?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"]}

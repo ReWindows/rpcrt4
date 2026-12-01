@@ -1,12 +1,15 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 15 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 16 member(s).
 class DCE_BINDING {
 public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AddEndpoint@DCE_BINDING@@QEAAXPEAG@Z
     void AddEndpoint(unsigned short *);
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?AddNetworkOption@DCE_BINDING@@QEAAJPEAG@Z
+    long AddNetworkOption(unsigned short *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?CompareWithoutSecurityOptions@DCE_BINDING@@QEAAHPEAV1@PEAH@Z
     int CompareWithoutSecurityOptions(DCE_BINDING *, int *);
@@ -14,11 +17,11 @@ public:
     // Symbol: ?CreateBindingHandle@DCE_BINDING@@QEAAPEAVBINDING_HANDLE@@PEAJ@Z
     BINDING_HANDLE * CreateBindingHandle(long *);
     // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z
-    DCE_BINDING(unsigned short *, unsigned short const *, unsigned short const *, unsigned short const *, unsigned short const *, long *);
-    // Category: Ctor | Source: PDB Internal
     // Symbol: ??0DCE_BINDING@@QEAA@PEAGPEAJ@Z
     DCE_BINDING(unsigned short *, long *);
+    // Category: Ctor | Source: PDB Internal
+    // Symbol: ??0DCE_BINDING@@QEAA@PEAGPEBG111PEAJ@Z
+    DCE_BINDING(unsigned short *, unsigned short const *, unsigned short const *, unsigned short const *, unsigned short const *, long *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?DuplicateDceBinding@DCE_BINDING@@QEAAPEAV1@XZ
     DCE_BINDING * DuplicateDceBinding();

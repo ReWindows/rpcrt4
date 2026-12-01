@@ -33,8 +33,8 @@ private:
     // Symbol: ?CancelAddressChangeRequestIfNecessary@TransportProtocol@@AEAAXHH@Z
     void CancelAddressChangeRequestIfNecessary(int, int);
     // Category: Method | Source: PDB Internal
-    // Symbol: ?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHXZ
-    int DoesAddressSocketHaveAddress();
+    // Symbol: ?DoesAddressSocketHaveAddress@TransportProtocol@@AEAAHH@Z
+    int DoesAddressSocketHaveAddress(int);
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ
     int IsAddressChangeFnDefined();

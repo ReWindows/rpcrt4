@@ -6,6 +6,6 @@
 {"@id":"?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z","symbol_ids":["?Ndr64pIsStructStringTerminator@@YAHPEAEI@Z"]}
 {"@id":"?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z","symbol_ids":["?PopulateFeatureInfo@@YAXPEAUp_cont_list_t@@HPEAU_RPC_SYNTAX_IDENTIFIER@@@Z"]}
 {"@id":"?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z","symbol_ids":["?PrepareViewDataForFreeing@LRPC_SCALL@@AEAAHPEAPEAX@Z"]}
-{"@id":"?RpcFreeBuffer@@YAXPEAX@Z","symbol_ids":["?RpcFreeBuffer@@YAXPEAX@Z","I_RpcBCacheFree"]}
+{"@id":"?RpcFreeBuffer@@YAXPEAX@Z","symbol_ids":["?RpcFreeBuffer@@YAXPEAX@Z"]}
 {"@id":"NdrOleAllocate","symbol_ids":["NdrOleAllocate"]}
 {"@id":"RpcServerUseProtseqIfW","symbol_ids":["RpcServerUseProtseqIfW"]}
