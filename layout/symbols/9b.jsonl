@@ -1,0 +1,13 @@
+{"/rva":978088,"/size":0,"/vaddr":6443429032,"@id":"??_C@_15LEKKCGMK@?$AA?2?$AA?2@"}
+{"/rva":665792,"/size":232,"/vaddr":6443116736,"@id":"?HandleSendReceiveFailure@LRPC_CCALL@@EEAAJJ@Z"}
+{"/rva":750464,"/size":28,"/vaddr":6443201408,"@id":"?InqSecurityContextKeyInfo@OSF_CCALL@@EEAAJPEAX@Z"}
+{"/rva":656372,"/size":224,"/vaddr":6443107316,"@id":"?Insert@BITSET@@QEAAHK@Z"}
+{"/rva":860992,"/size":40,"/vaddr":6443311936,"@id":"?IsAddressChangeFnDefined@TransportProtocol@@AEAAHXZ"}
+{"/rva":137600,"/size":784,"/vaddr":6442588544,"@id":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":791072,"/size":32,"/vaddr":6443242016,"@id":"?PreinitRequestAlpcHeaders@LRPC_PIPE_SENDER@@EEAAXPEAU_LRPC_REQUEST_MESSAGE@@@Z"}
+{"/rva":737136,"/size":64,"/vaddr":6443188080,"@id":"I_RpcSessionStrictContextHandle"}
+{"/rva":271744,"/size":96,"/vaddr":6442722688,"@id":"McGenEventWrite_EtwEventWriteTransfer"}
+{"/rva":616320,"/size":128,"/vaddr":6443067264,"@id":"NdrConformantVaryingArrayFree"}
+{"/rva":707680,"/size":112,"/vaddr":6443158624,"@id":"NdrpGetTypeFormatString"}
+{"/rva":1118320,"/size":0,"/vaddr":6443569264,"@id":"__imp_SeciAllocateAndSetIPAddress"}
+{"/rva":723987,"/size":18,"/vaddr":6443174931,"@id":"__imp_load_WaitRemotePipe"}

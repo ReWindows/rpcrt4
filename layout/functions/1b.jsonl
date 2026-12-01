@@ -1,0 +1,9 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":465676,"/size":500,"@id":"?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731388,"/size":228,"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":597148,"/size":100,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":614936,"/size":40,"@id":"?RpcpShouldFreeHandle@@YAHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877310,"/size":67,"@id":"DispatchToStubInCNoAvrf$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":893824,"/size":2144,"@id":"Ndr64pFreeParams"}
+{"/cfg_edges":[],"/instructions":[],"/rva":815088,"/size":288,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725182,"/size":18,"@id":"__imp_load_htons"}
+{"/cfg_edges":[],"/instructions":[],"/rva":874486,"/size":85,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

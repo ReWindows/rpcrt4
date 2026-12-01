@@ -1,0 +1,15 @@
+{"/rva":935664,"/size":0,"/vaddr":6443386608,"@id":"??_7LRPC_SCALLBACK@@6B@"}
+{"/rva":945392,"/size":0,"/vaddr":6443396336,"@id":"??_7NDR_MEMSIZE_POINTER_QUEUE_ELEMENT@@6B@"}
+{"/rva":984424,"/size":0,"/vaddr":6443435368,"@id":"??_C@_1BI@KJLMFBNF@?$AAs?$AAs?$AAp?$AAi?$AAc?$AAl?$AAi?$AA?4?$AAd?$AAl?$AAl@"}
+{"/rva":182024,"/size":184,"/vaddr":6442632968,"@id":"?CompRpcpErrorAddRecord@@YAXKKGK_K@Z"}
+{"/rva":345176,"/size":56,"/vaddr":6442796120,"@id":"?DecrementPeriodicGarbageCollectItems@@YAXXZ"}
+{"/rva":694688,"/size":112,"/vaddr":6443145632,"@id":"?HandleAsyncSendFailure@LRPC_FAST_CCALL@@UEAAJJH@Z"}
+{"/rva":594544,"/size":96,"/vaddr":6443045488,"@id":"?InquireAuthInformation@LRPC_BINDING_HANDLE@@UEAAPEAUCLIENT_AUTH_INFO@@XZ"}
+{"/rva":624364,"/size":180,"/vaddr":6443075308,"@id":"?NMP_GetClientProcessBuffer@@YAJPEAXPEAU_FILE_PIPE_CLIENT_PROCESS_BUFFER_V2@@@Z"}
+{"/rva":421552,"/size":120,"/vaddr":6442872496,"@id":"?Remove@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAEAEAU_LUID@@@Z"}
+{"/rva":723632,"/size":0,"/vaddr":6443174576,"@id":"?Send@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
+{"/rva":672368,"/size":352,"/vaddr":6443123312,"@id":"?ServerListen@RPC_SERVER@@QEAAJIII@Z"}
+{"/rva":226752,"/size":128,"/vaddr":6442677696,"@id":"I_RpcBindingIsClientLocal"}
+{"/rva":840688,"/size":48,"/vaddr":6443291632,"@id":"RpcSmEnableAllocate"}
+{"/rva":872939,"/size":37,"/vaddr":6443323883,"@id":"wcscmp"}
+{"/rva":962672,"/size":0,"/vaddr":6443413616,"@id":"api-ms-win-downlevel-shlwapi-l1-1-0_NULL_THUNK_DATA"}

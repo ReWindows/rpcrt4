@@ -1,0 +1,11 @@
+{"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z","symbol_ids":["?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"]}
+{"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ","symbol_ids":["?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ","?InitParamEnum@NDR_PIPE_HELPER64@@UEAA_NXZ"]}
+{"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z","symbol_ids":["?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"]}
+{"@id":"?RpcpSetThreadContext@@YAXPEAX@Z","symbol_ids":["?RpcpSetThreadContext@@YAXPEAX@Z"]}
+{"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ","symbol_ids":["?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"]}
+{"@id":"MesDecodeIncrementalHandleCreate","symbol_ids":["MesDecodeIncrementalHandleCreate"]}
+{"@id":"NdrSimpleStructMemorySize","symbol_ids":["NdrSimpleStructMemorySize"]}
+{"@id":"RpcBindingInqAuthClientExW","symbol_ids":["RpcBindingInqAuthClientExW"]}
+{"@id":"RpcBindingInqObject","symbol_ids":["RpcBindingInqObject"]}
+{"@id":"RpcBindingToStringBindingW","symbol_ids":["RpcBindingToStringBindingW"]}
+{"@id":"`Ndr64pCompleteAsyncServerCall'::`1'::filt$0","symbol_ids":["`Ndr64pCompleteAsyncServerCall'::`1'::filt$0"]}

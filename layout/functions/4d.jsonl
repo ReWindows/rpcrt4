@@ -1,0 +1,8 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":867088,"/size":208,"@id":"?BufferSizeType@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@PEAEK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":387036,"/size":92,"@id":"?InterfaceExported@RPC_SERVER@@QEAAJPEAU_RPC_SERVER_INTERFACE@@PEAU_UUID_VECTOR@@PEAEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594640,"/size":36,"@id":"?NdrSystemHandleMarshall@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157824,"/size":48,"@id":"?NdrpSimpleTypeLongMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":716004,"/size":200,"@id":"?ProcessFaultPacket@@YAJPEAUrpcconn_fault@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":864672,"/size":96,"@id":"?ValidateMesSimpleTypeAll@@YAXPEBU_MIDL_STUBLESS_PROXY_INFO@@W4MIDL_ES_CODE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":782288,"/size":176,"@id":"RpcBindingInqAuthInfoExA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725200,"/size":18,"@id":"__imp_load_getsockname"}

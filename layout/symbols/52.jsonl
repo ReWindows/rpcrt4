@@ -1,0 +1,16 @@
+{"/rva":677336,"/size":216,"/vaddr":6443128280,"@id":"??1LRPC_ADDRESS@@UEAA@XZ"}
+{"/rva":342416,"/size":64,"/vaddr":6442793360,"@id":"??_GLRPC_CASSOCIATION@@UEAAPEAXI@Z"}
+{"/rva":515920,"/size":184,"/vaddr":6442966864,"@id":"?CaptureThreadToken@@YAJPEAPEAXH@Z"}
+{"/rva":661616,"/size":48,"/vaddr":6443112560,"@id":"?CheckLrpcBindingAndUseNDR20@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
+{"/rva":466268,"/size":100,"/vaddr":6442917212,"@id":"?FindUniquePContextId@@YAGPEAUp_cont_list_t@@H@Z"}
+{"/rva":324672,"/size":280,"/vaddr":6442775616,"@id":"?LogEventToEtw@@YAXEE_J00@Z"}
+{"/rva":799248,"/size":112,"/vaddr":6443250192,"@id":"?LrpcSyncCancelCallback@@YAXPEAXE@Z"}
+{"/rva":19568,"/size":704,"/vaddr":6442470512,"@id":"?Ndr64RangeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/rva":58944,"/size":1648,"/vaddr":6442509888,"@id":"?NdrpComplexArrayMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/rva":369296,"/size":848,"/vaddr":6442820240,"@id":"?ProcessSendComplete@OSF_SCALL@@UEAAXJPEAE@Z"}
+{"/rva":809724,"/size":564,"/vaddr":6443260668,"@id":"?UpdateStatsIfNecessary@BCache2Stats@@QEAAXXZ"}
+{"/rva":723692,"/size":0,"/vaddr":6443174636,"@id":"IsGetLocalVmAliasNamePresent"}
+{"/rva":986304,"/size":0,"/vaddr":6443437248,"@id":"SE_AUDITID_ETW_RPC_INBOUND_CALL"}
+{"/rva":1054952,"/size":0,"/vaddr":6443505896,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-errorhandling-l1-1-0"}
+{"/rva":962304,"/size":0,"/vaddr":6443413248,"@id":"__imp_SetEvent"}
+{"/procedure_size":57,"/rva":873663,"/size":57,"/vaddr":6443324607,"@id":"`NdrpValidateMesHandle'::`1'::filt$0"}

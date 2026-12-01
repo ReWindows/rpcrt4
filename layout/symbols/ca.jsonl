@@ -1,0 +1,13 @@
+{"/rva":872572,"/size":44,"/vaddr":6443323516,"@id":"??1DLL@@QEAA@XZ"}
+{"/rva":729616,"/size":80,"/vaddr":6443180560,"@id":"??1LRPC_SASSOCIATION_AVRF@@UEAA@XZ"}
+{"/rva":678668,"/size":100,"/vaddr":6443129612,"@id":"??_H@YAXPEAX_K1P6APEAX0@Z@Z"}
+{"/rva":618528,"/size":64,"/vaddr":6443069472,"@id":"?CopyBindingHandleWithFailurePath@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAPEAX@Z"}
+{"/rva":1073456,"/size":0,"/vaddr":6443524400,"@id":"?FourLeggedPackages@@3PEAKEA"}
+{"/rva":1072736,"/size":0,"/vaddr":6443523680,"@id":"?GlobalMutex@@3PADA"}
+{"/rva":741044,"/size":76,"/vaddr":6443191988,"@id":"?IsInterfaceExempt@@YAHPEAU_GUID@@K@Z"}
+{"/rva":797120,"/size":64,"/vaddr":6443248064,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":16432,"/size":512,"/vaddr":6442467376,"@id":"NdrNonEncapsulatedUnionMarshall"}
+{"/rva":385452,"/size":268,"/vaddr":6442836396,"@id":"RegisterRpcEndpointsA"}
+{"/rva":961776,"/size":0,"/vaddr":6443412720,"@id":"__imp_LoadLibraryExW"}
+{"/rva":962976,"/size":0,"/vaddr":6443413920,"@id":"__imp_NtWaitForSingleObject"}
+{"/rva":1035480,"/size":0,"/vaddr":6443486424,"@id":"IPHLPAPI_NULL_THUNK_DATA_DLB"}

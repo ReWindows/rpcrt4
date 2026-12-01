@@ -1,0 +1,8 @@
+{"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z","symbol_ids":["?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"]}
+{"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z","symbol_ids":["?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"]}
+{"@id":"?GetMaxRpcSize@@YAXXZ","symbol_ids":["?GetMaxRpcSize@@YAXXZ"]}
+{"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z","symbol_ids":["?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"]}
+{"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z","symbol_ids":["?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"]}
+{"@id":"Ndr64pClientExceptionHandling","symbol_ids":["Ndr64pClientExceptionHandling"]}
+{"@id":"NdrUserMarshalSimpleTypeConvert","symbol_ids":["NdrUserMarshalSimpleTypeConvert"]}
+{"@id":"__imp_load_closesocket","symbol_ids":["__imp_load_closesocket"]}

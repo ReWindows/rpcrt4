@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":555248,"/size":16,"@id":"?CheckLrpcBinding@@YAHPEAVMTSyntaxBinding@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842816,"/size":32,"@id":"?InitParamEnum@NDR_PIPE_HELPER32@@UEAA_NXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":763792,"/size":32,"@id":"?InqSecurityContext@OSF_SCALL@@UEAAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":565432,"/size":76,"@id":"?RpcpSetThreadContext@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767252,"/size":44,"@id":"?ValidateUpgradeCriteria@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":230336,"/size":256,"@id":"MesDecodeIncrementalHandleCreate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":177856,"/size":176,"@id":"NdrSimpleStructMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":615088,"/size":192,"@id":"RpcBindingInqAuthClientExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220576,"/size":144,"@id":"RpcBindingInqObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":392816,"/size":128,"@id":"RpcBindingToStringBindingW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":906511,"/size":52,"@id":"`Ndr64pCompleteAsyncServerCall'::`1'::filt$0"}

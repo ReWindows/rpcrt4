@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":657136,"/size":56,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692672,"/size":80,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":318872,"/size":80,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":493416,"/size":24,"@id":"?IntLogBase2@@YAII@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":518000,"/size":368,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":537920,"/size":232,"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":449804,"/size":2348,"@id":"?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":637564,"/size":392,"@id":"?ResolveEndpointComplete@LRPC_BASE_BINDING_HANDLE@@QEAAXJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":231756,"/size":144,"@id":"?ReturnLookupValues@EP_LOOKUP_DATA@@QEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":644456,"/size":264,"@id":"?SwitchToTree@?$GenericTable@VLRPC_SCAUSAL_FLOW@@$03$1?CompareFlowId@1@CAHAEB_K0@Z@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":19152,"/size":192,"@id":"NdrSimpleStructMarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":227456,"/size":420,"@id":"RpcBindingCreateW"}

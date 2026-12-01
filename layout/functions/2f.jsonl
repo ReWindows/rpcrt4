@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":621508,"/size":84,"@id":"??0BCache2@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866992,"/size":64,"@id":"?BufferSizeChunkCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":767960,"/size":104,"@id":"?CancelCall@THREAD@@QEAAJHJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":678188,"/size":84,"@id":"?EnableLrpcSecurityCacheCleanup@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802336,"/size":32,"@id":"?FwRtEpAdd@@YAXPEAT_FwCommandData@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":849748,"/size":152,"@id":"?NdrpEmbeddedPointerComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":325460,"/size":60,"@id":"?RpcpSetEEInfoUnsafe@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":861912,"/size":60,"@id":"?SetStateToLoadedAndMonitorProtocolIfNecessary@TransportProtocol@@AEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":12816,"/size":112,"@id":"NdrClientZeroOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":826272,"/size":96,"@id":"NdrMesSimpleTypeAlignSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":327440,"/size":592,"@id":"RpcBindingFromStringBindingW"}

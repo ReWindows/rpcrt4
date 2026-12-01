@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":652092,"/size":260,"@id":"?AcceptFirstTime@OSF_SCONNECTION@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAU_SecBufferDesc@@1KKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439472,"/size":96,"@id":"?AdvanceRecord@LRPC_CANCEL_HISTORY_INFORMATION@@QEAAXKPEAVMUTEX@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":302752,"/size":140,"@id":"?AsyncSend@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698380,"/size":596,"@id":"?COMMON_ListenForPNPNotifications@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":444556,"/size":264,"@id":"?FreeAsyncEpResolutionDataIfNecessary@OSF_CCALL@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":731632,"/size":64,"@id":"?FreePipeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":842608,"/size":96,"@id":"?GetParamPipeFlags@NDR_PIPE_HELPER32@@UEAAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":699500,"/size":708,"@id":"?HandleProtocolChange@TransportProtocol@@QEAAXPEAU_WSAPROTOCOL_INFOW@@HH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356024,"/size":152,"@id":"?MessageReceivedWithClosePending@LRPC_SASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":574336,"/size":400,"@id":"?Ndr64ConformantVaryingArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":853856,"/size":12,"@id":"?WS_Abort@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":878420,"/size":50,"@id":"NdrXmitOrRepAsUnmarshall$fin$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877729,"/size":55,"@id":"`OSF_BINDING_HANDLE::MarshalBindingHandleAndInterfaceForNDF'::`1'::filt$0"}

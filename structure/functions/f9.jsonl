@@ -1,0 +1,11 @@
+{"@id":"??1IP_ADDRESS_RESOLVER@@QEAA@XZ","symbol_ids":["??1IP_ADDRESS_RESOLVER@@QEAA@XZ"]}
+{"@id":"?Attach@CHeapAnsi@@QEAAJPEAG@Z","symbol_ids":["?Attach@CHeapAnsi@@QEAAJPEAG@Z"]}
+{"@id":"?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?Dispatch@NDR_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"]}
+{"@id":"?GetLengthOfPickledEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEA_K@Z","symbol_ids":["?GetLengthOfPickledEEInfo@@YAJPEAUtagExtendedErrorInfo@@PEA_K@Z"]}
+{"@id":"?HandleRumpMessage@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z","symbol_ids":["?HandleRumpMessage@LRPC_ADDRESS@@AEAAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"]}
+{"@id":"?IsStdCredsSecurityProvider@CLIENT_AUTH_INFO@@SAHK@Z","symbol_ids":["?IsStdCredsSecurityProvider@CLIENT_AUTH_INFO@@SAHK@Z"]}
+{"@id":"?ResetCallId@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z","symbol_ids":["?ResetCallId@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"]}
+{"@id":"I_RpcTransValidateOsfRpcHttpPacket","symbol_ids":["I_RpcTransValidateOsfRpcHttpPacket"]}
+{"@id":"NdrpServerMarshal","symbol_ids":["NdrpServerMarshal"]}
+{"@id":"__imp_load_ValidatePrincipalName","symbol_ids":["__imp_load_ValidatePrincipalName"]}
+{"@id":"_guard_xfg_dispatch_icall_nop","symbol_ids":["_guard_xfg_dispatch_icall_nop"]}

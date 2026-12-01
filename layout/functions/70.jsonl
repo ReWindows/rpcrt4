@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":181380,"/size":292,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657952,"/size":12,"@id":"?Cancel@CALL@@UEAAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802624,"/size":204,"@id":"?FwRtUpdateIfDictCopy@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":456068,"/size":68,"@id":"?GetAuthenticationService@BINDING_HANDLE@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":586640,"/size":32,"@id":"?GlobalMutexRequest@@YAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":481060,"/size":28,"@id":"?IsCertBasedAuthnService@@YAHK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":250832,"/size":112,"@id":"?RpcpAlpcpGetHeaderSize@@YAKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":616724,"/size":76,"@id":"?ToAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAXPEAVRPCP_ALPC_HANDLE_ATTR@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680544,"/size":32,"@id":"I_RpcSetDCOMAppId"}
+{"/cfg_edges":[],"/instructions":[],"/rva":873344,"/size":60,"@id":"NdrMesTypeEncode2$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877072,"/size":47,"@id":"NdrpClientUnMarshal$fin$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":768832,"/size":80,"@id":"RpcServerYield"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686748,"/size":324,"@id":"RpcpInitializeExtension"}
+{"/cfg_edges":[],"/instructions":[],"/rva":208896,"/size":160,"@id":"UuidCompare"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876742,"/size":39,"@id":"`Ndr64pGetAllocateAllNodesContext'::`1'::fin$0"}

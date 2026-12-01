@@ -1,0 +1,15 @@
+{"/rva":434748,"/size":708,"/vaddr":6442885692,"@id":"??0OSF_SCONNECTION@@QEAA@PEAVOSF_ADDRESS@@PEAURPC_CONNECTION_TRANSPORT@@PEAJ@Z"}
+{"/rva":349368,"/size":580,"/vaddr":6442800312,"@id":"??1LRPC_BINDING_HANDLE@@UEAA@XZ"}
+{"/rva":580892,"/size":132,"/vaddr":6443031836,"@id":"?DeQue@NDR_MINICOMPUTE_QUEUE@@QEAAPEAVNDR_MINICOMPUTE_QUEUE_ELEMENT@@H@Z"}
+{"/rva":761824,"/size":20,"/vaddr":6443212768,"@id":"?FreePipeBuffer@OSF_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":884160,"/size":336,"/vaddr":6443335104,"@id":"?Ndr64ServerInitialize@@YAPEAEPEAU_RPC_MESSAGE@@PEAU_MIDL_STUB_MESSAGE@@PEBU_MIDL_STUB_DESC@@@Z"}
+{"/rva":562344,"/size":152,"/vaddr":6443013288,"@id":"?NdrFreeTypeMemory@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
+{"/rva":749024,"/size":0,"/vaddr":6443199968,"@id":"?Receive@BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":718316,"/size":372,"/vaddr":6443169260,"@id":"?RpcpLookupAccountSid@@YAJPEAXPEAPEAG@Z"}
+{"/rva":931152,"/size":0,"/vaddr":6443382096,"@id":"?SyncDcomDceClient@@3U_SYNTAX_DISPATCH_TABLE@@B"}
+{"/rva":820736,"/size":96,"/vaddr":6443271680,"@id":"CStdStubBuffer_Connect"}
+{"/rva":673776,"/size":16,"/vaddr":6443124720,"@id":"I_RpcTransConnectionAllocatePacket"}
+{"/rva":824048,"/size":288,"/vaddr":6443274992,"@id":"MesInqProcEncodingId"}
+{"/rva":982896,"/size":0,"/vaddr":6443433840,"@id":"Microsoft_Windows_RPCLevels"}
+{"/rva":724225,"/size":18,"/vaddr":6443175169,"@id":"__imp_load_MatchPrincipalName"}
+{"/procedure_size":68,"/rva":873811,"/size":68,"/vaddr":6443324755,"@id":"`NdrpEnquePointerUnmarshall'::`1'::fin$1"}

@@ -1,0 +1,11 @@
+{"/rva":944480,"/size":0,"/vaddr":6443395424,"@id":"??_7LRPC_FAST_CAUSAL_FLOW@@6B@"}
+{"/rva":465676,"/size":500,"/vaddr":6442916620,"@id":"?EatAuthInfoFromPacket@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAI@Z"}
+{"/rva":731388,"/size":228,"/vaddr":6443182332,"@id":"?FaultAlpcPipeAck@LRPC_ADDRESS@@QEAAXPEAU_LRPC_PIPE_ACK@@J@Z"}
+{"/rva":597148,"/size":100,"/vaddr":6443048092,"@id":"?NdrCheckAsyncPipeStatus@@YAJPEAXPEAJ@Z"}
+{"/rva":614936,"/size":40,"/vaddr":6443065880,"@id":"?RpcpShouldFreeHandle@@YAHKK@Z"}
+{"/rva":731616,"/size":0,"/vaddr":6443182560,"@id":"?SetAsyncHandle@MESSAGE_OBJECT@@UEAAJPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/procedure_size":67,"/rva":877310,"/size":67,"/vaddr":6443328254,"@id":"DispatchToStubInCNoAvrf$filt$0"}
+{"/rva":893824,"/size":2144,"/vaddr":6443344768,"@id":"Ndr64pFreeParams"}
+{"/rva":815088,"/size":288,"/vaddr":6443266032,"@id":"NdrConformantVaryingStructBufferSize"}
+{"/rva":725182,"/size":18,"/vaddr":6443176126,"@id":"__imp_load_htons"}
+{"/procedure_size":85,"/rva":874486,"/size":85,"/vaddr":6443325430,"@id":"`Ndr64pEnquePointerMarshall'::`1'::fin$0"}

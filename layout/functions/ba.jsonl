@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":486240,"/size":404,"@id":"??0LRPC_FAST_BIND_CCALL@@QEAA@PEAJPEAVLRPC_FAST_BINDING_HANDLE@@HKPEAU_RPC_CLIENT_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":817344,"/size":28,"@id":"?Dispatch@NDR_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":337348,"/size":96,"@id":"?DuplicateSID@@YAPEAXQEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663016,"/size":232,"@id":"?Free@BCache2@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":348024,"/size":908,"@id":"?LrpcTrimCachedViews@LRPC_CASSOCIATION@@SAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":553968,"/size":480,"@id":"?Ndr64ConformantStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27536,"/size":288,"@id":"?NdrSafeAllocate@@YAPEAXPEAU_MIDL_STUB_MESSAGE@@_KPEAPEAE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":846612,"/size":828,"@id":"?NdrpPushPipeForClient@@YAJPEAU_MIDL_STUB_MESSAGE@@PEAU_NDR_PIPE_DESC@@HPEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":390112,"/size":96,"@id":"I_RpcBindingInqDynamicEndpointW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":520064,"/size":432,"@id":"NdrMesTypeDecode3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":783952,"/size":240,"@id":"RpcEpRegisterNoReplaceA"}
+{"/cfg_edges":[],"/instructions":[],"/rva":226608,"/size":144,"@id":"RpcRevertToSelfEx"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724791,"/size":18,"@id":"__imp_load_SspiCompareAuthIdentities"}

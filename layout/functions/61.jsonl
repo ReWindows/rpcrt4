@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":715244,"/size":276,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_FREE_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621592,"/size":96,"@id":"??0LRPC_SCROLLING_RECORD@@QEAA@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":490620,"/size":88,"@id":"??0SCALL@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":657192,"/size":92,"@id":"??1RPCP_INTERFACE_GROUP@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":193348,"/size":108,"@id":"?HVSOCKET_SetSocketOptions@@YAJ_KK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806364,"/size":52,"@id":"?LoadHttpTransportInterface@@YAJPEAPEBURPC_CONNECTION_TRANSPORT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":176976,"/size":160,"@id":"?NdrSupplementMemorySize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":814828,"/size":260,"@id":"?NdrpEmbeddedRepeatPointerBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEAPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":733776,"/size":512,"@id":"?ReallocPipeBuffer@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":220416,"/size":160,"@id":"I_RpcBindingInqTransportType"}
+{"/cfg_edges":[],"/instructions":[],"/rva":656352,"/size":20,"@id":"I_RpcClearMutex"}

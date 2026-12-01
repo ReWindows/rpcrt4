@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":445944,"/size":316,"@id":"?BindCompleteNotify@OSF_CCALL@@QEAAJPEAUp_result_t@@HPEAPEAVOSF_BINDING@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":429008,"/size":300,"@id":"?CO_SubmitRead@@YAJPEAVBASE_CONNECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868832,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":884496,"/size":1448,"@id":"?Ndr64AsyncServerWorker@@YAXPEAU_RPC_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723024,"/size":48,"@id":"?NdrGetPipeBuffer@@YAPEAEPEAU_MIDL_STUB_MESSAGE@@KPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":10944,"/size":52,"@id":"?NdrpFreeAsyncHandleAndMessage@@YAXPEAU_RPC_ASYNC_STATE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":355420,"/size":196,"@id":"?PostDispatchCleanup@LRPC_SCALL@@AEAAXJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766640,"/size":96,"@id":"?ServerSetupAddress@OSF_ADDRESS@@UEAAJPEAGPEAPEAGIPEAXKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":401280,"/size":460,"@id":"?UnregisterManagerEpv@RPC_INTERFACE@@QEAAJPEAVRPC_UUID@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868256,"/size":128,"@id":"?VerifyChunkTailCounter@NDR_PIPE_HELPER64@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877260,"/size":44,"@id":"NDRCContextBinding$filt$0"}
+{"/cfg_edges":[],"/instructions":[],"/rva":57108,"/size":581,"@id":"Ndr64pPointerLayoutMarshallCallback"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712720,"/size":344,"@id":"NdrpEnableAllocate"}

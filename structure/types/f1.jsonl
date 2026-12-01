@@ -1,0 +1,1 @@
+{"@id":"LRPC_FAST_CCALL","confidence":"certain","evidence_symbol":"?AllocateCall@LRPC_CASSOCIATION@@QEAAJPEAU_RPC_MESSAGE@@KPEAVLRPC_FAST_BINDING_HANDLE@@PEAVLRPC_FAST_CAUSAL_FLOW@@PEAPEAVLRPC_FAST_CCALL@@@Z","identity":"vftable","kind":"allocation-size-evidence","name":"LRPC_FAST_CCALL","size":640,"source":"pe-allocation-vftable-dataflow"}

@@ -1,0 +1,14 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":588784,"/size":188,"@id":"??0OSF_BINDING_HANDLE@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698060,"/size":40,"@id":"??_GLRPC_S_IN_OUT_PIPE@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":594228,"/size":92,"@id":"?AlpcFreeView@LRPC_ADDRESS@@QEAAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794388,"/size":556,"@id":"?CallbackSendReceive@LRPC_CCALL@@QEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":663360,"/size":208,"@id":"?CompleteListen@LRPC_ADDRESS@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":747220,"/size":420,"@id":"?DealWithCallback@OSF_CCALL@@AEAAJPEAUrpcconn_request@@PEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":423556,"/size":316,"@id":"?DriveStateForwardAsyncCallback@LRPC_BASE_BINDING_HANDLE@@QEAAJHKPEAVLRPC_BIND_CCALL@@JH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667132,"/size":148,"@id":"?HandleReply@LRPC_ADDRESS@@AEAAXJPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":259696,"/size":816,"@id":"?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":712144,"/size":200,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":792948,"/size":196,"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":437072,"/size":624,"@id":"?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":341372,"/size":164,"@id":"?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725290,"/size":18,"@id":"__imp_load_WSASend"}

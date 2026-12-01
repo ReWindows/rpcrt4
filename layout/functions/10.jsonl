@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":711224,"/size":392,"@id":"?AckAndFreePipeBuffers@LRPC_SCALL@@AEAAXPEAU_LIST_ENTRY@@HJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":868384,"/size":32,"@id":"?Dispatch@NDR64_USR_MRSHL_BUFSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":363112,"/size":424,"@id":"?DispatchRPCCall@OSF_SCALL@@QEAAHE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":621856,"/size":32,"@id":"?GetTransportSecurityDescriptor@LRPC_SCALL@@UEAAPEAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":532656,"/size":224,"@id":"?LookupBinding@LRPC_SASSOCIATION@@QEAAPEAVLRPC_SBINDING@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":27212,"/size":324,"@id":"?NdrpCommonTypeHeaderUnmarshall@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":508880,"/size":1576,"@id":"?SendReceive@LRPC_SCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":620880,"/size":60,"@id":"?SetTransportOption@LRPC_FAST_BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":737664,"/size":320,"@id":"RpcMgmtInqStats"}
+{"/cfg_edges":[],"/instructions":[],"/rva":692224,"/size":164,"@id":"RpcServerRegisterIf2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":686192,"/size":32,"@id":"RpcThreadPoolLegacyBranch"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875987,"/size":32,"@id":"VerifyStackAvailable$filt$0"}

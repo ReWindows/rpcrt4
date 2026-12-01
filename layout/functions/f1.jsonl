@@ -1,0 +1,10 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":333604,"/size":444,"@id":"??1LRPC_CCALL@@UEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":531660,"/size":416,"@id":"?BasePrepareCallForCaching@LRPC_BIND_CCALL@@IEAAHXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":377292,"/size":752,"@id":"?InitSecurityFunctionTable@@YAXPEAU_SECURITY_FUNCTION_TABLE_W@@0PEAVDLL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":200528,"/size":172,"@id":"?NMP_IsLocalAlias@@YAHQEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":157024,"/size":80,"@id":"?Ndr64pRangeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":81520,"/size":368,"@id":"?NdrpConformantStringMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":791224,"/size":496,"@id":"?PullData@LRPC_PIPE_RECEIVER@@QEAAJKPEAKPEAPEAX0PEAHPEAU_LIST_ENTRY@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":877912,"/size":52,"@id":"I_RpcSystemFunction001$filt$1"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555396,"/size":76,"@id":"IsCallbackMessage"}
+{"/cfg_edges":[],"/instructions":[],"/rva":875496,"/size":80,"@id":"NdrStubCall2$fin$2"}

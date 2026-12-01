@@ -1,0 +1,13 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":642128,"/size":228,"@id":"?AddCall@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":300376,"/size":96,"@id":"?DoCacheSuccess@RPC_INTERFACE@@QEAAXPEAVSCALL@@PEAVSecurityCacheEntry@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":773064,"/size":24,"@id":"?FwEpEndpoint@@YAPEAGPEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":667280,"/size":92,"@id":"?HandleCallbackReply@LRPC_SCALL@@QEAAXJPEAU_LRPC_RESPONSE_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":343756,"/size":160,"@id":"?NotifyAllActiveCalls@LRPC_SASSOCIATION@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":719392,"/size":136,"@id":"?RpcpErrorAddRecord@@YAXKJGKKKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680576,"/size":628,"@id":"?SetAuthInformation@@YAJPEAXPEAGPEAUCLIENT_AUTH_INFO@@KPEAVRPC_HTTP_RDR_DATA@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":786772,"/size":332,"@id":"?SqmCallMade@@YAXHHHKK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":904896,"/size":100,"@id":"Ndr64ClientZeroOut"}
+{"/cfg_edges":[],"/instructions":[],"/rva":97504,"/size":84,"@id":"NdrConformantArrayFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680256,"/size":288,"@id":"NdrNonConformantStringMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655568,"/size":80,"@id":"__delayLoadHelper2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":725573,"/size":139,"@id":"__imp_load_GetIpAddrTable"}

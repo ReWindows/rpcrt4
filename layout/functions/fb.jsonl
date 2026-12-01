@@ -1,0 +1,15 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":599924,"/size":412,"@id":"??$Write@U?$_tlgWrapperByVal@$07@@U?$_tlgWrapperByVal@$03@@U?$_tlgWrapperByRef@$0BA@@@U3@U?$_tlgWrapperByVal@$01@@U4@U?$_tlgWrapSz@G@@U2@U5@U2@U2@U2@@?$_tlgWriteTemplate@$$A6AJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2IPEAU_EVENT_DATA_DESCRIPTOR@@@Z$1?_tlgWriteTransfer_EtwEventWriteTransfer@@YAJ0122I3@ZPEBU2@PEBU2@@@SAJPEBU_tlgProvider_t@@PEBXPEBU_GUID@@2AEBU?$_tlgWrapperByVal@$07@@AEBU?$_tlgWrapperByVal@$03@@AEBU?$_tlgWrapperByRef@$0BA@@@5AEBU?$_tlgWrapperByVal@$01@@6AEBU?$_tlgWrapSz@G@@47444@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":803356,"/size":40,"@id":"??_GDLL@@QEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":775760,"/size":96,"@id":"?AddComputerNameToChain@@YAXPEAUtagExtendedErrorInfo@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":852256,"/size":80,"@id":"?BASE_CONNECTION__Initialize@@YAXPEAVBASE_CONNECTION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":196588,"/size":132,"@id":"?CreateWork@RPC_THREAD_POOL@@SAJP6AXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z1PEAPEAVRPC_THREAD_POOL_WORK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":681204,"/size":620,"@id":"?FreeCell@CellHeap@@QEAAXPEAXPEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":198128,"/size":2400,"@id":"?NMP_Open@@YAJPEAXPEAG111III0HKK00@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":115392,"/size":1024,"@id":"?NdrComplexStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":388584,"/size":480,"@id":"?RpcpCreateResourceManager@@YAJPEAPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":169696,"/size":80,"@id":"IUnknown_AddRef_Proxy"}
+{"/cfg_edges":[],"/instructions":[],"/rva":811984,"/size":36,"@id":"NDRCContextUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":718768,"/size":92,"@id":"NdrRpcSsEnableAllocate"}
+{"/cfg_edges":[],"/instructions":[],"/rva":661504,"/size":112,"@id":"NdrStubForwardingFunction"}
+{"/cfg_edges":[],"/instructions":[],"/rva":80096,"/size":32,"@id":"RpcRaiseException"}
+{"/cfg_edges":[],"/instructions":[],"/rva":876918,"/size":57,"@id":"`Ndr64MesTypeDecode'::`1'::filt$0"}

@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":760976,"/size":356,"@id":"?DestroyContextHandlesForInterface@OSF_ADDRESS@@UEAAXPEAU_RPC_SERVER_INTERFACE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":723596,"/size":36,"@id":"?DuplicateHttpTransportCredentials@@YAPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_V3_W@@PEBU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":802368,"/size":32,"@id":"?FwRtEpAddOn@@YAXPEAT_FwCommandData@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655344,"/size":40,"@id":"?GetNetworkAddress@OSF_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":11344,"/size":216,"@id":"?NdrAsyncSend@@YAXPEAU_MIDL_STUB_MESSAGE@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837024,"/size":208,"@id":"?NdrpPointerConvertInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796156,"/size":236,"@id":"?ProcessNewAddressEvent@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":408712,"/size":820,"@id":"?RpcpNormalizeSecurityDescriptor@@YAJPEAXKPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":684512,"/size":260,"@id":"?SendNextCalls@LRPC_FAST_CAUSAL_FLOW@@UEAAJPEAVLRPC_BASE_CCALL@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":830016,"/size":128,"@id":"NdrContextHandleMemorySize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543760,"/size":32,"@id":"NdrGetTypeFlags"}
+{"/cfg_edges":[],"/instructions":[],"/rva":660288,"/size":52,"@id":"RpcNetworkIsProtseqValidW"}

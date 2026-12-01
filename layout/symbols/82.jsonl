@@ -1,0 +1,12 @@
+{"/rva":978104,"/size":0,"/vaddr":6443429048,"@id":"??_C@_13FPGAJAPJ@?$AA?2@"}
+{"/rva":575184,"/size":64,"/vaddr":6443026128,"@id":"?Compare@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@CA?AW4_RTL_GENERIC_COMPARE_RESULTS@@PEAU_RTL_AVL_TABLE@@PEAX1@Z"}
+{"/rva":807564,"/size":52,"/vaddr":6443258508,"@id":"?FinishAuditEvent@@YAXW4_AuditEventPrepareActions@@@Z"}
+{"/rva":488424,"/size":172,"/vaddr":6442939368,"@id":"?GetMaxRpcSize@@YAXXZ"}
+{"/rva":657952,"/size":0,"/vaddr":6443108896,"@id":"?GetProtSeq@SVR_BINDING_HANDLE@@UEAAKXZ"}
+{"/rva":1073688,"/size":0,"/vaddr":6443524632,"@id":"?LrpcAsyncInitialized@@3HA"}
+{"/rva":652840,"/size":212,"/vaddr":6443103784,"@id":"?PickleEEInfoIntoPacket@OSF_SCONNECTION@@QEAAH_KPEAPEAXPEA_K@Z"}
+{"/rva":376644,"/size":560,"/vaddr":6442827588,"@id":"?RpcGetSecurityProviderInfo@@YAJKPEAPEAGPEAK@Z"}
+{"/rva":1073532,"/size":0,"/vaddr":6443524476,"@id":"?fBufferCacheInitialized@@3HA"}
+{"/rva":905888,"/size":16,"/vaddr":6443356832,"@id":"Ndr64pClientExceptionHandling"}
+{"/rva":838752,"/size":96,"/vaddr":6443289696,"@id":"NdrUserMarshalSimpleTypeConvert"}
+{"/rva":725020,"/size":18,"/vaddr":6443175964,"@id":"__imp_load_closesocket"}

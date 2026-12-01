@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":491248,"/size":304,"@id":"??0THREAD@@QEAA@PEAJ@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796528,"/size":48,"@id":"??_ELRPC_C_OUT_SENT_PIPE_BUFFER_INFO@@UEAAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":356992,"/size":404,"@id":"?BeginRpcCall@OSF_SCALL@@QEAAHPEAUrpcconn_common@@I@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":806416,"/size":64,"@id":"?BindingReset@SVR_BINDING_HANDLE@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":596784,"/size":80,"@id":"?CallBound@LRPC_FAST_BIND_CCALL@@UEAAJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":328032,"/size":448,"@id":"?DuplicateString@@YAPEAGPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700528,"/size":16,"@id":"?NMP_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581024,"/size":288,"@id":"?Ndr64ConformantStructMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":700640,"/size":224,"@id":"?SetPrivateOption@LRPC_BASE_BINDING_HANDLE@@UEAAJK_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":664764,"/size":188,"@id":"?TransReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAPEAXPEAIK@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555264,"/size":80,"@id":"DispatchToStubInCAvrf"}

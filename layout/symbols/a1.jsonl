@@ -1,0 +1,15 @@
+{"/rva":621336,"/size":172,"/vaddr":6443072280,"@id":"??0BCACHE@@QEAA@XZ"}
+{"/rva":484440,"/size":64,"/vaddr":6442935384,"@id":"??0SIMPLE_DICT2@@QEAA@XZ"}
+{"/rva":951848,"/size":0,"/vaddr":6443402792,"@id":"??_7NDR64_USR_MRSHL_UNMRSHL_POINTER_QUEUE_ELEMENT@@6B@"}
+{"/rva":446704,"/size":0,"/vaddr":6442897648,"@id":"??_GOSF_CCALL@@UEAAPEAXI@Z"}
+{"/rva":729752,"/size":132,"/vaddr":6443180696,"@id":"?AgeOldestCachedSContext@LRPC_SASSOCIATION@@AEAAXXZ"}
+{"/rva":693248,"/size":160,"/vaddr":6443144192,"@id":"?BindingCopy@SVR_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"}
+{"/rva":441396,"/size":164,"/vaddr":6442892340,"@id":"?DeleteSecurityContext@SECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":831248,"/size":64,"/vaddr":6443282192,"@id":"?Dispatch@NDR_CONVERT_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/rva":635112,"/size":188,"/vaddr":6443086056,"@id":"?FatalLookupErrorEncountered@EP_LOOKUP_DATA@@QEAAJXZ"}
+{"/rva":445492,"/size":96,"/vaddr":6442896436,"@id":"?FindAndTakeOffQueue@QUEUE@@QEAAHPEAX@Z"}
+{"/rva":430032,"/size":448,"/vaddr":6442880976,"@id":"?NMP_NewConnection@@YAJPEAUCO_ADDRESS@@PEAPEAVBASE_CONNECTION@@@Z"}
+{"/rva":132848,"/size":452,"/vaddr":6442583792,"@id":"?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":832272,"/size":112,"/vaddr":6443283216,"@id":"?NdrConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":689968,"/size":160,"/vaddr":6443140912,"@id":"?WS_SetSockOptForConnection@@YAXPEBUWS_TRANS_INFO@@_K@Z"}
+{"/rva":158032,"/size":288,"/vaddr":6442608976,"@id":"NdrFullPointerQueryRefId"}

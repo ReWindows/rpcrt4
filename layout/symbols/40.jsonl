@@ -1,0 +1,11 @@
+{"/rva":678352,"/size":40,"/vaddr":6443129296,"@id":"??1CStackUnicode@@QEAA@XZ"}
+{"/rva":931456,"/size":0,"/vaddr":6443382400,"@id":"??_7NMP_CONNECTION@@6B@"}
+{"/rva":671208,"/size":232,"/vaddr":6443122152,"@id":"?AlpcVerifyServerSid@LRPC_CASSOCIATION@@QEAAJPEAX@Z"}
+{"/rva":745696,"/size":696,"/vaddr":6443196640,"@id":"?CancelAsyncCall@OSF_CCALL@@UEAAJH@Z"}
+{"/rva":750844,"/size":84,"/vaddr":6443201788,"@id":"?IsLoopback@SECURITY_CONTEXT@@QEAAHXZ"}
+{"/rva":690192,"/size":0,"/vaddr":6443141136,"@id":"?NMP_Abort@@YAJPEAX@Z"}
+{"/rva":754144,"/size":72,"/vaddr":6443205088,"@id":"?Send@OSF_CCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/procedure_size":199,"/rva":14033,"/size":199,"/vaddr":6442464977,"@id":"NdrAsyncServerCall$fin$2"}
+{"/rva":175344,"/size":528,"/vaddr":6442626288,"@id":"NdrByteCountPointerUnmarshall"}
+{"/rva":396832,"/size":592,"/vaddr":6442847776,"@id":"NdrServerContextNewMarshall"}
+{"/rva":784368,"/size":32,"/vaddr":6443235312,"@id":"RpcMgmtSetAuthorizationFn"}

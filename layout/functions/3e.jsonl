@@ -1,0 +1,12 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":490248,"/size":372,"@id":"??0LRPC_SCALL@@QEAA@PEAJPEAVLRPC_SASSOCIATION@@K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":607544,"/size":140,"@id":"?EndActivity@RPCP_INTERFACE_GROUP@@QEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":543264,"/size":432,"@id":"?Ndr64FixedArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":175136,"/size":208,"@id":"?NdrpArrayDimensions@@YAJPEAU_MIDL_STUB_MESSAGE@@PEBEH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":837856,"/size":56,"@id":"?NdrpSystemHandleConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":494432,"/size":432,"@id":"?RecordGapInFlow@LRPC_SCAUSAL_FLOW@@QEAAJKPEAVLRPC_SASSOCIATION@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":254288,"/size":400,"@id":"?UnregisterCallForCancels@LRPC_CCALL@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698336,"/size":44,"@id":"?ValidateAuthIdentity@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":584400,"/size":320,"@id":"NdrFixedArrayUnmarshall"}
+{"/cfg_edges":[],"/instructions":[],"/rva":623712,"/size":352,"@id":"NdrMesTypeFree3"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839956,"/size":183,"@id":"NdrpReleaseMemory"}
+{"/cfg_edges":[],"/instructions":[],"/rva":724243,"/size":18,"@id":"__imp_load_GeneratePrincipalName"}

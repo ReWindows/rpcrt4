@@ -1,0 +1,17 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":594904,"/size":40,"@id":"??1SWMRLock@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":610828,"/size":404,"@id":"?AllocateCell@CellHeap@@QEAAPEAUtagDebugFreeCell@@PEAH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":683184,"/size":64,"@id":"?CancelResolve@@YA?AW4tagLrpcCancelCleansing@@PEAVCLIENT_IO_PROVIDER@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":760912,"/size":64,"@id":"?CompleteListenAbort@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":698976,"/size":16,"@id":"?IfgroupIdleChangeNotificationWorkerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_WORK@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":439292,"/size":180,"@id":"?IssueNotificationEntry@CCALL@@IEAAHW4_RPC_ASYNC_EVENT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":223120,"/size":420,"@id":"?NdrpHandleAllocate@@YAJPEAPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":800348,"/size":180,"@id":"?RecordSuccessfulPipeSend@LRPC_BASE_CCALL@@IEAAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":796392,"/size":136,"@id":"?RpcpDuplicateAuthzContext@@YAJPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAU1@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":634444,"/size":52,"@id":"?Size@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@QEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":186480,"/size":512,"@id":"?WS_CheckForShutdowns@@YAJPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697904,"/size":32,"@id":"I_RpcServerDisableExceptionFilter"}
+{"/cfg_edges":[],"/instructions":[],"/rva":4112,"/size":48,"@id":"NdrClientCall2"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566944,"/size":48,"@id":"NdrCorrelationFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":219856,"/size":560,"@id":"RpcServerInqCallAttributesW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":740384,"/size":336,"@id":"RpcServerUseProtseqIfExW"}
+{"/cfg_edges":[],"/instructions":[],"/rva":1071030,"/size":3434,"@id":"_guard_check_icall_$fo_default$"}

@@ -1,0 +1,11 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":661456,"/size":32,"@id":"??1CNlDelUnicodeAnsi@@QEAA@XZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":866080,"/size":64,"@id":"?Dispatch@NDR64_MEMSIZE_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":785664,"/size":36,"@id":"?FreeAuthIdentity@@YAXPEAX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":608856,"/size":164,"@id":"?LoadableTransportInfo@@YAJPEAGPEAPEAVTRANS_INFO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":691424,"/size":316,"@id":"?Ndr64XmitOrRepAsMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766992,"/size":144,"@id":"?ToStringBinding@OSF_SCALL@@UEAAJPEAPEAG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":447672,"/size":104,"@id":"?TransCheckForShutdown@OSF_CCONNECTION@@QEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":821008,"/size":112,"@id":"DllGetClassObject"}
+{"/cfg_edges":[],"/instructions":[],"/rva":635696,"/size":48,"@id":"I_RpcFreeSystemHandle"}
+{"/cfg_edges":[],"/instructions":[],"/rva":839472,"/size":32,"@id":"NdrpPipeSendReceive"}
+{"/cfg_edges":[],"/instructions":[],"/rva":555584,"/size":1552,"@id":"RpcMgmtEpEltInqNextA"}

@@ -1,0 +1,16 @@
+{"/cfg_edges":[],"/instructions":[],"/rva":245404,"/size":784,"@id":"?AlpcSend@LRPC_BASE_CCALL@@QEAAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":197100,"/size":212,"@id":"?CreateIoEx@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@00K_KPEAU_TP_IO@@@Z0HPEAPEAVRPC_THREAD_POOL_IO@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":405736,"/size":152,"@id":"?FindInterface@RPC_SERVER@@QEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":655296,"/size":48,"@id":"?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":581968,"/size":64,"@id":"?Lookup@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAPEAU_CONTEXT_HANDLE_ELEMENT@@_K@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":567728,"/size":288,"@id":"?Ndr64FixedArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":126416,"/size":2848,"@id":"?Ndr64TopLevelPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":566848,"/size":96,"@id":"?Ndr64pRangedCorrelation@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBXW4_NDR64_EXPRESSION_TYPE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":94624,"/size":896,"@id":"?NdrpPointerMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":855808,"/size":32,"@id":"?Receive@WS_SAN_CLIENT_CONNECTION@@EEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":344416,"/size":48,"@id":"?RpcpCreateThreadIfThreadPoolIsRunning@@YAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":364912,"/size":48,"@id":"?TransGetBuffer@OSF_CCONNECTION@@QEAAJPEAPEAXI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":605196,"/size":332,"@id":"McTemplateU0zzzqqq_EtwEventWriteTransfer"}
+{"/cfg_edges":[],"/instructions":[],"/rva":522688,"/size":100,"@id":"NdrFullPointerXlatFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":18080,"/size":720,"@id":"NdrpClientMarshal"}
+{"/cfg_edges":[],"/instructions":[],"/rva":726049,"/size":18,"@id":"__imp_load_ConvertStringSidToSidW"}

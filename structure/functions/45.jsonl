@@ -1,0 +1,8 @@
+{"@id":"??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z","symbol_ids":["??0SECURITY_CONTEXT@@QEAA@PEAUCLIENT_AUTH_INFO@@IHPEAJ@Z"]}
+{"@id":"?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z","symbol_ids":["?ActivateCallWithoutConnection@OSF_CCALL@@QEAAXPEAVOSF_BINDING_HANDLE@@H@Z"]}
+{"@id":"?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ","symbol_ids":["?Allocate@NDR_MINICOMPUTE_QUEUE@@UEAAPEAXXZ"]}
+{"@id":"?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z","symbol_ids":["?HandleSendReceiveFailure@LRPC_FAST_CCALL@@EEAAJJ@Z"]}
+{"@id":"?LrpcCAssociationConnectIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z","symbol_ids":["?LrpcCAssociationConnectIoHandler@@YAXPEAUtagLRPC_IO_TARGET@@PEAX@Z"]}
+{"@id":"?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64SystemHandleMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
+{"@id":"?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z","symbol_ids":["?ShutdownRequested@OSF_CASSOCIATION@@QEAAXJPEAVOSF_CCONNECTION@@@Z"]}
+{"@id":"?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z","symbol_ids":["?SwapTokenOnThread@@YAHPEAVRPC_TOKEN@@PEAPEAX@Z"]}

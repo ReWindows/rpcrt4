@@ -1,0 +1,1 @@
+{"@id":"NDR_PFNFREE_POINTER_QUEUE_ELEMENT","confidence":"certain","evidence_symbol":"?Ndr64PointeeFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","identity":"vftable","kind":"allocation-size-evidence","name":"NDR_PFNFREE_POINTER_QUEUE_ELEMENT","size":32,"source":"pe-allocation-vftable-dataflow"}
