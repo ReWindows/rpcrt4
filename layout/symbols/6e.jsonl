@@ -8,6 +8,7 @@
 {"/rva":418960,"/size":76,"/vaddr":6442869904,"@id":"?RpcpInterfaceGroupIdleTimerCallback@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAXPEAU_TP_TIMER@@@Z"}
 {"/rva":762564,"/size":56,"/vaddr":6443213508,"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"}
 {"/rva":497876,"/size":232,"/vaddr":6442948820,"@id":"?wil_details_FeatureReporting_IncrementUsageInCache@@YAXPEAUwil_details_FeatureReportingCache@@W4wil_details_ServiceReportingKind@@IPEAUwil_details_RecordUsageResult@@@Z"}
+{"/rva":1072024,"/size":0,"/vaddr":6443522968,"@id":"Feature_2380745022__private_descriptor"}
 {"/rva":683952,"/size":160,"/vaddr":6443134896,"@id":"I_RpcTransCertMatchPrincipalName"}
 {"/procedure_size":472,"/rva":342944,"/size":472,"/vaddr":6442793888,"@id":"Ndr64SimpleStructFree"}
 {"/rva":191680,"/size":288,"/vaddr":6442642624,"@id":"NdrComplexArrayMemorySize"}

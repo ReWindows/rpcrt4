@@ -3,6 +3,7 @@
 {"/rva":442256,"/size":48,"/vaddr":6442893200,"@id":"?AssociationReady@LRPC_FAST_BINDING_HANDLE@@EEAAXXZ"}
 {"/rva":22364,"/size":260,"/vaddr":6442473308,"@id":"?DeleteFlowsFromRequest@LRPC_SASSOCIATION@@QEAAXPEAU_LRPC_DELETE_FLOW_INFO@@K@Z"}
 {"/rva":897188,"/size":104,"/vaddr":6443348132,"@id":"?DuplicateStringA@@YAPEADPEBD@Z"}
+{"/rva":497544,"/size":104,"/vaddr":6442948488,"@id":"?Feature_2380745022__private_IsEnabled@@YAHXZ"}
 {"/rva":477240,"/size":56,"/vaddr":6442928184,"@id":"?FreeProcessHeap@details@wil@@YAXPEAX@Z"}
 {"/rva":794952,"/size":204,"/vaddr":6443245896,"@id":"?GetPackageLegCount@@YA?AW4PACKAGE_LEG_COUNT@@K@Z"}
 {"/rva":441216,"/size":0,"/vaddr":6442892160,"@id":"?InquireTransportType@OSF_BINDING_HANDLE@@UEAAJPEAI@Z"}
