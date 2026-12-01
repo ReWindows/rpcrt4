@@ -15,3 +15,4 @@
 {"@id":"?TransQueryClientNetworkAddress@OSF_SCONNECTION@@QEAAJPEAPEAG@Z","symbol_ids":["?TransQueryClientNetworkAddress@OSF_SCONNECTION@@QEAAJPEAPEAG@Z"]}
 {"@id":"McGenEventUnregister_EtwEventUnregister","symbol_ids":["McGenEventUnregister_EtwEventUnregister"]}
 {"@id":"RpcEpRegisterA","symbol_ids":["RpcEpRegisterA"]}
+{"@id":"StringCopyWorkerW","symbol_ids":["StringCopyWorkerW"]}

@@ -1,3 +1,4 @@
+{"@id":"??1SubscriptionList@details_abi@wil@@QEAA@XZ","symbol_ids":["??1SubscriptionList@details_abi@wil@@QEAA@XZ"]}
 {"@id":"?AbortConnection@OSF_SCONNECTION@@QEAAXXZ","symbol_ids":["?AbortConnection@OSF_SCONNECTION@@QEAAXXZ","OSF_SCONNECTION::AbortConnection"]}
 {"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z","symbol_ids":["?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"]}
 {"@id":"?AttemptRetry@LRPC_BIND_CCALL@@QEAAHJ@Z","symbol_ids":["?AttemptRetry@LRPC_BIND_CCALL@@QEAAHJ@Z","LRPC_BIND_CCALL::AttemptRetry"]}

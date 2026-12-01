@@ -11,7 +11,9 @@
 {"@id":"?RpcpErrorAddRecord@@YAXKJG@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJG@Z"]}
 {"@id":"?RpcpErrorAddRecord@@YAXKJGK_K0@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGK_K0@Z"]}
 {"@id":"?SetTransportOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z","symbol_ids":["?SetTransportOption@OSF_BINDING_HANDLE@@UEAAJK_K@Z"]}
+{"@id":"?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z","symbol_ids":["?SubscribeFeatureStateCacheToConfigurationChanges@EnabledStateManager@details@wil@@QEAAXPEATwil_details_FeatureStateCache@@W4wil_FeatureChangeTime@@I@Z"]}
 {"@id":"?WS_SyncSend@@YAJPEAXIPEAEHHK@Z","symbol_ids":["?WS_SyncSend@@YAJPEAXIPEAEHHK@Z"]}
+{"@id":"?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ","symbol_ids":["?construct@?$manually_managed_shutdown_aware_object@VFeatureStateManager@details@wil@@@wil@@QEAAXXZ"]}
 {"@id":"I_RpcTransGetThreadEventThreadOptional","symbol_ids":["I_RpcTransGetThreadEventThreadOptional"]}
 {"@id":"McTemplateU0jjqq_EtwEventWriteTransfer","symbol_ids":["McTemplateU0jjqq_EtwEventWriteTransfer"]}
 {"@id":"UuidFromStringA","symbol_ids":["UuidFromStringA"]}
