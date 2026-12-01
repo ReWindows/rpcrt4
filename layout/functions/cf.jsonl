@@ -2,13 +2,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":243664,"/size":100,"@id":"?FreeAllBindings@OSF_CASSOCIATION@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":344464,"/size":96,"@id":"?FreeAlpcSectionAndView@LRPC_BASE_CCALL@@IEAAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":285228,"/size":48,"@id":"?GetBucketIndex@LRPC_VIEW_CACHE_BASE@@QEAAK_K@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":766312,"/size":532,"@id":"?InitializeInPipeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":766248,"/size":532,"@id":"?InitializeInPipeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJPEAU_LRPC_REQUEST_MESSAGE@@PEAX1KHHPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":504112,"/size":16,"@id":"?IsClientDisconnected@OSF_SCALL@@UEAAXPEAH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":158736,"/size":16,"@id":"?Ndr64EmbeddedUserMarshalMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":33680,"/size":488,"@id":"?Ndr64SimpleStructBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":159072,"/size":144,"@id":"?Ndr64TopLevelUserMarshalBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504384,"/size":32,"@id":"?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":714656,"/size":84,"@id":"?RevertDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504400,"/size":32,"@id":"?NegotiateTransferSyntax@LRPC_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":714576,"/size":84,"@id":"?RevertDeactivateAddress@OSF_ADDRESS@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293328,"/size":187,"@id":"?SendCausalFlowListForCleanup@LRPC_CASSOCIATION@@QEAAXPEAU_LIST_ENTRY@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":397104,"/size":32,"@id":"?ServerStartingToListen@OSF_ADDRESS@@UEAAJII@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":250596,"/size":48,"@id":"NdrClientGetSupportedSyntaxes"}

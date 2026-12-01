@@ -12,7 +12,7 @@
 {"/rva":504176,"/size":16,"/vaddr":6442955120,"@id":"?SendReceive@LRPC_FAST_BIND_CCALL@@UEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":743512,"/size":124,"/vaddr":6443194456,"@id":"?SignalBrokenPipe@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BROKEN_PIPE_DATA@@@Z"}
 {"/rva":679172,"/size":228,"/vaddr":6443130116,"@id":"?TrimIfNecessaryAndSetImmediateBuffer@@YAXPEAU_LRPC_FAULT_MESSAGE@@J_KPEAUtagExtendedErrorInfo@@HH@Z"}
-{"/rva":504912,"/size":16,"/vaddr":6442955856,"@id":"?WS_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}
+{"/rva":504896,"/size":16,"/vaddr":6442955840,"@id":"?WS_GetNetworkAddressVector@@YAPEAUNETWORK_ADDRESS_VECTOR@@PEAX@Z"}
 {"/rva":1069116,"/size":0,"/vaddr":6443520060,"@id":"?fWinsockLoaded@@3HA"}
 {"/rva":1068640,"/size":0,"/vaddr":6443519584,"@id":"?gDCOMAppId@@3U_GUID@@A"}
 {"/rva":1070296,"/size":0,"/vaddr":6443521240,"@id":"FirewallTableNumActiveEntries"}

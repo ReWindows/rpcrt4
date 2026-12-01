@@ -1,12 +1,12 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":838832,"/size":48,"@id":"?CO_RecvInlineCompletion@@YAXPEAU_TP_CALLBACK_INSTANCE@@PEAX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376416,"/size":191,"@id":"?CaptureModifiedIdEx@@YAJPEAU_LUID@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721600,"/size":20,"@id":"?FwEpEndpointFlags@@YAKPEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721520,"/size":20,"@id":"?FwEpEndpointFlags@@YAKPEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":769648,"/size":80,"@id":"?FwRtBindToFwMan@@YAJPEAPEAX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":697152,"/size":12,"@id":"?GetProtSeq@OSF_BINDING_HANDLE@@UEAAKXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":697072,"/size":12,"@id":"?GetProtSeq@OSF_BINDING_HANDLE@@UEAAKXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":852148,"/size":116,"@id":"?GetSelectiveBindingSubnets@@YAKKPEAXPEAKPEAPEAUVER_SUBNETS_SETTINGS@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":481632,"/size":119,"@id":"?IsUserModeSocket@@YAH_KPEAJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":191788,"/size":50,"@id":"?Ndr64pFindUnionArm@@YAPEBXPEAU_MIDL_STUB_MESSAGE@@PEBU_NDR64_UNION_ARM_SELECTOR@@_J@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":805856,"/size":152,"@id":"?NdrUDTSimpleTypeMemsize@@YAKPEAU_MIDL_STUB_MESSAGE@@PEBE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":162388,"/size":60,"@id":"?StringCopyWithEscape@@YAXPEAG0@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709404,"/size":196,"@id":"?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709324,"/size":196,"@id":"?UpdateBufferSize@OSF_CCALL@@AEAAJPEAPEAXH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":498352,"/size":32,"@id":"__imp_load_WSAGetOverlappedResult"}

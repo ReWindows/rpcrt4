@@ -16,7 +16,7 @@
 {"/rva":132752,"/size":12,"/vaddr":6442583696,"@id":"MIDL_user_allocate"}
 {"/rva":791232,"/size":96,"/vaddr":6443242176,"@id":"NdrClientContextUnmarshall"}
 {"/procedure_size":239,"/rva":418984,"/size":239,"/vaddr":6442869928,"@id":"RPC_INTERFACE::DoSyncSecurityCallback"}
-{"/rva":710416,"/size":128,"/vaddr":6443161360,"@id":"RpcBindingInqOption"}
+{"/rva":710336,"/size":128,"/vaddr":6443161280,"@id":"RpcBindingInqOption"}
 {"/rva":198672,"/size":128,"/vaddr":6442649616,"@id":"RpcServerUnregisterIfEx"}
 {"/rva":253440,"/size":468,"/vaddr":6442704384,"@id":"RpcStringBindingParseA"}
 {"/rva":941960,"/size":0,"/vaddr":6443392904,"@id":"__imp_wcstoul"}

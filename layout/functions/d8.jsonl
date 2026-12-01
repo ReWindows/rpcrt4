@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":341244,"/size":352,"@id":"?AlpcSend@LRPC_BASE_CCALL@@QEAAJPEAXPEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":211012,"/size":188,"@id":"?CreateIoEx@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@00K_KPEAU_TP_IO@@@Z0HPEAPEAVRPC_THREAD_POOL_IO@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":405920,"/size":176,"@id":"?FindInterface@RPC_SERVER@@QEAAPEAVRPC_INTERFACE@@PEAU_RPC_SERVER_INTERFACE@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":695168,"/size":48,"@id":"?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":695088,"/size":48,"@id":"?GetBindingOptions@OSF_BINDING_HANDLE@@UEAAQEAGXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":263008,"/size":64,"@id":"?Lookup@?$NDRHash@U_CONTEXT_HANDLE_ELEMENT@@@@QEAAPEAU_CONTEXT_HANDLE_ELEMENT@@_K@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":61632,"/size":66,"@id":"?Ndr64FixedArrayFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":55392,"/size":2112,"@id":"?Ndr64TopLevelPointerUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}

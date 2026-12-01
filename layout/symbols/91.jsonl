@@ -7,13 +7,13 @@
 {"/rva":671072,"/size":0,"/vaddr":6443122016,"@id":"?GetRpcpStrictAlpcToRpcStatus@LRPC_ADDRESS_AVRF@@EEAAJJ@Z"}
 {"/rva":414368,"/size":0,"/vaddr":6442865312,"@id":"?InterfaceExported@RPC_INTERFACE@@QEAAJPEAU_UUID_VECTOR@@PEAEH@Z"}
 {"/rva":140676,"/size":556,"/vaddr":6442591620,"@id":"?Ndr64pPointerMemorySizeInternal@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"}
-{"/rva":767104,"/size":224,"/vaddr":6443218048,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
+{"/rva":767040,"/size":224,"/vaddr":6443217984,"@id":"?ProcessDeferredNotify@LRPC_BASE_CCALL@@QEAAXXZ"}
 {"/rva":199244,"/size":0,"/vaddr":6442650188,"@id":"?SetStackSize@RPC_THREAD_POOL@@SAJ_K0@Z"}
-{"/rva":709856,"/size":128,"/vaddr":6443160800,"@id":"I_RpcBindingInqMarshalledTargetInfo"}
+{"/rva":709776,"/size":128,"/vaddr":6443160720,"@id":"I_RpcBindingInqMarshalledTargetInfo"}
 {"/rva":681056,"/size":48,"/vaddr":6443132000,"@id":"I_RpcMgmtEnableDedicatedThreadPool"}
 {"/procedure_size":63,"/rva":356320,"/size":63,"/vaddr":6442807264,"@id":"LRPC_CCALL::CopyLargeDataIfNecessary"}
 {"/procedure_size":192,"/rva":309508,"/size":192,"/vaddr":6442760452,"@id":"LRPC_FAST_BINDING_HANDLE::ResetBindState"}
-{"/rva":504432,"/size":0,"/vaddr":6442955376,"@id":"MakeSignature"}
+{"/rva":504448,"/size":0,"/vaddr":6442955392,"@id":"MakeSignature"}
 {"/rva":148832,"/size":80,"/vaddr":6442599776,"@id":"NdrVaryingArrayFree"}
 {"/rva":797056,"/size":128,"/vaddr":6443248000,"@id":"NdrpCreateProxy"}
 {"/procedure_size":55,"/rva":17080,"/size":55,"/vaddr":6442468024,"@id":"SIMPLE_DICT2::Delete"}

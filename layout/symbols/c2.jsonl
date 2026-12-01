@@ -11,7 +11,7 @@
 {"/rva":843920,"/size":16,"/vaddr":6443294864,"@id":"?Ndr64TopLevelUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
 {"/rva":815824,"/size":44,"/vaddr":6443266768,"@id":"?NdrpRangeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":424224,"/size":2656,"/vaddr":6442875168,"@id":"?ProcessReceivedPDU@OSF_SCALL@@QEAAHPEAUrpcconn_common@@IH@Z"}
-{"/rva":678560,"/size":16,"/vaddr":6443129504,"@id":"?RpcAllocateBuffer@@YAPEAX_K@Z"}
+{"/rva":678720,"/size":16,"/vaddr":6443129664,"@id":"?RpcAllocateBuffer@@YAPEAX_K@Z"}
 {"/rva":187284,"/size":0,"/vaddr":6442638228,"@id":"?UnicodeToAnsiString@@YAPEAEPEBGPEAJ@Z"}
 {"/procedure_size":96,"/rva":273496,"/size":96,"/vaddr":6442724440,"@id":"LRPC_ADDRESS::AddAddressToLrpcAddressList"}
 {"/procedure_size":266,"/rva":268768,"/size":266,"/vaddr":6442719712,"@id":"LRPC_ADDRESS::GetClientSid"}

@@ -15,7 +15,7 @@
 {"/rva":680176,"/size":99,"/vaddr":6443131120,"@id":"I_RpcCompleteAndFree"}
 {"/procedure_size":137,"/rva":326896,"/size":137,"/vaddr":6442777840,"@id":"LRPC_BINDING_HANDLE::BindingCopy"}
 {"/rva":129504,"/size":196,"/vaddr":6442580448,"@id":"NdrNonEncapsulatedUnionUnmarshall"}
-{"/rva":688032,"/size":128,"/vaddr":6443138976,"@id":"RpcBindingInqAuthInfoW"}
+{"/rva":687952,"/size":128,"/vaddr":6443138896,"@id":"RpcBindingInqAuthInfoW"}
 {"/rva":942376,"/size":0,"/vaddr":6443393320,"@id":"__imp_RtlReleaseResource"}
 {"/rva":500384,"/size":32,"/vaddr":6442951328,"@id":"__imp_load_ProcessPrng"}
 {"/rva":735920,"/size":160,"/vaddr":6443186864,"@id":"rpc_mgmt_inq_stats"}

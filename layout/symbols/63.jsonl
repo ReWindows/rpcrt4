@@ -1,6 +1,6 @@
 {"/rva":443344,"/size":0,"/vaddr":6442894288,"@id":"??_EOSF_ASSOCIATION@@UEAAPEAXI@Z"}
-{"/rva":720100,"/size":636,"/vaddr":6443171044,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
-{"/rva":693380,"/size":632,"/vaddr":6443144324,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
+{"/rva":720020,"/size":636,"/vaddr":6443170964,"@id":"?CreateOrUpdateAddresses@RPC_SERVER@@QEAAXXZ"}
+{"/rva":693300,"/size":632,"/vaddr":6443144244,"@id":"?DealWithAlterContextResp@OSF_CCONNECTION@@QEAAJPEAVOSF_CCALL@@PEAPEAUrpcconn_common@@PEAH2@Z"}
 {"/rva":147824,"/size":32,"/vaddr":6442598768,"@id":"?Dispatch@NDR_USR_MRSHL_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":416400,"/size":72,"/vaddr":6442867344,"@id":"?FindInterfaceManager@RPC_INTERFACE@@QEAAPEAVRPC_INTERFACE_MANAGER@@PEAVRPC_UUID@@@Z"}
 {"/rva":293088,"/size":0,"/vaddr":6442744032,"@id":"?HandleConnectionClose@LRPC_CASSOCIATION@@AEAAXKH@Z"}

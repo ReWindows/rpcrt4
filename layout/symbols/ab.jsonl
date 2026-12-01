@@ -13,7 +13,7 @@
 {"/rva":1069988,"/size":0,"/vaddr":6443520932,"@id":"?g_fIgnoreDelegationFailure@@3HA"}
 {"/procedure_size":130,"/rva":280308,"/size":130,"/vaddr":6442731252,"@id":"LRPC_SASSOCIATION::MessageReceivedWithClosePending"}
 {"/rva":960528,"/size":0,"/vaddr":6443411472,"@id":"Microsoft_Windows_RPC_EventsKeywords"}
-{"/rva":710272,"/size":16,"/vaddr":6443161216,"@id":"RestoreTokenFromTransportIfNecessary"}
+{"/rva":710192,"/size":16,"/vaddr":6443161136,"@id":"RestoreTokenFromTransportIfNecessary"}
 {"/procedure_size":179,"/rva":462612,"/size":179,"/vaddr":6442913556,"@id":"SECURITY_CONTEXT::GetWireIdForSnego"}
 {"/rva":943088,"/size":0,"/vaddr":6443394032,"@id":"__imp_RtlCreateAcl"}
 {"/rva":941808,"/size":0,"/vaddr":6443392752,"@id":"__imp_SetSecurityDescriptorDacl"}

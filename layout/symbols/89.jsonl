@@ -7,12 +7,12 @@
 {"/rva":831600,"/size":48,"/vaddr":6443282544,"@id":"?Allocate@NONOICF_POINTER_QUEUE_STATE@@UEAAPEAVNDR_POINTER_QUEUE_ELEMENT@@XZ"}
 {"/rva":1066976,"/size":0,"/vaddr":6443517920,"@id":"?EventArrayLength@@3KA"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?FreeBuffer@BINDING_HANDLE@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":697332,"/size":80,"/vaddr":6443148276,"@id":"?IsEndpointResolved@OSF_BINDING_HANDLE@@QEAAHXZ"}
+{"/rva":697252,"/size":80,"/vaddr":6443148196,"@id":"?IsEndpointResolved@OSF_BINDING_HANDLE@@QEAAHXZ"}
 {"/rva":847632,"/size":256,"/vaddr":6443298576,"@id":"?Ndr64VaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":23888,"/size":32,"/vaddr":6442474832,"@id":"?NdrpSimpleTypeCharMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/rva":366280,"/size":0,"/vaddr":6442817224,"@id":"?NormalizeServerSid@LRPC_BASE_BINDING_HANDLE@@IEAAJH@Z"}
 {"/rva":837008,"/size":28,"/vaddr":6443287952,"@id":"?WS_ListenAborted@@YAPEAUCO_ADDRESS@@PEAU1@@Z"}
-{"/rva":723472,"/size":104,"/vaddr":6443174416,"@id":"?WaitServerListen@RPC_SERVER@@QEAAJXZ"}
+{"/rva":723392,"/size":112,"/vaddr":6443174336,"@id":"?WaitServerListen@RPC_SERVER@@QEAAJXZ"}
 {"/procedure_size":40,"/rva":363160,"/size":40,"/vaddr":6442814104,"@id":"CALL::CreateAndSetActivityId"}
 {"/procedure_size":37,"/rva":188412,"/size":37,"/vaddr":6442639356,"@id":"EnableGCOnCounter"}
 {"/rva":359008,"/size":864,"/vaddr":6442809952,"@id":"I_RpcGetBufferWithObject"}

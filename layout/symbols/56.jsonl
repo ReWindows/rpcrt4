@@ -6,7 +6,7 @@
 {"/rva":87440,"/size":1680,"/vaddr":6442538384,"@id":"?Ndr64ComplexStructMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":190948,"/size":60,"/vaddr":6442641892,"@id":"?ReplaceToken@@YAHPEAX@Z"}
 {"/rva":777152,"/size":28,"/vaddr":6443228096,"@id":"?RollbackBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAX@Z"}
-{"/rva":714740,"/size":308,"/vaddr":6443165684,"@id":"?SendBindNak@OSF_SCONNECTION@@QEAAHGK@Z"}
+{"/rva":714660,"/size":308,"/vaddr":6443165604,"@id":"?SendBindNak@OSF_SCONNECTION@@QEAAHGK@Z"}
 {"/rva":489620,"/size":0,"/vaddr":6442940564,"@id":"?VerifyProtocolIsFunctional@TransportProtocol@@AEAAHH@Z"}
 {"/rva":453760,"/size":176,"/vaddr":6442904704,"@id":"I_RpcFilterDCOMActivation"}
 {"/procedure_size":153,"/rva":292516,"/size":153,"/vaddr":6442743460,"@id":"LRPC_CASSOCIATION::TriggerCloseClientPort"}
@@ -16,7 +16,7 @@
 {"/procedure_size":33,"/rva":7408,"/size":33,"/vaddr":6442458352,"@id":"NdrpValidateAsyncHandle"}
 {"/rva":729744,"/size":32,"/vaddr":6443180688,"@id":"RpcErrorResetEnumeration"}
 {"/rva":187616,"/size":48,"/vaddr":6442638560,"@id":"RpcServerUseProtseqEpExW"}
-{"/rva":688248,"/size":160,"/vaddr":6443139192,"@id":"Template_zq"}
+{"/rva":688168,"/size":160,"/vaddr":6443139112,"@id":"Template_zq"}
 {"/rva":401184,"/size":64,"/vaddr":6442852128,"@id":"UuidFromStringW"}
 {"/rva":1067080,"/size":0,"/vaddr":6443518024,"@id":"__hmod__SspiCli_dll"}
 {"/rva":942520,"/size":0,"/vaddr":6443393464,"@id":"__imp_NtCreateSection"}

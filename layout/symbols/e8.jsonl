@@ -3,7 +3,7 @@
 {"/rva":181904,"/size":0,"/vaddr":6442632848,"@id":"?DereferenceCredentials@SECURITY_CREDENTIALS@@QEAAXXZ"}
 {"/rva":43360,"/size":0,"/vaddr":6442494304,"@id":"?Dispatch@NDR_POINTER_QUEUE@@QEAAXXZ"}
 {"/rva":407692,"/size":0,"/vaddr":6442858636,"@id":"?EnumerateAndCallEachAddress@RPC_SERVER@@QEAAJW4AddressCallbackType@1@PEAX@Z"}
-{"/rva":697856,"/size":1370,"/vaddr":6443148800,"@id":"?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"}
+{"/rva":697776,"/size":1370,"/vaddr":6443148720,"@id":"?MarshalBindingHandleAndInterfaceForNDF@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@PEAPEAXPEAK12@Z"}
 {"/rva":136708,"/size":0,"/vaddr":6442587652,"@id":"?NdrpAllocPicklingBuffer@@YAXPEAU_MIDL_ES_MESSAGE@@I@Z"}
 {"/rva":853372,"/size":220,"/vaddr":6443304316,"@id":"?PutOnQueue@QUEUE@@QEAAHPEAXI@Z"}
 {"/rva":493320,"/size":40,"/vaddr":6442944264,"@id":"?SetExtendedError@@YAXJ@Z"}

@@ -3,9 +3,9 @@
 {"/rva":311888,"/size":16,"/vaddr":6442762832,"@id":"?CommitBindingCopy@LRPC_FAST_BINDING_HANDLE@@UEAAXPEAVLRPC_BASE_BINDING_HANDLE@@PEAX@Z"}
 {"/rva":263536,"/size":16,"/vaddr":6442714480,"@id":"?CommitDeactivateAddress@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":1069272,"/size":0,"/vaddr":6443520216,"@id":"?DummyResourceManager@@3PEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@EA"}
-{"/rva":504464,"/size":16,"/vaddr":6442955408,"@id":"?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
+{"/rva":504496,"/size":16,"/vaddr":6442955440,"@id":"?GetCallStatus@LRPC_BASE_BINDING_HANDLE@@UEAAJXZ"}
 {"/rva":674000,"/size":28,"/vaddr":6443124944,"@id":"?ImpersonateClientContainer@LRPC_SCALL@@UEAAJXZ"}
-{"/rva":697764,"/size":92,"/vaddr":6443148708,"@id":"?KeepConnectionOnAccessDenied@OSF_CCONNECTION@@QEAAHXZ"}
+{"/rva":697684,"/size":92,"/vaddr":6443148628,"@id":"?KeepConnectionOnAccessDenied@OSF_CCONNECTION@@QEAAHXZ"}
 {"/rva":776848,"/size":112,"/vaddr":6443227792,"@id":"?LrpcRetryEpResolve@@YAXPEAX@Z"}
 {"/rva":157312,"/size":64,"/vaddr":6442608256,"@id":"?NdrCleanupAllSystemHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/rva":780960,"/size":0,"/vaddr":6443231904,"@id":"?NdrFullPointerQueryPointer@@YAHPEAU_FULL_PTR_XLAT_TABLES@@PEAXPEAEEPEAK@Z"}

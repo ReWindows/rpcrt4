@@ -3,8 +3,8 @@
 {"/rva":264192,"/size":0,"/vaddr":6442715136,"@id":"?CheckCompletionListUsage@LRPC_ADDRESS@@UEAAXXZ"}
 {"/rva":500128,"/size":0,"/vaddr":6442951072,"@id":"?CleanupCachedSections@RPC_ADDRESS@@UEAAXXZ"}
 {"/rva":1069828,"/size":0,"/vaddr":6443520772,"@id":"?DefaultProviderRead@@3HA"}
-{"/rva":763556,"/size":60,"/vaddr":6443214500,"@id":"?FreeSendContextFromReceive@LRPC_BASE_CCALL@@IEAAXPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
-{"/rva":712992,"/size":92,"/vaddr":6443163936,"@id":"?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
+{"/rva":763492,"/size":60,"/vaddr":6443214436,"@id":"?FreeSendContextFromReceive@LRPC_BASE_CCALL@@IEAAXPEAVLRPC_PIPE_CHUNK_SEND_CONTEXT@@@Z"}
+{"/rva":712912,"/size":92,"/vaddr":6443163856,"@id":"?GetBuffer@OSF_SCALL_AVRF@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
 {"/rva":457536,"/size":0,"/vaddr":6442908480,"@id":"?ProcessVerificationTrailer@OSF_SCALL@@QEAAHPEAUrpc_sec_verification_trailer_command@@PEAEPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":1066928,"/size":0,"/vaddr":6443517872,"@id":"?UuidCacheValid@@3EC"}
 {"/rva":1066972,"/size":0,"/vaddr":6443517916,"@id":"?gPostSize@@3IA"}

@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":454448,"/size":1763,"@id":"?AlterContextRequested@OSF_SCONNECTION@@QEAAHPEAUrpcconn_bind@@I@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":293616,"/size":148,"@id":"?CleanupBindingsUsedForBind@LRPC_CASSOCIATION@@AEAAXHPEAPEAVLRPC_BINDING@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":472596,"/size":97,"@id":"?CompareSPNAndSID@CLIENT_AUTH_INFO@@QEBAJPEBU1@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":721476,"/size":104,"@id":"?EpDelete@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":721396,"/size":104,"@id":"?EpDelete@RPC_INTERFACE@@QEAAXPEAU_FwEp@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":388452,"/size":220,"@id":"?LrpcTowerConstruct@@YAJPEADPEFAGPEFAKPEFAPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":823404,"/size":196,"@id":"?NdrGetPartialBuffer@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":203408,"/size":72,"@id":"?NdrpCleanupServerContextHandles@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}

@@ -13,7 +13,7 @@
 {"/rva":483988,"/size":108,"/vaddr":6442934932,"@id":"?RemoveObjectFromList@TransportProtocol@@QEAAXPEAUBASE_ASYNC_OBJECT@@@Z"}
 {"/rva":232436,"/size":0,"/vaddr":6442683380,"@id":"?SetCallState@OSF_CCALL@@IEAAXW4OSF_CCALL_STATE@@@Z"}
 {"/rva":155408,"/size":0,"/vaddr":6442606352,"@id":"?ThreadSelfHelper@@YAPEAVTHREAD@@XZ"}
-{"/rva":709220,"/size":68,"/vaddr":6443160164,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
+{"/rva":709140,"/size":68,"/vaddr":6443160084,"@id":"?TransferEEInfoToThread@OSF_CCALL@@IEAAXXZ"}
 {"/rva":212052,"/size":0,"/vaddr":6442662996,"@id":"?WS_Bind@@YAJ_KPEATWS_SOCKADDR@@HK@Z"}
 {"/rva":1069120,"/size":0,"/vaddr":6443520064,"@id":"?g_NotifyRt@@3JA"}
 {"/rva":187664,"/size":176,"/vaddr":6442638608,"@id":"I_RpcServerUseProtseqEp2W"}

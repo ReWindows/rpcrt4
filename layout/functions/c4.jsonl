@@ -8,7 +8,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":21504,"/size":61,"@id":"?NdrpSimpleTypeEnum16Marshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":456720,"/size":48,"@id":"?Send@NMP_CONNECTION@@UEAAJPEAXPEBXKPEAKPEAU_OVERLAPPED@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":236456,"/size":206,"@id":"?SendReceiveHelper@OSF_CCALL@@QEAAJPEAU_RPC_MESSAGE@@PEAH@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709712,"/size":32,"@id":"FreeTokenFromTransportIfNecessary"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709632,"/size":32,"@id":"FreeTokenFromTransportIfNecessary"}
 {"/cfg_edges":[],"/instructions":[],"/rva":881648,"/size":816,"@id":"Ndr64AsyncClientCall"}
 {"/cfg_edges":[],"/instructions":[],"/rva":479472,"/size":48,"@id":"RpcServerUseProtseqExA"}
 {"/cfg_edges":[],"/instructions":[],"/rva":821360,"/size":176,"@id":"RpcSsSetThreadHandle"}

@@ -2,7 +2,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":260988,"/size":132,"@id":"??0RPC_ADDRESS@@IEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":190608,"/size":48,"@id":"??1REFERENCED_CLIENT_IO@@UEAA@XZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":666880,"/size":96,"@id":"??_ELRPC_SASSOCIATION_AVRF@@UEAAPEAXI@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":504000,"/size":16,"@id":"?GetCallStatus@CALL@@UEAAJXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":504016,"/size":16,"@id":"?GetCallStatus@CALL@@UEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":328672,"/size":25,"@id":"?InquireObjectUuid@LRPC_SCALL@@UEAAXPEAVRPC_UUID@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":850096,"/size":472,"@id":"?Ndr64XmitOrRepAsUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N3@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":342264,"/size":160,"@id":"?SetState@LRPC_BASE_CCALL@@IEAAJW4tagLrpcCallStates@@@Z"}

@@ -9,5 +9,5 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":24384,"/size":248,"@id":"?Ndr64EmbeddedPointerFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":809840,"/size":112,"@id":"?NdrConformantStringConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":186632,"/size":44,"@id":"?RpcpSetThreadPointer@@YAXPEAVTHREAD@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":709372,"/size":32,"@id":"?UIntAdd@@YAJIIPEAI@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":709292,"/size":32,"@id":"?UIntAdd@@YAJIIPEAI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483576,"/size":152,"@id":"?WS_SetSockOptForConnection@@YAXPEBUWS_TRANS_INFO@@_K@Z"}
