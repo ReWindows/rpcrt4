@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 73 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 72 member(s).
 class OSF_CCALL {
 public:
     // Category: Method | Source: PDB Internal
@@ -67,9 +67,6 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetCallSecurityContext@OSF_CCALL@@QEAAPEAVCSECURITY_CONTEXT@@XZ
     CSECURITY_CONTEXT * GetCallSecurityContext();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?IsAsyncPipeCallBeforeLastPull@OSF_CCALL@@QEAAHXZ
-    int IsAsyncPipeCallBeforeLastPull();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ
     int IsAsyncPipeCallBeforePull();
