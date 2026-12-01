@@ -7,7 +7,7 @@
 {"@id":"?Ndr64ConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64ConformantStringBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","Ndr64ConformantStringBufferSize"]}
 {"@id":"?Ndr64TopLevelUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z","symbol_ids":["?Ndr64TopLevelUserMarshalMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"]}
 {"@id":"?NdrpRangeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z","symbol_ids":["?NdrpRangeConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"]}
-{"@id":"?ProcessReceivedPDU@OSF_SCALL@@QEAAHPEAUrpcconn_common@@IH@Z","symbol_ids":["?ProcessReceivedPDU@OSF_SCALL@@QEAAHPEAUrpcconn_common@@IH@Z","OSF_SCALL::ProcessReceivedPDU"]}
+{"@id":"?ProcessReceivedPDU@OSF_SCALL@@QEAAHPEAUrpcconn_common@@IH@Z","symbol_ids":["?ProcessReceivedPDU@OSF_SCALL@@QEAAHPEAUrpcconn_common@@IH@Z"]}
 {"@id":"?RpcAllocateBuffer@@YAPEAX_K@Z","symbol_ids":["?RpcAllocateBuffer@@YAPEAX_K@Z"]}
 {"@id":"?UnicodeToAnsiString@@YAPEAEPEBGPEAJ@Z","symbol_ids":["?UnicodeToAnsiString@@YAPEAEPEBGPEAJ@Z","UnicodeToAnsiString"]}
 {"@id":"NdrClientContextMarshall","symbol_ids":["NdrClientContextMarshall"]}
