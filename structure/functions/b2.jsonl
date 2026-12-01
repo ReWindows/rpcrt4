@@ -2,7 +2,7 @@
 {"@id":"??1CLIENT_AUTH_INFO@@QEAA@XZ","symbol_ids":["??1CLIENT_AUTH_INFO@@QEAA@XZ","CLIENT_AUTH_INFO::~CLIENT_AUTH_INFO"]}
 {"@id":"?I_RpcOpenClientThread@@YAJPEAXKPEAPEAX@Z","symbol_ids":["?I_RpcOpenClientThread@@YAJPEAXKPEAPEAX@Z","I_RpcOpenClientThread"]}
 {"@id":"?ImpersonateFromCallbackData@LRPC_SCALL@@AEAAJXZ","symbol_ids":["?ImpersonateFromCallbackData@LRPC_SCALL@@AEAAJXZ"]}
-{"@id":"?Ndr64ConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","symbol_ids":["?Ndr64ConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","Ndr64ConformantVaryingArrayComputeConformanceSetup"]}
+{"@id":"?Ndr64ConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z","symbol_ids":["?Ndr64ConformantVaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"]}
 {"@id":"?Ndr64EmbeddedXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64EmbeddedXmitOrRepAsBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?Ndr64TopLevelUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z","symbol_ids":["?Ndr64TopLevelUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"]}
 {"@id":"?OsfCreateRpcAddress@@YAPEAVRPC_ADDRESS@@PEAVTRANS_INFO@@@Z","symbol_ids":["?OsfCreateRpcAddress@@YAPEAVRPC_ADDRESS@@PEAVTRANS_INFO@@@Z","OsfCreateRpcAddress"]}

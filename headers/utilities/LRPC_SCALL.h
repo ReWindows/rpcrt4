@@ -31,9 +31,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?FindOrCreateCacheEntry@LRPC_SCALL@@UEAAJPEAVRPC_INTERFACE@@PEAPEAVSecurityCacheEntry@@@Z
     virtual long FindOrCreateCacheEntry(RPC_INTERFACE *, SecurityCacheEntry * *);
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?FreeAlpcView@LRPC_SCALL@@QEAAXXZ
-    void FreeAlpcView();
     // Category: Method | Source: PE Export
     // Symbol: ?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z
     virtual void FreeBuffer(_RPC_MESSAGE *);
@@ -49,6 +46,9 @@ public:
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAssociationContextCollection@LRPC_SCALL@@UEAAJPEAPEAVContextCollection@@@Z
     virtual long GetAssociationContextCollection(ContextCollection * *);
+    // Category: Accessor | Source: PDB Internal
+    // Symbol: ?GetAssociationID@LRPC_SCALL@@UEAAKXZ
+    virtual unsigned long GetAssociationID();
     // Category: Accessor | Source: PDB Internal
     // Symbol: ?GetAuthorizationContext@LRPC_SCALL@@UEAAJHPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@KPEAXPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@@Z
     virtual long GetAuthorizationContext(int, AUTHZ_RESOURCE_MANAGER_HANDLE__*, _LARGE_INTEGER *, _LUID, unsigned long, void *, AUTHZ_CLIENT_CONTEXT_HANDLE__* *);

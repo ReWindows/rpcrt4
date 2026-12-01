@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 46 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 45 member(s).
 class LRPC_SASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -94,9 +94,6 @@ public:
     // Category: Method | Source: PDB Internal
     // Symbol: ?RemoveFromAddressDictionary@LRPC_SASSOCIATION@@QEAAXXZ
     void RemoveFromAddressDictionary();
-    // Category: Accessor | Source: PDB Internal
-    // Symbol: ?SetDisconnectNotificationEvent@LRPC_SASSOCIATION@@QEAAJPEAX@Z
-    long SetDisconnectNotificationEvent(void *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?TrimCachedSections@LRPC_SASSOCIATION@@QEAAXH@Z
     void TrimCachedSections(int);

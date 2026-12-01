@@ -5,6 +5,7 @@
 {"@id":"?Register@CLIENT_IO_PROVIDER@@QEAAJPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@HH@Z","symbol_ids":["?Register@CLIENT_IO_PROVIDER@@QEAAJPEAVMUTEX@@PEAVLRPC_CLIENT_IO@@HH@Z","CLIENT_IO_PROVIDER::Register"]}
 {"@id":"?RtlStringCbCopyW@@YAJPEAG_KPEBG@Z","symbol_ids":["?RtlStringCbCopyW@@YAJPEAG_KPEBG@Z","RtlStringCbCopyW"]}
 {"@id":"I_RpcServerInqRemoteConnAddress","symbol_ids":["I_RpcServerInqRemoteConnAddress"]}
+{"@id":"I_RpcServerUnsubscribeForDisconnectNotification","symbol_ids":["I_RpcServerUnsubscribeForDisconnectNotification"]}
 {"@id":"NdrComplexArrayMarshall","symbol_ids":["NdrComplexArrayMarshall"]}
 {"@id":"NdrConformantArrayMemorySize","symbol_ids":["NdrConformantArrayMemorySize"]}
 {"@id":"NdrRpcSsDefaultAllocate","symbol_ids":["NdrRpcSsDefaultAllocate"]}

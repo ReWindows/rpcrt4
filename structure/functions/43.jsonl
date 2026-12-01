@@ -1,4 +1,4 @@
-{"@id":"??1CALL@@UEAA@XZ","symbol_ids":["??1CALL@@UEAA@XZ"]}
+{"@id":"??1CALL@@UEAA@XZ","symbol_ids":["??1CALL@@UEAA@XZ","CALL::~CALL"]}
 {"@id":"??_ELRPC_CCALL_AVRF@@UEAAPEAXI@Z","symbol_ids":["??_ELRPC_CCALL_AVRF@@UEAAPEAXI@Z","??_GLRPC_CCALL_AVRF@@UEAAPEAXI@Z"]}
 {"@id":"?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z","symbol_ids":["?KillPipe@LRPC_PIPE_ERROR_INFO@@QEAAXJPEAUtagExtendedErrorInfo@@H@Z"]}
 {"@id":"?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z","symbol_ids":["?LrpcRetryConnectFromThunk@@YAJPEAVCLIENT_IO_PROVIDER@@PEAVLRPC_CLIENT_IO@@PEAVLRPC_BASE_RETRY_THUNK@@@Z"]}

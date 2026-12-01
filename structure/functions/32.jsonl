@@ -7,6 +7,7 @@
 {"@id":"?Ndr64SystemHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z","symbol_ids":["?Ndr64SystemHandleFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"]}
 {"@id":"?NdrPartialSend@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?NdrPartialSend@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@@Z"]}
 {"@id":"?NdrSimpleStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrSimpleStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
+{"@id":"?NdrpUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z","symbol_ids":["?NdrpUserMarshalUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"]}
 {"@id":"?SignalBrokenPipe@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BROKEN_PIPE_DATA@@@Z","symbol_ids":["?SignalBrokenPipe@LRPC_CASSOCIATION@@QEAAXPEAVLRPC_BROKEN_PIPE_DATA@@@Z"]}
 {"@id":"?TrimIfNecessaryAndSetImmediateBuffer@@YAXPEAU_LRPC_FAULT_MESSAGE@@J_KPEAUtagExtendedErrorInfo@@HH@Z","symbol_ids":["?TrimIfNecessaryAndSetImmediateBuffer@@YAXPEAU_LRPC_FAULT_MESSAGE@@J_KPEAUtagExtendedErrorInfo@@HH@Z"]}
 {"@id":"NdrAsyncClientCall","symbol_ids":["NdrAsyncClientCall"]}

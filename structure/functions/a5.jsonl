@@ -7,6 +7,7 @@
 {"@id":"?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z","symbol_ids":["?KnockOffLastButOneEEInfoRecord@@YAHPEAUtagExtendedErrorInfo@@@Z"]}
 {"@id":"?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z","symbol_ids":["?Ndr64ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"]}
 {"@id":"?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z","symbol_ids":["?NdrAsyncPipeAlloc@@YAJPEADKPEAPEAXPEAK@Z"]}
+{"@id":"?RpcpSignalEventRundownRoutine@@YAXPEAX@Z","symbol_ids":["?RpcpSignalEventRundownRoutine@@YAXPEAX@Z"]}
 {"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ","symbol_ids":["?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"]}
 {"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z","symbol_ids":["?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z"]}
 {"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","symbol_ids":["?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z","WS_SyncRecv"]}

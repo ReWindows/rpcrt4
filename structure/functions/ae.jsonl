@@ -2,7 +2,6 @@
 {"@id":"??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z","symbol_ids":["??0LRPC_SCALLBACK@@QEAA@PEAJPEAVLRPC_SCALL@@@Z"]}
 {"@id":"?AddNetworkOption@DCE_BINDING@@QEAAJPEAG@Z","symbol_ids":["?AddNetworkOption@DCE_BINDING@@QEAAJPEAG@Z"]}
 {"@id":"?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z","symbol_ids":["?GetAssociationContextCollection@OSF_SCALL@@UEAAJPEAPEAVContextCollection@@@Z"]}
-{"@id":"?Ndr64pPointerLayoutFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z","symbol_ids":["?Ndr64pPointerLayoutFree@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBXIPEAE@Z"]}
 {"@id":"?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ","symbol_ids":["?PrepareForCallbackIfNecessary@LRPC_SCALL@@AEAAJXZ"]}
 {"@id":"NdrComplexArrayUnmarshall","symbol_ids":["NdrComplexArrayUnmarshall"]}
 {"@id":"NdrVaryingArrayMemorySize","symbol_ids":["NdrVaryingArrayMemorySize"]}

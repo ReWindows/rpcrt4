@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 27 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 28 member(s).
 class OSF_CASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -71,6 +71,9 @@ public:
     // Symbol: ??1OSF_CASSOCIATION@@UEAA@XZ
     virtual ~OSF_CASSOCIATION();
 private:
+    // Category: Method | Source: PDB Internal
+    // Symbol: ?CreateConnection@OSF_CASSOCIATION@@AEAAJPEAVOSF_BINDING_HANDLE@@HHHPEAPEAVOSF_CCALL@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCONNECTION@@@Z
+    long CreateConnection(OSF_BINDING_HANDLE *, int, int, int, OSF_CCALL * *, CLIENT_AUTH_INFO *, int, OSF_CCONNECTION * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?ForceIdleLeastEfficientConnection@OSF_CASSOCIATION@@AEAAXXZ
     void ForceIdleLeastEfficientConnection();

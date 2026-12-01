@@ -1,6 +1,8 @@
 {"@id":"??_GEVENT@@QEAAPEAXI@Z","symbol_ids":["??_GEVENT@@QEAAPEAXI@Z"]}
 {"@id":"?CompleteOnePart@LRPC_BASE_BINDING_HANDLE@@QEAAXJJPEAVLRPC_CLIENT_IO@@HHPEAG@Z","symbol_ids":["?CompleteOnePart@LRPC_BASE_BINDING_HANDLE@@QEAAXJJPEAVLRPC_CLIENT_IO@@HHPEAG@Z","LRPC_BASE_BINDING_HANDLE::CompleteOnePart"]}
+{"@id":"?CreateConnection@OSF_CASSOCIATION@@AEAAJPEAVOSF_BINDING_HANDLE@@HHHPEAPEAVOSF_CCALL@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCONNECTION@@@Z","symbol_ids":["?CreateConnection@OSF_CASSOCIATION@@AEAAJPEAVOSF_BINDING_HANDLE@@HHHPEAPEAVOSF_CCALL@@PEAUCLIENT_AUTH_INFO@@HPEAPEAVOSF_CCONNECTION@@@Z","OSF_CASSOCIATION::CreateConnection"]}
 {"@id":"?DuplicateString2@@YAPEAGPEBG0@Z","symbol_ids":["?DuplicateString2@@YAPEAGPEBG0@Z"]}
+{"@id":"?FixWireRepForDComVerGTE54@@YAHPEAU_MIDL_STUB_MESSAGE@@@Z","symbol_ids":["?FixWireRepForDComVerGTE54@@YAHPEAU_MIDL_STUB_MESSAGE@@@Z","FixWireRepForDComVerGTE54"]}
 {"@id":"?FwRtUmFilteringForInterfaceOn@@YAXPEAU_GUID@@@Z","symbol_ids":["?FwRtUmFilteringForInterfaceOn@@YAXPEAU_GUID@@@Z"]}
 {"@id":"?GetExtensionFunctionPointers@WS_ADDRESS@@QEAAH_K@Z","symbol_ids":["?GetExtensionFunctionPointers@WS_ADDRESS@@QEAAH_K@Z"]}
 {"@id":"?GetSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJKEKPEAPEAX@Z","symbol_ids":["?GetSystemHandle@LRPC_SYSTEM_HANDLE_DATA@@QEAAJKEKPEAPEAX@Z","LRPC_SYSTEM_HANDLE_DATA::GetSystemHandle"]}

@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 29 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 28 member(s).
 class LRPC_FAST_BINDING_HANDLE {
 public:
     // Category: Method | Source: PDB Internal
@@ -83,7 +83,4 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AssociationReady@LRPC_FAST_BINDING_HANDLE@@EEAAXXZ
     virtual void AssociationReady();
-    // Category: Ctor | Source: PDB Internal
-    // Symbol: ??0LRPC_FAST_BINDING_HANDLE@@AEAA@PEAJ@Z
-    LRPC_FAST_BINDING_HANDLE(long *);
 };

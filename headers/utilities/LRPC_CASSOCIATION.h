@@ -1,7 +1,7 @@
 #pragma once
 #include "../windissect_forwards.h"
 
-// Reconstructed from rpcrt4.dll by Windissect. 54 member(s).
+// Reconstructed from rpcrt4.dll by Windissect. 53 member(s).
 class LRPC_CASSOCIATION {
 public:
     // Category: Method | Source: PDB Internal
@@ -125,9 +125,6 @@ private:
     // Category: Method | Source: PDB Internal
     // Symbol: ?AlpcCreateReservedMessage@LRPC_CASSOCIATION@@AEAAJXZ
     long AlpcCreateReservedMessage();
-    // Category: Method | Source: PDB Internal
-    // Symbol: ?CleanupBindingsUsedForBind@LRPC_CASSOCIATION@@AEAAXHPEAPEAVLRPC_BINDING@@@Z
-    void CleanupBindingsUsedForBind(int, LRPC_BINDING * *);
     // Category: Method | Source: PDB Internal
     // Symbol: ?EnableAsync@LRPC_CASSOCIATION@@AEAAJXZ
     long EnableAsync();
