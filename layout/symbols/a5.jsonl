@@ -1,6 +1,6 @@
 {"/rva":916560,"/size":0,"/vaddr":6443367504,"@id":"??_7LRPC_BINDING_HANDLE@@6B@"}
-{"/rva":964568,"/size":0,"/vaddr":6443415512,"@id":"??_C@_1CI@MJIGLNDO@?$AAN?$AAT?$AA?5?$AAA?$AAU?$AAT?$AAH?$AAO?$AAR?$AAI?$AAT?$AAY?$AA?2?$AAS?$AAY@"}
-{"/rva":970744,"/size":0,"/vaddr":6443421688,"@id":"??_C@_1CO@HKMGJEFD@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAA?$AAu?$AAt?$AAh?$AAE?$AAp?$AAR?$AAe?$AAs@"}
+{"/rva":964552,"/size":0,"/vaddr":6443415496,"@id":"??_C@_1CI@MJIGLNDO@?$AAN?$AAT?$AA?5?$AAA?$AAU?$AAT?$AAH?$AAO?$AAR?$AAI?$AAT?$AAY?$AA?2?$AAS?$AAY@"}
+{"/rva":970728,"/size":0,"/vaddr":6443421672,"@id":"??_C@_1CO@HKMGJEFD@?$AAE?$AAn?$AAa?$AAb?$AAl?$AAe?$AAA?$AAu?$AAt?$AAh?$AAE?$AAp?$AAR?$AAe?$AAs@"}
 {"/rva":381904,"/size":0,"/vaddr":6442832848,"@id":"??_ESVR_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":295384,"/size":312,"/vaddr":6442746328,"@id":"?BeginNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/rva":68096,"/size":1152,"/vaddr":6442519040,"@id":"?Dispatch@NDR_MRSHL_POINTER_QUEUE_ELEMENT@@UEAAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
@@ -14,10 +14,9 @@
 {"/rva":631140,"/size":268,"/vaddr":6443082084,"@id":"?SwitchToTree@?$GenericTable@VServerContextHandle@@$03$1??$DefaultCompareKeys@VWIRE_CONTEXT@@@@YAHAEBVWIRE_CONTEXT@@0@Z@@AEAAXXZ"}
 {"/rva":638508,"/size":72,"/vaddr":6443089452,"@id":"?TransferDefaultSecurityContextToCall@OSF_CCONNECTION@@QEAAXPEAVOSF_CCALL@@@Z"}
 {"/rva":206128,"/size":688,"/vaddr":6442657072,"@id":"?WS_SyncRecv@@YAJPEAXPEAPEAEPEAIK@Z"}
-{"/rva":1065272,"/size":0,"/vaddr":6443516216,"@id":"Feature_ImplVal__private_reporting"}
 {"/rva":880992,"/size":624,"/vaddr":6443331936,"@id":"Ndr64pSizing"}
 {"/rva":882272,"/size":3936,"/vaddr":6443333216,"@id":"NdrpClientCall3"}
 {"/rva":101408,"/size":1104,"/vaddr":6442552352,"@id":"NdrpServerInit"}
-{"/rva":1048484,"/size":0,"/vaddr":6443499428,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
+{"/rva":1048372,"/size":0,"/vaddr":6443499316,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-string-l1-1-0"}
 {"/rva":1110504,"/size":0,"/vaddr":6443561448,"@id":"__imp_AuthziInitializeAuditEventType"}
-{"/rva":955136,"/size":0,"/vaddr":6443406080,"@id":"__imp_RtlQueryWnfStateData"}
+{"/rva":955120,"/size":0,"/vaddr":6443406064,"@id":"__imp_RtlQueryWnfStateData"}

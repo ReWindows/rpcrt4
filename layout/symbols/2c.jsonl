@@ -11,10 +11,10 @@
 {"/rva":267728,"/size":816,"/vaddr":6442718672,"@id":"?InitializeRequestAndAttributes@LRPC_BASE_CCALL@@IEAAJH@Z"}
 {"/rva":584900,"/size":204,"/vaddr":6443035844,"@id":"?IterateAndVerify@LPC_NORMALIZED_SID@@QEAAJPEAV1@PEAVLRPC_CASSOCIATION@@@Z"}
 {"/rva":782900,"/size":196,"/vaddr":6443233844,"@id":"?LogFwRejectEvent@@YAXPEAU_GUID@@0@Z"}
-{"/rva":1065956,"/size":0,"/vaddr":6443516900,"@id":"?LrpcCachedCCallsCap@@3KA"}
+{"/rva":1065892,"/size":0,"/vaddr":6443516836,"@id":"?LrpcCachedCCallsCap@@3KA"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?PostDispatch@LRPC_CALLBACK@@UEAAXPEAT_LRPC_CALLBACK_CLIENT_OR_SERVER_DATA@@@Z"}
 {"/rva":212316,"/size":624,"/vaddr":6442663260,"@id":"?ProcessReceiveComplete@OSF_CCONNECTION@@QEAAXJPEAEI@Z"}
 {"/rva":132936,"/size":164,"/vaddr":6442583880,"@id":"?RpcpLookupAccountName@@YAJPEBGPEAHPEAPEAX@Z"}
-{"/rva":1066024,"/size":0,"/vaddr":6443516968,"@id":"?gEnableTcpPortScaling@@3KA"}
-{"/rva":1048444,"/size":0,"/vaddr":6443499388,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
+{"/rva":1065960,"/size":0,"/vaddr":6443516904,"@id":"?gEnableTcpPortScaling@@3KA"}
+{"/rva":1048332,"/size":0,"/vaddr":6443499276,"@id":"__IMPORT_DESCRIPTOR_api-ms-win-core-processenvironment-l1-1-0"}
 {"/rva":704490,"/size":18,"/vaddr":6443155434,"@id":"__imp_load_WSASend"}

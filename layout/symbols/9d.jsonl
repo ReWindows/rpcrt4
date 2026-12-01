@@ -1,6 +1,6 @@
-{"/rva":966112,"/size":0,"/vaddr":6443417056,"@id":"??_C@_11LOCGONAA@@"}
-{"/rva":966424,"/size":0,"/vaddr":6443417368,"@id":"??_C@_1BO@FPPLIEBI@?$AAi?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn@"}
-{"/rva":974240,"/size":0,"/vaddr":6443425184,"@id":"??_C@_1EA@GDFDKEGN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
+{"/rva":966096,"/size":0,"/vaddr":6443417040,"@id":"??_C@_11LOCGONAA@@"}
+{"/rva":966408,"/size":0,"/vaddr":6443417352,"@id":"??_C@_1BO@FPPLIEBI@?$AAi?$AAd?$AAe?$AAn?$AAt?$AAi?$AAf?$AAi?$AAc?$AAa?$AAt?$AAi?$AAo?$AAn@"}
+{"/rva":974224,"/size":0,"/vaddr":6443425168,"@id":"??_C@_1EA@GDFDKEGN@?$AAR?$AAp?$AAc?$AAV?$AAe?$AAr?$AAi?$AAf?$AAi?$AAe?$AAr?$AAP?$AAa?$AAu?$AAs@"}
 {"/rva":554552,"/size":104,"/vaddr":6443005496,"@id":"?BasePrepareCallForCaching@LRPC_BASE_CCALL@@IEAAHXZ"}
 {"/rva":603304,"/size":152,"/vaddr":6443054248,"@id":"?ConvertPublicParamToPrivateParam@@YAJPEAUtagRPC_EE_INFO_PARAM@@PEAUtagParam@@@Z"}
 {"/rva":634288,"/size":0,"/vaddr":6443085232,"@id":"?CopyLargeDataIfNecessary@LRPC_FAST_BIND_CCALL@@UEAAJXZ"}
@@ -10,10 +10,10 @@
 {"/rva":1064848,"/size":0,"/vaddr":6443515792,"@id":"?UuidCachedValues@@3U_UUID_CACHED_VALUES_STRUCT@@A"}
 {"/rva":702892,"/size":0,"/vaddr":6443153836,"@id":"IsGetEndPointMapperCrossVmPipeNamespacePresent"}
 {"/rva":4160,"/size":2704,"/vaddr":6442455104,"@id":"NdrpClientCall2"}
-{"/rva":970440,"/size":0,"/vaddr":6443421384,"@id":"RpcGeneralDebugEvent"}
+{"/rva":970424,"/size":0,"/vaddr":6443421368,"@id":"RpcGeneralDebugEvent"}
 {"/rva":721568,"/size":432,"/vaddr":6443172512,"@id":"RpcServerUseAllProtseqsEx"}
-{"/rva":955712,"/size":0,"/vaddr":6443406656,"@id":"__imp_RtlDosPathNameToNtPathName_U"}
-{"/rva":955832,"/size":0,"/vaddr":6443406776,"@id":"__imp_RtlLookupFunctionEntry"}
+{"/rva":955696,"/size":0,"/vaddr":6443406640,"@id":"__imp_RtlDosPathNameToNtPathName_U"}
+{"/rva":955816,"/size":0,"/vaddr":6443406760,"@id":"__imp_RtlLookupFunctionEntry"}
 {"/rva":703829,"/size":18,"/vaddr":6443154773,"@id":"__imp_load_SeciAllocateAndSetCallTarget"}
 {"/procedure_size":52,"/rva":870754,"/size":52,"/vaddr":6443321698,"@id":"`GetLengthOfPickledEEInfo'::`1'::filt$0"}
 {"/rva":1065224,"/size":0,"/vaddr":6443516168,"@id":"g_wil_details_recordFeatureUsage"}

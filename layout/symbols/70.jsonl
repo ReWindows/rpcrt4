@@ -1,5 +1,5 @@
 {"/rva":64804,"/size":300,"/vaddr":6442515748,"@id":"??$EnQueueElement@V?$NDR_POINTER_CONTEXT@VNONOICF_POINTER_QUEUE_STATE@@@@VNDR_MRSHL_POINTER_QUEUE_ELEMENT@@@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAE1PEBE@Z"}
-{"/rva":967520,"/size":0,"/vaddr":6443418464,"@id":"??_C@_1GI@MHIBMOPK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
+{"/rva":967504,"/size":0,"/vaddr":6443418448,"@id":"??_C@_1GI@MHIBMOPK@?$AA?2?$AAR?$AAE?$AAG?$AAI?$AAS?$AAT?$AAR?$AAY?$AA?2?$AAM?$AAA?$AAC?$AAH?$AAI@"}
 {"/rva":634288,"/size":0,"/vaddr":6443085232,"@id":"?Cancel@CALL@@UEAAJPEAX@Z"}
 {"/rva":792592,"/size":204,"/vaddr":6443243536,"@id":"?FwRtUpdateIfDictCopy@@YAXXZ"}
 {"/rva":168740,"/size":68,"/vaddr":6442619684,"@id":"?GetAuthenticationService@BINDING_HANDLE@@QEAAKXZ"}
@@ -16,7 +16,7 @@
 {"/rva":758592,"/size":80,"/vaddr":6443209536,"@id":"RpcServerYield"}
 {"/rva":664140,"/size":324,"/vaddr":6443115084,"@id":"RpcpInitializeExtension"}
 {"/rva":196848,"/size":160,"/vaddr":6442647792,"@id":"UuidCompare"}
-{"/rva":953432,"/size":0,"/vaddr":6443404376,"@id":"__imp_UnhandledExceptionFilter"}
-{"/rva":954912,"/size":0,"/vaddr":6443405856,"@id":"__imp__itoa_s"}
+{"/rva":953416,"/size":0,"/vaddr":6443404360,"@id":"__imp_UnhandledExceptionFilter"}
+{"/rva":954896,"/size":0,"/vaddr":6443405840,"@id":"__imp__itoa_s"}
 {"/procedure_size":39,"/rva":869328,"/size":39,"/vaddr":6443320272,"@id":"`Ndr64pGetAllocateAllNodesContext'::`1'::fin$0"}
 {"/procedure_size":29,"/rva":871610,"/size":29,"/vaddr":6443322554,"@id":"`NdrPipeAlloc'::`1'::filt$0"}

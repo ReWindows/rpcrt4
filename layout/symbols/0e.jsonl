@@ -12,9 +12,9 @@
 {"/rva":893344,"/size":560,"/vaddr":6443344288,"@id":"Ndr64pClientFinally"}
 {"/rva":539808,"/size":48,"/vaddr":6442990752,"@id":"NdrConformantVaryingArrayMarshall"}
 {"/rva":97888,"/size":1856,"/vaddr":6442548832,"@id":"NdrpServerUnMarshal"}
-{"/rva":953552,"/size":0,"/vaddr":6443404496,"@id":"__imp_HeapAlloc"}
-{"/rva":955368,"/size":0,"/vaddr":6443406312,"@id":"__imp_NtQuerySystemTime"}
-{"/rva":954216,"/size":0,"/vaddr":6443405160,"@id":"__imp_WaitForSingleObjectEx"}
-{"/rva":972496,"/size":0,"/vaddr":6443423440,"@id":"__sz_ext_ms_win_authz_context_l1_1_0_dll"}
+{"/rva":953536,"/size":0,"/vaddr":6443404480,"@id":"__imp_HeapAlloc"}
+{"/rva":955352,"/size":0,"/vaddr":6443406296,"@id":"__imp_NtQuerySystemTime"}
+{"/rva":954200,"/size":0,"/vaddr":6443405144,"@id":"__imp_WaitForSingleObjectEx"}
+{"/rva":972480,"/size":0,"/vaddr":6443423424,"@id":"__sz_ext_ms_win_authz_context_l1_1_0_dll"}
 {"/procedure_size":66,"/rva":871834,"/size":66,"/vaddr":6443322778,"@id":"`NdrpPushPipeForClient'::`1'::filt$0"}
-{"/rva":1026552,"/size":0,"/vaddr":6443477496,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLN"}
+{"/rva":1026440,"/size":0,"/vaddr":6443477384,"@id":"bcryptPrimitives_NULL_THUNK_DATA_DLN"}

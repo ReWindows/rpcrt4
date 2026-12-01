@@ -1,4 +1,4 @@
-{"/rva":968024,"/size":0,"/vaddr":6443418968,"@id":"??_C@_0BH@DCJCBOGF@InitSecurityInterfaceW@"}
+{"/rva":968008,"/size":0,"/vaddr":6443418952,"@id":"??_C@_0BH@DCJCBOGF@InitSecurityInterfaceW@"}
 {"/rva":510204,"/size":516,"/vaddr":6442961148,"@id":"?AcquireCredentialsForClient@SECURITY_CREDENTIALS@@QEAAJPEAXKK@Z"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?CompleteConnectionRelocation@BASE_CONNECTION@@UEAAXXZ"}
 {"/rva":621520,"/size":0,"/vaddr":6443072464,"@id":"?FreeBuffer@LRPC_SCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
@@ -7,7 +7,7 @@
 {"/rva":689936,"/size":32,"/vaddr":6443140880,"@id":"?RpcpGetEEInfo@@YAPEAUtagExtendedErrorInfo@@XZ"}
 {"/rva":152164,"/size":36,"/vaddr":6442603108,"@id":"?UnregisterCallForCancels@OSF_CCALL@@AEAAXXZ"}
 {"/rva":634240,"/size":48,"/vaddr":6443085184,"@id":"?WS_CONNECTION__Receive@@YAJPEAVWS_CONNECTION@@PEAX1KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/rva":1066124,"/size":0,"/vaddr":6443517068,"@id":"?g_SBSqmEnabled@@3HA"}
+{"/rva":1066060,"/size":0,"/vaddr":6443517004,"@id":"?g_SBSqmEnabled@@3HA"}
 {"/rva":304048,"/size":736,"/vaddr":6442754992,"@id":"NdrGetBuffer"}
 {"/rva":605072,"/size":64,"/vaddr":6443056016,"@id":"RpcFreeAuthorizationContext"}
 {"/rva":796016,"/size":16,"/vaddr":6443246960,"@id":"VerifySignature"}

@@ -8,10 +8,10 @@
 {"/rva":836180,"/size":140,"/vaddr":6443287124,"@id":"?NdrPartialReceive@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@K@Z"}
 {"/rva":698448,"/size":144,"/vaddr":6443149392,"@id":"?RpcpErrorAddRecord@@YAXKJGKKK_K@Z"}
 {"/rva":376388,"/size":332,"/vaddr":6442827332,"@id":"?ValidateSecurityQOS@@YAJPEAU_RPC_SECURITY_QOS@@HPEAG@Z"}
-{"/rva":1065344,"/size":0,"/vaddr":6443516288,"@id":"Microsoft_Windows_RPCEnableBits"}
+{"/rva":1065280,"/size":0,"/vaddr":6443516224,"@id":"Microsoft_Windows_RPCEnableBits"}
 {"/rva":586608,"/size":272,"/vaddr":6443037552,"@id":"NdrNonEncapsulatedUnionFree"}
 {"/rva":250992,"/size":32,"/vaddr":6442701936,"@id":"RpcExceptionFilter"}
-{"/rva":955560,"/size":0,"/vaddr":6443406504,"@id":"__imp_NtWaitForAlertByThreadId"}
-{"/rva":953768,"/size":0,"/vaddr":6443404712,"@id":"__imp_VirtualProtect"}
+{"/rva":955544,"/size":0,"/vaddr":6443406488,"@id":"__imp_NtWaitForAlertByThreadId"}
+{"/rva":953752,"/size":0,"/vaddr":6443404696,"@id":"__imp_VirtualProtect"}
 {"/procedure_size":34,"/rva":897638,"/size":34,"/vaddr":6443348582,"@id":"`Ndr64StubWorker'::`1'::filt$1"}
 {"/procedure_size":39,"/rva":866203,"/size":39,"/vaddr":6443317147,"@id":"`Ndr64pFreeOlePointer'::`1'::fin$0"}
