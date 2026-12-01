@@ -6,13 +6,13 @@
 {"/rva":1089240,"/size":0,"/vaddr":6443540184,"@id":"?BTFNOverrideState@@3W4_BindTimeFeatureNegotiationOverride@@A"}
 {"/rva":401480,"/size":0,"/vaddr":6442852424,"@id":"?EndNullManagerCall@RPC_INTERFACE@@QEAAXXZ"}
 {"/rva":1089744,"/size":0,"/vaddr":6443540688,"@id":"?NMPCallsMade@@3KA"}
-{"/rva":873608,"/size":52,"/vaddr":6443324552,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
+{"/rva":873704,"/size":52,"/vaddr":6443324648,"@id":"?NextIndex@@YAKPEAPEAD@Z"}
 {"/rva":1089796,"/size":0,"/vaddr":6443540740,"@id":"?RawRpcCallsReceived@@3KA"}
 {"/rva":384192,"/size":0,"/vaddr":6442835136,"@id":"?TransSend@OSF_SCONNECTION@@UEAAJPEAXI@Z"}
 {"/procedure_size":68,"/rva":388200,"/size":68,"/vaddr":6442839144,"@id":"FixWireRepForDComVerGTE54"}
-{"/rva":760792,"/size":180,"/vaddr":6443211736,"@id":"McTemplateU0jjqqqbr4"}
+{"/rva":760888,"/size":180,"/vaddr":6443211832,"@id":"McTemplateU0jjqqqbr4"}
 {"/procedure_size":229,"/rva":437344,"/size":229,"/vaddr":6442888288,"@id":"NdrConformantStringComputeConformanceSetup"}
-{"/procedure_size":70,"/rva":487328,"/size":70,"/vaddr":6442938272,"@id":"NdrStubCall2$filt$0"}
+{"/procedure_size":70,"/rva":487648,"/size":70,"/vaddr":6442938592,"@id":"NdrStubCall2$filt$0"}
 {"/rva":982104,"/size":0,"/vaddr":6443433048,"@id":"RPCLogEvent"}
 {"/rva":968792,"/size":0,"/vaddr":6443419736,"@id":"RpcEEInfoEvent"}
 {"/procedure_size":349,"/rva":408444,"/size":349,"/vaddr":6442859388,"@id":"SWMRLock::Wake"}

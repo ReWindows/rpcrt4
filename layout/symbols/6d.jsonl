@@ -1,12 +1,12 @@
 {"/rva":980120,"/size":0,"/vaddr":6443431064,"@id":"??_C@_0CC@GHOPLFAC@UnRegisterThreadForPauseInjecti@"}
 {"/rva":967448,"/size":0,"/vaddr":6443418392,"@id":"??_C@_1BE@OMAOMKE@?$AAs?$AAe?$AAc?$AAu?$AAr?$AAi?$AAt?$AAy?$AA?$DN@"}
 {"/rva":124176,"/size":0,"/vaddr":6442575120,"@id":"??_ELRPC_FAST_BIND_CCALL@@UEAAPEAXI@Z"}
-{"/rva":667052,"/size":192,"/vaddr":6443117996,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
+{"/rva":667372,"/size":192,"/vaddr":6443118316,"@id":"?AddActiveCall@LRPC_SASSOCIATION@@QEAAHPEAVLRPC_SCALL@@@Z"}
 {"/rva":416128,"/size":0,"/vaddr":6442867072,"@id":"?CompleteListen@OSF_ADDRESS@@UEAAJXZ"}
-{"/rva":701564,"/size":40,"/vaddr":6443152508,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
-{"/rva":754496,"/size":32,"/vaddr":6443205440,"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"}
+{"/rva":701580,"/size":40,"/vaddr":6443152524,"@id":"?IsAsyncPipeCallBeforePull@OSF_CCALL@@QEAAHXZ"}
+{"/rva":754592,"/size":32,"/vaddr":6443205536,"@id":"?IsSystemHandleSet@LRPC_BASE_CCALL@@UEAAHXZ"}
 {"/rva":254016,"/size":0,"/vaddr":6442704960,"@id":"?Ndr64SimpleStructUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
-{"/rva":815768,"/size":296,"/vaddr":6443266712,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
+{"/rva":815864,"/size":296,"/vaddr":6443266808,"@id":"?NdrpProcHeaderUnmarshallAll@@YAXPEAU_MIDL_ES_MESSAGE@@@Z"}
 {"/rva":468652,"/size":0,"/vaddr":6442919596,"@id":"?NextAddress@IP_ADDRESS_RESOLVER@@QEAAJPEAUsockaddr_storage@@@Z"}
 {"/rva":302112,"/size":0,"/vaddr":6442753056,"@id":"?SetActivityIDFromThread@CALL@@QEAAXXZ"}
 {"/procedure_size":44,"/rva":180576,"/size":44,"/vaddr":6442631520,"@id":"ClearThreadSecurityContext"}
@@ -21,4 +21,4 @@
 {"/procedure_size":100,"/rva":299388,"/size":100,"/vaddr":6442750332,"@id":"OSF_CASSOCIATION::FreeAllBindings"}
 {"/procedure_size":495,"/rva":166088,"/size":495,"/vaddr":6442617032,"@id":"OSF_CCALL::EatAuthInfoFromPacket"}
 {"/rva":958696,"/size":0,"/vaddr":6443409640,"@id":"__imp__wcsnicmp"}
-{"/rva":872996,"/size":344,"/vaddr":6443323940,"@id":"_resetstkoflw_static"}
+{"/rva":873092,"/size":344,"/vaddr":6443324036,"@id":"_resetstkoflw_static"}

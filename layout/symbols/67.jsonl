@@ -4,13 +4,13 @@
 {"/rva":145680,"/size":0,"/vaddr":6442596624,"@id":"??_ELRPC_FAST_BINDING_HANDLE@@UEAAPEAXI@Z"}
 {"/rva":434528,"/size":0,"/vaddr":6442885472,"@id":"?Allocate@?$GenericTable@VHashedSecurityCacheEntry@@$03$1?CompareLuid@1@CAHAEBU_LUID@@0@Z@@CAPEAXPEAU_RTL_AVL_TABLE@@K@Z"}
 {"/rva":389048,"/size":0,"/vaddr":6442839992,"@id":"?AskForReservedMessage@LRPC_CASSOCIATION@@QEAAJXZ"}
-{"/rva":867568,"/size":32,"/vaddr":6443318512,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
+{"/rva":867664,"/size":32,"/vaddr":6443318608,"@id":"?BufferSizeChunkTailCounter@NDR_PIPE_HELPER64@@UEAAXPEAU_NDR_PIPE_MESSAGE@@@Z"}
 {"/rva":433680,"/size":0,"/vaddr":6442884624,"@id":"?CreateAlpc@RPC_THREAD_POOL@@SAJPEAXP6AXPEAU_TP_CALLBACK_INSTANCE@@0PEAU_TP_ALPC@@0@Z0PEAPEAVRPC_THREAD_POOL_ALPC@@@Z"}
-{"/rva":687120,"/size":0,"/vaddr":6443138064,"@id":"?I_RpcVerifierCorruptionExpected@@YAHXZ"}
+{"/rva":687440,"/size":0,"/vaddr":6443138384,"@id":"?I_RpcVerifierCorruptionExpected@@YAHXZ"}
 {"/rva":195792,"/size":0,"/vaddr":6442646736,"@id":"?InqTransportOption@OSF_BINDING_HANDLE@@UEAAJKPEA_K@Z"}
 {"/rva":434704,"/size":32,"/vaddr":6442885648,"@id":"?InquireIfUuid@OSF_SCALL@@UEAAXPEAU_GUID@@@Z"}
 {"/rva":167904,"/size":48,"/vaddr":6442618848,"@id":"?IsNamedPipeTransport@DCE_BINDING@@QEAAHXZ"}
-{"/rva":756448,"/size":128,"/vaddr":6443207392,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
+{"/rva":756544,"/size":128,"/vaddr":6443207488,"@id":"?KillPipe@LRPC_PIPE_RECEIVER@@UEAAXJHPEAHPEAU_LIST_ENTRY@@@Z"}
 {"/rva":434512,"/size":0,"/vaddr":6442885456,"@id":"?Ndr64VaryingArrayComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":328264,"/size":0,"/vaddr":6442779208,"@id":"?ObjectUuidCompose@DCE_BINDING@@QEAAPEAGPEAJ@Z"}
 {"/rva":978592,"/size":0,"/vaddr":6443429536,"@id":"?PacketSizes@@3PAIA"}
@@ -21,4 +21,4 @@
 {"/rva":39728,"/size":272,"/vaddr":6442490672,"@id":"NdrConformantStructMarshall"}
 {"/procedure_size":45,"/rva":28520,"/size":45,"/vaddr":6442479464,"@id":"NdrpCommonTypeHeaderSize"}
 {"/procedure_size":125,"/rva":468520,"/size":125,"/vaddr":6442919464,"@id":"TransportProtocol::AddObjectToProtocolList"}
-{"/procedure_size":28,"/rva":489681,"/size":28,"/vaddr":6442940625,"@id":"`Ndr64MesTypeEncode'::`1'::fin$0"}
+{"/procedure_size":28,"/rva":490001,"/size":28,"/vaddr":6442940945,"@id":"`Ndr64MesTypeEncode'::`1'::fin$0"}

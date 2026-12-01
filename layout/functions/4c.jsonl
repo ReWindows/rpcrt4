@@ -1,12 +1,12 @@
-{"/cfg_edges":[],"/instructions":[],"/rva":794340,"/size":236,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":794436,"/size":236,"@id":"??0ServerContextHandle@@QEAA@PEAUCTXT_HANDLE_INFO@@PEAVSCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":406584,"/size":61,"@id":"??_GLRPC_SCONTEXT@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":398468,"/size":195,"@id":"?DoAbortStateTransitions@LRPC_BASE_CCALL@@IEAAHJ@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":27788,"/size":60,"@id":"?EndContextIfNecessary@NDR_MINICOMPUTE_QUEUE@@QEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":116496,"/size":221,"@id":"?HandleReply@LRPC_BASE_CCALL@@UEAAHJPEAU_LRPC_PACKET_HEADER@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":420728,"/size":76,"@id":"?IssueNotification@CCALL@@UEAAHW4_RPC_ASYNC_EVENT@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":485464,"/size":28,"@id":"?Ndr64TopLevelTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":485784,"/size":28,"@id":"?Ndr64TopLevelTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":14300,"/size":496,"@id":"?NdrMesProcEncode3@@YA?AT_CLIENT_CALL_RETURN@@PEAU_MIDL_ES_MESSAGE@@PEBU_MIDL_STUBLESS_PROXY_INFO@@KPEAE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":449316,"/size":108,"@id":"?SANReceive@SAN_CONNECTION@@QEAAJPEAX0KPEAKPEAU_OVERLAPPED@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":750080,"/size":48,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":750176,"/size":48,"@id":"?WipeAndFreeEncodedString@@YAXPEBG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":471424,"/size":128,"@id":"NdrpGetProcFormatString"}
 {"/cfg_edges":[],"/instructions":[],"/rva":483312,"/size":332,"@id":"__report_gsfailure"}

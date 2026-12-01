@@ -1,7 +1,7 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":427896,"/size":663,"@id":"?GetClientName@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAKPEAPEAG@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":383840,"/size":77,"@id":"?Ndr64SystemHandleUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":378288,"/size":199,"@id":"?Ndr64VaryingArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":829344,"/size":192,"@id":"?NdrFixedArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":829440,"/size":192,"@id":"?NdrFixedArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":133368,"/size":353,"@id":"?SignalAllIos@CLIENT_IO_PROVIDER@@QEAAXJPEAVMUTEX@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":369456,"/size":352,"@id":"NdrMesTypeAlignSize3"}
 {"/cfg_edges":[],"/instructions":[],"/rva":365024,"/size":64,"@id":"NdrOleFree"}

@@ -3,13 +3,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":342752,"/size":96,"@id":"?AbortAssociation@LRPC_FAST_BINDING_HANDLE@@UEAAXJPEAVLRPC_BASE_CCALL@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":412260,"/size":181,"@id":"?AlpcSendCancelMessage@LRPC_CASSOCIATION@@QEAAXK@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":372656,"/size":177,"@id":"?DCEEvaluateExpr@@YA?AUDCE_EXPR_VALUE@@PEAU_MIDL_STUB_MESSAGE@@PEBEPEAPEBE@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":764468,"/size":136,"@id":"?HandleCallbackRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":780388,"/size":1100,"@id":"?KillPipe@LRPC_BASE_CCALL@@QEAAXJH@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":764564,"/size":136,"@id":"?HandleCallbackRequest@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":780484,"/size":1100,"@id":"?KillPipe@LRPC_BASE_CCALL@@QEAAXJH@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":6564,"/size":68,"@id":"?NdrLastAsyncReceive@@YAXPEAU_MIDL_STUB_MESSAGE@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":209344,"/size":53,"@id":"?NdrpSetTracingActivityIDIfEnabled@@YAHAEAU_GUID@@0@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":376432,"/size":154,"@id":"?RpcpSystemHandleTypeSpecificWork@@YAJPEAPEAXEEW4_LRPC_SYSTEM_HANDLE_MARSHAL_DIRECTION@@@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":193980,"/size":552,"@id":"?TransSendReceive@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@PEAXIPEAPEAXPEAIK@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":680308,"/size":268,"@id":"?UnlockCompletionListZone@LRPC_ADDRESS@@AEAAXXZ"}
+{"/cfg_edges":[],"/instructions":[],"/rva":680628,"/size":268,"@id":"?UnlockCompletionListZone@LRPC_ADDRESS@@AEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":346560,"/size":32,"@id":"I_RpcExceptionFilter"}
-{"/cfg_edges":[],"/instructions":[],"/rva":840272,"/size":32,"@id":"RpcSmDestroyClientContext"}
+{"/cfg_edges":[],"/instructions":[],"/rva":840368,"/size":32,"@id":"RpcSmDestroyClientContext"}
 {"/cfg_edges":[],"/instructions":[],"/rva":343372,"/size":252,"@id":"_InitializeDLL"}

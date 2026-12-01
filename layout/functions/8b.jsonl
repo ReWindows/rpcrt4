@@ -1,13 +1,13 @@
 {"/cfg_edges":[],"/instructions":[],"/rva":459044,"/size":40,"@id":"??_GSecurityCacheEntry@@QEAAPEAXI@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":353904,"/size":445,"@id":"?FreeObject@LRPC_CCALL@@UEAAXXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":436112,"/size":32,"@id":"?GetParamArgument@NDR_PIPE_HELPER32@@UEAAPEADXZ"}
-{"/cfg_edges":[],"/instructions":[],"/rva":671992,"/size":156,"@id":"?HandlePipeAck@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":672312,"/size":156,"@id":"?HandlePipeAck@LRPC_ADDRESS@@AEAAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_MESSAGE_ATTRIBUTES@@H@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":13920,"/size":104,"@id":"?I_RpcAPCRoutine@@YAXPEAX00@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":349520,"/size":64,"@id":"?Ndr64pConformanceRangeSizeCheck@@YAXPEAU_MIDL_STUB_MESSAGE@@_JPEBX@Z"}
 {"/cfg_edges":[],"/instructions":[],"/rva":366064,"/size":153,"@id":"?PrepareCallForCaching@LRPC_FAST_CCALL@@EEAAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":478288,"/size":559,"@id":"?PruneForEpRegistration@RPCP_INTERFACE_GROUP@@QEAAJXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":476912,"/size":171,"@id":"?ResubmitQueriesIfNecessary@TransportProtocol@@SAHXZ"}
 {"/cfg_edges":[],"/instructions":[],"/rva":355492,"/size":205,"@id":"?RpcpCreateAndSaveAuthzContextFromToken@@YAJPEAPEAUAUTHZ_CLIENT_CONTEXT_HANDLE__@@PEAXPEAUAUTHZ_RESOURCE_MANAGER_HANDLE__@@PEAT_LARGE_INTEGER@@U_LUID@@K10@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":688932,"/size":240,"@id":"?ValidateHttpCredentialsCommon@@YAJPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_W@@@Z"}
-{"/cfg_edges":[],"/instructions":[],"/rva":798464,"/size":32,"@id":"NdrSimpleStructFree"}
-{"/cfg_edges":[],"/instructions":[],"/rva":804800,"/size":292,"@id":"NdrXmitOrRepAsBufferSize"}
+{"/cfg_edges":[],"/instructions":[],"/rva":689252,"/size":240,"@id":"?ValidateHttpCredentialsCommon@@YAJPEAU_RPC_HTTP_TRANSPORT_CREDENTIALS_W@@@Z"}
+{"/cfg_edges":[],"/instructions":[],"/rva":798560,"/size":32,"@id":"NdrSimpleStructFree"}
+{"/cfg_edges":[],"/instructions":[],"/rva":804896,"/size":292,"@id":"NdrXmitOrRepAsBufferSize"}

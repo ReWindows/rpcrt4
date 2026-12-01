@@ -3,7 +3,7 @@
 {"/rva":403856,"/size":0,"/vaddr":6442854800,"@id":"?ImplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@EPEAPEAX@Z"}
 {"/rva":333548,"/size":0,"/vaddr":6442784492,"@id":"?ProcessPContextList@OSF_SCONNECTION@@AEAAJPEAVOSF_ADDRESS@@PEAUp_cont_list_t@@PEAIHPEAUp_result_list_t@@@Z"}
 {"/rva":188100,"/size":128,"/vaddr":6442639044,"@id":"?TrimCachedViews@LRPC_CASSOCIATION@@AEAAXH@Z"}
-{"/rva":683424,"/size":144,"/vaddr":6443134368,"@id":"I_RpcServerIsClientDisconnected"}
+{"/rva":683744,"/size":144,"/vaddr":6443134688,"@id":"I_RpcServerIsClientDisconnected"}
 {"/procedure_size":909,"/rva":469236,"/size":909,"/vaddr":6442920180,"@id":"NMP_BuildDefaultDaclForPipe"}
 {"/rva":23216,"/size":704,"/vaddr":6442474160,"@id":"NdrUserMarshalUnmarshall"}
 {"/rva":977552,"/size":0,"/vaddr":6443428496,"@id":"WNF_RPCF_FWMAN_RUNNING"}

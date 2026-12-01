@@ -5,7 +5,7 @@
 {"/rva":234656,"/size":0,"/vaddr":6442685600,"@id":"?Ndr64ComplexArrayUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":377248,"/size":64,"/vaddr":6442828192,"@id":"?Ndr64pRangeBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":13312,"/size":192,"/vaddr":6442464256,"@id":"?NdrpAsyncAbortCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@KH@Z"}
-{"/rva":713472,"/size":160,"/vaddr":6443164416,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
+{"/rva":713556,"/size":172,"/vaddr":6443164500,"@id":"?SendOrphanPDU@OSF_CCALL@@QEAAJXZ"}
 {"/rva":1089724,"/size":0,"/vaddr":6443540668,"@id":"?UnsecureCallsMade@@3KA"}
 {"/rva":986480,"/size":0,"/vaddr":6443437424,"@id":"HV_GUID_ZERO"}
 {"/procedure_size":395,"/rva":348296,"/size":395,"/vaddr":6442799240,"@id":"Ndr64pPointerMemorySizeInternal"}

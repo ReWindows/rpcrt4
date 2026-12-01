@@ -15,7 +15,7 @@
 {"/procedure_size":67,"/rva":397872,"/size":67,"/vaddr":6442848816,"@id":"LRPC_FAST_BIND_CCALL::AbortCall"}
 {"/procedure_size":242,"/rva":32528,"/size":242,"/vaddr":6442483472,"@id":"NdrpConformantStringBufferSize"}
 {"/procedure_size":120,"/rva":433872,"/size":120,"/vaddr":6442884816,"@id":"RPC_THREAD_POOL::CreateTimer"}
-{"/rva":690768,"/size":96,"/vaddr":6443141712,"@id":"RpcBindingReset"}
+{"/rva":691088,"/size":96,"/vaddr":6443142032,"@id":"RpcBindingReset"}
 {"/rva":483268,"/size":44,"/vaddr":6442934212,"@id":"_DllMainCRTStartupForGS2"}
 {"/rva":1070212,"/size":0,"/vaddr":6443521156,"@id":"__IMPORT_DESCRIPTOR_ntdll"}
 {"/rva":1070752,"/size":0,"/vaddr":6443521696,"@id":"__NULL_IMPORT_DESCRIPTOR"}

@@ -1,6 +1,6 @@
 {"/rva":967520,"/size":0,"/vaddr":6443418464,"@id":"??_C@_1O@PHBPFLKB@?$AAn?$AAc?$AAa?$AAc?$AAn?$AA_@"}
 {"/rva":289980,"/size":0,"/vaddr":6442740924,"@id":"?AbortConnection@OSF_SCONNECTION@@QEAAXXZ"}
-{"/rva":693108,"/size":364,"/vaddr":6443144052,"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"}
+{"/rva":693428,"/size":364,"/vaddr":6443144372,"@id":"?AllocateCCallAsync@OSF_BINDING_HANDLE@@QEAAJPEAVOSF_CCALL@@@Z"}
 {"/rva":392084,"/size":0,"/vaddr":6442843028,"@id":"?AttemptRetry@LRPC_BIND_CCALL@@QEAAHJ@Z"}
 {"/rva":475444,"/size":0,"/vaddr":6442926388,"@id":"?CancelAddressChangeRequestIfNecessary@TransportProtocol@@AEAAXHH@Z"}
 {"/rva":115960,"/size":0,"/vaddr":6442566904,"@id":"?DoAsyncSend@LRPC_BASE_CCALL@@IEAAJH@Z"}
@@ -11,10 +11,10 @@
 {"/rva":280608,"/size":144,"/vaddr":6442731552,"@id":"?Ndr64SimpleStructComputeConformanceSetup@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBEE@Z"}
 {"/rva":1089720,"/size":0,"/vaddr":6443540664,"@id":"?NoSecCallbackCallsReceived@@3KA"}
 {"/rva":429140,"/size":220,"/vaddr":6442880084,"@id":"?RtlStringCchCatW@@YAJPEAG_KPEBG@Z"}
-{"/rva":715744,"/size":84,"/vaddr":6443166688,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
-{"/rva":859916,"/size":340,"/vaddr":6443310860,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
+{"/rva":715840,"/size":84,"/vaddr":6443166784,"@id":"?TurnOnOffKeepAlives@OSF_CCONNECTION@@QEAAJHK@Z"}
+{"/rva":860012,"/size":340,"/vaddr":6443310956,"@id":"?WS_DeactivateAddress@@YAXPEAUWS_ADDRESS@@@Z"}
 {"/rva":439024,"/size":400,"/vaddr":6442889968,"@id":"I_RpcServerUseProtseq2A"}
-{"/rva":800432,"/size":48,"/vaddr":6443251376,"@id":"NdrPartialIgnoreClientMarshall"}
+{"/rva":800528,"/size":48,"/vaddr":6443251472,"@id":"NdrPartialIgnoreClientMarshall"}
 {"/rva":434512,"/size":0,"/vaddr":6442885456,"@id":"NdrServerInitializeMarshall"}
-{"/rva":741232,"/size":64,"/vaddr":6443192176,"@id":"RpcBindingInqAuthInfoA"}
+{"/rva":741328,"/size":64,"/vaddr":6443192272,"@id":"RpcBindingInqAuthInfoA"}
 {"/rva":482416,"/size":18,"/vaddr":6442933360,"@id":"__imp_load_WSARecv"}

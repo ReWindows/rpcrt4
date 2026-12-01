@@ -1,7 +1,7 @@
 {"/rva":434560,"/size":0,"/vaddr":6442885504,"@id":"?AsyncReceive@MESSAGE_OBJECT@@UEAAJPEAU_RPC_MESSAGE@@I@Z"}
 {"/rva":451052,"/size":0,"/vaddr":6442901996,"@id":"?GenerateSectionName@@YAXPEAGHKPEAK@Z"}
 {"/rva":434960,"/size":0,"/vaddr":6442885904,"@id":"?GetBuffer@OSF_BINDING_HANDLE@@UEAAJPEAU_RPC_MESSAGE@@PEAU_GUID@@@Z"}
-{"/rva":847684,"/size":124,"/vaddr":6443298628,"@id":"?NdrpPipeElementBufferSize@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
+{"/rva":847780,"/size":124,"/vaddr":6443298724,"@id":"?NdrpPipeElementBufferSize@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAEK@Z"}
 {"/rva":459328,"/size":48,"/vaddr":6442910272,"@id":"?ReleasePartialReceiveReserveIfNecessary@BASE_CONNECTION@@QEAAXXZ"}
 {"/rva":388660,"/size":176,"/vaddr":6442839604,"@id":"?RemoveConnection@OSF_ASSOCIATION@@QEAAXXZ"}
 {"/rva":413536,"/size":80,"/vaddr":6442864480,"@id":"?RpcpErrorAddRecord@@YAXKJG_K0@Z"}

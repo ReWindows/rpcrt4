@@ -3,7 +3,7 @@
 {"/rva":427896,"/size":0,"/vaddr":6442878840,"@id":"?GetClientName@LRPC_SASSOCIATION@@QEAAJPEAVLRPC_SCALL@@PEAKPEAPEAG@Z"}
 {"/rva":383840,"/size":0,"/vaddr":6442834784,"@id":"?Ndr64SystemHandleUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAPEAEPEBX_N@Z"}
 {"/rva":378288,"/size":0,"/vaddr":6442829232,"@id":"?Ndr64VaryingArrayMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBX@Z"}
-{"/rva":829344,"/size":192,"/vaddr":6443280288,"@id":"?NdrFixedArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
+{"/rva":829440,"/size":192,"/vaddr":6443280384,"@id":"?NdrFixedArrayConvert@@YAXPEAU_MIDL_STUB_MESSAGE@@PEBEE@Z"}
 {"/rva":133368,"/size":0,"/vaddr":6442584312,"@id":"?SignalAllIos@CLIENT_IO_PROVIDER@@QEAAXJPEAVMUTEX@@H@Z"}
 {"/procedure_size":238,"/rva":128568,"/size":238,"/vaddr":6442579512,"@id":"LRPC_ADDRESS::HandleBindRequest"}
 {"/procedure_size":289,"/rva":364400,"/size":289,"/vaddr":6442815344,"@id":"LRPC_BASE_CCALL::FreeObject"}

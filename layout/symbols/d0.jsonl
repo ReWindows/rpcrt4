@@ -2,10 +2,10 @@
 {"/rva":430256,"/size":0,"/vaddr":6442881200,"@id":"??_ERPCP_INTERFACE_GROUP@@UEAAPEAXI@Z"}
 {"/rva":18880,"/size":64,"/vaddr":6442469824,"@id":"??_GLRPC_SCALL_BROKEN_FLOW@@UEAAPEAXI@Z"}
 {"/rva":1089984,"/size":0,"/vaddr":6443540928,"@id":"?CallbackEnvironment@RPC_THREAD_POOL@@0REAU_TP_CALLBACK_ENVIRON_V3@@EA"}
-{"/rva":748384,"/size":76,"/vaddr":6443199328,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
+{"/rva":748480,"/size":76,"/vaddr":6443199424,"@id":"?GetNextNormalizedSid@@YAHPEAPEAXPEAH@Z"}
 {"/rva":205944,"/size":80,"/vaddr":6442656888,"@id":"?InitializePrivateEEInfo@@YAXPEAUtagExtendedErrorInfo@@@Z"}
 {"/rva":311368,"/size":24,"/vaddr":6442762312,"@id":"?IntLogBase2@@YAII@Z"}
-{"/rva":484992,"/size":28,"/vaddr":6442935936,"@id":"?Ndr64EmbeddedTypeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
+{"/rva":485312,"/size":28,"/vaddr":6442936256,"@id":"?Ndr64EmbeddedTypeMarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBX@Z"}
 {"/rva":272400,"/size":0,"/vaddr":6442723344,"@id":"?Ndr64SimpleTypeUnmarshall@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEE@Z"}
 {"/rva":33520,"/size":0,"/vaddr":6442484464,"@id":"?NdrpConformantVaryingArrayBufferSize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEAEPEBE@Z"}
 {"/rva":291584,"/size":0,"/vaddr":6442742528,"@id":"?OpenConnectionAndBind@OSF_CCONNECTION@@QEAAJPEAVOSF_BINDING_HANDLE@@KHPEAW4FAILURE_COUNT_STATE@@@Z"}

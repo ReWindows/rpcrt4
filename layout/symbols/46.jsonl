@@ -1,7 +1,7 @@
 {"/rva":434960,"/size":0,"/vaddr":6442885904,"@id":"?ConstructSPN@BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":1090648,"/size":0,"/vaddr":6443541592,"@id":"?DefaultSecurityDLLRead@@3HA"}
 {"/rva":203808,"/size":0,"/vaddr":6442654752,"@id":"?DispatchIOHelper@@YAXPEAVLOADABLE_TRANSPORT@@IJPEAXIPEAE1@Z"}
-{"/rva":672700,"/size":1124,"/vaddr":6443123644,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
+{"/rva":673020,"/size":1124,"/vaddr":6443123964,"@id":"?HandlePipeChunk@LRPC_SASSOCIATION@@AEAAXPEAU_LRPC_REQUEST_MESSAGE@@PEAU_PORT_MESSAGE@@PEAX_KH@Z"}
 {"/rva":458280,"/size":0,"/vaddr":6442909224,"@id":"?InitializeFirstTime@SECURITY_CONTEXT@@QEAAJPEAVSECURITY_CREDENTIALS@@PEAGKPEAU_SecBufferDesc@@H@Z"}
 {"/rva":408048,"/size":76,"/vaddr":6442858992,"@id":"?InquireDynamicEndpoint@SVR_BINDING_HANDLE@@UEAAJPEAPEAG@Z"}
 {"/rva":6640,"/size":0,"/vaddr":6442457584,"@id":"?NdrpCompleteAsyncServerCall@@YAJPEAU_RPC_ASYNC_STATE@@PEAU_NDR_ASYNC_MESSAGE@@PEAX@Z"}
@@ -9,10 +9,10 @@
 {"/rva":286672,"/size":212,"/vaddr":6442737616,"@id":"?ResolveBinding@LRPC_BASE_BINDING_HANDLE@@UEAAJPEAU_RPC_CLIENT_INTERFACE@@@Z"}
 {"/rva":429360,"/size":0,"/vaddr":6442880304,"@id":"?RpcConfigInquireProtocolSequences@@YAJPEAPEAU_RPC_PROTSEQ_VECTORW@@@Z"}
 {"/rva":452256,"/size":144,"/vaddr":6442903200,"@id":"?SaveHeader@@YAHPEAPEAXPEAKPEAXK@Z"}
-{"/rva":749820,"/size":216,"/vaddr":6443200764,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
+{"/rva":749916,"/size":216,"/vaddr":6443200860,"@id":"?TestForEmptyAuthIdentity@@YAJPEAXPEAH@Z"}
 {"/procedure_size":41,"/rva":403920,"/size":41,"/vaddr":6442854864,"@id":"LRPC_FAST_BINDING_HANDLE::SetTransportOption"}
 {"/procedure_size":340,"/rva":429684,"/size":340,"/vaddr":6442880628,"@id":"NMP_SetSecurity"}
 {"/rva":10768,"/size":192,"/vaddr":6442461712,"@id":"NdrClearOutParameters"}
 {"/rva":207616,"/size":64,"/vaddr":6442658560,"@id":"NdrClientInitializeNew"}
-{"/procedure_size":60,"/rva":486090,"/size":60,"/vaddr":6442937034,"@id":"NdrMesTypeFree2$fin$0"}
+{"/procedure_size":60,"/rva":486410,"/size":60,"/vaddr":6442937354,"@id":"NdrMesTypeFree2$fin$0"}
 {"/procedure_size":453,"/rva":175496,"/size":453,"/vaddr":6442626440,"@id":"OSF_SCALL::ProcessReceivedPDU"}

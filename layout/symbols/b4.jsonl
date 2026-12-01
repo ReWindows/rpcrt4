@@ -1,13 +1,13 @@
 {"/rva":117312,"/size":0,"/vaddr":6442568256,"@id":"?Bind@LRPC_FAST_BINDING_HANDLE@@UEAAJPEAU_RPC_ASYNC_STATE@@PEAX@Z"}
 {"/rva":443880,"/size":0,"/vaddr":6442894824,"@id":"?CheckForFailedThirdLeg@SECURITY_CONTEXT@@QEAAJXZ"}
-{"/rva":759524,"/size":160,"/vaddr":6443210468,"@id":"?EtwEx_tidActivityInfoTransfer@@YAK_KPEBU_EVENT_DESCRIPTOR@@PEBU_GUID@@2E2K@Z"}
+{"/rva":759620,"/size":160,"/vaddr":6443210564,"@id":"?EtwEx_tidActivityInfoTransfer@@YAK_KPEBU_EVENT_DESCRIPTOR@@PEBU_GUID@@2E2K@Z"}
 {"/rva":434512,"/size":0,"/vaddr":6442885456,"@id":"?FreeBuffer@LRPC_FAST_BIND_CCALL@@UEAAXPEAU_RPC_MESSAGE@@@Z"}
-{"/rva":700812,"/size":436,"/vaddr":6443151756,"@id":"?GetCoalescedBuffer@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z"}
+{"/rva":700828,"/size":436,"/vaddr":6443151772,"@id":"?GetCoalescedBuffer@OSF_CCALL@@AEAAJPEAU_RPC_MESSAGE@@@Z"}
 {"/rva":434544,"/size":0,"/vaddr":6442885488,"@id":"?GetEndpointUnsafe@SVR_BINDING_HANDLE@@UEAAPEAGXZ"}
-{"/rva":867840,"/size":48,"/vaddr":6443318784,"@id":"?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"}
+{"/rva":867936,"/size":48,"/vaddr":6443318880,"@id":"?GotoNextParam@NDR_PIPE_HELPER64@@UEAA_NXZ"}
 {"/rva":99632,"/size":2800,"/vaddr":6442550576,"@id":"?ProcessIO@LRPC_ADDRESS@@QEAAXPEAX@Z"}
 {"/rva":128908,"/size":0,"/vaddr":6442579852,"@id":"?ReplyWithLargeData@LRPC_SCALL@@QEAAJXZ"}
-{"/rva":794144,"/size":96,"/vaddr":6443245088,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
+{"/rva":794240,"/size":96,"/vaddr":6443245184,"@id":"?SetFlowOutOfSync@LRPC_CAUSAL_FLOW@@UEAAXK@Z"}
 {"/rva":434544,"/size":0,"/vaddr":6442885488,"@id":"?TestCancel@CALL@@UEAAIXZ"}
 {"/rva":462672,"/size":0,"/vaddr":6442913616,"@id":"?WS_OpenEx@@YAJPEAVWS_CLIENT_CONNECTION@@PEATWS_SOCKADDR@@IIIKHK@Z"}
 {"/procedure_size":398,"/rva":342348,"/size":398,"/vaddr":6442793292,"@id":"LRPC_SCAUSAL_FLOW::DispatchQueuedCalls"}
