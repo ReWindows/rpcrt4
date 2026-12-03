@@ -6,6 +6,7 @@
 {"@id":"?SendReply@LRPC_SCALL@@QEAAXXZ","symbol_ids":["?SendReply@LRPC_SCALL@@QEAAXXZ"]}
 {"@id":"?SubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@@Z","symbol_ids":["?SubscribeForNotification@SCALL@@QEAAJW4_RPC_NOTIFICATIONS@@W4_RPC_NOTIFICATION_TYPES@@PEAT_RPC_ASYNC_NOTIFICATION_INFO@@@Z"]}
 {"@id":"?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z","symbol_ids":["?TransFreeBuffer@OSF_SCALL@@UEAAXPEAX@Z","?TransFreeBuffer@OSF_SCONNECTION@@UEAAXPEAX@Z","I_RpcTransConnectionFreePacket"]}
+{"@id":"?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z","symbol_ids":["?UpdateIfDictCopy@RPC_SERVER@@QEAAHPEAVRPC_INTERFACE_DICT@@@Z"]}
 {"@id":"?WS_ServerListenCommon@@YAJPEAUWS_ADDRESS@@H@Z","symbol_ids":["?WS_ServerListenCommon@@YAJPEAUWS_ADDRESS@@H@Z"]}
 {"@id":"CStdStubBuffer_DebugServerQueryInterface","symbol_ids":["CStdStubBuffer_DebugServerQueryInterface"]}
 {"@id":"Ndr64pPointerLayoutFreeCallback","symbol_ids":["Ndr64pPointerLayoutFreeCallback"]}

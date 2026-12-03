@@ -7,5 +7,4 @@
 {"@id":"?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z","symbol_ids":["?SafeReferenceFromDictionary@LRPC_CASSOCIATION@@CAPEAV1@PEAVHANDLE_TABLE_VERIFIER@@@Z"]}
 {"@id":"I_RpcTransCertMatchPrincipalName","symbol_ids":["I_RpcTransCertMatchPrincipalName"]}
 {"@id":"NdrComplexArrayMemorySize","symbol_ids":["NdrComplexArrayMemorySize"]}
-{"@id":"ResolveEndpointIfNecessary","symbol_ids":["ResolveEndpointIfNecessary"]}
 {"@id":"RpcMgmtStatsVectorFree","symbol_ids":["RpcMgmtStatsVectorFree"]}

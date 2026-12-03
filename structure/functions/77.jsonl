@@ -2,6 +2,7 @@
 {"@id":"?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z","symbol_ids":["?BindingCopy@LRPC_BINDING_HANDLE@@UEAAJPEAPEAVBINDING_HANDLE@@I@Z"]}
 {"@id":"?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z","symbol_ids":["?FromAlpcHandleAttribute@LRPC_SYSTEM_HANDLE_DATA@@QEAAJPEAXPEAU_PORT_MESSAGE@@PEAVRPCP_ALPC_HANDLE_ATTR@@@Z"]}
 {"@id":"?GetExtensionFunctionPointerForFunction@WS_ADDRESS@@QEAAH_KH@Z","symbol_ids":["?GetExtensionFunctionPointerForFunction@WS_ADDRESS@@QEAAH_KH@Z"]}
+{"@id":"?IsIoStarting@BASE_CONNECTION@@QEAAHXZ","symbol_ids":["?IsIoStarting@BASE_CONNECTION@@QEAAHXZ"]}
 {"@id":"?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z","symbol_ids":["?ProcessRead@BASE_CONNECTION@@UEAAJKPEAPEAEPEAI@Z"]}
 {"@id":"?RpcpErrorAddRecord@@YAXKJGKK@Z","symbol_ids":["?RpcpErrorAddRecord@@YAXKJGKK@Z"]}
 {"@id":"I_RpcEnableWmiTrace","symbol_ids":["I_RpcEnableWmiTrace"]}

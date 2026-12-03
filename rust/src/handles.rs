@@ -541,6 +541,3 @@ pub struct WS_SAN_CLIENT_CONNECTION { _opaque: [u8; 0] }
 #[repr(C)]
 pub struct WS_SAN_CONNECTION { _opaque: [u8; 0] }
 
-#[repr(C)]
-pub struct gshandler_internal__GsFailureOnError { _opaque: [u8; 0] }
-

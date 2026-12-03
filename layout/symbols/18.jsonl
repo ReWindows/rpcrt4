@@ -1,7 +1,8 @@
-{"/rva":354832,"/size":784,"/vaddr":6442805776,"@id":"?AsyncPipeReceive@LRPC_BASE_CCALL@@IEAAJPEAU_RPC_MESSAGE@@I@Z"}
-{"/rva":232828,"/size":32,"/vaddr":6442683772,"@id":"?BlockForcedRundown@ASSOCIATION_HANDLE@@QEAAXXZ"}
-{"/rva":726412,"/size":492,"/vaddr":6443177356,"@id":"?EatAuthInfoFromDroppedPacket@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@I@Z"}
-{"/rva":1053548,"/size":0,"/vaddr":6443504492,"@id":"?EnableCachedLrpcViewsCleanupCount@@3KA"}
-{"/rva":827404,"/size":240,"/vaddr":6443278348,"@id":"?NdrpPipeElementConvertAndUnmarshal@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAPEAEJPEAJ@Z"}
-{"/rva":703344,"/size":0,"/vaddr":6443154288,"@id":"IsProcessAndProvisionCertificatePresent"}
-{"/rva":945648,"/size":0,"/vaddr":6443396592,"@id":"__imp_VirtualQuery"}
+{"/rva":977768,"/size":0,"/vaddr":6443428712,"@id":"??_C@_1DE@HBIJNF@?$AAU?$AAn?$AAa?$AAb?$AAl?$AAe?$AA?5?$AAT?$AAo?$AA?5?$AAG?$AAe?$AAt?$AA?5?$AAM@"}
+{"/rva":319984,"/size":784,"/vaddr":6442770928,"@id":"?AsyncPipeReceive@LRPC_BASE_CCALL@@IEAAJPEAU_RPC_MESSAGE@@I@Z"}
+{"/rva":272252,"/size":32,"/vaddr":6442723196,"@id":"?BlockForcedRundown@ASSOCIATION_HANDLE@@QEAAXXZ"}
+{"/rva":734884,"/size":488,"/vaddr":6443185828,"@id":"?EatAuthInfoFromDroppedPacket@OSF_CCONNECTION@@QEAAJPEAUrpcconn_common@@I@Z"}
+{"/rva":1069916,"/size":0,"/vaddr":6443520860,"@id":"?EnableCachedLrpcViewsCleanupCount@@3KA"}
+{"/rva":838800,"/size":256,"/vaddr":6443289744,"@id":"?NdrpPipeElementConvertAndUnmarshal@@YAXPEAU_NDR_PIPE_DESC@@PEAU_MIDL_STUB_MESSAGE@@PEAPEAEJPEAJ@Z"}
+{"/rva":711168,"/size":0,"/vaddr":6443162112,"@id":"IsProcessAndProvisionCertificatePresent"}
+{"/rva":953840,"/size":0,"/vaddr":6443404784,"@id":"__imp_VirtualQuery"}

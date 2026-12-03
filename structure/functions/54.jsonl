@@ -1,4 +1,5 @@
 {"@id":"?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z","symbol_ids":["?HandleCancelMessage@LRPC_CCALL@@UEAAXH@Z"]}
+{"@id":"?InitializeServerDLL@@YAHXZ","symbol_ids":["?InitializeServerDLL@@YAHXZ"]}
 {"@id":"?LoadRpcShim@@YAJXZ","symbol_ids":["?LoadRpcShim@@YAJXZ"]}
 {"@id":"?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z","symbol_ids":["?Ndr64ExplicitBindHandleMgr@@YAPEAXPEBU_MIDL_STUB_DESC@@PEAEPEBEPEAPEAX@Z"]}
 {"@id":"?Ndr64pPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z","symbol_ids":["?Ndr64pPointerMemorySize@@YAXPEAU_MIDL_STUB_MESSAGE@@PEA_JPEBX@Z"]}

@@ -10,7 +10,6 @@
 {"@id":"?PrepareMachineAccountSid@@YAJXZ","symbol_ids":["?PrepareMachineAccountSid@@YAJXZ"]}
 {"@id":"?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z","symbol_ids":["?TransSetSendBufferSize@OSF_CCONNECTION@@QEAAJK@Z"]}
 {"@id":"CStdStubBuffer_IsIIDSupported","symbol_ids":["CStdStubBuffer_IsIIDSupported"]}
-{"@id":"Feature_1611546937__private_IsEnabledFallback","symbol_ids":["Feature_1611546937__private_IsEnabledFallback"]}
 {"@id":"NdrClientInitialize","symbol_ids":["NdrClientInitialize"]}
 {"@id":"RpcBindingInqAuthClientW","symbol_ids":["RpcBindingInqAuthClientW"]}
 {"@id":"RpcServerUseAllProtseqsIf","symbol_ids":["RpcServerUseAllProtseqsIf"]}

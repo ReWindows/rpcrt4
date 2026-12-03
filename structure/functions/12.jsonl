@@ -11,4 +11,3 @@
 {"@id":"RpcBindingInqAuthInfoW","symbol_ids":["RpcBindingInqAuthInfoW"]}
 {"@id":"__imp_load_ProcessPrng","symbol_ids":["__imp_load_ProcessPrng"]}
 {"@id":"rpc_mgmt_inq_stats","symbol_ids":["rpc_mgmt_inq_stats"]}
-{"@id":"wcsncmp","symbol_ids":["wcsncmp"]}
