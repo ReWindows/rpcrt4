@@ -11,6 +11,7 @@
 {"@id":"?ThreadSelf@@YAPEAVTHREAD@@XZ","symbol_ids":["?ThreadSelf@@YAPEAVTHREAD@@XZ"]}
 {"@id":"?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z","symbol_ids":["?UnmarshallChunkCounter@NDR_PIPE_HELPER32@@UEAA_NPEAU_NDR_PIPE_MESSAGE@@PEAK@Z"]}
 {"@id":"?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z","symbol_ids":["?cvt_vax_g_to_ieee_double@@YAXQEAEJ0@Z"]}
+{"@id":"Feature_3891166522__private_IsEnabledFallback","symbol_ids":["Feature_3891166522__private_IsEnabledFallback"]}
 {"@id":"FreeEEInfoPrivateParam","symbol_ids":["FreeEEInfoPrivateParam"]}
 {"@id":"NdrDcomAsyncStubCall","symbol_ids":["NdrDcomAsyncStubCall"]}
 {"@id":"NdrpGetTypeGenCookie","symbol_ids":["NdrpGetTypeGenCookie"]}

@@ -1,10 +1,10 @@
-{"/rva":929216,"/size":0,"/vaddr":6443380160,"@id":"??_7NMP_ADDRESS@@6B@"}
-{"/rva":977592,"/size":0,"/vaddr":6443428536,"@id":"??_C@_0BB@BAELBLNO@LsaIAllocateHeap@"}
-{"/rva":707360,"/size":40,"/vaddr":6443158304,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
-{"/rva":583752,"/size":100,"/vaddr":6443034696,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
+{"/rva":930080,"/size":0,"/vaddr":6443381024,"@id":"??_7NMP_ADDRESS@@6B@"}
+{"/rva":977576,"/size":0,"/vaddr":6443428520,"@id":"??_C@_0BB@BAELBLNO@LsaIAllocateHeap@"}
+{"/rva":705456,"/size":40,"/vaddr":6443156400,"@id":"?DecryptAuthIdentity@@YAJPEAX@Z"}
+{"/rva":368488,"/size":100,"/vaddr":6442819432,"@id":"?DeletePac@SSECURITY_CONTEXT@@QEAAXXZ"}
 {"/rva":1069032,"/size":0,"/vaddr":6443519976,"@id":"?LastFailedCacheViewBatchTimestamp@@3T_ULARGE_INTEGER@@A"}
-{"/rva":800160,"/size":0,"/vaddr":6443251104,"@id":"EnumerateSecurityPackagesW"}
-{"/rva":1070528,"/size":0,"/vaddr":6443521472,"@id":"HotPatchSpareGlobals"}
+{"/rva":798432,"/size":0,"/vaddr":6443249376,"@id":"EnumerateSecurityPackagesW"}
+{"/rva":1070560,"/size":0,"/vaddr":6443521504,"@id":"HotPatchSpareGlobals"}
 {"/rva":984936,"/size":0,"/vaddr":6443435880,"@id":"__ResolveDelayLoadedAPIFlags"}
-{"/rva":954384,"/size":0,"/vaddr":6443405328,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
+{"/rva":954368,"/size":0,"/vaddr":6443405312,"@id":"api-ms-win-core-synch-l1-1-0_NULL_THUNK_DATA"}
 {"/rva":1114760,"/size":0,"/vaddr":6443565704,"@id":"ext-ms-win-rpc-ssl-l1-1-0_NULL_THUNK_DATA_DLA"}
